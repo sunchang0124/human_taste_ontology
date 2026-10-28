@@ -189,6 +189,40 @@ saltiness"). `HTO:0000232 enhancement` is therefore nearly unused. That is the
 state of the evidence, not an oversight: suppression in binary taste mixtures
 is far better documented than enhancement.
 
+### 4.2 Receptor citations (v2)
+
+Each `detected by receptor` axiom in `src/templates/receptor_axioms.tsv` is
+annotated with one PMID. All were resolved through NCBI eutils on 2026-10-28
+(`docs/verified-citations.tsv`) and their abstracts read; what each supports:
+
+- PMID:11509186 (Nelson 2001, *Cell*) — TAS1R2+TAS1R3 is the sweet receptor.
+- PMID:11894099 (Nelson 2002, *Nature*) — TAS1R1+TAS1R3 is the L-amino-acid
+  (umami) receptor.
+- PMID:29371428 (Tu 2018, *Science*) and PMID:31543453 (Teng 2019, *Curr
+  Biol*) — OTOP1 is the proton channel of sour taste cells and sour responses
+  require it.
+- PMID:10761935 (Chandrashekar 2000, *Cell*) — T2Rs function as bitter taste
+  receptors; PMID:20022913 (Meyerhof 2010, *Chem Senses*) — per-receptor
+  agonist ranges, cited on the comment, used by the tastant KG.
+- PMID:12595690 (Kim 2003, *Science*) — TAS2R38 is the PTC/PROP locus.
+- PMID:20107438 (Chandrashekar 2010, *Nature*) — ENaC-dependent sodium taste
+  cells in mice; the human role is stated as contested.
+- PMID:19892707 (Ohsu 2010, *J Biol Chem*) — CaSR and kokumi substances.
+- PMID:22210925 (Pepino 2012, *J Lipid Res*) — CD36 variation and oral fat
+  sensitivity.
+- PMID:9349813 (Caterina 1997, *Nature*) — TRPV1 is the capsaicin receptor.
+- PMID:14712238 (Jordt 2004, *Nature*) — mustard oil (AITC) activates TRPA1.
+- PMID:11882888 (McKemy 2002, *Nature*) and PMID:11893340 (Peier 2002,
+  *Cell*) — TRPM8 senses cold and menthol.
+- PMID:19833970 (Chandrashekar 2009, *Science*) — carbonic anhydrase 4 on sour
+  cells mediates the taste of carbonation.
+
+Two candidate citations written from memory for TAS2R43/TAS2R31 and for
+sanshool tingling resolved to unrelated papers (geriatric psychiatry;
+mosquito ecology) and were dropped; tingling therefore carries no receptor
+axiom. The metallic-suppression observations cite PMID:38147162
+(Tansaraviput and Nolden 2024, *Chem Senses*), read in full from its abstract.
+
 ## 5. What the example tasting data demonstrates
 
 `data/raw/example_tasting.csv` is **invented, synthetic example data**,
@@ -473,3 +507,47 @@ expressible without restructuring the template. The comment therefore states
 its own editorial status in prose, which is unambiguous to a reader even
 though it is not machine-readable. Restructuring the template to carry
 per-annotation sources is a follow-up, not a patch to this release.
+
+## 9. v2 design decisions (October 2026)
+
+Recorded while planning and executing
+`docs/superpowers/plans/2026-10-16-hto-v2-ontology.md`:
+
+- **D-P1 Receptors are HGNC genes.** OLS resolves "TAS2R38 (human)" to HGNC
+  gene IRIs, and BitterDB/GtoPdb key on gene symbols. Import IRIs are
+  `https://identifiers.org/hgnc/<id>`; `scripts/build_imports.py` gained an
+  `hgnc` branch (HGNC REST). Proteins are out of scope.
+- **D-P2 Keep OBO IRIs.** The v2 spec proposed moving to `https://w3id.org/hto/`.
+  OBO Foundry registration requires `purl.obolibrary.org/obo/HTO_`, and a
+  mid-project rename would break every script, test and query. The w3id is
+  used for docs and data; the Zenodo DOI is the persistent identifier for the
+  paper; the README states the PURL status.
+- **D-P3 Interaction rules use `SC` restrictions, not `EC`.** ELK does not
+  support nominals, and an equivalence axiom would make SPARQL dig through
+  `owl:intersectionOf`. Observations are typed with the rule class explicitly.
+- **D-P4 Observations live in instance data, not in `hto.owl`.** That removes
+  the ChEBI punning and the "OBO drops individuals" problem for rules in one
+  move. The rule classes stay in the release.
+- **D-P5 Effect vocabulary becomes two classes.** `HTO:0000420` and
+  `HTO:0000421` replace the individuals `HTO:0000231/232` and the property
+  `HTO:0000089`, which are obsoleted.
+- **D-P6 `group defined by status` becomes an annotation property** so
+  phenotype groups can point at taster-status classes without punning;
+  `group defined by diplotype` stays an object property pointing at the new
+  diplotype individuals.
+- **Haplotypes record rs IDs only.** Ensembl shows TAS2R38 on the minus
+  strand; forward-strand allele letters would need a strand flip to match
+  P49A/A262V/V296I, so the amino acid states are in the definitions and
+  `defined by variant` lists `rs713598;rs1726866;rs10246939`.
+- **Three metallic rules from one paper.** PMID:38147162's abstract supports
+  sucrose, citric acid and sodium chloride all suppressing the metallic
+  sensation of ferrous sulfate, so `HTO:0000422`–`HTO:0000424` ship together.
+- **Orphans found by reachability.** Strengthening `qc_orphan.rq` from
+  "has a parent" to "reaches an imported root" exposed five classes v1 had
+  left under `owl:Thing`: the level, phase and evidence-type vocabularies
+  (now under `IAO:0000030`), taster group (now under `OBI:0000181
+  population`, newly imported) and taste interaction (now under
+  `HTO:0000440 taste claim`, because an observation is a claim with evidence).
+- **`>A` after a logical column works.** ROBOT accepted `>A IAO:0000119`
+  immediately after `SC HTO:0000062 some %`, producing 14 `owl:Axiom`
+  annotations; the fallback the plan prepared was not needed.

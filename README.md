@@ -25,6 +25,12 @@ a person perceives when they taste something. HTO fills exactly the gaps
 above and reuses everything else it can find. See `docs/findings.md` for the
 full prior-art search.
 
+**Version 2 (October 2026)** adds a receptor and genotype layer, turns the
+interaction rules into classes backed by cited observations, reifies every
+claim with its evidence, and removes all class/individual punning. The design
+is in `docs/superpowers/specs/2026-10-15-hto-v2-eswc-design.md`; the decisions
+taken while building it are in `docs/findings.md` §9.
+
 ## One example, end to end
 
 Setoka is a tangor grown in Ehime. Here is what HTO can say about a glass of
@@ -87,69 +93,68 @@ requirements.txt`; rdflib 7 and pytest 7 or newer).
 bash scripts/setup.sh   # downloads the pinned ROBOT 1.9.10 jar
 make build               # templates -> reasoned hto.owl, hto.obo, hto.json
 make test                 # report (QC) + validate (competency questions) + pytest
-make validate             # build the instance data and run the fourteen competency questions
+make validate             # build the instance data and run the sixteen competency questions
 ```
 
 `make build && make validate` and `make test` both currently succeed with zero
-failures (see `docs/findings.md` for the exact competency-question output and
-`docs/pato-gap-report.md` for the gap table).
+failures (see `docs/findings.md` for the exact competency-question output,
+`docs/pato-gap-report.md` for the gap table and `docs/qa/metrics.md` for the
+generated release metrics). `source scripts/env.sh` first if `java` is not on
+your PATH.
 
 ## What HTO reuses
 
 HTO never redefines a term it can import. The authoritative list of every
-external term reused, with the ontology it comes from and why it was pulled
-in, is `src/external_terms.tsv` — currently 57 terms: ChEBI (12), GO (11),
-FoodOn (8), PATO (6), OBA (6), UBERON (4), HP (4), IAO (3), OBI (2), CL (1).
-Each is imported as a small MIREOT-style module under `src/imports/`, built
-by `scripts/build_imports.py` from the OLS4 API (see "Design decisions"
-below for why OLS rather than `robot extract`).
+external term reused, with the source and why it was pulled in, is
+`src/external_terms.tsv` — currently 105 terms: HGNC (39), CHEBI (13), GO (11), FOODON (8), PATO (6), OBA (6), UBERON (4), HP (4), OBI (3), IAO (3), ECO (3), UO (3), CL (1), SO (1).
+OBO terms are imported as a small MIREOT-style module under `src/imports/`,
+built by `scripts/build_imports.py` from the OLS4 API; the 39 human receptor
+genes are imported from the HGNC REST API as `https://identifiers.org/hgnc/<id>`
+IRIs (see "Design decisions" for why genes rather than proteins).
 
-Being imported is not the same as being used, and the list should not be read
-as 57 terms doing work. Of the 57: 23 are referenced by an HTO axiom in
-`src/templates/*.tsv` (a set that grew in this branch, because the
-interaction rules' `demonstrated_with` column and the food→tastant links both
-cite ChEBI compounds directly), 3 FoodOn terms are referenced by the instance
-data via `data/raw/example_samples.csv` (disjoint from the template-referenced
-set), 25 appear as mapping objects in `mappings/*.sssom.tsv` (18 of which
-overlap with the template-referenced set), and 24 are declared and imported
-but not yet referenced by any HTO axiom, mapping or datum.
+Being imported is not the same as being used. The receptor genes, the ECO
+evidence terms and the UO units are all referenced by v2 axioms, mappings or
+converters; the anatomy, cell and phenotype terms (UBERON, CL, HP) remain
+declared for the bridge layer and are not yet referenced by any HTO axiom.
 
-## Four-layer structure
+## Five-layer structure
 
-Measured directly from the ROBOT template TSVs and the released `hto.obo`
-(132 `[Term]` stanzas, 32 `[Typedef]` stanzas, 0 `[Instance]` stanzas,
-imported terms included). HTO declares **75 classes** of its own: 26 core,
-34 quality, 6 scale, 9 profile/interaction vocabulary.
+Counts are generated into `docs/qa/metrics.md` by `make metrics`; the numbers
+below are copied from it for this release (103 active HTO classes, 37 object,
+9 data and 5 annotation properties, 31 named individuals, 12 interaction rule
+classes, 39 receptor genes, 52 existential restrictions, 29 axiom annotations).
 
-- **Layer 1 — Percept core** (`src/templates/core.tsv`, 26 classes; the
-  27th row, `HTO:0000000`, is an annotation property, not a class). Reifies
-  a perception so it can carry a rater, a scale, a value and provenance:
-  tasting event, taster role, taste stimulus, taste percept assertion,
-  intensity/hedonic/threshold ratings, taster status, TAS2R38 diplotype,
-  tasting session, confounders, and related information content entities.
-- **Layer 2 — Quality lexicon** (`src/templates/qualities.tsv`, 34 classes).
+- **Layer 0 — Receptors and genotype** (`src/templates/receptors.tsv`,
+  `src/templates/receptor_axioms.tsv`, and the haplotype rows of
+  `src/templates/core.tsv`). Seven grouping classes under `HTO:0000500 taste
+  receptor gene` (itself under `SO:0000704 gene`), the 25 functional human
+  TAS2Rs, TAS1R1/2/3, OTOP1, the three ENaC subunits, CASR, CD36, FFAR4,
+  TRPV1, TRPA1, TRPM8 and CA4 parented under them, and fourteen
+  `detected by receptor` axioms on qualities, each annotated with the PMID
+  whose abstract was read for it (`cq15` lists them). The TAS2R38 model is
+  generalised: `HTO:0000027 taste receptor diplotype` is the parent of
+  `HTO:0000015 TAS2R38 diplotype`, six haplotypes (PAV, AVI, AAV, PVI, AAI,
+  PAI) and the three common diplotypes are named individuals, and genotype
+  taster groups point at those individuals.
+- **Layer 1 — Percept core** (`src/templates/core.tsv`). Reifies a perception
+  so it can carry a rater, a scale, a value and provenance: tasting event,
+  taster role, taste stimulus, taste percept assertion, intensity/hedonic/
+  threshold ratings, taster status, tasting session, confounders.
+- **Layer 2 — Quality lexicon** (`src/templates/qualities.tsv`, 37 classes).
   Rooted at `HTO:0000100 perceptual taste quality`. Basic tastes, candidate
-  (contested) tastes, bitterness subtypes generated from a DOSDP-style
-  pattern, chemesthetic qualities flagged as trigeminal, temporal qualities,
-  and hedonic qualities.
-- **Layer 3 — Bridges** (`mappings/*.sssom.tsv`, five files, 30 mapping rows
-  total). SSSOM mappings from HTO terms to NCIT, GO, ChEBI, OBA and PATO,
-  each with `mapping_justification` and an honestly chosen predicate (see
-  below).
-- **Layer 4 — Taste profiles, interactions and taster groups**
-  (`src/templates/profiles.tsv`, 9 classes plus 22 named individuals; and
-  `src/templates/interactions.tsv`, 9 named individuals). Lets a kind of
-  food or drink carry its own taste profile, independent of any tasting
-  event, and lets qualities interact with each other. See
-  "Taste profiles" below.
-
-Supporting modules: `src/templates/properties.tsv` (42 object/data/annotation
-properties: 32 object, 8 data, 2 annotation) and `src/templates/scales.tsv`
-(6 classes: five rating scales — general LMS, LMS, 9-point hedonic scale,
-visual analogue scale and just-about-right scale — plus `HTO:0000305 PROP
-filter paper strip protocol`, which is not a rating scale at all and is
-parented at `OBI:0000070 assay`: a procedure for eliciting a response is not
-a specification of permitted values and anchors).
+  tastes (now including `alkaline taste`), bitterness subtypes, chemesthetic
+  qualities flagged as trigeminal (now including `warming sensation` and
+  `numbing sensation`), temporal qualities, hedonic qualities. Every
+  editorial `rdfs:comment` carries its own axiom-level `IAO:0000119` source.
+- **Layer 3 — Bridges** (`mappings/*.sssom.tsv`, six files). SSSOM mappings
+  from HTO terms to NCIT, GO, ChEBI, OBA, PATO and, new in v2, ECO for the
+  evidence types, each with `mapping_justification` and an honestly chosen
+  predicate.
+- **Layer 4 — Claims, interactions and taster groups**
+  (`src/templates/profiles.tsv`, `src/templates/interactions.tsv`). Every
+  reified statement is a `HTO:0000440 taste claim`: a food's profile entry,
+  a tastant taste claim, a food composition claim, or an interaction
+  observation. See "Taste profiles" and "Claims and evidence" below.
 
 ## The tasting sheet
 
@@ -216,14 +221,21 @@ in `taster_group`. A `personal tasting` row from one named source is a
 first-class claim too — it just has to say so honestly as its `source_type`.
 
 **Interactions.** Some qualities change how strongly another quality reads —
-sweetness commonly suppresses bitterness, for instance. HTO ships nine such
-rules as `HTO:0000410 taste interaction` individuals, each citing a real
-psychophysics paper, naming the actual compounds it was tested with, and
-stating a direction (never "sweet and bitter interact," always "sweetness
-suppresses bitterness"). A profile entry can point at one of these rules
-through `explained_by`, to say *why* a level reads the way it does rather
-than just asserting that it does. The full table, generated from
-`src/templates/interactions.tsv`, is `docs/interactions.md`.
+sweetness commonly suppresses bitterness, for instance. HTO ships twelve such
+rules as **classes** under `HTO:0000410 taste interaction` (itself under
+`HTO:0000420 suppression interaction` or `HTO:0000421 enhancement
+interaction`), each defined by existential restrictions naming its agent and
+target quality, always with a direction (never "sweet and bitter interact,"
+always "sweetness suppresses bitterness"). The evidence is kept apart from
+the rule: `src/interactions/observations.tsv` holds one row per cited study,
+naming the compounds actually tested, the conditions the abstract reports,
+and the PMID; `scripts/interactions2rdf.py` turns those rows into instance
+data (`data/rdf/interactions.ttl`) typed by the rule they instantiate, with
+PROV-O derivation to the paper. One rule can therefore carry many papers,
+and a paper that tests several pairs becomes several observations. A profile
+entry can point at a rule through `explained_by`, and the converter checks
+that the rule's target is the row's quality. The full table, generated from
+both files, is `docs/interactions.md`.
 
 **What a food contains**, as opposed to what it tastes like, is recorded
 separately, in a sheet of its own: `data/food_tastants.csv` is the blank
@@ -270,23 +282,57 @@ would be worse than none.
 **Two things this layer does not give you, said plainly rather than left for
 you to discover:**
 
-- **Named individuals — the four vocabularies above (levels, phases, taster
-  groups, evidence types) and all nine interaction rules — do not reach the
-  OBO release.** `hto.obo` contains zero `[Instance]` stanzas; the classes
-  (`HTO:0000400 taste profile entry`, `HTO:0000410 taste interaction`, and
-  so on) are there, but none of the individuals asserted on them are. This
-  is not a bug in this branch — it is how ROBOT's OBO conversion treats
-  named individuals in general, and it affects the pre-existing slot
-  vocabularies exactly as it affects the interactions table. If you download
-  `hto.obo` and go looking for the interaction table or the level
-  vocabulary, you will not find it there. Use `hto.owl` or `hto.json`
-  instead; both carry every individual.
+- **Named individuals — the slot vocabularies (levels, phases, taster
+  groups, evidence types) and the haplotype and diplotype individuals — do
+  not reach the OBO release.** `hto.obo` contains zero `[Instance]` stanzas;
+  this is how ROBOT's OBO conversion treats named individuals in general.
+  The interaction rules are no longer affected, because in v2 they are
+  classes. Use `hto.owl` or `hto.json` for the vocabularies.
 - **A profile entry is a claim, not a measurement**, and levels are not
   comparable across sources — one person's *strong* is another's *moderate*,
   and a `personal tasting` level is not commensurate with a `literature`
   level from a different study. A profile row does not require any tasters
   at all, so this layer is not evidence about what any population perceives.
   See `docs/findings.md` for the full statement of this limitation.
+
+## Claims and evidence
+
+Everything HTO asserts about taste that is not a definition is a **claim**,
+and every claim says where it comes from. `HTO:0000440 taste claim` (an IAO
+information content entity) has four subclasses: `HTO:0000400 taste profile
+entry` (a food carries a quality at a level), `HTO:0000430 tastant taste
+claim` (a compound elicits a quality, optionally at a concentration and for a
+taster group), `HTO:0000431 food composition claim` (a food contains a
+compound), and `HTO:0000410 taste interaction` (an observation that one
+quality altered another). All four carry `HTO:0000094 has evidence type`
+(one of `literature`, `panel data`, `expert assertion`, `personal tasting`,
+mapped to ECO in `mappings/hto-eco.sssom.tsv`), `HTO:0000093 source
+statement`, and — whenever the source is a PMID or DOI —
+`prov:wasDerivedFrom` and `dcterms:source` pointing at the resolvable IRI,
+plus `prov:wasAttributedTo` the curator in `src/curators.tsv`. The helper
+that writes this is one function, `add_provenance` in
+`scripts/hto_common.py`, so no converter can forget a piece of it.
+
+Every PMID in the templates, the observations and the data sheets is
+resolved by `make verify-citations`, and `--record` writes the resolved set
+to `docs/verified-citations.tsv`; a test refuses any receptor axiom whose
+citation is not in that file. Resolution is necessary, not sufficient: the
+abstract of every citation was read before the row that cites it was
+written, and `docs/findings.md` §4 records what each supports.
+
+## Changes since v1
+
+- Obsoleted, never deleted: `HTO:0000230`–`HTO:0000232` (the effect
+  vocabulary, replaced by the classes `HTO:0000420`/`HTO:0000421`) and
+  `HTO:0000089 interaction effect` (the effect is now the rule's parent).
+- `HTO:0000096 group defined by status` is an annotation property (it was an
+  object property), so phenotype taster groups can name a status class
+  without punning it. `HTO:0000097` now points at diplotype individuals.
+- `HTO:0000082`, `HTO:0000093` and `HTO:0000094` have domain `HTO:0000440`.
+- The seed profile rows for the PROP strip now name `thiourea bitterness`.
+- Zero class/individual punning, enforced by `queries/qc_punning.rq` and
+  `tests/test_qc.py`; `queries/qc_orphan.rq` now checks reachability from the
+  imported roots, which found and fixed five orphan classes v1 had missed.
 
 ## Design decisions and deviations
 
@@ -324,21 +370,25 @@ you to discover:**
   property `rating value` (`HTO:0000070`) has one domain that legitimately
   covers both, instead of being declared twice or given a domain wider than
   it should have.
-- **The release puns 17 entities as both class and individual.** Seven ChEBI
-  compounds (`CHEBI:8502`, `CHEBI:15854`, `CHEBI:17992`, `CHEBI:26710`,
-  `CHEBI:27732`, `CHEBI:30769`, `CHEBI:46261`) and ten HTO qualities and
-  taster statuses (`HTO:0000012`–`HTO:0000015`, `HTO:0000111`–`HTO:0000114`,
-  `HTO:0000131`, `HTO:0000134`) are declared both `owl:Class` and
-  `owl:NamedIndividual` in `hto.owl`. This is forced by the design decision to
-  state interactions *between qualities*: an interaction rule is a named
-  individual pointing at the qualities it relates, which makes those qualities
-  individuals, while they remain classes in the quality hierarchy. Class/
-  individual punning is legal OWL 2 DL, ELK reasons over the release and
-  `robot report` is clean — it is named here so that a consumer meets it in
-  the documentation rather than in their own tooling. Punning *within* the
-  property types (one IRI as both an annotation and a data property, or both
-  an object and a data property) is a different matter: that is not legal, and
-  the Makefile's `tmp/qualities.owl` rule exists to prevent it.
+- **No punning.** v1 declared 17 IRIs as both class and individual because
+  interaction rules were individuals pointing at quality classes and
+  compounds. v2 makes rules classes (restrictions over qualities), moves the
+  cited observations into instance data, and makes the one remaining
+  class-valued link an annotation property. Property punning (one IRI as two
+  property kinds) was never legal and the Makefile's `tmp/qualities.owl` rule
+  still prevents it.
+- **Receptors are HGNC genes, imported by identifier.** The Protein Ontology
+  resolves "TAS2R38 (human)" to an HGNC gene IRI, and the databases HTO will
+  be populated from (BitterDB, Guide to Pharmacology, ChemTastesDB) key on
+  gene symbols. HTO asserts membership of its grouping classes on those IRIs
+  and never redefines them.
+- **Bitterness is detected by the TAS2R family, not by 25 listed genes.**
+  Which TAS2R detects which compound is a fact about the compound; it belongs
+  in the tastant knowledge graph as a claim, not on the quality.
+- **Haplotypes record rs IDs, not allele letters.** TAS2R38 is on the minus
+  strand; rather than risk a strand-flipped allele, each haplotype's
+  definition states the amino acid states and `defined by variant` lists
+  the three rs IDs.
 - **`HTO:0000065 has diplotype` and `HTO:0000066 threshold for quality`
   were added** during the published re-annotation work because the existing
   properties' declared domains and ranges did not fit the triples that
