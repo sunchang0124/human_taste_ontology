@@ -184,8 +184,7 @@ def convert(profiles_csv: pathlib.Path, out_path: pathlib.Path,
             graph.add((entry, hto("0000082"), hto(level_local)))
             graph.add((entry, hto("0000083"), hto(phase_local)))
             graph.add((entry, hto("0000084"), hto(group_local)))
-            graph.add((entry, hto("0000093"), Literal(source)))
-            graph.add((entry, hto("0000094"), hto(evidence_local)))
+            add_provenance(graph, entry, source, evidence_local, curator)
             if interaction:
                 graph.add((entry, hto("0000091"), curie_to_iri(interaction)))
             written += 1
@@ -196,7 +195,7 @@ def convert(profiles_csv: pathlib.Path, out_path: pathlib.Path,
             for line, row in rows:
                 where = f"{tastants_csv.name} line {line}"
                 resolved = food_node(row, where)
-                food = resolved[0] if resolved is not None else None
+                food, food_key = resolved if resolved is not None else (None, None)
                 bad = food is None
                 tastant = (row.get("tastant") or "").strip()
                 if not CHEBI_RE.match(tastant):
@@ -227,6 +226,14 @@ def convert(profiles_csv: pathlib.Path, out_path: pathlib.Path,
                     continue
                 graph.add((food, RDFS.label, Literal(row["food_label"].strip())))
                 graph.add((food, hto("0000086"), curie_to_iri(tastant)))
+                # The reified claim carries the provenance the shortcut triple
+                # cannot (findings 8.2); cq13 still walks the shortcut.
+                chebi_local = tastant.split(":", 1)[1]
+                claim = EX[f"composition/{food_key}/{chebi_local}"]
+                graph.add((claim, RDF.type, hto("0000431")))
+                graph.add((claim, hto("0000603"), food))
+                graph.add((claim, hto("0000601"), curie_to_iri(tastant)))
+                add_provenance(graph, claim, source, EVIDENCE[evidence_text], curator)
 
     if errors:
         raise ProfileError("\n".join(errors))

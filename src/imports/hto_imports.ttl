@@ -54,6 +54,18 @@
   rdfs:label "taste receptor cell" ;
   obo:IAO_0000115 "A specialized cell involved in gustatory sensory perception." .
 
+<http://purl.obolibrary.org/obo/ECO_0000006> a owl:Class ;
+  rdfs:label "experimental evidence" ;
+  obo:IAO_0000115 "A type of evidence that is the output of a scientific procedure performed to make a discovery, test a hypothesis, or demonstrate a known fact." .
+
+<http://purl.obolibrary.org/obo/ECO_0000033> a owl:Class ;
+  rdfs:label "author statement supported by traceable reference" ;
+  obo:IAO_0000115 "A type of author statement in which the author makes a statement that is not supported by information in that particular publication, but rather can be traced to a reference cited by that publication." .
+
+<http://purl.obolibrary.org/obo/ECO_0000205> a owl:Class ;
+  rdfs:label "curator inference" ;
+  obo:IAO_0000115 "A type of inferential evidence that is based on a conclusion drawn by a curator." .
+
 <http://purl.obolibrary.org/obo/FOODON_00003027> a owl:Class ;
   rdfs:label "pomelo fruit" ;
   obo:IAO_0000115 "A whole fruit of a pomelo tree (Citrus maximus)" .
@@ -388,3 +400,15 @@
 <http://purl.obolibrary.org/obo/UBERON_0002448> a owl:Class ;
   rdfs:label "fungiform papilla" ;
   obo:IAO_0000115 "Any of the mushroom-shaped papillae, which have a single taste bud at the tip, located mostly on the dorsal anterior portion of the tongue." .
+
+<http://purl.obolibrary.org/obo/UO_0000000> a owl:Class ;
+  rdfs:label "unit" ;
+  obo:IAO_0000115 "A unit of measurement is a standardized quantity of a physical quality." .
+
+<http://purl.obolibrary.org/obo/UO_0000063> a owl:Class ;
+  rdfs:label "millimolar" ;
+  obo:IAO_0000115 "A unit of molarity which is equal to one thousandth of a molar or 10^[-3] M." .
+
+<http://purl.obolibrary.org/obo/UO_0000064> a owl:Class ;
+  rdfs:label "micromolar" ;
+  obo:IAO_0000115 "A unit of molarity which is equal to one millionth of a molar or 10^[-6] M." .

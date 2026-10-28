@@ -133,6 +133,33 @@
         }
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/ECO_0000006",
+      "lbl" : "experimental evidence",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A type of evidence that is the output of a scientific procedure performed to make a discovery, test a hypothesis, or demonstrate a known fact."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ECO_0000033",
+      "lbl" : "author statement supported by traceable reference",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A type of author statement in which the author makes a statement that is not supported by information in that particular publication, but rather can be traced to a reference cited by that publication."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ECO_0000205",
+      "lbl" : "curator inference",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A type of inferential evidence that is based on a conclusion drawn by a curator."
+        }
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/FOODON_00003027",
       "lbl" : "pomelo fruit",
       "type" : "CLASS",
@@ -1492,6 +1519,45 @@
         } ]
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000430",
+      "lbl" : "tastant taste claim",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A taste claim that a chemical entity elicits a perceptual taste quality, optionally at a stated concentration and for a stated taster group."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000431",
+      "lbl" : "food composition claim",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A taste claim that a kind of food or drink contains a chemical entity capable of eliciting a taste quality."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000440",
+      "lbl" : "taste claim",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity asserting something about taste — a food's profile, a compound's taste, or a food's composition — that carries its own evidence type and source."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/HTO_0000500",
       "lbl" : "taste receptor gene",
       "type" : "CLASS",
@@ -1782,6 +1848,33 @@
       "meta" : {
         "definition" : {
           "val" : "Any of the mushroom-shaped papillae, which have a single taste bud at the tip, located mostly on the dorsal anterior portion of the tongue."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/UO_0000000",
+      "lbl" : "unit",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A unit of measurement is a standardized quantity of a physical quality."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/UO_0000063",
+      "lbl" : "millimolar",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A unit of molarity which is equal to one thousandth of a molar or 10^[-3] M."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/UO_0000064",
+      "lbl" : "micromolar",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A unit of molarity which is equal to one millionth of a molar or 10^[-6] M."
         }
       }
     }, {
@@ -2585,6 +2678,76 @@
         } ]
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000601",
+      "lbl" : "claim compound",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "Relates a tastant taste claim or a food composition claim to the chemical entity it is about."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000602",
+      "lbl" : "claim quality",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "Relates a tastant taste claim to the perceptual taste quality it asserts the compound elicits."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000603",
+      "lbl" : "claim food",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "Relates a food composition claim to the kind of food or drink it is about."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000604",
+      "lbl" : "claim taster group",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "Relates a tastant taste claim to the group of tasters for whom it is asserted to hold."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000607",
+      "lbl" : "concentration unit",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "Relates a tastant taste claim's concentration value to its unit."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/HTO_0000070",
       "lbl" : "rating value",
       "type" : "PROPERTY",
@@ -2690,6 +2853,20 @@
       "meta" : {
         "definition" : {
           "val" : "The free-text statement of where a taste profile entry's claim comes from."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000606",
+      "lbl" : "concentration value",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The numeric concentration at which a tastant taste claim was observed."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -3288,6 +3465,18 @@
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/CL_0000209",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/ECO_0000006",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/ECO_0000033",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/ECO_0000205",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
@@ -3923,7 +4112,7 @@
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000400",
       "pred" : "is_a",
-      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000440"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000410",
       "pred" : "is_a",
@@ -4045,6 +4234,18 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000410"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000430",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000440"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000431",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000440"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000440",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000500",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/SO_0000704"
@@ -4158,6 +4359,18 @@
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/UBERON_0002448",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/UO_0000000",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/UO_0000063",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/UO_0000064",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
@@ -4527,7 +4740,7 @@
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000100" ]
     }, {
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000082",
-      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000400" ],
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000440" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000200" ]
     }, {
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000083",
@@ -4559,7 +4772,7 @@
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000410" ]
     }, {
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000094",
-      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000400" ],
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000440" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000240" ]
     }, {
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000097",
@@ -4569,6 +4782,21 @@
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000600",
       "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000015" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000028" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000602",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000430" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000100" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000603",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000431" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000604",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000430" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000220" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000607",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000430" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/UO_0000000" ]
     }, {
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000057",
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000011" ]
@@ -4583,6 +4811,9 @@
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000400" ]
     }, {
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000086",
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/CHEBI_24431" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000601",
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/CHEBI_24431" ]
     } ]
   } ]

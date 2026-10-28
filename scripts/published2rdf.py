@@ -16,7 +16,10 @@ Real per-diplotype sample sizes (n) from the paper's Table 2 are recorded.
 """
 from __future__ import annotations
 import argparse, csv, pathlib
-from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef, XSD
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef, XSD  # noqa: E402
+from hto_common import add_provenance, load_curator  # noqa: E402
 
 OBO = Namespace("http://purl.obolibrary.org/obo/")
 # The three common TAS2R38 diplotypes are named individuals in the ontology;
@@ -30,6 +33,7 @@ def convert(csv_path: pathlib.Path, out_path: pathlib.Path) -> int:
     g = Graph()
     g.bind("obo", OBO); g.bind("ex", EX); g.bind("dcterms", DCTERMS)
     n = 0
+    curator = load_curator()
     for row in csv.DictReader(open(csv_path)):
         slug = row["diplotype"].replace("/", "_")
         group = EX[f"group/{slug}"]
@@ -47,7 +51,7 @@ def convert(csv_path: pathlib.Path, out_path: pathlib.Path) -> int:
             group_label += f' (n={group_n})'
         g.add((group, RDFS.label, Literal(group_label)))
         g.add((group, OBO["HTO_0000065"], diplotype))   # has diplotype
-        g.add((group, DCTERMS.source, Literal(row["citation"])))
+        add_provenance(g, group, row["citation"], "0000241", curator)
 
         value = (row.get("threshold_mmol_per_l") or "").strip()
         if value:
@@ -56,7 +60,7 @@ def convert(csv_path: pathlib.Path, out_path: pathlib.Path) -> int:
             g.add((datum, OBO["HTO_0000070"],
                    Literal(float(value), datatype=XSD.decimal)))
             g.add((datum, OBO["HTO_0000065"], diplotype))   # has diplotype
-            g.add((datum, DCTERMS.source, Literal(row["citation"])))
+            add_provenance(g, datum, row["citation"], "0000241", curator)
             note = (row.get("scale_note") or row.get("note") or "").strip()
             if note:
                 g.add((datum, RDFS.comment, Literal(note)))

@@ -26,7 +26,7 @@ HTO:0000075	collection date	owl:DataProperty	HTO:0000017		The date on which a ta
 HTO:0000076	minutes since preparation	owl:DataProperty	HTO:0000001		Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice.	HTO:0000000	
 HTO:0000080	has profile entry	owl:ObjectProperty		HTO:0000400	Relates a kind of food or drink to one line of its taste profile.	HTO:0000000	
 HTO:0000081	entry quality	owl:ObjectProperty	HTO:0000400	HTO:0000100	Relates a taste profile entry to the perceptual taste quality it reports.	HTO:0000000	
-HTO:0000082	entry level	owl:ObjectProperty	HTO:0000400	HTO:0000200	Relates a taste profile entry to the ordinal intensity level at which the quality is reported.	HTO:0000000	
+HTO:0000082	entry level	owl:ObjectProperty	HTO:0000440	HTO:0000200	Relates a taste profile entry to the ordinal intensity level at which the quality is reported.	HTO:0000000	
 HTO:0000083	entry phase	owl:ObjectProperty	HTO:0000400	HTO:0000210	Relates a taste profile entry to the phase of the tasting at which the quality is reported.	HTO:0000000	
 HTO:0000084	holds for group	owl:ObjectProperty	HTO:0000400	HTO:0000220	Relates a taste profile entry to the group of tasters for whom it is asserted to hold.	HTO:0000000	
 HTO:0000085	elicited by tastant	owl:ObjectProperty	HTO:0000100	CHEBI:24431	Relates a perceptual taste quality to a chemical entity whose presence elicits it.	HTO:0000000	
@@ -37,10 +37,16 @@ HTO:0000089	obsolete interaction effect	owl:ObjectProperty			OBSOLETE. The effec
 HTO:0000090	demonstrated with	owl:ObjectProperty	HTO:0000410	CHEBI:24431	Relates a taste interaction to a chemical entity used as a stimulus in the study that established it.	HTO:0000000	
 HTO:0000091	explained by interaction	owl:ObjectProperty	HTO:0000400	HTO:0000410	Relates a taste profile entry to a taste interaction that accounts for the level reported.	HTO:0000000	
 HTO:0000092	level rank	owl:AnnotationProperty			The position of an ordinal intensity level in the ordering from absent to intense, as an integer from zero to four.	HTO:0000000	
-HTO:0000093	source statement	owl:DataProperty	HTO:0000400		The free-text statement of where a taste profile entry's claim comes from.	HTO:0000000	
-HTO:0000094	has evidence type	owl:ObjectProperty	HTO:0000400	HTO:0000240	Relates a taste profile entry to the kind of evidence its claim rests on.	HTO:0000000	
+HTO:0000093	source statement	owl:DataProperty	HTO:0000440		The free-text statement of where a taste profile entry's claim comes from.	HTO:0000000	
+HTO:0000094	has evidence type	owl:ObjectProperty	HTO:0000440	HTO:0000240	Relates a taste profile entry to the kind of evidence its claim rests on.	HTO:0000000	
 HTO:0000095	interaction condition	owl:AnnotationProperty			The concentrations, matched intensities or reversals under which a taste interaction was observed.	HTO:0000000	
 HTO:0000096	group defined by status	owl:AnnotationProperty			Names the taster status class that defines a phenotype-defined taster group's membership. An annotation property so that the status stays a class rather than being punned as an individual.	HTO:0000000	
 HTO:0000097	group defined by diplotype	owl:ObjectProperty	HTO:0000222	HTO:0000015	Relates a genotype-defined taster group to the diplotype that defines its membership.	HTO:0000000	
 HTO:0000600	has haplotype	owl:ObjectProperty	HTO:0000015	HTO:0000028	Relates a diplotype to one of the two haplotypes that compose it; asserted twice for a homozygote.	HTO:0000000	
 HTO:0000605	defined by variant	owl:AnnotationProperty			The dbSNP variants that define a haplotype, as a semicolon-separated list of rsIDs. Allele letters are deliberately not recorded: TAS2R38 is on the minus strand and the amino acid states are stated in each haplotype's definition instead.	HTO:0000000	
+HTO:0000601	claim compound	owl:ObjectProperty		CHEBI:24431	Relates a tastant taste claim or a food composition claim to the chemical entity it is about.	HTO:0000000	
+HTO:0000602	claim quality	owl:ObjectProperty	HTO:0000430	HTO:0000100	Relates a tastant taste claim to the perceptual taste quality it asserts the compound elicits.	HTO:0000000	
+HTO:0000603	claim food	owl:ObjectProperty	HTO:0000431		Relates a food composition claim to the kind of food or drink it is about.	HTO:0000000	
+HTO:0000604	claim taster group	owl:ObjectProperty	HTO:0000430	HTO:0000220	Relates a tastant taste claim to the group of tasters for whom it is asserted to hold.	HTO:0000000	
+HTO:0000606	concentration value	owl:DataProperty	HTO:0000430		The numeric concentration at which a tastant taste claim was observed.	HTO:0000000	
+HTO:0000607	concentration unit	owl:ObjectProperty	HTO:0000430	UO:0000000	Relates a tastant taste claim's concentration value to its unit.	HTO:0000000	

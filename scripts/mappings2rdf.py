@@ -38,6 +38,9 @@ PREFIXES = {
     "IAO": OBO + "IAO_",
     "HP": OBO + "HP_",
     "CL": OBO + "CL_",
+    "ECO": OBO + "ECO_",
+    "UO": OBO + "UO_",
+    "SO": OBO + "SO_",
 }
 
 PREDICATES = {

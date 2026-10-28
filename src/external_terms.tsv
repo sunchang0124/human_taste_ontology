@@ -96,3 +96,9 @@ HGNC:12716	hgnc	TRPV1, capsaicin/heat
 HGNC:497	hgnc	TRPA1, allyl isothiocyanate
 HGNC:17961	hgnc	TRPM8, menthol/cold
 HGNC:1375	hgnc	CA4, carbonation
+ECO:0000033	eco	author statement supported by traceable reference, for 'literature'
+ECO:0000006	eco	experimental evidence, for 'panel data'
+ECO:0000205	eco	curator inference, for 'expert assertion'
+UO:0000000	uo	unit, range of 'concentration unit'
+UO:0000063	uo	millimolar
+UO:0000064	uo	micromolar

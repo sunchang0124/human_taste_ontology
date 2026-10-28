@@ -44,3 +44,11 @@ obo:HTO_0000151 skos:relatedMatch obo:PATO_0002325 .
 
 obo:HTO_0000152 skos:relatedMatch obo:PATO_0001309 .
 
+obo:HTO_0000241 skos:closeMatch obo:ECO_0000033 .
+
+obo:HTO_0000242 skos:closeMatch obo:ECO_0000006 .
+
+obo:HTO_0000243 skos:closeMatch obo:ECO_0000205 .
+
+obo:HTO_0000244 skos:broadMatch obo:ECO_0000006 .
+

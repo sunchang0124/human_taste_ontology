@@ -7,7 +7,7 @@ HTO:0000222	genotype-defined taster group	owl:Class	HTO:0000220				A taster grou
 HTO:0000223	phenotype-defined taster group	owl:Class	HTO:0000220				A taster group whose membership is defined by a measured taste phenotype rather than by genotype.	HTO:0000000	
 HTO:0000230	obsolete taste interaction effect	owl:Class					OBSOLETE. Replaced by the classes HTO:0000420 suppression interaction and HTO:0000421 enhancement interaction.	HTO:0000000	true
 HTO:0000240	evidence type	owl:Class					The kind of evidence on which a taste profile entry's claim rests.	HTO:0000000	
-HTO:0000400	taste profile entry	owl:Class					One line of the taste profile of a kind of food or drink: a single quality, at a single ordinal level, at a single phase of the tasting, holding for a single group of tasters, from a single source.	HTO:0000000	
+HTO:0000400	taste profile entry	owl:Class	HTO:0000440				One line of the taste profile of a kind of food or drink: a single quality, at a single ordinal level, at a single phase of the tasting, holding for a single group of tasters, from a single source.	HTO:0000000	
 HTO:0000410	taste interaction	owl:Class					A class of observations in which the presence of one perceptual taste quality alters the perceived intensity of another, established by cited studies using named chemical stimuli; each rule is a subclass naming its agent and target.	HTO:0000000	
 HTO:0000201	absent	HTO:0000200				0	The intensity level at which a quality is reported not to be perceptible at all.	HTO:0000000	
 HTO:0000202	slight	HTO:0000200				1	The intensity level at which a quality is reported as just perceptible.	HTO:0000000	
@@ -33,3 +33,6 @@ HTO:0000228	PROP medium-taster group	HTO:0000223		HTO:0000013			The phenotype-de
 HTO:0000229	PROP super-taster group	HTO:0000223		HTO:0000014			The phenotype-defined taster group whose members report intense bitterness from a propylthiouracil filter-paper strip.	HTO:0000000	
 HTO:0000420	suppression interaction	owl:Class	HTO:0000410				A taste interaction in which the presence of the agent quality lowers the perceived intensity of the target quality.	HTO:0000000	
 HTO:0000421	enhancement interaction	owl:Class	HTO:0000410				A taste interaction in which the presence of the agent quality raises the perceived intensity of the target quality.	HTO:0000000	
+HTO:0000440	taste claim	owl:Class	IAO:0000030				An information content entity asserting something about taste — a food's profile, a compound's taste, or a food's composition — that carries its own evidence type and source.	HTO:0000000	
+HTO:0000430	tastant taste claim	owl:Class	HTO:0000440				A taste claim that a chemical entity elicits a perceptual taste quality, optionally at a stated concentration and for a stated taster group.	HTO:0000000	
+HTO:0000431	food composition claim	owl:Class	HTO:0000440				A taste claim that a kind of food or drink contains a chemical entity capable of eliciting a taste quality.	HTO:0000000	

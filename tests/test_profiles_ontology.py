@@ -31,7 +31,7 @@ def curie_iri(curie):
 NEW_PROPERTIES = {
     "0000080": ("has profile entry", OWL.ObjectProperty, None, "HTO:0000400"),
     "0000081": ("entry quality", OWL.ObjectProperty, "HTO:0000400", "HTO:0000100"),
-    "0000082": ("entry level", OWL.ObjectProperty, "HTO:0000400", "HTO:0000200"),
+    "0000082": ("entry level", OWL.ObjectProperty, "HTO:0000440", "HTO:0000200"),
     "0000083": ("entry phase", OWL.ObjectProperty, "HTO:0000400", "HTO:0000210"),
     "0000084": ("holds for group", OWL.ObjectProperty, "HTO:0000400", "HTO:0000220"),
     "0000085": ("elicited by tastant", OWL.ObjectProperty, "HTO:0000100", "CHEBI:24431"),
@@ -49,8 +49,8 @@ NEW_PROPERTIES = {
     # bug: ROBOT does not recognise it as a keyword and instead CURIE-resolves
     # it, declaring the subject a named individual of it - illegal
     # property/individual punning that also drops the term from hto.obo.
-    "0000093": ("source statement", OWL.DatatypeProperty, "HTO:0000400", None),
-    "0000094": ("has evidence type", OWL.ObjectProperty, "HTO:0000400", "HTO:0000240"),
+    "0000093": ("source statement", OWL.DatatypeProperty, "HTO:0000440", None),
+    "0000094": ("has evidence type", OWL.ObjectProperty, "HTO:0000440", "HTO:0000240"),
     "0000095": ("interaction condition", OWL.AnnotationProperty, None, None),
     "0000096": ("group defined by status", OWL.AnnotationProperty, None, None),
     "0000097": ("group defined by diplotype", OWL.ObjectProperty, "HTO:0000222", "HTO:0000015"),
