@@ -17,24 +17,48 @@ OUT = ROOT / "src" / "imports" / "hto_imports.ttl"
 OLS = "https://www.ebi.ac.uk/ols4/api/ontologies/{ont}/terms?iri={iri}"
 
 
+HGNC_REST = "https://rest.genenames.org/fetch/hgnc_id/{hid}"
+IDENTIFIERS = "https://identifiers.org/{prefix}/{local}"
+
+
 def iri_for(curie: str) -> str:
     prefix, local = curie.split(":", 1)
+    if prefix == "HGNC":
+        return IDENTIFIERS.format(prefix="hgnc", local=local)
     return f"http://purl.obolibrary.org/obo/{prefix}_{local}"
 
 
-def fetch_term(ontology: str, curie: str) -> dict:
-    """Return {'iri','label','definition'} for one external term."""
-    iri = iri_for(curie)
-    url = OLS.format(ont=ontology, iri=urllib.parse.quote(iri, safe=""))
-    req = urllib.request.Request(url, headers={"User-Agent": "HTO-build"})
+def _get_json(url: str, accept: str = "application/json") -> dict:
+    req = urllib.request.Request(url, headers={"User-Agent": "HTO-build", "Accept": accept})
     for attempt in range(3):
         try:
-            data = json.load(urllib.request.urlopen(req, timeout=60))
-            break
+            return json.load(urllib.request.urlopen(req, timeout=60))
         except Exception:
             if attempt == 2:
                 raise
             time.sleep(2 * (attempt + 1))
+
+
+def fetch_hgnc(curie: str) -> dict:
+    """{'iri','label','definition'} for a human gene, from the HGNC REST API.
+    label = approved symbol; definition = approved name, so `robot report`'s
+    missing_definition rule is satisfied for a term HTO parents."""
+    hid = curie.split(":", 1)[1]
+    docs = _get_json(HGNC_REST.format(hid=hid)).get("response", {}).get("docs", [])
+    if not docs:
+        raise LookupError(f"{curie} not found at HGNC")
+    d = docs[0]
+    return {"iri": iri_for(curie), "label": d["symbol"],
+            "definition": f"Human gene {d['name']} ({d['hgnc_id']}; {d.get('locus_type', '')})."}
+
+
+def fetch_term(ontology: str, curie: str) -> dict:
+    """Return {'iri','label','definition'} for one external term."""
+    if ontology == "hgnc":
+        return fetch_hgnc(curie)
+    iri = iri_for(curie)
+    url = OLS.format(ont=ontology, iri=urllib.parse.quote(iri, safe=""))
+    data = _get_json(url)
     terms = data.get("_embedded", {}).get("terms", [])
     if not terms:
         raise LookupError(f"{curie} not found in {ontology}")

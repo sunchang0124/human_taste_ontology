@@ -56,3 +56,43 @@ IAO:0000030	iao	information content entity
 IAO:0000032	iao	scalar measurement datum
 IAO:0000109	iao	measurement datum
 CHEBI:24431	chebi	chemical entity, range for 'elicited by tastant' and 'contains tastant'
+SO:0000704	so	gene, parent of taste receptor gene
+HGNC:14909	hgnc	TAS2R1
+HGNC:14910	hgnc	TAS2R3
+HGNC:14911	hgnc	TAS2R4
+HGNC:14912	hgnc	TAS2R5
+HGNC:14913	hgnc	TAS2R7
+HGNC:14915	hgnc	TAS2R8
+HGNC:14917	hgnc	TAS2R9
+HGNC:14918	hgnc	TAS2R10
+HGNC:14919	hgnc	TAS2R13
+HGNC:14920	hgnc	TAS2R14
+HGNC:14921	hgnc	TAS2R16
+HGNC:19108	hgnc	TAS2R19
+HGNC:19109	hgnc	TAS2R20
+HGNC:19112	hgnc	TAS2R30
+HGNC:19113	hgnc	TAS2R31
+HGNC:9584	hgnc	TAS2R38, PROP/PTC receptor
+HGNC:18886	hgnc	TAS2R39
+HGNC:18885	hgnc	TAS2R40
+HGNC:18883	hgnc	TAS2R41
+HGNC:18888	hgnc	TAS2R42
+HGNC:18875	hgnc	TAS2R43
+HGNC:18876	hgnc	TAS2R45
+HGNC:18877	hgnc	TAS2R46
+HGNC:18882	hgnc	TAS2R50
+HGNC:20639	hgnc	TAS2R60
+HGNC:14448	hgnc	TAS1R1, umami receptor subunit
+HGNC:14905	hgnc	TAS1R2, sweet receptor subunit
+HGNC:15661	hgnc	TAS1R3, shared sweet/umami subunit
+HGNC:19656	hgnc	OTOP1, sour proton channel
+HGNC:10599	hgnc	SCNN1A, ENaC alpha (salt, contested in humans)
+HGNC:10600	hgnc	SCNN1B, ENaC beta
+HGNC:10602	hgnc	SCNN1G, ENaC gamma
+HGNC:1514	hgnc	CASR, kokumi candidate receptor
+HGNC:1663	hgnc	CD36, fat taste candidate
+HGNC:19061	hgnc	FFAR4 (GPR120), fat taste candidate
+HGNC:12716	hgnc	TRPV1, capsaicin/heat
+HGNC:497	hgnc	TRPA1, allyl isothiocyanate
+HGNC:17961	hgnc	TRPM8, menthol/cold
+HGNC:1375	hgnc	CA4, carbonation

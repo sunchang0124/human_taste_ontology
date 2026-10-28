@@ -41,6 +41,15 @@ tmp/qualities.owl: src/templates/qualities.tsv tmp/properties.owl | tmp
 # would need the typing, not because either template needs it today. A build
 # comment asserting a mechanism that does not exist is the same failure class
 # as a citation that does not support its claim, so this one says what is true.
+# receptors.tsv parents imported HGNC genes under HTO grouping classes;
+# receptor_axioms.tsv asserts `SC HTO:0000062 some %` on qualities. The latter
+# needs the properties module for typing, exactly like qualities.tsv.
+tmp/receptors.owl: src/templates/receptors.tsv tmp/properties.owl | tmp
+	$(ROBOT) template --input tmp/properties.owl --template $< $(PREFIX) --output $@
+
+tmp/receptor_axioms.owl: src/templates/receptor_axioms.tsv tmp/properties.owl | tmp
+	$(ROBOT) template --input tmp/properties.owl --template $< $(PREFIX) --output $@
+
 tmp/profiles.owl: src/templates/profiles.tsv tmp/properties.owl | tmp
 	$(ROBOT) template --input tmp/properties.owl --template $< $(PREFIX) --output $@
 

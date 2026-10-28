@@ -10,7 +10,7 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:dcterms="http://purl.org/dc/terms/">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/hto.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/hto/2026-09-18/hto.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/hto/2026-10-28/hto.owl"/>
         <dc:description>An ontology of human taste perception: the qualities people perceive when they taste, and the tasting events in which they report them.</dc:description>
         <dc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <dc:title>Human Taste Ontology</dc:title>
@@ -1243,6 +1243,8 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/GO_0050916"/>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <rdfs:subClassOf rdf:nodeID="genid2"/>
+        <rdfs:subClassOf rdf:nodeID="genid4"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000085"/>
@@ -1250,6 +1252,28 @@
             </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
+    <owl:Restriction rdf:nodeID="genid2">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/14905"/>
+    </owl:Restriction>
+    <owl:Restriction rdf:nodeID="genid4">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/15661"/>
+    </owl:Restriction>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000111"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid2"/>
+        <obo:IAO_0000119>PMID:11509186</obo:IAO_0000119>
+        <rdfs:comment>TAS1R2 with TAS1R3 forms the sweet receptor.</rdfs:comment>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000111"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid4"/>
+        <obo:IAO_0000119>PMID:11509186</obo:IAO_0000119>
+        <rdfs:comment>Shared subunit of the sweet and umami receptors.</rdfs:comment>
+    </owl:Axiom>
     
 
 
@@ -1263,6 +1287,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/GO_0050915"/>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <rdfs:subClassOf rdf:nodeID="genid8"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000085"/>
@@ -1270,6 +1295,17 @@
             </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
+    <owl:Restriction rdf:nodeID="genid8">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/19656"/>
+    </owl:Restriction>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000112"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid8"/>
+        <obo:IAO_0000119>PMID:29371428</obo:IAO_0000119>
+        <rdfs:comment>OTOP1 is the proton channel of sour taste cells; PMID:31543453 shows sour responses require it.</rdfs:comment>
+    </owl:Axiom>
     
 
 
@@ -1283,6 +1319,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/GO_0050914"/>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <rdfs:subClassOf rdf:nodeID="genid12"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000085"/>
@@ -1290,6 +1327,17 @@
             </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
+    <owl:Restriction rdf:nodeID="genid12">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000504"/>
+    </owl:Restriction>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000113"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid12"/>
+        <obo:IAO_0000119>PMID:20107438</obo:IAO_0000119>
+        <rdfs:comment>Mouse evidence for ENaC in sodium taste; the human role is contested (see HTO:0000113&apos;s definition).</rdfs:comment>
+    </owl:Axiom>
     
 
 
@@ -1303,7 +1351,19 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/GO_0050913"/>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <rdfs:subClassOf rdf:nodeID="genid16"/>
     </owl:Class>
+    <owl:Restriction rdf:nodeID="genid16">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+    </owl:Restriction>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000114"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid16"/>
+        <obo:IAO_0000119>PMID:10761935</obo:IAO_0000119>
+        <rdfs:comment>Bitterness is detected by the TAS2R family as a whole; which TAS2R detects which compound is a claim about the compound, not the quality, and lives in the tastant KG (PMID:20022913).</rdfs:comment>
+    </owl:Axiom>
     
 
 
@@ -1317,6 +1377,8 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/GO_0050917"/>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <rdfs:subClassOf rdf:nodeID="genid19"/>
+        <rdfs:subClassOf rdf:nodeID="genid21"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000085"/>
@@ -1328,6 +1390,28 @@
         <rdfs:comment>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</rdfs:comment>
         <rdfs:label>umami</rdfs:label>
     </owl:Class>
+    <owl:Restriction rdf:nodeID="genid19">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/14448"/>
+    </owl:Restriction>
+    <owl:Restriction rdf:nodeID="genid21">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/15661"/>
+    </owl:Restriction>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000115"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid19"/>
+        <obo:IAO_0000119>PMID:11894099</obo:IAO_0000119>
+        <rdfs:comment>TAS1R1 with TAS1R3 forms the umami (L-amino-acid) receptor.</rdfs:comment>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000115"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid21"/>
+        <obo:IAO_0000119>PMID:11894099</obo:IAO_0000119>
+        <rdfs:comment>Shared subunit of the sweet and umami receptors.</rdfs:comment>
+    </owl:Axiom>
     
 
 
@@ -1347,10 +1431,22 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000121">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000120"/>
+        <rdfs:subClassOf rdf:nodeID="genid24"/>
         <obo:IAO_0000115>The candidate taste quality elicited by non-esterified fatty acids, proposed under the name oleogustus and distinct from the texture of fat.</obo:IAO_0000115>
         <obo:IAO_0000119>PMID:26142421</obo:IAO_0000119>
         <rdfs:label>fattiness</rdfs:label>
     </owl:Class>
+    <owl:Restriction rdf:nodeID="genid24">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/1663"/>
+    </owl:Restriction>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000121"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid24"/>
+        <obo:IAO_0000119>PMID:22210925</obo:IAO_0000119>
+        <rdfs:comment>CD36 variation affects oral fat sensitivity; fattiness remains a candidate taste.</rdfs:comment>
+    </owl:Axiom>
     
 
 
@@ -1358,10 +1454,22 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000122">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000120"/>
+        <rdfs:subClassOf rdf:nodeID="genid26"/>
         <obo:IAO_0000115>The candidate taste quality described as mouthfulness, continuity and thickness, elicited by certain gamma-glutamyl peptides acting on the calcium-sensing receptor.</obo:IAO_0000115>
         <obo:IAO_0000119>PMID:39890873</obo:IAO_0000119>
         <rdfs:label>kokumi</rdfs:label>
     </owl:Class>
+    <owl:Restriction rdf:nodeID="genid26">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/1514"/>
+    </owl:Restriction>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000122"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid26"/>
+        <obo:IAO_0000119>PMID:19892707</obo:IAO_0000119>
+        <rdfs:comment>Gamma-glutamyl peptides act on CaSR; kokumi remains a candidate taste.</rdfs:comment>
+    </owl:Axiom>
     
 
 
@@ -1413,6 +1521,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000131">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000130"/>
+        <rdfs:subClassOf rdf:nodeID="genid28"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000085"/>
@@ -1426,6 +1535,17 @@
             </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
+    <owl:Restriction rdf:nodeID="genid28">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/9584"/>
+    </owl:Restriction>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000131"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid28"/>
+        <obo:IAO_0000119>PMID:12595690</obo:IAO_0000119>
+        <rdfs:comment>TAS2R38 is the locus for phenylthiocarbamide and propylthiouracil sensitivity.</rdfs:comment>
+    </owl:Axiom>
     
 
 
@@ -1517,10 +1637,34 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000142">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000140"/>
+        <rdfs:subClassOf rdf:nodeID="genid35"/>
+        <rdfs:subClassOf rdf:nodeID="genid37"/>
         <obo:IAO_0000115>The chemesthetic quality of burning or stinging, elicited by capsaicinoids, piperine and allyl isothiocyanate.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>pungency</rdfs:label>
     </owl:Class>
+    <owl:Restriction rdf:nodeID="genid35">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/12716"/>
+    </owl:Restriction>
+    <owl:Restriction rdf:nodeID="genid37">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/497"/>
+    </owl:Restriction>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000142"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid35"/>
+        <obo:IAO_0000119>PMID:9349813</obo:IAO_0000119>
+        <rdfs:comment>Capsaicin activates TRPV1.</rdfs:comment>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000142"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid37"/>
+        <obo:IAO_0000119>PMID:14712238</obo:IAO_0000119>
+        <rdfs:comment>Allyl isothiocyanate (mustard oil) activates TRPA1.</rdfs:comment>
+    </owl:Axiom>
     
 
 
@@ -1528,10 +1672,22 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000143">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000140"/>
+        <rdfs:subClassOf rdf:nodeID="genid39"/>
         <obo:IAO_0000115>The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>cooling sensation</rdfs:label>
     </owl:Class>
+    <owl:Restriction rdf:nodeID="genid39">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/17961"/>
+    </owl:Restriction>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000143"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid39"/>
+        <obo:IAO_0000119>PMID:11882888</obo:IAO_0000119>
+        <rdfs:comment>Menthol and cold activate TRPM8 (also PMID:11893340).</rdfs:comment>
+    </owl:Axiom>
     
 
 
@@ -1550,10 +1706,22 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000145">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000140"/>
+        <rdfs:subClassOf rdf:nodeID="genid41"/>
         <obo:IAO_0000115>The chemesthetic quality elicited by dissolved carbon dioxide, arising from two distinct routes: conversion of carbon dioxide by carbonic anhydrase 4 on sour-sensing taste cells, and a separate trigeminal contribution.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>carbonation bite</rdfs:label>
     </owl:Class>
+    <owl:Restriction rdf:nodeID="genid41">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
+        <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/1375"/>
+    </owl:Restriction>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000145"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid41"/>
+        <obo:IAO_0000119>PMID:19833970</obo:IAO_0000119>
+        <rdfs:comment>Carbonic anhydrase 4 on sour cells converts CO2; the trigeminal route is separate.</rdfs:comment>
+    </owl:Axiom>
     
 
 
@@ -1823,6 +1991,87 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/HTO_0000500 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000500">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SO_0000704"/>
+        <obo:IAO_0000115>A human gene whose product is established or proposed to transduce a perceptual taste quality or a chemesthetic quality in the oral cavity.</obo:IAO_0000115>
+        <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <rdfs:comment>Grouping class. Members are HGNC genes imported by identifier; HTO asserts only their membership here, never their definition.</rdfs:comment>
+        <rdfs:label>taste receptor gene</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/HTO_0000501 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000501">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000500"/>
+        <obo:IAO_0000115>A taste receptor gene of the TAS2R family, whose products are G protein-coupled receptors that transduce bitterness.</obo:IAO_0000115>
+        <obo:IAO_0000119>PMID:10761935</obo:IAO_0000119>
+        <rdfs:comment>The 25 functional human TAS2R genes; pseudogenes are not imported.</rdfs:comment>
+        <rdfs:label>bitter taste receptor gene</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/HTO_0000502 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000502">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000500"/>
+        <obo:IAO_0000115>A taste receptor gene of the TAS1R family, whose products heterodimerise as TAS1R2+TAS1R3 for sweetness and TAS1R1+TAS1R3 for umami.</obo:IAO_0000115>
+        <obo:IAO_0000119>PMID:11509186</obo:IAO_0000119>
+        <rdfs:label>sweet and umami taste receptor gene</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/HTO_0000503 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000503">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000500"/>
+        <obo:IAO_0000115>A taste receptor gene whose product is the proton channel that transduces sourness.</obo:IAO_0000115>
+        <obo:IAO_0000119>PMID:29371428</obo:IAO_0000119>
+        <rdfs:label>sour taste receptor gene</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/HTO_0000504 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000504">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000500"/>
+        <obo:IAO_0000115>A taste receptor gene encoding a subunit of the epithelial sodium channel, implicated in amiloride-sensitive salt taste.</obo:IAO_0000115>
+        <obo:IAO_0000119>PMID:20107438</obo:IAO_0000119>
+        <rdfs:comment>The evidence is from mouse; a substantial part of human salt taste is amiloride-insensitive, so this membership is contested for humans (see HTO:0000113).</rdfs:comment>
+        <rdfs:label>salt taste receptor gene</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/HTO_0000505 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000505">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000500"/>
+        <obo:IAO_0000115>A gene proposed to transduce a candidate taste quality, for which receptor evidence remains contested.</obo:IAO_0000115>
+        <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <rdfs:label>candidate taste receptor gene</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/HTO_0000506 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000506">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000500"/>
+        <obo:IAO_0000115>A gene whose product transduces a chemesthetic quality through trigeminal afferents rather than through taste receptor cells, or that enables a taste-cell response to a chemesthetic stimulus.</obo:IAO_0000115>
+        <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <rdfs:comment>CA4 is included: it converts CO2 on sour-sensing taste cells (PMID:19833970) and is not a trigeminal receptor.</rdfs:comment>
+        <rdfs:label>chemesthetic sensor gene</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/IAO_0000030 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/IAO_0000030">
@@ -1867,7 +2116,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/OBA_VT0004209">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-        <obo:IAO_0000115>The quality of a sensory perception of sweet taste.</obo:IAO_0000115>
+        <obo:IAO_0000115>The characteristic of a sensory perception of sweet taste.</obo:IAO_0000115>
         <rdfs:label>sweet taste sensitivity trait</rdfs:label>
     </owl:Class>
     
@@ -1877,7 +2126,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/OBA_VT0004210">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-        <obo:IAO_0000115>The quality of a sensory perception of bitter taste.</obo:IAO_0000115>
+        <obo:IAO_0000115>The characteristic of a sensory perception of bitter taste.</obo:IAO_0000115>
         <rdfs:label>bitter taste sensitivity trait</rdfs:label>
     </owl:Class>
     
@@ -1887,7 +2136,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/OBA_VT0004211">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-        <obo:IAO_0000115>The quality of a sensory perception of sour taste.</obo:IAO_0000115>
+        <obo:IAO_0000115>The characteristic of a sensory perception of sour taste.</obo:IAO_0000115>
         <rdfs:label>sour taste sensitivity trait</rdfs:label>
     </owl:Class>
     
@@ -1897,7 +2146,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/OBA_VT0004212">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-        <obo:IAO_0000115>The quality of a sensory perception of salty taste.</obo:IAO_0000115>
+        <obo:IAO_0000115>The characteristic of a sensory perception of salty taste.</obo:IAO_0000115>
         <rdfs:label>salty taste sensitivity trait</rdfs:label>
     </owl:Class>
     
@@ -1907,7 +2156,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/OBA_VT0004213">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-        <obo:IAO_0000115>The quality of a sensory perception of umami taste.</obo:IAO_0000115>
+        <obo:IAO_0000115>The characteristic of a sensory perception of umami taste.</obo:IAO_0000115>
         <rdfs:label>umami taste sensitivity trait</rdfs:label>
     </owl:Class>
     
@@ -1937,8 +2186,8 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0000001">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-        <obo:IAO_0000115>A dependent entity that inheres in a bearer by virtue of how the bearer is related to other entities</obo:IAO_0000115>
-        <rdfs:label>quality</rdfs:label>
+        <obo:IAO_0000115>The properties, attributes, or modifiers used to describe an entity or process or some aspect of an entity or process.</obo:IAO_0000115>
+        <rdfs:label>characteristic</rdfs:label>
     </owl:Class>
     
 
@@ -1947,7 +2196,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0000049">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-        <obo:IAO_0000115>A quality inhering in a bearer by virtue of the bearer&apos;s possessing or displaying a distinctive feature in type or degree or effect or force.</obo:IAO_0000115>
+        <obo:IAO_0000115>A characteristic inhering in a bearer by virtue of the bearer&apos;s possessing or displaying a distinctive feature in type or degree or effect or force.</obo:IAO_0000115>
         <rdfs:label>intensity</rdfs:label>
     </owl:Class>
     
@@ -1957,8 +2206,8 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0001241">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-        <obo:IAO_0000115>Relational qualities are qualities that hold between multiple entities. Normal (monadic) qualities such as the shape of a eyeball exist purely as a quality of that eyeball. A relational quality such as sensitivity to light is a quality of that eyeball (and connecting nervous system) as it relates to incoming light waves/particles.</obo:IAO_0000115>
-        <rdfs:label>physical object quality</rdfs:label>
+        <obo:IAO_0000115>Relational characteristics are characteristics that hold between multiple entities. Normal (monadic) characteristics such as the shape of a eyeball exist purely as a characteristic of that eyeball. A relational characteristic such as sensitivity to light is a characteristic of that eyeball (and connecting nervous system) as it relates to incoming light waves/particles.</obo:IAO_0000115>
+        <rdfs:label>physical object characteristic</rdfs:label>
     </owl:Class>
     
 
@@ -1989,6 +2238,16 @@
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115>A flavor quality inhering in a bearer by virtue of the bearer&apos;s having an acrid, sharp, or disagreeable flavor.</obo:IAO_0000115>
         <rdfs:label>bitter</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/SO_0000704 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/SO_0000704">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <obo:IAO_0000115>This term is mapped to MGED. Do not obsolete without consulting MGED ontology. A gene may be considered as a unit of inheritance.</obo:IAO_0000115>
+        <rdfs:label>gene</rdfs:label>
     </owl:Class>
     
 
@@ -2029,6 +2288,396 @@
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115>Any of the mushroom-shaped papillae, which have a single taste bud at the tip, located mostly on the dorsal anterior portion of the tongue.</obo:IAO_0000115>
         <rdfs:label>fungiform papilla</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/10599 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/10599">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000504"/>
+        <obo:IAO_0000115>Human gene sodium channel epithelial 1 subunit alpha (HGNC:10599; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>SCNN1A</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/10600 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/10600">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000504"/>
+        <obo:IAO_0000115>Human gene sodium channel epithelial 1 subunit beta (HGNC:10600; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>SCNN1B</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/10602 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/10602">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000504"/>
+        <obo:IAO_0000115>Human gene sodium channel epithelial 1 subunit gamma (HGNC:10602; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>SCNN1G</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/12716 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/12716">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000506"/>
+        <obo:IAO_0000115>Human gene transient receptor potential cation channel subfamily V member 1 (HGNC:12716; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TRPV1</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/1375 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/1375">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000506"/>
+        <obo:IAO_0000115>Human gene carbonic anhydrase 4 (HGNC:1375; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>CA4</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/14448 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/14448">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000502"/>
+        <obo:IAO_0000115>Human gene taste 1 receptor member 1 (HGNC:14448; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS1R1</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/14905 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/14905">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000502"/>
+        <obo:IAO_0000115>Human gene taste 1 receptor member 2 (HGNC:14905; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS1R2</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/14909 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/14909">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 1 (HGNC:14909; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R1</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/14910 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/14910">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 3 (HGNC:14910; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R3</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/14911 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/14911">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 4 (HGNC:14911; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R4</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/14912 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/14912">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 5 (HGNC:14912; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R5</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/14913 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/14913">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 7 (HGNC:14913; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R7</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/14915 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/14915">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 8 (HGNC:14915; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R8</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/14917 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/14917">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 9 (HGNC:14917; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R9</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/14918 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/14918">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 10 (HGNC:14918; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R10</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/14919 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/14919">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 13 (HGNC:14919; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R13</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/14920 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/14920">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 14 (HGNC:14920; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R14</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/14921 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/14921">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 16 (HGNC:14921; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R16</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/1514 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/1514">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000505"/>
+        <obo:IAO_0000115>Human gene calcium sensing receptor (HGNC:1514; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>CASR</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/15661 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/15661">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000502"/>
+        <obo:IAO_0000115>Human gene taste 1 receptor member 3 (HGNC:15661; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS1R3</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/1663 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/1663">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000505"/>
+        <obo:IAO_0000115>Human gene CD36 molecule (CD36 blood group) (HGNC:1663; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>CD36</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/17961 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/17961">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000506"/>
+        <obo:IAO_0000115>Human gene transient receptor potential cation channel subfamily M member 8 (HGNC:17961; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TRPM8</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/18875 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/18875">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 43 (HGNC:18875; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R43</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/18876 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/18876">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 45 (HGNC:18876; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R45</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/18877 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/18877">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 46 (HGNC:18877; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R46</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/18882 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/18882">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 50 (HGNC:18882; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R50</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/18883 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/18883">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 41 (HGNC:18883; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R41</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/18885 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/18885">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 40 (HGNC:18885; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R40</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/18886 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/18886">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 39 (HGNC:18886; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R39</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/18888 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/18888">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 42 (HGNC:18888; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R42</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/19061 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/19061">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000505"/>
+        <obo:IAO_0000115>Human gene free fatty acid receptor 4 (HGNC:19061; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>FFAR4</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/19108 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/19108">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 19 (HGNC:19108; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R19</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/19109 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/19109">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 20 (HGNC:19109; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R20</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/19112 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/19112">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 30 (HGNC:19112; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R30</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/19113 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/19113">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 31 (HGNC:19113; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R31</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/19656 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/19656">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000503"/>
+        <obo:IAO_0000115>Human gene otopetrin 1 (HGNC:19656; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>OTOP1</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/20639 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/20639">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 60 (HGNC:20639; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R60</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/497 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/497">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000506"/>
+        <obo:IAO_0000115>Human gene transient receptor potential cation channel subfamily A member 1 (HGNC:497; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TRPA1</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://identifiers.org/hgnc/9584 -->
+
+    <owl:Class rdf:about="https://identifiers.org/hgnc/9584">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000501"/>
+        <obo:IAO_0000115>Human gene taste 2 receptor member 38 (HGNC:9584; gene with protein product).</obo:IAO_0000115>
+        <rdfs:label>TAS2R38</rdfs:label>
     </owl:Class>
     
 

@@ -130,6 +130,162 @@
   rdfs:label "GPCR bitter taste receptor activity" ;
   obo:IAO_0000115 "A G protein-coupled receptor activity that is responsible for the sense of bitter taste." .
 
+<https://identifiers.org/hgnc/10599> a owl:Class ;
+  rdfs:label "SCNN1A" ;
+  obo:IAO_0000115 "Human gene sodium channel epithelial 1 subunit alpha (HGNC:10599; gene with protein product)." .
+
+<https://identifiers.org/hgnc/10600> a owl:Class ;
+  rdfs:label "SCNN1B" ;
+  obo:IAO_0000115 "Human gene sodium channel epithelial 1 subunit beta (HGNC:10600; gene with protein product)." .
+
+<https://identifiers.org/hgnc/10602> a owl:Class ;
+  rdfs:label "SCNN1G" ;
+  obo:IAO_0000115 "Human gene sodium channel epithelial 1 subunit gamma (HGNC:10602; gene with protein product)." .
+
+<https://identifiers.org/hgnc/12716> a owl:Class ;
+  rdfs:label "TRPV1" ;
+  obo:IAO_0000115 "Human gene transient receptor potential cation channel subfamily V member 1 (HGNC:12716; gene with protein product)." .
+
+<https://identifiers.org/hgnc/1375> a owl:Class ;
+  rdfs:label "CA4" ;
+  obo:IAO_0000115 "Human gene carbonic anhydrase 4 (HGNC:1375; gene with protein product)." .
+
+<https://identifiers.org/hgnc/14448> a owl:Class ;
+  rdfs:label "TAS1R1" ;
+  obo:IAO_0000115 "Human gene taste 1 receptor member 1 (HGNC:14448; gene with protein product)." .
+
+<https://identifiers.org/hgnc/14905> a owl:Class ;
+  rdfs:label "TAS1R2" ;
+  obo:IAO_0000115 "Human gene taste 1 receptor member 2 (HGNC:14905; gene with protein product)." .
+
+<https://identifiers.org/hgnc/14909> a owl:Class ;
+  rdfs:label "TAS2R1" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 1 (HGNC:14909; gene with protein product)." .
+
+<https://identifiers.org/hgnc/14910> a owl:Class ;
+  rdfs:label "TAS2R3" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 3 (HGNC:14910; gene with protein product)." .
+
+<https://identifiers.org/hgnc/14911> a owl:Class ;
+  rdfs:label "TAS2R4" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 4 (HGNC:14911; gene with protein product)." .
+
+<https://identifiers.org/hgnc/14912> a owl:Class ;
+  rdfs:label "TAS2R5" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 5 (HGNC:14912; gene with protein product)." .
+
+<https://identifiers.org/hgnc/14913> a owl:Class ;
+  rdfs:label "TAS2R7" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 7 (HGNC:14913; gene with protein product)." .
+
+<https://identifiers.org/hgnc/14915> a owl:Class ;
+  rdfs:label "TAS2R8" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 8 (HGNC:14915; gene with protein product)." .
+
+<https://identifiers.org/hgnc/14917> a owl:Class ;
+  rdfs:label "TAS2R9" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 9 (HGNC:14917; gene with protein product)." .
+
+<https://identifiers.org/hgnc/14918> a owl:Class ;
+  rdfs:label "TAS2R10" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 10 (HGNC:14918; gene with protein product)." .
+
+<https://identifiers.org/hgnc/14919> a owl:Class ;
+  rdfs:label "TAS2R13" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 13 (HGNC:14919; gene with protein product)." .
+
+<https://identifiers.org/hgnc/14920> a owl:Class ;
+  rdfs:label "TAS2R14" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 14 (HGNC:14920; gene with protein product)." .
+
+<https://identifiers.org/hgnc/14921> a owl:Class ;
+  rdfs:label "TAS2R16" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 16 (HGNC:14921; gene with protein product)." .
+
+<https://identifiers.org/hgnc/1514> a owl:Class ;
+  rdfs:label "CASR" ;
+  obo:IAO_0000115 "Human gene calcium sensing receptor (HGNC:1514; gene with protein product)." .
+
+<https://identifiers.org/hgnc/15661> a owl:Class ;
+  rdfs:label "TAS1R3" ;
+  obo:IAO_0000115 "Human gene taste 1 receptor member 3 (HGNC:15661; gene with protein product)." .
+
+<https://identifiers.org/hgnc/1663> a owl:Class ;
+  rdfs:label "CD36" ;
+  obo:IAO_0000115 "Human gene CD36 molecule (CD36 blood group) (HGNC:1663; gene with protein product)." .
+
+<https://identifiers.org/hgnc/17961> a owl:Class ;
+  rdfs:label "TRPM8" ;
+  obo:IAO_0000115 "Human gene transient receptor potential cation channel subfamily M member 8 (HGNC:17961; gene with protein product)." .
+
+<https://identifiers.org/hgnc/18875> a owl:Class ;
+  rdfs:label "TAS2R43" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 43 (HGNC:18875; gene with protein product)." .
+
+<https://identifiers.org/hgnc/18876> a owl:Class ;
+  rdfs:label "TAS2R45" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 45 (HGNC:18876; gene with protein product)." .
+
+<https://identifiers.org/hgnc/18877> a owl:Class ;
+  rdfs:label "TAS2R46" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 46 (HGNC:18877; gene with protein product)." .
+
+<https://identifiers.org/hgnc/18882> a owl:Class ;
+  rdfs:label "TAS2R50" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 50 (HGNC:18882; gene with protein product)." .
+
+<https://identifiers.org/hgnc/18883> a owl:Class ;
+  rdfs:label "TAS2R41" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 41 (HGNC:18883; gene with protein product)." .
+
+<https://identifiers.org/hgnc/18885> a owl:Class ;
+  rdfs:label "TAS2R40" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 40 (HGNC:18885; gene with protein product)." .
+
+<https://identifiers.org/hgnc/18886> a owl:Class ;
+  rdfs:label "TAS2R39" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 39 (HGNC:18886; gene with protein product)." .
+
+<https://identifiers.org/hgnc/18888> a owl:Class ;
+  rdfs:label "TAS2R42" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 42 (HGNC:18888; gene with protein product)." .
+
+<https://identifiers.org/hgnc/19061> a owl:Class ;
+  rdfs:label "FFAR4" ;
+  obo:IAO_0000115 "Human gene free fatty acid receptor 4 (HGNC:19061; gene with protein product)." .
+
+<https://identifiers.org/hgnc/19108> a owl:Class ;
+  rdfs:label "TAS2R19" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 19 (HGNC:19108; gene with protein product)." .
+
+<https://identifiers.org/hgnc/19109> a owl:Class ;
+  rdfs:label "TAS2R20" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 20 (HGNC:19109; gene with protein product)." .
+
+<https://identifiers.org/hgnc/19112> a owl:Class ;
+  rdfs:label "TAS2R30" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 30 (HGNC:19112; gene with protein product)." .
+
+<https://identifiers.org/hgnc/19113> a owl:Class ;
+  rdfs:label "TAS2R31" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 31 (HGNC:19113; gene with protein product)." .
+
+<https://identifiers.org/hgnc/19656> a owl:Class ;
+  rdfs:label "OTOP1" ;
+  obo:IAO_0000115 "Human gene otopetrin 1 (HGNC:19656; gene with protein product)." .
+
+<https://identifiers.org/hgnc/20639> a owl:Class ;
+  rdfs:label "TAS2R60" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 60 (HGNC:20639; gene with protein product)." .
+
+<https://identifiers.org/hgnc/497> a owl:Class ;
+  rdfs:label "TRPA1" ;
+  obo:IAO_0000115 "Human gene transient receptor potential cation channel subfamily A member 1 (HGNC:497; gene with protein product)." .
+
+<https://identifiers.org/hgnc/9584> a owl:Class ;
+  rdfs:label "TAS2R38" ;
+  obo:IAO_0000115 "Human gene taste 2 receptor member 38 (HGNC:9584; gene with protein product)." .
+
 <http://purl.obolibrary.org/obo/HP_0000223> a owl:Class ;
   rdfs:label "Abnormality of taste sensation" .
 
@@ -163,23 +319,23 @@
 
 <http://purl.obolibrary.org/obo/OBA_VT0004209> a owl:Class ;
   rdfs:label "sweet taste sensitivity trait" ;
-  obo:IAO_0000115 "The quality of a sensory perception of sweet taste." .
+  obo:IAO_0000115 "The characteristic of a sensory perception of sweet taste." .
 
 <http://purl.obolibrary.org/obo/OBA_VT0004210> a owl:Class ;
   rdfs:label "bitter taste sensitivity trait" ;
-  obo:IAO_0000115 "The quality of a sensory perception of bitter taste." .
+  obo:IAO_0000115 "The characteristic of a sensory perception of bitter taste." .
 
 <http://purl.obolibrary.org/obo/OBA_VT0004211> a owl:Class ;
   rdfs:label "sour taste sensitivity trait" ;
-  obo:IAO_0000115 "The quality of a sensory perception of sour taste." .
+  obo:IAO_0000115 "The characteristic of a sensory perception of sour taste." .
 
 <http://purl.obolibrary.org/obo/OBA_VT0004212> a owl:Class ;
   rdfs:label "salty taste sensitivity trait" ;
-  obo:IAO_0000115 "The quality of a sensory perception of salty taste." .
+  obo:IAO_0000115 "The characteristic of a sensory perception of salty taste." .
 
 <http://purl.obolibrary.org/obo/OBA_VT0004213> a owl:Class ;
   rdfs:label "umami taste sensitivity trait" ;
-  obo:IAO_0000115 "The quality of a sensory perception of umami taste." .
+  obo:IAO_0000115 "The characteristic of a sensory perception of umami taste." .
 
 <http://purl.obolibrary.org/obo/OBI_0000070> a owl:Class ;
   rdfs:label "assay" ;
@@ -190,16 +346,16 @@
   obo:IAO_0000115 "A document with a set of printed or written questions with a choice of answers, devised for the purposes of a survey or statistical study." .
 
 <http://purl.obolibrary.org/obo/PATO_0000001> a owl:Class ;
-  rdfs:label "quality" ;
-  obo:IAO_0000115 "A dependent entity that inheres in a bearer by virtue of how the bearer is related to other entities" .
+  rdfs:label "characteristic" ;
+  obo:IAO_0000115 "The properties, attributes, or modifiers used to describe an entity or process or some aspect of an entity or process." .
 
 <http://purl.obolibrary.org/obo/PATO_0000049> a owl:Class ;
   rdfs:label "intensity" ;
-  obo:IAO_0000115 "A quality inhering in a bearer by virtue of the bearer's possessing or displaying a distinctive feature in type or degree or effect or force." .
+  obo:IAO_0000115 "A characteristic inhering in a bearer by virtue of the bearer's possessing or displaying a distinctive feature in type or degree or effect or force." .
 
 <http://purl.obolibrary.org/obo/PATO_0001241> a owl:Class ;
-  rdfs:label "physical object quality" ;
-  obo:IAO_0000115 "Relational qualities are qualities that hold between multiple entities. Normal (monadic) qualities such as the shape of a eyeball exist purely as a quality of that eyeball. A relational quality such as sensitivity to light is a quality of that eyeball (and connecting nervous system) as it relates to incoming light waves/particles." .
+  rdfs:label "physical object characteristic" ;
+  obo:IAO_0000115 "Relational characteristics are characteristics that hold between multiple entities. Normal (monadic) characteristics such as the shape of a eyeball exist purely as a characteristic of that eyeball. A relational characteristic such as sensitivity to light is a characteristic of that eyeball (and connecting nervous system) as it relates to incoming light waves/particles." .
 
 <http://purl.obolibrary.org/obo/PATO_0001309> a owl:Class ;
   rdfs:label "duration" ;
@@ -212,6 +368,10 @@
 <http://purl.obolibrary.org/obo/PATO_0002474> a owl:Class ;
   rdfs:label "bitter" ;
   obo:IAO_0000115 "A flavor quality inhering in a bearer by virtue of the bearer's having an acrid, sharp, or disagreeable flavor." .
+
+<http://purl.obolibrary.org/obo/SO_0000704> a owl:Class ;
+  rdfs:label "gene" ;
+  obo:IAO_0000115 "This term is mapped to MGED. Do not obsolete without consulting MGED ontology. A gene may be considered as a unit of inheritance." .
 
 <http://purl.obolibrary.org/obo/UBERON_0000167> a owl:Class ;
   rdfs:label "oral cavity" ;

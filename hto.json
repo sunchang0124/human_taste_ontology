@@ -18,7 +18,7 @@
         "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
         "val" : "Developed at BioHackathon 2026, Matsuyama, Japan. The HTO prefix is not yet registered with the OBO Foundry, so HTO PURLs do not resolve."
       } ],
-      "version" : "http://purl.obolibrary.org/obo/hto/2026-09-18/hto.owl"
+      "version" : "http://purl.obolibrary.org/obo/hto/2026-10-28/hto.owl"
     },
     "nodes" : [ {
       "id" : "http://purl.obolibrary.org/obo/CHEBI_15854",
@@ -1322,6 +1322,101 @@
         } ]
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000500",
+      "lbl" : "taste receptor gene",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A human gene whose product is established or proposed to transduce a perceptual taste quality or a chemesthetic quality in the oral cavity."
+        },
+        "comments" : [ "Grouping class. Members are HGNC genes imported by identifier; HTO asserts only their membership here, never their definition." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000501",
+      "lbl" : "bitter taste receptor gene",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A taste receptor gene of the TAS2R family, whose products are G protein-coupled receptors that transduce bitterness."
+        },
+        "comments" : [ "The 25 functional human TAS2R genes; pseudogenes are not imported." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:10761935"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000502",
+      "lbl" : "sweet and umami taste receptor gene",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A taste receptor gene of the TAS1R family, whose products heterodimerise as TAS1R2+TAS1R3 for sweetness and TAS1R1+TAS1R3 for umami."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:11509186"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000503",
+      "lbl" : "sour taste receptor gene",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A taste receptor gene whose product is the proton channel that transduces sourness."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:29371428"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000504",
+      "lbl" : "salt taste receptor gene",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A taste receptor gene encoding a subunit of the epithelial sodium channel, implicated in amiloride-sensitive salt taste."
+        },
+        "comments" : [ "The evidence is from mouse; a substantial part of human salt taste is amiloride-insensitive, so this membership is contested for humans (see HTO:0000113)." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:20107438"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000505",
+      "lbl" : "candidate taste receptor gene",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A gene proposed to transduce a candidate taste quality, for which receptor evidence remains contested."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000506",
+      "lbl" : "chemesthetic sensor gene",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A gene whose product transduces a chemesthetic quality through trigeminal afferents rather than through taste receptor cells, or that enables a taste-cell response to a chemesthetic stimulus."
+        },
+        "comments" : [ "CA4 is included: it converts CO2 on sour-sensing taste cells (PMID:19833970) and is not a trigeminal receptor." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/IAO_0000030",
       "lbl" : "information content entity",
       "type" : "CLASS",
@@ -1363,7 +1458,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "The quality of a sensory perception of sweet taste."
+          "val" : "The characteristic of a sensory perception of sweet taste."
         }
       }
     }, {
@@ -1372,7 +1467,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "The quality of a sensory perception of bitter taste."
+          "val" : "The characteristic of a sensory perception of bitter taste."
         }
       }
     }, {
@@ -1381,7 +1476,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "The quality of a sensory perception of sour taste."
+          "val" : "The characteristic of a sensory perception of sour taste."
         }
       }
     }, {
@@ -1390,7 +1485,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "The quality of a sensory perception of salty taste."
+          "val" : "The characteristic of a sensory perception of salty taste."
         }
       }
     }, {
@@ -1399,7 +1494,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "The quality of a sensory perception of umami taste."
+          "val" : "The characteristic of a sensory perception of umami taste."
         }
       }
     }, {
@@ -1422,11 +1517,11 @@
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/PATO_0000001",
-      "lbl" : "quality",
+      "lbl" : "characteristic",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A dependent entity that inheres in a bearer by virtue of how the bearer is related to other entities"
+          "val" : "The properties, attributes, or modifiers used to describe an entity or process or some aspect of an entity or process."
         }
       }
     }, {
@@ -1435,16 +1530,16 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A quality inhering in a bearer by virtue of the bearer's possessing or displaying a distinctive feature in type or degree or effect or force."
+          "val" : "A characteristic inhering in a bearer by virtue of the bearer's possessing or displaying a distinctive feature in type or degree or effect or force."
         }
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/PATO_0001241",
-      "lbl" : "physical object quality",
+      "lbl" : "physical object characteristic",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "Relational qualities are qualities that hold between multiple entities. Normal (monadic) qualities such as the shape of a eyeball exist purely as a quality of that eyeball. A relational quality such as sensitivity to light is a quality of that eyeball (and connecting nervous system) as it relates to incoming light waves/particles."
+          "val" : "Relational characteristics are characteristics that hold between multiple entities. Normal (monadic) characteristics such as the shape of a eyeball exist purely as a characteristic of that eyeball. A relational characteristic such as sensitivity to light is a characteristic of that eyeball (and connecting nervous system) as it relates to incoming light waves/particles."
         }
       }
     }, {
@@ -1472,6 +1567,15 @@
       "meta" : {
         "definition" : {
           "val" : "A flavor quality inhering in a bearer by virtue of the bearer's having an acrid, sharp, or disagreeable flavor."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/SO_0000704",
+      "lbl" : "gene",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "This term is mapped to MGED. Do not obsolete without consulting MGED ontology. A gene may be considered as a unit of inheritance."
         }
       }
     }, {
@@ -1508,6 +1612,357 @@
       "meta" : {
         "definition" : {
           "val" : "Any of the mushroom-shaped papillae, which have a single taste bud at the tip, located mostly on the dorsal anterior portion of the tongue."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/10599",
+      "lbl" : "SCNN1A",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene sodium channel epithelial 1 subunit alpha (HGNC:10599; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/10600",
+      "lbl" : "SCNN1B",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene sodium channel epithelial 1 subunit beta (HGNC:10600; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/10602",
+      "lbl" : "SCNN1G",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene sodium channel epithelial 1 subunit gamma (HGNC:10602; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/12716",
+      "lbl" : "TRPV1",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene transient receptor potential cation channel subfamily V member 1 (HGNC:12716; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/1375",
+      "lbl" : "CA4",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene carbonic anhydrase 4 (HGNC:1375; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/14448",
+      "lbl" : "TAS1R1",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 1 receptor member 1 (HGNC:14448; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/14905",
+      "lbl" : "TAS1R2",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 1 receptor member 2 (HGNC:14905; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/14909",
+      "lbl" : "TAS2R1",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 1 (HGNC:14909; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/14910",
+      "lbl" : "TAS2R3",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 3 (HGNC:14910; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/14911",
+      "lbl" : "TAS2R4",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 4 (HGNC:14911; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/14912",
+      "lbl" : "TAS2R5",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 5 (HGNC:14912; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/14913",
+      "lbl" : "TAS2R7",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 7 (HGNC:14913; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/14915",
+      "lbl" : "TAS2R8",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 8 (HGNC:14915; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/14917",
+      "lbl" : "TAS2R9",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 9 (HGNC:14917; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/14918",
+      "lbl" : "TAS2R10",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 10 (HGNC:14918; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/14919",
+      "lbl" : "TAS2R13",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 13 (HGNC:14919; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/14920",
+      "lbl" : "TAS2R14",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 14 (HGNC:14920; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/14921",
+      "lbl" : "TAS2R16",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 16 (HGNC:14921; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/1514",
+      "lbl" : "CASR",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene calcium sensing receptor (HGNC:1514; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/15661",
+      "lbl" : "TAS1R3",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 1 receptor member 3 (HGNC:15661; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/1663",
+      "lbl" : "CD36",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene CD36 molecule (CD36 blood group) (HGNC:1663; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/17961",
+      "lbl" : "TRPM8",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene transient receptor potential cation channel subfamily M member 8 (HGNC:17961; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/18875",
+      "lbl" : "TAS2R43",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 43 (HGNC:18875; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/18876",
+      "lbl" : "TAS2R45",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 45 (HGNC:18876; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/18877",
+      "lbl" : "TAS2R46",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 46 (HGNC:18877; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/18882",
+      "lbl" : "TAS2R50",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 50 (HGNC:18882; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/18883",
+      "lbl" : "TAS2R41",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 41 (HGNC:18883; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/18885",
+      "lbl" : "TAS2R40",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 40 (HGNC:18885; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/18886",
+      "lbl" : "TAS2R39",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 39 (HGNC:18886; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/18888",
+      "lbl" : "TAS2R42",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 42 (HGNC:18888; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/19061",
+      "lbl" : "FFAR4",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene free fatty acid receptor 4 (HGNC:19061; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/19108",
+      "lbl" : "TAS2R19",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 19 (HGNC:19108; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/19109",
+      "lbl" : "TAS2R20",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 20 (HGNC:19109; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/19112",
+      "lbl" : "TAS2R30",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 30 (HGNC:19112; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/19113",
+      "lbl" : "TAS2R31",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 31 (HGNC:19113; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/19656",
+      "lbl" : "OTOP1",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene otopetrin 1 (HGNC:19656; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/20639",
+      "lbl" : "TAS2R60",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 60 (HGNC:20639; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/497",
+      "lbl" : "TRPA1",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene transient receptor potential cation channel subfamily A member 1 (HGNC:497; gene with protein product)."
+        }
+      }
+    }, {
+      "id" : "https://identifiers.org/hgnc/9584",
+      "lbl" : "TAS2R38",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Human gene taste 2 receptor member 38 (HGNC:9584; gene with protein product)."
         }
       }
     }, {
@@ -2848,6 +3303,32 @@
       "obj" : "http://purl.obolibrary.org/obo/GO_0050916"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000111",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "https://identifiers.org/hgnc/14905",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:11509186"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "TAS1R2 with TAS1R3 forms the sweet receptor."
+        } ]
+      }
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000111",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "https://identifiers.org/hgnc/15661",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:11509186"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "Shared subunit of the sweet and umami receptors."
+        } ]
+      }
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000111",
       "pred" : "http://purl.obolibrary.org/obo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_17992"
     }, {
@@ -2858,6 +3339,19 @@
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000112",
       "pred" : "http://purl.obolibrary.org/obo/HTO_0000061",
       "obj" : "http://purl.obolibrary.org/obo/GO_0050915"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000112",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "https://identifiers.org/hgnc/19656",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:29371428"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "OTOP1 is the proton channel of sour taste cells; PMID:31543453 shows sour responses require it."
+        } ]
+      }
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000112",
       "pred" : "http://purl.obolibrary.org/obo/HTO_0000085",
@@ -2872,6 +3366,19 @@
       "obj" : "http://purl.obolibrary.org/obo/GO_0050914"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000113",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000504",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:20107438"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "Mouse evidence for ENaC in sodium taste; the human role is contested (see HTO:0000113's definition)."
+        } ]
+      }
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000113",
       "pred" : "http://purl.obolibrary.org/obo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_26710"
     }, {
@@ -2883,6 +3390,19 @@
       "pred" : "http://purl.obolibrary.org/obo/HTO_0000061",
       "obj" : "http://purl.obolibrary.org/obo/GO_0050913"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000114",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:10761935"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "Bitterness is detected by the TAS2R family as a whole; which TAS2R detects which compound is a claim about the compound, not the quality, and lives in the tastant KG (PMID:20022913)."
+        } ]
+      }
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000115",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000110"
@@ -2890,6 +3410,32 @@
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000115",
       "pred" : "http://purl.obolibrary.org/obo/HTO_0000061",
       "obj" : "http://purl.obolibrary.org/obo/GO_0050917"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000115",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "https://identifiers.org/hgnc/14448",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:11894099"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "TAS1R1 with TAS1R3 forms the umami (L-amino-acid) receptor."
+        } ]
+      }
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000115",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "https://identifiers.org/hgnc/15661",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:11894099"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "Shared subunit of the sweet and umami receptors."
+        } ]
+      }
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000115",
       "pred" : "http://purl.obolibrary.org/obo/HTO_0000085",
@@ -2903,9 +3449,35 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000120"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000121",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "https://identifiers.org/hgnc/1663",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:22210925"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "CD36 variation affects oral fat sensitivity; fattiness remains a candidate taste."
+        } ]
+      }
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000122",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000120"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000122",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "https://identifiers.org/hgnc/1514",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:19892707"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "Gamma-glutamyl peptides act on CaSR; kokumi remains a candidate taste."
+        } ]
+      }
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000123",
       "pred" : "is_a",
@@ -2926,6 +3498,19 @@
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000131",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000130"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000131",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "https://identifiers.org/hgnc/9584",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:12595690"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "TAS2R38 is the locus for phenylthiocarbamide and propylthiouracil sensitivity."
+        } ]
+      }
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000131",
       "pred" : "http://purl.obolibrary.org/obo/HTO_0000085",
@@ -2975,9 +3560,48 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000140"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000142",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "https://identifiers.org/hgnc/12716",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:9349813"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "Capsaicin activates TRPV1."
+        } ]
+      }
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000142",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "https://identifiers.org/hgnc/497",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:14712238"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "Allyl isothiocyanate (mustard oil) activates TRPA1."
+        } ]
+      }
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000143",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000140"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000143",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "https://identifiers.org/hgnc/17961",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:11882888"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "Menthol and cold activate TRPM8 (also PMID:11893340)."
+        } ]
+      }
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000144",
       "pred" : "is_a",
@@ -2986,6 +3610,19 @@
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000145",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000140"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000145",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000062",
+      "obj" : "https://identifiers.org/hgnc/1375",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:19833970"
+        }, {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "Carbonic anhydrase 4 on sour cells converts CO2; the trigeminal route is separate."
+        } ]
+      }
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000150",
       "pred" : "is_a",
@@ -3083,6 +3720,34 @@
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000500",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/SO_0000704"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000501",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000500"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000502",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000500"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000503",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000500"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000504",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000500"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000505",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000500"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000506",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000500"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/IAO_0000030",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
@@ -3151,6 +3816,10 @@
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/SO_0000704",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/UBERON_0000167",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
@@ -3166,6 +3835,162 @@
       "sub" : "http://purl.obolibrary.org/obo/UBERON_0002448",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/10599",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000504"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/10600",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000504"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/10602",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000504"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/12716",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000506"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/1375",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000506"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/14448",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000502"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/14905",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000502"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/14909",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/14910",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/14911",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/14912",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/14913",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/14915",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/14917",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/14918",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/14919",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/14920",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/14921",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/1514",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000505"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/15661",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000502"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/1663",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000505"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/17961",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000506"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/18875",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/18876",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/18877",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/18882",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/18883",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/18885",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/18886",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/18888",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/19061",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000505"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/19108",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/19109",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/19112",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/19113",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/19656",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000503"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/20639",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/497",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000506"
+    }, {
+      "sub" : "https://identifiers.org/hgnc/9584",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000201",
       "pred" : "type",

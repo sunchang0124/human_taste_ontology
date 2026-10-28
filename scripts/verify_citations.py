@@ -15,34 +15,56 @@ ESUMMARY = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
 
 
 def sources() -> list[pathlib.Path]:
-    return sorted(
-        list((ROOT / "src" / "templates").glob("*.tsv"))
-        + list((ROOT / "data" / "raw").glob("*.csv"))
-    )
+    return sorted(list((ROOT / "src" / "templates").glob("*.tsv"))
+                  + list((ROOT / "src" / "interactions").glob("*.tsv"))
+                  + list((ROOT / "data" / "raw").glob("*.csv"))
+                  + list((ROOT / "data" / "raw" / "published").glob("*.csv")))
 
 
-def main() -> int:
+def resolve(pmids: set[str]) -> dict[str, dict]:
+    query = urllib.parse.urlencode({"db": "pubmed", "retmode": "json", "id": ",".join(sorted(pmids))})
+    with urllib.request.urlopen(f"{ESUMMARY}?{query}", timeout=30) as response:
+        return json.load(response).get("result", {})
+
+
+def main(argv=None) -> int:
+    import argparse, csv, datetime
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--record", action="store_true",
+                    help="append every resolved PMID to docs/verified-citations.tsv")
+    ap.add_argument("--extra", nargs="*", default=[], help="additional PMIDs to resolve")
+    args = ap.parse_args(argv)
     found: dict[str, list[str]] = {}
     for path in sources():
         for pmid in PMID.findall(path.read_text()):
             found.setdefault(pmid, []).append(path.name)
+    for pmid in args.extra:
+        found.setdefault(pmid.replace("PMID:", ""), []).append("--extra")
     if not found:
-        print("no PMIDs found")
-        return 0
-    query = urllib.parse.urlencode({"db": "pubmed", "retmode": "json",
-                                    "id": ",".join(sorted(found))})
-    with urllib.request.urlopen(f"{ESUMMARY}?{query}", timeout=30) as response:
-        payload = json.load(response)
-    result = payload.get("result", {})
+        print("no PMIDs found"); return 0
+    result = resolve(set(found))
     failures = 0
+    records = {}
     for pmid in sorted(found):
         record = result.get(pmid)
         if not record or record.get("error"):
-            print(f"UNRESOLVED  PMID:{pmid}  cited in {', '.join(found[pmid])}")
-            failures += 1
-            continue
+            print(f"UNRESOLVED  PMID:{pmid}  cited in {', '.join(found[pmid])}"); failures += 1; continue
         print(f"OK          PMID:{pmid}  {record.get('title', '')[:90]}")
         print(f"                        cited in {', '.join(found[pmid])}")
+        records[pmid] = (record.get("title", ""), record.get("pubdate", "")[:4])
+    if args.record:
+        out = ROOT / "docs" / "verified-citations.tsv"
+        existing = {}
+        if out.exists():
+            existing = {r["pmid"]: r for r in csv.DictReader(open(out), delimiter="\t")}
+        today = datetime.date.today().isoformat()
+        for pmid, (title, year) in records.items():
+            existing[pmid] = {"pmid": pmid, "title": title, "year": year,
+                              "verified_on": existing.get(pmid, {}).get("verified_on", today)}
+        with open(out, "w") as fh:
+            w = csv.DictWriter(fh, fieldnames=["pmid", "title", "year", "verified_on"], delimiter="\t")
+            w.writeheader(); [w.writerow(r) for _, r in sorted(existing.items())]
+        print(f"recorded {len(existing)} verified PMIDs in {out.relative_to(ROOT)}")
     print(f"\n{failures} unresolved of {len(found)}")
     print("Resolution is necessary, not sufficient: read each title above and "
           "confirm it supports the claim that cites it.")
