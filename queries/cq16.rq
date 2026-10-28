@@ -1,0 +1,15 @@
+PREFIX hto:  <http://purl.obolibrary.org/obo/HTO_>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Foods whose profile names a quality detected by TAS2R38, with every taster
+# group that carries a level for it. This is the spec's chain question in
+# seed-data form; KG1 and KG2 extend it to compounds and published cohorts.
+SELECT ?foodLabel ?qualityLabel ?groupLabel ?levelLabel WHERE {
+  ?quality rdfs:subClassOf ?r .
+  ?r owl:onProperty hto:0000062 ; owl:someValuesFrom <https://identifiers.org/hgnc/9584> .
+  ?food hto:0000080 ?entry ; rdfs:label ?foodLabel .
+  ?entry hto:0000081 ?q2 ; hto:0000084 ?group ; hto:0000082 ?level .
+  ?q2 rdfs:subClassOf* ?quality ; rdfs:label ?qualityLabel .
+  ?group rdfs:label ?groupLabel . ?level rdfs:label ?levelLabel .
+} ORDER BY ?foodLabel ?groupLabel

@@ -46,9 +46,9 @@ obo:FOODON_03306174 rdfs:label "grapefruit juice" ;
     obo:HTO_0000086 obo:CHEBI_28819 .
 
 <https://w3id.org/hto/data/food/prop-test-strip> rdfs:label "PROP test strip" ;
-    obo:HTO_0000080 <https://w3id.org/hto/data/profile/prop-test-strip/0000114/0000214/0000224>,
-        <https://w3id.org/hto/data/profile/prop-test-strip/0000114/0000214/0000225>,
-        <https://w3id.org/hto/data/profile/prop-test-strip/0000114/0000214/0000226> ;
+    obo:HTO_0000080 <https://w3id.org/hto/data/profile/prop-test-strip/0000131/0000214/0000224>,
+        <https://w3id.org/hto/data/profile/prop-test-strip/0000131/0000214/0000225>,
+        <https://w3id.org/hto/data/profile/prop-test-strip/0000131/0000214/0000226> ;
     obo:HTO_0000086 obo:CHEBI_8502 .
 
 <https://w3id.org/hto/data/food/setoka-juice> rdfs:label "setoka juice" ;
@@ -82,8 +82,8 @@ obo:FOODON_03306174 rdfs:label "grapefruit juice" ;
     obo:HTO_0000094 obo:HTO_0000244 ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> .
 
-<https://w3id.org/hto/data/profile/prop-test-strip/0000114/0000214/0000224> a obo:HTO_0000400 ;
-    obo:HTO_0000081 obo:HTO_0000114 ;
+<https://w3id.org/hto/data/profile/prop-test-strip/0000131/0000214/0000224> a obo:HTO_0000400 ;
+    obo:HTO_0000081 obo:HTO_0000131 ;
     obo:HTO_0000082 obo:HTO_0000205 ;
     obo:HTO_0000083 obo:HTO_0000214 ;
     obo:HTO_0000084 obo:HTO_0000224 ;
@@ -93,8 +93,8 @@ obo:FOODON_03306174 rdfs:label "grapefruit juice" ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     prov:wasDerivedFrom <https://identifiers.org/pubmed:37242298> .
 
-<https://w3id.org/hto/data/profile/prop-test-strip/0000114/0000214/0000225> a obo:HTO_0000400 ;
-    obo:HTO_0000081 obo:HTO_0000114 ;
+<https://w3id.org/hto/data/profile/prop-test-strip/0000131/0000214/0000225> a obo:HTO_0000400 ;
+    obo:HTO_0000081 obo:HTO_0000131 ;
     obo:HTO_0000082 obo:HTO_0000203 ;
     obo:HTO_0000083 obo:HTO_0000214 ;
     obo:HTO_0000084 obo:HTO_0000225 ;
@@ -104,8 +104,8 @@ obo:FOODON_03306174 rdfs:label "grapefruit juice" ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     prov:wasDerivedFrom <https://identifiers.org/pubmed:37242298> .
 
-<https://w3id.org/hto/data/profile/prop-test-strip/0000114/0000214/0000226> a obo:HTO_0000400 ;
-    obo:HTO_0000081 obo:HTO_0000114 ;
+<https://w3id.org/hto/data/profile/prop-test-strip/0000131/0000214/0000226> a obo:HTO_0000400 ;
+    obo:HTO_0000081 obo:HTO_0000131 ;
     obo:HTO_0000082 obo:HTO_0000201 ;
     obo:HTO_0000083 obo:HTO_0000214 ;
     obo:HTO_0000084 obo:HTO_0000226 ;

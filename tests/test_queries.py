@@ -11,7 +11,7 @@ def test_validate_runs_all_competency_questions(tmp_path):
     r = subprocess.run([sys.executable, "scripts/validate.py", "--data", str(data)],
                        cwd=ROOT, capture_output=True, text=True)
     assert r.returncode == 0, r.stdout + r.stderr
-    assert r.stdout.count("PASS") >= 14, r.stdout
+    assert r.stdout.count("PASS") >= 16, r.stdout
 
 def test_every_cq_file_is_valid_sparql():
     import rdflib.plugins.sparql as sp
@@ -32,3 +32,8 @@ def test_profile_questions_run_against_the_profile_graph(tmp_path):
     assert r.returncode == 0, r.stdout + r.stderr
     for cq in ("cq09", "cq10", "cq11", "cq12", "cq13", "cq14"):
         assert f"PASS  {cq}" in r.stdout.replace("  ", "  "), f"{cq} returned no rows\n{r.stdout}"
+
+def test_chain_questions_return_rows(tmp_path):
+    r = subprocess.run([sys.executable, "scripts/validate.py"], cwd=ROOT, capture_output=True, text=True)
+    for cq in ("cq15", "cq16"):
+        assert f"PASS  {cq}" in r.stdout, r.stdout
