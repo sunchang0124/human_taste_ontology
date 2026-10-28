@@ -1,5 +1,7 @@
 """Build-level tests: the ontology exists, reasons, and passes ROBOT report."""
-import subprocess, pathlib, sys
+import os, shutil, subprocess, pathlib, sys
+os.environ.setdefault("JAVA", shutil.which("java") or "/opt/homebrew/opt/openjdk@21/bin/java")
+os.environ.setdefault("PYTHON", sys.executable)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -12,7 +14,7 @@ def test_build_produces_owl():
     assert (ROOT / "hto.owl").exists()
 
 def test_report_has_no_errors():
-    r = run("java", "-jar", "bin/robot.jar", "report",
+    r = run(os.environ["JAVA"], "-jar", "bin/robot.jar", "report",
             "--input", "hto.owl", "--profile", "src/report_profile.txt",
             "--base-iri", "http://purl.obolibrary.org/obo/HTO_",
             "--output", "tmp/report.tsv", "--fail-on", "ERROR")
@@ -152,3 +154,10 @@ def test_no_hto_iri_is_both_an_object_and_a_data_property():
     assert object_props and data_props, "expected HTO to declare both kinds"
     assert not (object_props & data_props), \
         f"declared as both an object and a data property: {sorted(object_props & data_props)}"
+
+
+def test_java_is_resolvable_for_the_suite():
+    java = os.environ.get("JAVA") or shutil.which("java")
+    assert java, "set JAVA=/path/to/java (see scripts/env.sh) or put java on PATH"
+    r = run(java, "-version")
+    assert r.returncode == 0

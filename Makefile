@@ -1,5 +1,7 @@
-ROBOT = java -jar bin/robot.jar
-PREFIX = --prefix "HTO: http://purl.obolibrary.org/obo/HTO_"
+JAVA ?= java
+PYTHON ?= python3
+ROBOT = $(JAVA) -jar bin/robot.jar
+PREFIX = --prefix "HTO: http://purl.obolibrary.org/obo/HTO_" --prefix "HGNC: https://identifiers.org/hgnc/"
 TEMPLATES = $(wildcard src/templates/*.tsv)
 
 .PHONY: all build reason report test clean imports interactions-doc verify-citations profiles
@@ -62,31 +64,31 @@ report: build
 	$(ROBOT) report --input hto.owl --profile src/report_profile.txt --base-iri "http://purl.obolibrary.org/obo/HTO_" --output tmp/report.tsv --fail-on ERROR
 
 validate: build
-	python3 scripts/mappings2rdf.py
-	python3 scripts/sheet2rdf.py data/raw/example_tasting.csv data/rdf/example.ttl --session example
-	python3 scripts/published2rdf.py data/raw/published_tas2r38_prop.csv data/rdf/published.ttl
-	python3 scripts/profile2rdf.py data/raw/example_profiles.csv data/rdf/profiles.ttl \
+	$(PYTHON) scripts/mappings2rdf.py
+	$(PYTHON) scripts/sheet2rdf.py data/raw/example_tasting.csv data/rdf/example.ttl --session example
+	$(PYTHON) scripts/published2rdf.py data/raw/published_tas2r38_prop.csv data/rdf/published.ttl
+	$(PYTHON) scripts/profile2rdf.py data/raw/example_profiles.csv data/rdf/profiles.ttl \
 	    --tastants data/raw/example_food_tastants.csv \
 	    --gap-report docs/needs-foodon.md
-	python3 scripts/validate.py
+	$(PYTHON) scripts/validate.py
 
 test: report validate
-	python3 -m pytest tests/ -q
+	$(PYTHON) -m pytest tests/ -q
 
 clean:
 	rm -rf tmp hto.owl hto.obo hto.json
 
 interactions-doc:
-	python3 scripts/interactions_md.py
+	$(PYTHON) scripts/interactions_md.py
 
 verify-citations:
-	python3 scripts/verify_citations.py
+	$(PYTHON) scripts/verify_citations.py
 
 # Converts the *example* sheets only, and writes the committed gap report. To
 # convert your own sheet, call the script directly with your own paths (see the
 # README): --gap-report is passed explicitly here because docs/needs-foodon.md
 # is a committed file rather than the script's default output location.
 profiles:
-	python3 scripts/profile2rdf.py data/raw/example_profiles.csv data/rdf/profiles.ttl \
+	$(PYTHON) scripts/profile2rdf.py data/raw/example_profiles.csv data/rdf/profiles.ttl \
 	    --tastants data/raw/example_food_tastants.csv \
 	    --gap-report docs/needs-foodon.md
