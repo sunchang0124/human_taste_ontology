@@ -221,7 +221,7 @@ Two candidate citations written from memory for TAS2R43/TAS2R31 and for
 sanshool tingling resolved to unrelated papers (geriatric psychiatry;
 mosquito ecology) and were dropped; tingling therefore carries no receptor
 axiom. The metallic-suppression observations cite PMID:38147162
-(Tansaraviput and Nolden 2024, *Chem Senses*), read in full from its abstract.
+(Tansaraviput and Nolden 2024, *Chem Senses*), whose abstract was read in full.
 
 ## 5. What the example tasting data demonstrates
 
@@ -293,21 +293,23 @@ leaves every TBox-only row passing with exactly the same count. Only the
 | `cq09.rq` | For every food with a taste profile, its whole profile — quality, level, phase and taster group — strongest quality first. The question v1 could not answer at all: it could only report other people's ratings, never the taste of the food itself. | ABox | PASS — 8 rows |
 | `cq10.rq` | Which foods are bitter (any bitterness subtype) at the finish, and how bitter? | ABox | PASS — 1 row |
 | `cq11.rq` | Where does the same food, same quality and same phase read at a different level for two different taster groups? | ABox | PASS — 3 rows |
-| `cq12.rq` | What suppresses bitterness, on what evidence, demonstrated with what compounds? Reads the nine interaction-rule individuals baked into `hto.owl` by `src/templates/interactions.tsv`; needs no instance data at all (confirmed: still returns all 8 rows with `data/rdf/profiles.ttl` deleted). | **TBox only** | PASS — 8 rows |
+| `cq12.rq` | What suppresses bitterness, on what evidence, demonstrated with what compounds? The rules are classes in `hto.owl` (TBox); the observations that answer "on what evidence" are instance data in `data/rdf/interactions.ttl`, so since v2 this row needs that graph. | ABox | PASS — 8 rows |
 | `cq13.rq` | Which foods contain a tastant that elicits a quality nobody has yet annotated on that food — i.e. what should the next profile-sheet row be? | ABox | PASS — 3 rows |
 | `cq14.rq` | Which profile claims rest on `personal tasting` alone, so a reader can separate them from published or panel evidence without opening the CSV? | ABox | PASS — 5 rows |
+| `cq15.rq` | For each quality with a receptor axiom, which gene or gene family detects it, and which PMID is annotated on that axiom? (v2) | TBox only | PASS — 14 rows |
+| `cq16.rq` | Which foods carry a profile level for a quality detected by TAS2R38, for which taster group, defined by which diplotype and haplotypes? The chain question in seed-data form. (v2) | ABox | PASS — 3 rows |
+| `qc_punning.rq` | QC: no IRI in the release is both a class and a named individual. (v2) | TBox only | PASS — 0 rows (expected none) |
 | `qc_label_def.rq` | QC: every HTO term carries an `rdfs:label`. **Labels only** — despite the file name, it does not check definitions; those are enforced by `robot report`'s `missing_definition` rule. | TBox only | PASS — 0 rows (expected none) |
 | `qc_orphan.rq` | QC: every HTO class has at least one *asserted* parent, with three allow-listed roots (`HTO:0000002` taster role, `HTO:0000003` taste stimulus, `HTO:0000018` palate cleansing process). | TBox only | PASS — 0 rows (expected none) |
 
-`cq09`–`cq14` were added in Task 7 for the taste profile layer, over
+`cq09`–`cq14` were added for the taste profile layer, over
 `data/rdf/profiles.ttl` (seeded from `data/raw/example_profiles.csv` and
 `data/raw/example_food_tastants.csv`), not over the tasting-sheet data `cq01`–`cq08`
-use. `cq12` is the one exception to "ABox row = evidence the pipeline ingested
-something" in the other direction from the TBox-only rows above: it is
-TBox-only despite living among the profile-layer queries, because the nine
-interaction rules are named individuals declared directly in
-`src/templates/interactions.tsv` and reasoned into `hto.owl` itself, not
-instance data produced by a converter.
+use. In v1 `cq12` was TBox-only because the interaction rules were named
+individuals inside `hto.owl`; in v2 the rules are classes and the cited
+observations are instance data written by `scripts/interactions2rdf.py`, so
+`cq12` now reads `data/rdf/interactions.ttl` and is an ABox query. `cq15` and
+`cq16` were added in v2 for the receptor chain.
 
 Two caveats on the QC queries, stated plainly because the file names promise
 more than the queries deliver:
@@ -324,7 +326,7 @@ more than the queries deliver:
   report, so it says nothing about their quality; it says that HTO's own terms
   are clean.
 
-All fourteen competency questions (`cq01`–`cq14`) and both QC checks pass:
+All sixteen competency questions (`cq01`–`cq16`) and the three QC checks pass:
 `0 failing`. `make report` (ROBOT report against `src/report_profile.txt`)
 returns zero violations at ERROR, WARN or INFO level for HTO terms.
 `python3 -m pytest tests/ -q` passes 59 tests with 1 deselected: the
@@ -551,3 +553,24 @@ Recorded while planning and executing
 - **`>A` after a logical column works.** ROBOT accepted `>A IAO:0000119`
   immediately after `SC HTO:0000062 some %`, producing 14 `owl:Axiom`
   annotations; the fallback the plan prepared was not needed.
+- **Review fixes (28 Oct 2026).** A fresh whole-branch review found: PAI had
+  been hung on PMID:12595690, whose abstract reports five haplotypes — PAI
+  was removed (never released, so nothing to obsolete; `HTO:0000036` stays
+  unused). `literature` had been mapped to `ECO:0000033`, which ECO defines
+  as a statement traced to a *secondary* reference — remapped to
+  `ECO:0000269 experimental evidence used in manual assertion`. The
+  published-data converter had written the claim-only properties
+  `HTO:0000093/0000094` on cohort groups and threshold data — they now get
+  PROV/dcterms only, and the groups are typed `HTO:0000222`. `cq16` now walks
+  group → diplotype → haplotype. `HTO:0000410` is relabelled *taste
+  interaction observation* and the rule definitions are phrased as
+  observations, which is what `⊑ taste claim` means. The three v2 lexicon
+  terms gained elicitor axioms (sodium hydrogencarbonate; capsaicin and
+  ethanol; hydroxy-alpha-sanshool and eugenol); `alkaline taste` was added
+  on ISO 5492 alone, before any ChemTastesDB need was checked.
+- **Instance graphs reference ontology classes as objects.** `explained by
+  interaction`, `entry quality`, `claim compound` and `demonstrated with` all
+  point from an individual at a class IRI. This is the usual OBO instance-data
+  convention and is deliberate: the zero-punning guarantee is a property of
+  `hto.owl`, the OWL 2 DL release, not of the merged RDF graphs, which are
+  queried with SPARQL and not reasoned over.

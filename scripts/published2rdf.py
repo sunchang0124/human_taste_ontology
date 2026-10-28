@@ -51,7 +51,8 @@ def convert(csv_path: pathlib.Path, out_path: pathlib.Path) -> int:
             group_label += f' (n={group_n})'
         g.add((group, RDFS.label, Literal(group_label)))
         g.add((group, OBO["HTO_0000065"], diplotype))   # has diplotype
-        add_provenance(g, group, row["citation"], "0000241", curator)
+        g.add((group, RDF.type, OBO["HTO_0000222"]))   # genotype-defined taster group
+        add_provenance(g, group, row["citation"], "0000241", curator, claim=False)
 
         value = (row.get("threshold_mmol_per_l") or "").strip()
         if value:
@@ -60,7 +61,7 @@ def convert(csv_path: pathlib.Path, out_path: pathlib.Path) -> int:
             g.add((datum, OBO["HTO_0000070"],
                    Literal(float(value), datatype=XSD.decimal)))
             g.add((datum, OBO["HTO_0000065"], diplotype))   # has diplotype
-            add_provenance(g, datum, row["citation"], "0000241", curator)
+            add_provenance(g, datum, row["citation"], "0000241", curator, claim=False)
             note = (row.get("scale_note") or row.get("note") or "").strip()
             if note:
                 g.add((datum, RDFS.comment, Literal(note)))

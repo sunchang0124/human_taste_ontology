@@ -73,3 +73,10 @@ def test_v7_still_checks_target_after_rules_became_classes(tmp_path):
     r = subprocess.run([sys.executable, "scripts/profile2rdf.py", str(p), str(tmp_path / "p.ttl"),
                         "--gap-report", str(tmp_path / "g.md")], cwd=ROOT, capture_output=True, text=True)
     assert r.returncode == 1 and "targets HTO:0000114" in r.stderr
+
+
+def test_interaction_root_is_labelled_as_an_observation_class():
+    g = graph()
+    assert (T("0000410"), RDFS.label, rdflib.Literal("taste interaction observation")) in g
+    defn = str(next(g.objects(T("0000411"), rdflib.URIRef("http://purl.obolibrary.org/obo/IAO_0000115"))))
+    assert defn.startswith("An observation that"), defn

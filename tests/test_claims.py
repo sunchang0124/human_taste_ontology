@@ -16,11 +16,14 @@ def test_claim_classes_share_a_parent():
 
 def test_eco_terms_imported_and_mapped():
     g = graph()
-    for l in ("ECO_0000033", "ECO_0000006", "ECO_0000205"):
+    for l in ("ECO_0000269", "ECO_0000006", "ECO_0000205"):
         assert (rdflib.URIRef(OBO + l), RDFS.label, None) in g
     m = rdflib.Graph(); m.parse(ROOT / "mappings" / "mappings.ttl", format="turtle")
     skos = rdflib.Namespace("http://www.w3.org/2004/02/skos/core#")
-    assert (T("0000241"), skos.closeMatch, rdflib.URIRef(OBO + "ECO_0000033")) in m
+    # literature = the cited paper's own data, i.e. experimental evidence used in a
+    # manual assertion; ECO:0000033 is for claims traced to a *secondary* reference.
+    assert (T("0000241"), skos.closeMatch, rdflib.URIRef(OBO + "ECO_0000269")) in m
+    assert (T("0000241"), None, rdflib.URIRef(OBO + "ECO_0000033")) not in m
 
 def test_composition_claim_carries_prov_and_evidence(tmp_path):
     """Review focus 3."""

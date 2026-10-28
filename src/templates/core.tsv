@@ -28,13 +28,12 @@ HTO:0000024	xerostomia confounder	owl:Class	HTO:0000021	A taste confounder recor
 HTO:0000025	dysgeusia-associated medication confounder	owl:Class	HTO:0000021	A taste confounder recording that the taster takes a medication with a documented taste-distortion side effect.	HTO:0000000		
 HTO:0000026	rating	owl:Class	IAO:0000032	A scalar measurement datum recording a value a taster reported on a stated scale, whether of a perceived quality's intensity or of liking.	HTO:0000000		
 HTO:0000027	taste receptor diplotype	owl:Class	IAO:0000030	An information content entity recording the pair of haplotypes a person carries at a locus relevant to taste perception.	HTO:0000000		
-HTO:0000028	TAS2R38 haplotype	owl:Class	IAO:0000030	An information content entity recording the combination of amino acid states at TAS2R38 positions 49 (rs713598), 262 (rs1726866) and 296 (rs10246939) on one chromosome.	PMID:12595690		
+HTO:0000028	TAS2R38 haplotype	owl:Class	IAO:0000030	An information content entity recording the combination of amino acid states at TAS2R38 positions 49 (rs713598), 262 (rs1726866) and 296 (rs10246939) on one chromosome. The cited abstract states that the three coding SNPs give rise to five haplotypes worldwide; the haplotype names come from the paper's full text.	PMID:12595690		
 HTO:0000031	PAV	HTO:0000028		The TAS2R38 haplotype proline-49, alanine-262, valine-296: the common taster haplotype.	PMID:12595690		rs713598;rs1726866;rs10246939
 HTO:0000032	AVI	HTO:0000028		The TAS2R38 haplotype alanine-49, valine-262, isoleucine-296: the common non-taster haplotype.	PMID:12595690		rs713598;rs1726866;rs10246939
 HTO:0000033	AAV	HTO:0000028		A rare TAS2R38 haplotype, alanine-49, alanine-262, valine-296.	PMID:12595690		rs713598;rs1726866;rs10246939
 HTO:0000034	PVI	HTO:0000028		A rare TAS2R38 haplotype, proline-49, valine-262, isoleucine-296.	PMID:12595690		rs713598;rs1726866;rs10246939
 HTO:0000035	AAI	HTO:0000028		A rare TAS2R38 haplotype, alanine-49, alanine-262, isoleucine-296.	PMID:12595690		rs713598;rs1726866;rs10246939
-HTO:0000036	PAI	HTO:0000028		A rare TAS2R38 haplotype, proline-49, alanine-262, isoleucine-296.	PMID:12595690		rs713598;rs1726866;rs10246939
 HTO:0000037	TAS2R38 PAV/PAV	HTO:0000015		The diplotype of a person carrying PAV on both chromosomes.	PMID:12595690	HTO:0000031|HTO:0000031	
 HTO:0000038	TAS2R38 PAV/AVI	HTO:0000015		The diplotype of a person carrying one PAV and one AVI haplotype.	PMID:12595690	HTO:0000031|HTO:0000032	
 HTO:0000039	TAS2R38 AVI/AVI	HTO:0000015		The diplotype of a person carrying AVI on both chromosomes.	PMID:12595690	HTO:0000032|HTO:0000032	

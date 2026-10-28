@@ -37,3 +37,13 @@ def test_chain_questions_return_rows(tmp_path):
     r = subprocess.run([sys.executable, "scripts/validate.py"], cwd=ROOT, capture_output=True, text=True)
     for cq in ("cq15", "cq16"):
         assert f"PASS  {cq}" in r.stdout, r.stdout
+
+
+def test_cq16_walks_group_to_diplotype_to_haplotype():
+    import rdflib
+    g = rdflib.Graph(); g.parse(ROOT / "hto.owl", format="xml")
+    g.parse(ROOT / "data" / "rdf" / "profiles.ttl", format="turtle")
+    rows = list(g.query((ROOT / "queries" / "cq16.rq").read_text()))
+    assert rows
+    labels = {str(v) for row in rows for v in row if v is not None}
+    assert {"PAV", "AVI"} <= labels, f"haplotype labels missing from cq16 rows: {labels}"

@@ -70,3 +70,10 @@ def test_every_receptor_axiom_cites_a_pmid_in_the_verified_list():
         m = re.fullmatch(r"PMID:(\d+)", row["citation"].strip())
         assert m, f"{row['ID']} -> {row['receptor']}: citation {row['citation']!r} is not a PMID"
         assert m.group(1) in verified, f"PMID:{m.group(1)} is not in docs/verified-citations.tsv"
+
+
+def test_detected_by_receptor_is_defined_over_genes():
+    g = graph()
+    definition = str(next(g.objects(rdflib.URIRef(HTO + "0000062"),
+                                    rdflib.URIRef("http://purl.obolibrary.org/obo/IAO_0000115"))))
+    assert "gene" in definition, definition

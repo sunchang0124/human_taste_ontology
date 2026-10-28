@@ -271,7 +271,7 @@
 
     <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/HTO_0000062">
         <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/HTO_0000100"/>
-        <obo:IAO_0000115>Relates a perceptual taste quality to a receptor whose activation is established to contribute to perceiving it.</obo:IAO_0000115>
+        <obo:IAO_0000115>Relates a perceptual taste quality to a gene (or a grouping class of genes) whose product is a receptor or channel whose activation is established to contribute to perceiving it. The organism in which the cited evidence was obtained is not asserted per axiom in this release; see the comment on each axiom and on HTO:0000500.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>detected by receptor</rdfs:label>
     </owl:ObjectProperty>
@@ -710,6 +710,25 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/CHEBI_16236 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_16236">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <obo:IAO_0000115>A primary alcohol that is ethane in which one of the hydrogens is substituted by a hydroxy group.</obo:IAO_0000115>
+        <rdfs:label>ethanol</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/CHEBI_172306 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_172306">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label>Hydroxy-alpha-sanshool</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/CHEBI_17992 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_17992">
@@ -780,12 +799,40 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/CHEBI_32139 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_32139">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label>sodium hydrogencarbonate</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/CHEBI_3374 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_3374">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label>capsaicin</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/CHEBI_46261 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_46261">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115>A member of the class of thioureas that is thiourea in which one of the hydrogens is replaced by a phenyl group. Depending on their genetic makeup, humans find it either very bitter-tasting or tasteless. This unusual property resulted in &lt;em&gt;N&lt;/em&gt;-phenylthiourea being used in paternity testing prior to the advent of DNA testing.</obo:IAO_0000115>
         <rdfs:label>N-phenylthiourea</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/CHEBI_4917 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/CHEBI_4917">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <obo:IAO_0000115>A phenylpropanoid formally derived from guaiacol with an allyl chain substituted &lt;em&gt;para&lt;/em&gt; to the hydroxy group. It is a major component of clove essential oil, and exhibits antibacterial, analgesic and antioxidant properties. It has been widely used in dentistry to treat toothache and pulpitis.</obo:IAO_0000115>
+        <rdfs:label>eugenol</rdfs:label>
     </owl:Class>
     
 
@@ -830,22 +877,22 @@
     
 
 
-    <!-- http://purl.obolibrary.org/obo/ECO_0000033 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ECO_0000033">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-        <obo:IAO_0000115>A type of author statement in which the author makes a statement that is not supported by information in that particular publication, but rather can be traced to a reference cited by that publication.</obo:IAO_0000115>
-        <rdfs:label>author statement supported by traceable reference</rdfs:label>
-    </owl:Class>
-    
-
-
     <!-- http://purl.obolibrary.org/obo/ECO_0000205 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ECO_0000205">
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115>A type of inferential evidence that is based on a conclusion drawn by a curator.</obo:IAO_0000115>
         <rdfs:label>curator inference</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ECO_0000269 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ECO_0000269">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <obo:IAO_0000115>A type of experimental evidence that is used in a manual assertion.</obo:IAO_0000115>
+        <rdfs:label>experimental evidence used in manual assertion</rdfs:label>
     </owl:Class>
     
 
@@ -1380,7 +1427,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000028">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
-        <obo:IAO_0000115>An information content entity recording the combination of amino acid states at TAS2R38 positions 49 (rs713598), 262 (rs1726866) and 296 (rs10246939) on one chromosome.</obo:IAO_0000115>
+        <obo:IAO_0000115>An information content entity recording the combination of amino acid states at TAS2R38 positions 49 (rs713598), 262 (rs1726866) and 296 (rs10246939) on one chromosome. The cited abstract states that the three coding SNPs give rise to five haplotypes worldwide; the haplotype names come from the paper&apos;s full text.</obo:IAO_0000115>
         <obo:IAO_0000119>PMID:12595690</obo:IAO_0000119>
         <rdfs:label>TAS2R38 haplotype</rdfs:label>
     </owl:Class>
@@ -1738,6 +1785,12 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000126">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000120"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000085"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_32139"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>The candidate taste quality elicited by alkaline solutions such as sodium bicarbonate, described as soapy or lye-like; listed as a taste descriptor by ISO 5492 but without an established receptor.</obo:IAO_0000115>
         <obo:IAO_0000119>ISO 5492:2008</obo:IAO_0000119>
         <rdfs:comment>Included because sensory panels record it; no receptor or transduction evidence is asserted.</rdfs:comment>
@@ -1767,7 +1820,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000131">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000130"/>
-        <rdfs:subClassOf rdf:nodeID="genid35"/>
+        <rdfs:subClassOf rdf:nodeID="genid36"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000085"/>
@@ -1785,14 +1838,14 @@
         <rdfs:comment>The quality whose perception varies most sharply between people.</rdfs:comment>
         <rdfs:label>thiourea bitterness</rdfs:label>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid35">
+    <owl:Restriction rdf:nodeID="genid36">
         <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/9584"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000131"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid35"/>
+        <owl:annotatedTarget rdf:nodeID="genid36"/>
         <obo:IAO_0000119>PMID:12595690</obo:IAO_0000119>
         <rdfs:comment>TAS2R38 is the locus for phenylthiocarbamide and propylthiouracil sensitivity.</rdfs:comment>
     </owl:Axiom>
@@ -1914,31 +1967,31 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000142">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000140"/>
-        <rdfs:subClassOf rdf:nodeID="genid46"/>
-        <rdfs:subClassOf rdf:nodeID="genid48"/>
+        <rdfs:subClassOf rdf:nodeID="genid47"/>
+        <rdfs:subClassOf rdf:nodeID="genid49"/>
         <obo:IAO_0000115>The chemesthetic quality of burning or stinging, elicited by capsaicinoids, piperine and allyl isothiocyanate.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>pungency</rdfs:label>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid46">
+    <owl:Restriction rdf:nodeID="genid47">
         <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/12716"/>
     </owl:Restriction>
-    <owl:Restriction rdf:nodeID="genid48">
+    <owl:Restriction rdf:nodeID="genid49">
         <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/497"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000142"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid46"/>
+        <owl:annotatedTarget rdf:nodeID="genid47"/>
         <obo:IAO_0000119>PMID:9349813</obo:IAO_0000119>
         <rdfs:comment>Capsaicin activates TRPV1.</rdfs:comment>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000142"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid48"/>
+        <owl:annotatedTarget rdf:nodeID="genid49"/>
         <obo:IAO_0000119>PMID:14712238</obo:IAO_0000119>
         <rdfs:comment>Allyl isothiocyanate (mustard oil) activates TRPA1.</rdfs:comment>
     </owl:Axiom>
@@ -1949,19 +2002,19 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000143">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000140"/>
-        <rdfs:subClassOf rdf:nodeID="genid50"/>
+        <rdfs:subClassOf rdf:nodeID="genid51"/>
         <obo:IAO_0000115>The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>cooling sensation</rdfs:label>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid50">
+    <owl:Restriction rdf:nodeID="genid51">
         <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/17961"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000143"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid50"/>
+        <owl:annotatedTarget rdf:nodeID="genid51"/>
         <obo:IAO_0000119>PMID:11882888</obo:IAO_0000119>
         <rdfs:comment>Menthol and cold activate TRPM8 (also PMID:11893340).</rdfs:comment>
     </owl:Axiom>
@@ -1983,19 +2036,19 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000145">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000140"/>
-        <rdfs:subClassOf rdf:nodeID="genid52"/>
+        <rdfs:subClassOf rdf:nodeID="genid53"/>
         <obo:IAO_0000115>The chemesthetic quality elicited by dissolved carbon dioxide, arising from two distinct routes: conversion of carbon dioxide by carbonic anhydrase 4 on sour-sensing taste cells, and a separate trigeminal contribution.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>carbonation bite</rdfs:label>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid52">
+    <owl:Restriction rdf:nodeID="genid53">
         <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/1375"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/HTO_0000145"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid52"/>
+        <owl:annotatedTarget rdf:nodeID="genid53"/>
         <obo:IAO_0000119>PMID:19833970</obo:IAO_0000119>
         <rdfs:comment>Carbonic anhydrase 4 on sour cells converts CO2; the trigeminal route is separate.</rdfs:comment>
     </owl:Axiom>
@@ -2119,6 +2172,18 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000163">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000140"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000085"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_16236"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000085"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3374"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>The chemesthetic quality of warmth in the absence of a temperature change, elicited at low intensity by capsaicinoids, gingerols and ethanol.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:comment>Distinguished from pungency (HTO:0000142) by intensity and the absence of pain; panels record both.</rdfs:comment>
@@ -2137,6 +2202,18 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000164">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000140"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000085"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_172306"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/HTO_0000085"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4917"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>The chemesthetic quality of reduced sensation in part of the mouth, elicited by sanshool and by local anaesthetics such as eugenol.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:comment>Distinguished from tingling (HTO:0000144), which is a vibratory paraesthesia rather than a loss of sensation.</rdfs:comment>
@@ -2310,9 +2387,9 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000410">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000440"/>
-        <obo:IAO_0000115>A class of observations in which the presence of one perceptual taste quality alters the perceived intensity of another, established by cited studies using named chemical stimuli; each rule is a subclass naming its agent and target.</obo:IAO_0000115>
+        <obo:IAO_0000115>An observation, from a cited study using named chemical stimuli, that the presence of one perceptual taste quality altered the perceived intensity of another. Each rule (e.g. sweetness suppresses bitterness) is a subclass naming its agent and target; its instances are the individual observations. Labelled &apos;taste interaction&apos; in v1.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
-        <rdfs:label>taste interaction</rdfs:label>
+        <rdfs:label>taste interaction observation</rdfs:label>
     </owl:Class>
     
 
@@ -2333,7 +2410,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000114"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A taste interaction in which the presence of sweetness lowers the perceived intensity of bitterness.</obo:IAO_0000115>
+        <obo:IAO_0000115>An observation that the presence of sweetness lowers the perceived intensity of bitterness.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>sweetness suppresses bitterness</rdfs:label>
     </owl:Class>
@@ -2356,7 +2433,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000134"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A taste interaction in which the presence of sweetness lowers the perceived intensity of alkaloid bitterness.</obo:IAO_0000115>
+        <obo:IAO_0000115>An observation that the presence of sweetness lowers the perceived intensity of alkaloid bitterness.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>sweetness suppresses alkaloid bitterness</rdfs:label>
     </owl:Class>
@@ -2379,7 +2456,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000131"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A taste interaction in which the presence of sweetness lowers the perceived intensity of thiourea bitterness.</obo:IAO_0000115>
+        <obo:IAO_0000115>An observation that the presence of sweetness lowers the perceived intensity of thiourea bitterness.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>sweetness suppresses thiourea bitterness</rdfs:label>
     </owl:Class>
@@ -2402,7 +2479,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000114"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A taste interaction in which the presence of saltiness lowers the perceived intensity of bitterness.</obo:IAO_0000115>
+        <obo:IAO_0000115>An observation that the presence of saltiness lowers the perceived intensity of bitterness.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>saltiness suppresses bitterness</rdfs:label>
     </owl:Class>
@@ -2425,7 +2502,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000112"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A taste interaction in which the presence of sweetness lowers the perceived intensity of sourness.</obo:IAO_0000115>
+        <obo:IAO_0000115>An observation that the presence of sweetness lowers the perceived intensity of sourness.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>sweetness suppresses sourness</rdfs:label>
     </owl:Class>
@@ -2448,7 +2525,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000111"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A taste interaction in which the presence of sourness lowers the perceived intensity of sweetness.</obo:IAO_0000115>
+        <obo:IAO_0000115>An observation that the presence of sourness lowers the perceived intensity of sweetness.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>sourness suppresses sweetness</rdfs:label>
     </owl:Class>
@@ -2471,7 +2548,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000111"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A taste interaction in which the presence of bitterness lowers the perceived intensity of sweetness.</obo:IAO_0000115>
+        <obo:IAO_0000115>An observation that the presence of bitterness lowers the perceived intensity of sweetness.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>bitterness suppresses sweetness</rdfs:label>
     </owl:Class>
@@ -2494,7 +2571,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000111"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A taste interaction in which the presence of thiourea bitterness lowers the perceived intensity of sweetness.</obo:IAO_0000115>
+        <obo:IAO_0000115>An observation that the presence of thiourea bitterness lowers the perceived intensity of sweetness.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>thiourea bitterness suppresses sweetness</rdfs:label>
     </owl:Class>
@@ -2517,7 +2594,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000113"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A taste interaction in which the presence of sourness raises the perceived intensity of saltiness.</obo:IAO_0000115>
+        <obo:IAO_0000115>An observation that the presence of sourness raises the perceived intensity of saltiness.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>sourness enhances saltiness</rdfs:label>
     </owl:Class>
@@ -2562,7 +2639,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000123"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A taste interaction in which the presence of sweetness lowers the perceived intensity of metallic taste.</obo:IAO_0000115>
+        <obo:IAO_0000115>An observation that the presence of sweetness lowers the perceived intensity of metallic taste.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>sweetness suppresses metallic taste</rdfs:label>
     </owl:Class>
@@ -2585,7 +2662,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000123"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A taste interaction in which the presence of sourness lowers the perceived intensity of metallic taste.</obo:IAO_0000115>
+        <obo:IAO_0000115>An observation that the presence of sourness lowers the perceived intensity of metallic taste.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>sourness suppresses metallic taste</rdfs:label>
     </owl:Class>
@@ -2608,7 +2685,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/HTO_0000123"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A taste interaction in which the presence of saltiness lowers the perceived intensity of metallic taste.</obo:IAO_0000115>
+        <obo:IAO_0000115>An observation that the presence of saltiness lowers the perceived intensity of metallic taste.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>saltiness suppresses metallic taste</rdfs:label>
     </owl:Class>
@@ -2654,7 +2731,7 @@
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SO_0000704"/>
         <obo:IAO_0000115>A human gene whose product is established or proposed to transduce a perceptual taste quality or a chemesthetic quality in the oral cavity.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
-        <rdfs:comment>Grouping class. Members are HGNC genes imported by identifier; HTO asserts only their membership here, never their definition.</rdfs:comment>
+        <rdfs:comment>Grouping class. Members are HGNC genes imported by identifier; HTO asserts only their membership here, never their definition. Much receptor evidence is from rodent or heterologous-cell studies; which axioms rest on human data is not yet annotated per axiom.</rdfs:comment>
         <rdfs:label>taste receptor gene</rdfs:label>
     </owl:Class>
     
@@ -3446,18 +3523,6 @@
         <obo:IAO_0000115>A rare TAS2R38 haplotype, alanine-49, alanine-262, isoleucine-296.</obo:IAO_0000115>
         <obo:IAO_0000119>PMID:12595690</obo:IAO_0000119>
         <rdfs:label>AAI</rdfs:label>
-    </owl:NamedIndividual>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/HTO_0000036 -->
-
-    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/HTO_0000036">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/HTO_0000028"/>
-        <obo:HTO_0000605>rs713598;rs1726866;rs10246939</obo:HTO_0000605>
-        <obo:IAO_0000115>A rare TAS2R38 haplotype, proline-49, alanine-262, isoleucine-296.</obo:IAO_0000115>
-        <obo:IAO_0000119>PMID:12595690</obo:IAO_0000119>
-        <rdfs:label>PAI</rdfs:label>
     </owl:NamedIndividual>
     
 

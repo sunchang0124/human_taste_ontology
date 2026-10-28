@@ -48,9 +48,14 @@ def load_curator() -> URIRef | None:
 
 
 def add_provenance(g: Graph, node: URIRef, source: str, evidence_local: str,
-                   curator: URIRef | None) -> None:
-    g.add((node, hto("0000093"), Literal(source)))
-    g.add((node, hto("0000094"), hto(evidence_local)))
+                   curator: URIRef | None, claim: bool = True) -> None:
+    """Write provenance on `node`. `claim=True` (the default) also writes the
+    two HTO claim properties, whose domain is HTO:0000440 taste claim; pass
+    `claim=False` for nodes that are not claims (a cohort group, a threshold
+    datum) so the reasoner is not told they are."""
+    if claim:
+        g.add((node, hto("0000093"), Literal(source)))
+        g.add((node, hto("0000094"), hto(evidence_local)))
     iri = source_iri(source)
     if iri is not None:
         g.add((node, PROV.wasDerivedFrom, iri))

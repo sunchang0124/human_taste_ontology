@@ -43,6 +43,19 @@
       "lbl" : "limonin",
       "type" : "CLASS"
     }, {
+      "id" : "http://purl.obolibrary.org/obo/CHEBI_16236",
+      "lbl" : "ethanol",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A primary alcohol that is ethane in which one of the hydrogens is substituted by a hydroxy group."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/CHEBI_172306",
+      "lbl" : "Hydroxy-alpha-sanshool",
+      "type" : "CLASS"
+    }, {
       "id" : "http://purl.obolibrary.org/obo/CHEBI_17992",
       "lbl" : "sucrose",
       "type" : "CLASS",
@@ -106,12 +119,29 @@
         }
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/CHEBI_32139",
+      "lbl" : "sodium hydrogencarbonate",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/CHEBI_3374",
+      "lbl" : "capsaicin",
+      "type" : "CLASS"
+    }, {
       "id" : "http://purl.obolibrary.org/obo/CHEBI_46261",
       "lbl" : "N-phenylthiourea",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
           "val" : "A member of the class of thioureas that is thiourea in which one of the hydrogens is replaced by a phenyl group. Depending on their genetic makeup, humans find it either very bitter-tasting or tasteless. This unusual property resulted in <em>N</em>-phenylthiourea being used in paternity testing prior to the advent of DNA testing."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/CHEBI_4917",
+      "lbl" : "eugenol",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A phenylpropanoid formally derived from guaiacol with an allyl chain substituted <em>para</em> to the hydroxy group. It is a major component of clove essential oil, and exhibits antibacterial, analgesic and antioxidant properties. It has been widely used in dentistry to treat toothache and pulpitis."
         }
       }
     }, {
@@ -151,21 +181,21 @@
         }
       }
     }, {
-      "id" : "http://purl.obolibrary.org/obo/ECO_0000033",
-      "lbl" : "author statement supported by traceable reference",
-      "type" : "CLASS",
-      "meta" : {
-        "definition" : {
-          "val" : "A type of author statement in which the author makes a statement that is not supported by information in that particular publication, but rather can be traced to a reference cited by that publication."
-        }
-      }
-    }, {
       "id" : "http://purl.obolibrary.org/obo/ECO_0000205",
       "lbl" : "curator inference",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
           "val" : "A type of inferential evidence that is based on a conclusion drawn by a curator."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ECO_0000269",
+      "lbl" : "experimental evidence used in manual assertion",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A type of experimental evidence that is used in a manual assertion."
         }
       }
     }, {
@@ -727,7 +757,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "An information content entity recording the combination of amino acid states at TAS2R38 positions 49 (rs713598), 262 (rs1726866) and 296 (rs10246939) on one chromosome."
+          "val" : "An information content entity recording the combination of amino acid states at TAS2R38 positions 49 (rs713598), 262 (rs1726866) and 296 (rs10246939) on one chromosome. The cited abstract states that the three coding SNPs give rise to five haplotypes worldwide; the haplotype names come from the paper's full text."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1415,11 +1445,11 @@
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/HTO_0000410",
-      "lbl" : "taste interaction",
+      "lbl" : "taste interaction observation",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A class of observations in which the presence of one perceptual taste quality alters the perceived intensity of another, established by cited studies using named chemical stimuli; each rule is a subclass naming its agent and target."
+          "val" : "An observation, from a cited study using named chemical stimuli, that the presence of one perceptual taste quality altered the perceived intensity of another. Each rule (e.g. sweetness suppresses bitterness) is a subclass naming its agent and target; its instances are the individual observations. Labelled 'taste interaction' in v1."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1432,7 +1462,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taste interaction in which the presence of sweetness lowers the perceived intensity of bitterness."
+          "val" : "An observation that the presence of sweetness lowers the perceived intensity of bitterness."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1445,7 +1475,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taste interaction in which the presence of sweetness lowers the perceived intensity of alkaloid bitterness."
+          "val" : "An observation that the presence of sweetness lowers the perceived intensity of alkaloid bitterness."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1458,7 +1488,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taste interaction in which the presence of sweetness lowers the perceived intensity of thiourea bitterness."
+          "val" : "An observation that the presence of sweetness lowers the perceived intensity of thiourea bitterness."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1471,7 +1501,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taste interaction in which the presence of saltiness lowers the perceived intensity of bitterness."
+          "val" : "An observation that the presence of saltiness lowers the perceived intensity of bitterness."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1484,7 +1514,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taste interaction in which the presence of sweetness lowers the perceived intensity of sourness."
+          "val" : "An observation that the presence of sweetness lowers the perceived intensity of sourness."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1497,7 +1527,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taste interaction in which the presence of sourness lowers the perceived intensity of sweetness."
+          "val" : "An observation that the presence of sourness lowers the perceived intensity of sweetness."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1510,7 +1540,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taste interaction in which the presence of bitterness lowers the perceived intensity of sweetness."
+          "val" : "An observation that the presence of bitterness lowers the perceived intensity of sweetness."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1523,7 +1553,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taste interaction in which the presence of thiourea bitterness lowers the perceived intensity of sweetness."
+          "val" : "An observation that the presence of thiourea bitterness lowers the perceived intensity of sweetness."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1536,7 +1566,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taste interaction in which the presence of sourness raises the perceived intensity of saltiness."
+          "val" : "An observation that the presence of sourness raises the perceived intensity of saltiness."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1575,7 +1605,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taste interaction in which the presence of sweetness lowers the perceived intensity of metallic taste."
+          "val" : "An observation that the presence of sweetness lowers the perceived intensity of metallic taste."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1588,7 +1618,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taste interaction in which the presence of sourness lowers the perceived intensity of metallic taste."
+          "val" : "An observation that the presence of sourness lowers the perceived intensity of metallic taste."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1601,7 +1631,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taste interaction in which the presence of saltiness lowers the perceived intensity of metallic taste."
+          "val" : "An observation that the presence of saltiness lowers the perceived intensity of metallic taste."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1655,7 +1685,7 @@
         "definition" : {
           "val" : "A human gene whose product is established or proposed to transduce a perceptual taste quality or a chemesthetic quality in the oral cavity."
         },
-        "comments" : [ "Grouping class. Members are HGNC genes imported by identifier; HTO asserts only their membership here, never their definition." ],
+        "comments" : [ "Grouping class. Members are HGNC genes imported by identifier; HTO asserts only their membership here, never their definition. Much receptor evidence is from rodent or heterologous-cell studies; which axioms rest on human data is not yet annotated per axiom." ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
@@ -2502,7 +2532,7 @@
       "propertyType" : "OBJECT",
       "meta" : {
         "definition" : {
-          "val" : "Relates a perceptual taste quality to a receptor whose activation is established to contribute to perceiving it."
+          "val" : "Relates a perceptual taste quality to a gene (or a grouping class of genes) whose product is a receptor or channel whose activation is established to contribute to perceiving it. The organism in which the cited evidence was obtained is not asserted per axiom in this release; see the comment on each axiom and on HTO:0000500."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -3053,22 +3083,6 @@
         } ]
       }
     }, {
-      "id" : "http://purl.obolibrary.org/obo/HTO_0000036",
-      "lbl" : "PAI",
-      "type" : "INDIVIDUAL",
-      "meta" : {
-        "definition" : {
-          "val" : "A rare TAS2R38 haplotype, proline-49, alanine-262, isoleucine-296."
-        },
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/HTO_0000605",
-          "val" : "rs713598;rs1726866;rs10246939"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "PMID:12595690"
-        } ]
-      }
-    }, {
       "id" : "http://purl.obolibrary.org/obo/HTO_0000037",
       "lbl" : "TAS2R38 PAV/PAV",
       "type" : "INDIVIDUAL",
@@ -3527,6 +3541,14 @@
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/CHEBI_16236",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/CHEBI_172306",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/CHEBI_17992",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
@@ -3555,7 +3577,19 @@
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/CHEBI_32139",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/CHEBI_3374",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/CHEBI_46261",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/CHEBI_4917",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
@@ -3575,11 +3609,11 @@
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
-      "sub" : "http://purl.obolibrary.org/obo/ECO_0000033",
+      "sub" : "http://purl.obolibrary.org/obo/ECO_0000205",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
-      "sub" : "http://purl.obolibrary.org/obo/ECO_0000205",
+      "sub" : "http://purl.obolibrary.org/obo/ECO_0000269",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
@@ -3996,6 +4030,10 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000120"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000126",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000085",
+      "obj" : "http://purl.obolibrary.org/obo/CHEBI_32139"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000130",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000114"
@@ -4169,9 +4207,25 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000140"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000163",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000085",
+      "obj" : "http://purl.obolibrary.org/obo/CHEBI_16236"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000163",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000085",
+      "obj" : "http://purl.obolibrary.org/obo/CHEBI_3374"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000164",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000140"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000164",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000085",
+      "obj" : "http://purl.obolibrary.org/obo/CHEBI_172306"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000164",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000085",
+      "obj" : "http://purl.obolibrary.org/obo/CHEBI_4917"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000200",
       "pred" : "is_a",
@@ -4702,10 +4756,6 @@
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000028"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000035",
-      "pred" : "type",
-      "obj" : "http://purl.obolibrary.org/obo/HTO_0000028"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/HTO_0000036",
       "pred" : "type",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000028"
     }, {

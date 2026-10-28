@@ -1,6 +1,6 @@
 ID	LABEL	TYPE	SC %	A IAO:0000115	A IAO:0000119	A rdfs:comment
 ID	LABEL	TYPE	SC %	A IAO:0000115	A IAO:0000119	A rdfs:comment
-HTO:0000500	taste receptor gene	owl:Class	SO:0000704	A human gene whose product is established or proposed to transduce a perceptual taste quality or a chemesthetic quality in the oral cavity.	HTO:0000000	Grouping class. Members are HGNC genes imported by identifier; HTO asserts only their membership here, never their definition.
+HTO:0000500	taste receptor gene	owl:Class	SO:0000704	A human gene whose product is established or proposed to transduce a perceptual taste quality or a chemesthetic quality in the oral cavity.	HTO:0000000	Grouping class. Members are HGNC genes imported by identifier; HTO asserts only their membership here, never their definition. Much receptor evidence is from rodent or heterologous-cell studies; which axioms rest on human data is not yet annotated per axiom.
 HTO:0000501	bitter taste receptor gene	owl:Class	HTO:0000500	A taste receptor gene of the TAS2R family, whose products are G protein-coupled receptors that transduce bitterness.	PMID:10761935	The 25 functional human TAS2R genes; pseudogenes are not imported.
 HTO:0000502	sweet and umami taste receptor gene	owl:Class	HTO:0000500	A taste receptor gene of the TAS1R family, whose products heterodimerise as TAS1R2+TAS1R3 for sweetness and TAS1R1+TAS1R3 for umami.	PMID:11509186	
 HTO:0000503	sour taste receptor gene	owl:Class	HTO:0000500	A taste receptor gene whose product is the proton channel that transduces sourness.	PMID:29371428	

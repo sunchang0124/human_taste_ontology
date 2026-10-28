@@ -8,7 +8,7 @@ HTO:0000223	phenotype-defined taster group	owl:Class	HTO:0000220				A taster gro
 HTO:0000230	obsolete taste interaction effect	owl:Class					OBSOLETE. Replaced by the classes HTO:0000420 suppression interaction and HTO:0000421 enhancement interaction.	HTO:0000000	true
 HTO:0000240	evidence type	owl:Class	IAO:0000030				The kind of evidence on which a taste profile entry's claim rests.	HTO:0000000	
 HTO:0000400	taste profile entry	owl:Class	HTO:0000440				One line of the taste profile of a kind of food or drink: a single quality, at a single ordinal level, at a single phase of the tasting, holding for a single group of tasters, from a single source.	HTO:0000000	
-HTO:0000410	taste interaction	owl:Class	HTO:0000440				A class of observations in which the presence of one perceptual taste quality alters the perceived intensity of another, established by cited studies using named chemical stimuli; each rule is a subclass naming its agent and target.	HTO:0000000	
+HTO:0000410	taste interaction observation	owl:Class	HTO:0000440				An observation, from a cited study using named chemical stimuli, that the presence of one perceptual taste quality altered the perceived intensity of another. Each rule (e.g. sweetness suppresses bitterness) is a subclass naming its agent and target; its instances are the individual observations. Labelled 'taste interaction' in v1.	HTO:0000000	
 HTO:0000201	absent	HTO:0000200				0	The intensity level at which a quality is reported not to be perceptible at all.	HTO:0000000	
 HTO:0000202	slight	HTO:0000200				1	The intensity level at which a quality is reported as just perceptible.	HTO:0000000	
 HTO:0000203	moderate	HTO:0000200				2	The intensity level at which a quality is reported as clearly present without dominating.	HTO:0000000	

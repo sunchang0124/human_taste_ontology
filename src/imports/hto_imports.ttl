@@ -14,6 +14,13 @@
 <http://purl.obolibrary.org/obo/CHEBI_16226> a owl:Class ;
   rdfs:label "limonin" .
 
+<http://purl.obolibrary.org/obo/CHEBI_16236> a owl:Class ;
+  rdfs:label "ethanol" ;
+  obo:IAO_0000115 "A primary alcohol that is ethane in which one of the hydrogens is substituted by a hydroxy group." .
+
+<http://purl.obolibrary.org/obo/CHEBI_172306> a owl:Class ;
+  rdfs:label "Hydroxy-alpha-sanshool" .
+
 <http://purl.obolibrary.org/obo/CHEBI_17992> a owl:Class ;
   rdfs:label "sucrose" ;
   obo:IAO_0000115 "A glycosyl glycoside formed by glucose and fructose units joined by an acetal oxygen bridge from hemiacetal of glucose to the hemiketal of the fructose." .
@@ -42,9 +49,19 @@
   rdfs:label "citric acid" ;
   obo:IAO_0000115 "A tricarboxylic acid that is propane-1,2,3-tricarboxylic acid bearing a hydroxy substituent at position 2. It is an important metabolite in the pathway of all aerobic organisms." .
 
+<http://purl.obolibrary.org/obo/CHEBI_32139> a owl:Class ;
+  rdfs:label "sodium hydrogencarbonate" .
+
+<http://purl.obolibrary.org/obo/CHEBI_3374> a owl:Class ;
+  rdfs:label "capsaicin" .
+
 <http://purl.obolibrary.org/obo/CHEBI_46261> a owl:Class ;
   rdfs:label "N-phenylthiourea" ;
   obo:IAO_0000115 "A member of the class of thioureas that is thiourea in which one of the hydrogens is replaced by a phenyl group. Depending on their genetic makeup, humans find it either very bitter-tasting or tasteless. This unusual property resulted in <em>N</em>-phenylthiourea being used in paternity testing prior to the advent of DNA testing." .
+
+<http://purl.obolibrary.org/obo/CHEBI_4917> a owl:Class ;
+  rdfs:label "eugenol" ;
+  obo:IAO_0000115 "A phenylpropanoid formally derived from guaiacol with an allyl chain substituted <em>para</em> to the hydroxy group. It is a major component of clove essential oil, and exhibits antibacterial, analgesic and antioxidant properties. It has been widely used in dentistry to treat toothache and pulpitis." .
 
 <http://purl.obolibrary.org/obo/CHEBI_75832> a owl:Class ;
   rdfs:label "iron(2+) sulfate (anhydrous)" ;
@@ -62,13 +79,13 @@
   rdfs:label "experimental evidence" ;
   obo:IAO_0000115 "A type of evidence that is the output of a scientific procedure performed to make a discovery, test a hypothesis, or demonstrate a known fact." .
 
-<http://purl.obolibrary.org/obo/ECO_0000033> a owl:Class ;
-  rdfs:label "author statement supported by traceable reference" ;
-  obo:IAO_0000115 "A type of author statement in which the author makes a statement that is not supported by information in that particular publication, but rather can be traced to a reference cited by that publication." .
-
 <http://purl.obolibrary.org/obo/ECO_0000205> a owl:Class ;
   rdfs:label "curator inference" ;
   obo:IAO_0000115 "A type of inferential evidence that is based on a conclusion drawn by a curator." .
+
+<http://purl.obolibrary.org/obo/ECO_0000269> a owl:Class ;
+  rdfs:label "experimental evidence used in manual assertion" ;
+  obo:IAO_0000115 "A type of experimental evidence that is used in a manual assertion." .
 
 <http://purl.obolibrary.org/obo/FOODON_00003027> a owl:Class ;
   rdfs:label "pomelo fruit" ;

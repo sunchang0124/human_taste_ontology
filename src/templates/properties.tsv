@@ -12,7 +12,7 @@ HTO:0000058	has genotype assertion	owl:ObjectProperty		HTO:0000016	Relates a per
 HTO:0000059	stimulus derived from	owl:ObjectProperty	HTO:0000003		Relates a taste stimulus to the food or beverage class it was prepared from.	HTO:0000000	
 HTO:0000060	stimulus contains tastant	owl:ObjectProperty	HTO:0000003		Relates a taste stimulus to a chemical entity present in it that bears a taste quality.	HTO:0000000	
 HTO:0000061	perceived via	owl:ObjectProperty	HTO:0000100	GO:0008150	Relates a perceptual taste quality to the biological process by which it is perceived.	HTO:0000000	
-HTO:0000062	detected by receptor	owl:ObjectProperty	HTO:0000100		Relates a perceptual taste quality to a receptor whose activation is established to contribute to perceiving it.	HTO:0000000	
+HTO:0000062	detected by receptor	owl:ObjectProperty	HTO:0000100		Relates a perceptual taste quality to a gene (or a grouping class of genes) whose product is a receptor or channel whose activation is established to contribute to perceiving it. The organism in which the cited evidence was obtained is not asserted per axiom in this release; see the comment on each axiom and on HTO:0000500.	HTO:0000000	
 HTO:0000063	has output assertion	owl:ObjectProperty	HTO:0000001	HTO:0000005	Relates a tasting event to a taste percept assertion produced in it.	HTO:0000000	
 HTO:0000064	typically associated with diplotype	owl:ObjectProperty	HTO:0000011	HTO:0000015	Relates a taster status to a diplotype that commonly but not invariably produces it. This is a statistical association and deliberately not an equivalence.	HTO:0000000	
 HTO:0000065	has diplotype	owl:ObjectProperty		HTO:0000015	Relates a person or a study group to the diplotype they carry, or that characterises them.	HTO:0000000	

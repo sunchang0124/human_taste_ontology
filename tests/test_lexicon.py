@@ -20,3 +20,13 @@ def test_editorial_comment_on_limonoid_bitterness_names_its_source_as_annotation
             if (a, OWL.annotatedProperty, RDFS.comment) in g
             and (a, rdflib.URIRef("http://purl.obolibrary.org/obo/IAO_0000119"), None) in g]
     assert hits, "rdfs:comment on HTO:0000132 carries no axiom-level IAO:0000119"
+
+
+def test_new_terms_carry_an_elicitor_axiom():
+    """Spec 3.5: each added term has at least one mapping or axiom."""
+    g = graph()
+    elicited_by = T("0000085")
+    for l in ("0000126", "0000163", "0000164"):
+        fillers = {v for r in g.objects(T(l), RDFS.subClassOf)
+                   if (r, OWL.onProperty, elicited_by) in g for v in g.objects(r, OWL.someValuesFrom)}
+        assert fillers, f"HTO:{l} has no elicited-by-tastant axiom"

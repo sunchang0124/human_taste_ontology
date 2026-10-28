@@ -75,7 +75,7 @@ def test_published_graph_has_diplotype_groups_and_citation(tmp_path):
         "expected one diplotype per row, linked by HTO:0000065 has diplotype"
     ttl = g.serialize(format="turtle")
     assert "PAV/PAV" in ttl and "AVI/AVI" in ttl
-    assert "PMID:37242298" in ttl, "provenance citation must be the real, verified PMID"
+    assert "https://identifiers.org/pubmed:37242298" in ttl, "provenance must be the real, verified PMID as a resolvable IRI"
 
 
 def test_published_graph_links_diplotype_with_the_correct_property(tmp_path):
@@ -109,3 +109,18 @@ def test_published_graph_does_not_fabricate_threshold_values(tmp_path):
     g = rdflib.Graph(); g.parse(out, format="turtle")
     thresholds = list(g.subjects(rdflib.RDF.type, rdflib.URIRef(HTO + "0000009")))
     assert len(thresholds) == 0
+
+
+def test_published_groups_are_typed_and_carry_prov_but_not_claim_properties(tmp_path):
+    """HTO:0000093/0000094 have domain HTO:0000440 taste claim; a cohort group
+    and a threshold datum are not claims, so they get PROV/dcterms only."""
+    out = tmp_path / "published.ttl"
+    subprocess.run([sys.executable, "scripts/published2rdf.py",
+                    "data/raw/published_tas2r38_prop.csv", str(out)], cwd=ROOT, check=True)
+    g = rdflib.Graph(); g.parse(out, format="turtle")
+    groups = list(g.subjects(rdflib.RDF.type, rdflib.URIRef(HTO + "0000222")))
+    assert len(groups) >= 3, "cohort groups must be typed genotype-defined taster group"
+    assert list(g.triples((None, rdflib.URIRef(HTO + "0000093"), None))) == []
+    assert list(g.triples((None, rdflib.URIRef(HTO + "0000094"), None))) == []
+    prov = rdflib.Namespace("http://www.w3.org/ns/prov#")
+    assert all((grp, prov.wasDerivedFrom, None) in g for grp in groups)

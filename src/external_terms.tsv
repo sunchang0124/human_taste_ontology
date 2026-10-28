@@ -96,7 +96,7 @@ HGNC:12716	hgnc	TRPV1, capsaicin/heat
 HGNC:497	hgnc	TRPA1, allyl isothiocyanate
 HGNC:17961	hgnc	TRPM8, menthol/cold
 HGNC:1375	hgnc	CA4, carbonation
-ECO:0000033	eco	author statement supported by traceable reference, for 'literature'
+ECO:0000269	eco	experimental evidence used in manual assertion, for 'literature'
 ECO:0000006	eco	experimental evidence, for 'panel data'
 ECO:0000205	eco	curator inference, for 'expert assertion'
 UO:0000000	uo	unit, range of 'concentration unit'
@@ -104,3 +104,8 @@ UO:0000063	uo	millimolar
 UO:0000064	uo	micromolar
 CHEBI:75832	chebi	iron(2+) sulfate, metallic taste stimulus
 OBI:0000181	obi	population, parent of taster group
+CHEBI:32139	chebi	sodium hydrogencarbonate, alkaline taste stimulus
+CHEBI:3374	chebi	capsaicin, pungency and warming stimulus
+CHEBI:16236	chebi	ethanol, warming stimulus
+CHEBI:4917	chebi	eugenol, numbing stimulus
+CHEBI:172306	chebi	hydroxy-alpha-sanshool, numbing and tingling stimulus
