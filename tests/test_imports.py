@@ -14,10 +14,12 @@ def test_every_listed_term_is_imported():
     g = rdflib.Graph(); g.parse(IMPORTS, format="turtle")
     subjects = {str(s) for s in g.subjects()}
     missing = []
+    # The builder's iri_for is the one place that knows which prefixes are
+    # OBO PURLs and which (HGNC) resolve through identifiers.org.
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from build_imports import iri_for
     for c in curies():
-        pfx, local = c.split(":")
-        iri = f"http://purl.obolibrary.org/obo/{pfx}_{local}"
-        if iri not in subjects:
+        if iri_for(c) not in subjects:
             missing.append(c)
     assert not missing, f"not imported: {missing}"
 
