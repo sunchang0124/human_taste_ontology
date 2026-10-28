@@ -71,8 +71,8 @@ def test_published_graph_has_diplotype_groups_and_citation(tmp_path):
                        cwd=ROOT, capture_output=True, text=True)
     assert r.returncode == 0, r.stdout + r.stderr
     g = rdflib.Graph(); g.parse(out, format="turtle")
-    diplotypes = list(g.subjects(rdflib.RDF.type, rdflib.URIRef(HTO + "0000015")))
-    assert len(diplotypes) >= 3, "expected one diplotype group per row"
+    assert len(set(g.objects(None, rdflib.URIRef(HTO + "0000065")))) >= 3, \
+        "expected one diplotype per row, linked by HTO:0000065 has diplotype"
     ttl = g.serialize(format="turtle")
     assert "PAV/PAV" in ttl and "AVI/AVI" in ttl
     assert "PMID:37242298" in ttl, "provenance citation must be the real, verified PMID"

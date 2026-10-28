@@ -1,5 +1,5 @@
 ID	LABEL	TYPE	SC %	group defined by status	group defined by diplotype	level rank	definition	definition source	deprecated
-ID	LABEL	TYPE	SC %	I HTO:0000096	I HTO:0000097	AT HTO:0000092^^xsd:integer	A IAO:0000115	A IAO:0000119	AT owl:deprecated^^xsd:boolean
+ID	LABEL	TYPE	SC %	AI HTO:0000096	I HTO:0000097	AT HTO:0000092^^xsd:integer	A IAO:0000115	A IAO:0000119	AT owl:deprecated^^xsd:boolean
 HTO:0000200	taste intensity level	owl:Class					An ordinal degree at which a perceptual taste quality is reported to be present in a kind of food or drink.	HTO:0000000	
 HTO:0000210	tasting phase	owl:Class					A stage of a single tasting, from the first contact of the sample with the tongue to the sensation remaining after swallowing.	HTO:0000000	
 HTO:0000220	taster group	owl:Class					A group of human tasters sharing a characteristic relevant to how they perceive taste.	HTO:0000000	
@@ -25,9 +25,9 @@ HTO:0000241	literature	HTO:0000240					Evidence consisting of a published study 
 HTO:0000242	panel data	HTO:0000240					Evidence consisting of ratings collected from a trained or untrained sensory panel.	HTO:0000000	
 HTO:0000243	expert assertion	HTO:0000240					Evidence consisting of the judgement of a person with domain expertise, unaccompanied by data.	HTO:0000000	
 HTO:0000244	personal tasting	HTO:0000240					Evidence consisting of one person's own tasting, recorded without a panel or a published source.	HTO:0000000	
-HTO:0000224	TAS2R38 PAV/PAV taster group	HTO:0000222			HTO:0000015		The genotype-defined taster group whose members carry the PAV haplotype of TAS2R38 on both chromosomes.	HTO:0000000	
-HTO:0000225	TAS2R38 PAV/AVI taster group	HTO:0000222			HTO:0000015		The genotype-defined taster group whose members carry one PAV and one AVI haplotype of TAS2R38.	HTO:0000000	
-HTO:0000226	TAS2R38 AVI/AVI taster group	HTO:0000222			HTO:0000015		The genotype-defined taster group whose members carry the AVI haplotype of TAS2R38 on both chromosomes.	HTO:0000000	
+HTO:0000224	TAS2R38 PAV/PAV taster group	HTO:0000222			HTO:0000037		The genotype-defined taster group whose members carry the PAV haplotype of TAS2R38 on both chromosomes.	HTO:0000000	
+HTO:0000225	TAS2R38 PAV/AVI taster group	HTO:0000222			HTO:0000038		The genotype-defined taster group whose members carry one PAV and one AVI haplotype of TAS2R38.	HTO:0000000	
+HTO:0000226	TAS2R38 AVI/AVI taster group	HTO:0000222			HTO:0000039		The genotype-defined taster group whose members carry the AVI haplotype of TAS2R38 on both chromosomes.	HTO:0000000	
 HTO:0000227	PROP non-taster group	HTO:0000223		HTO:0000012			The phenotype-defined taster group whose members report no bitterness from a propylthiouracil filter-paper strip.	HTO:0000000	
 HTO:0000228	PROP medium-taster group	HTO:0000223		HTO:0000013			The phenotype-defined taster group whose members report moderate bitterness from a propylthiouracil filter-paper strip.	HTO:0000000	
 HTO:0000229	PROP super-taster group	HTO:0000223		HTO:0000014			The phenotype-defined taster group whose members report intense bitterness from a propylthiouracil filter-paper strip.	HTO:0000000	

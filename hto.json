@@ -673,6 +673,32 @@
         } ]
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000027",
+      "lbl" : "taste receptor diplotype",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity recording the pair of haplotypes a person carries at a locus relevant to taste perception."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000028",
+      "lbl" : "TAS2R38 haplotype",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity recording the combination of amino acid states at TAS2R38 positions 49 (rs713598), 262 (rs1726866) and 296 (rs10246939) on one chromosome."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:12595690"
+        } ]
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/HTO_0000100",
       "lbl" : "perceptual taste quality",
       "type" : "CLASS",
@@ -2531,20 +2557,6 @@
         } ]
       }
     }, {
-      "id" : "http://purl.obolibrary.org/obo/HTO_0000096",
-      "lbl" : "group defined by status",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "definition" : {
-          "val" : "Relates a phenotype-defined taster group to the taster status that defines its membership."
-        },
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "HTO:0000000"
-        } ]
-      }
-    }, {
       "id" : "http://purl.obolibrary.org/obo/HTO_0000097",
       "lbl" : "group defined by diplotype",
       "type" : "PROPERTY",
@@ -2552,6 +2564,20 @@
       "meta" : {
         "definition" : {
           "val" : "Relates a genotype-defined taster group to the diplotype that defines its membership."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000600",
+      "lbl" : "has haplotype",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "Relates a diplotype to one of the two haplotypes that compose it; asserted twice for a homozygote."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -2668,6 +2694,141 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000031",
+      "lbl" : "PAV",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The TAS2R38 haplotype proline-49, alanine-262, valine-296: the common taster haplotype."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/HTO_0000605",
+          "val" : "rs713598;rs1726866;rs10246939"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:12595690"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000032",
+      "lbl" : "AVI",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The TAS2R38 haplotype alanine-49, valine-262, isoleucine-296: the common non-taster haplotype."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/HTO_0000605",
+          "val" : "rs713598;rs1726866;rs10246939"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:12595690"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000033",
+      "lbl" : "AAV",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "A rare TAS2R38 haplotype, alanine-49, alanine-262, valine-296."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/HTO_0000605",
+          "val" : "rs713598;rs1726866;rs10246939"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:12595690"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000034",
+      "lbl" : "PVI",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "A rare TAS2R38 haplotype, proline-49, valine-262, isoleucine-296."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/HTO_0000605",
+          "val" : "rs713598;rs1726866;rs10246939"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:12595690"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000035",
+      "lbl" : "AAI",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "A rare TAS2R38 haplotype, alanine-49, alanine-262, isoleucine-296."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/HTO_0000605",
+          "val" : "rs713598;rs1726866;rs10246939"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:12595690"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000036",
+      "lbl" : "PAI",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "A rare TAS2R38 haplotype, proline-49, alanine-262, isoleucine-296."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/HTO_0000605",
+          "val" : "rs713598;rs1726866;rs10246939"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:12595690"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000037",
+      "lbl" : "TAS2R38 PAV/PAV",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The diplotype of a person carrying PAV on both chromosomes."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:12595690"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000038",
+      "lbl" : "TAS2R38 PAV/AVI",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The diplotype of a person carrying one PAV and one AVI haplotype."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:12595690"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000039",
+      "lbl" : "TAS2R38 AVI/AVI",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "definition" : {
+          "val" : "The diplotype of a person carrying AVI on both chromosomes."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "PMID:12595690"
         } ]
       }
     }, {
@@ -2863,6 +3024,9 @@
           "val" : "The phenotype-defined taster group whose members report no bitterness from a propylthiouracil filter-paper strip."
         },
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/HTO_0000096",
+          "val" : "http://purl.obolibrary.org/obo/HTO_0000012"
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
         } ]
@@ -2876,6 +3040,9 @@
           "val" : "The phenotype-defined taster group whose members report moderate bitterness from a propylthiouracil filter-paper strip."
         },
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/HTO_0000096",
+          "val" : "http://purl.obolibrary.org/obo/HTO_0000013"
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
         } ]
@@ -2889,6 +3056,9 @@
           "val" : "The phenotype-defined taster group whose members report intense bitterness from a propylthiouracil filter-paper strip."
         },
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/HTO_0000096",
+          "val" : "http://purl.obolibrary.org/obo/HTO_0000014"
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
         } ]
@@ -3009,6 +3179,34 @@
       "meta" : {
         "definition" : {
           "val" : "The concentrations, matched intensities or reversals under which a taste interaction was observed."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000096",
+      "lbl" : "group defined by status",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION",
+      "meta" : {
+        "definition" : {
+          "val" : "Names the taster status class that defines a phenotype-defined taster group's membership. An annotation property so that the status stays a class rather than being punned as an individual."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000605",
+      "lbl" : "defined by variant",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION",
+      "meta" : {
+        "definition" : {
+          "val" : "The dbSNP variants that define a haplotype, as a semicolon-separated list of rsIDs. Allele letters are deliberately not recorded: TAS2R38 is on the minus strand and the amino acid states are stated in each haplotype's definition instead."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -3243,7 +3441,7 @@
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000015",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000027"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000016",
       "pred" : "is_a",
@@ -3288,6 +3486,14 @@
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000026",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000032"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000027",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000028",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000100",
       "pred" : "is_a",
@@ -4111,6 +4317,42 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000501"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000031",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000028"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000032",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000028"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000033",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000028"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000034",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000028"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000035",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000028"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000036",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000028"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000037",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000015"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000038",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000015"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000039",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000015"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000201",
       "pred" : "type",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000200"
@@ -4199,29 +4441,33 @@
       "pred" : "type",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000240"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000037",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000600",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000031"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000038",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000600",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000031"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000038",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000600",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000032"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000039",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000600",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000032"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000224",
       "pred" : "http://purl.obolibrary.org/obo/HTO_0000097",
-      "obj" : "http://purl.obolibrary.org/obo/HTO_0000015"
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000037"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000225",
       "pred" : "http://purl.obolibrary.org/obo/HTO_0000097",
-      "obj" : "http://purl.obolibrary.org/obo/HTO_0000015"
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000038"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000226",
       "pred" : "http://purl.obolibrary.org/obo/HTO_0000097",
-      "obj" : "http://purl.obolibrary.org/obo/HTO_0000015"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/HTO_0000227",
-      "pred" : "http://purl.obolibrary.org/obo/HTO_0000096",
-      "obj" : "http://purl.obolibrary.org/obo/HTO_0000012"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/HTO_0000228",
-      "pred" : "http://purl.obolibrary.org/obo/HTO_0000096",
-      "obj" : "http://purl.obolibrary.org/obo/HTO_0000013"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/HTO_0000229",
-      "pred" : "http://purl.obolibrary.org/obo/HTO_0000096",
-      "obj" : "http://purl.obolibrary.org/obo/HTO_0000014"
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000039"
     } ],
     "domainRangeAxioms" : [ {
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000050",
@@ -4316,13 +4562,13 @@
       "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000400" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000240" ]
     }, {
-      "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000096",
-      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000223" ],
-      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000011" ]
-    }, {
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000097",
       "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000222" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000015" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000600",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000015" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000028" ]
     }, {
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000057",
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000011" ]

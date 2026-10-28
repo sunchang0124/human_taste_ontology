@@ -19,6 +19,9 @@ import argparse, csv, pathlib
 from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef, XSD
 
 OBO = Namespace("http://purl.obolibrary.org/obo/")
+# The three common TAS2R38 diplotypes are named individuals in the ontology;
+# anything else is minted locally and typed HTO:0000015.
+DIPLOTYPES = {"PAV/PAV": "0000037", "PAV/AVI": "0000038", "AVI/AVI": "0000039"}
 EX = Namespace("https://w3id.org/hto/data/published/")
 DCTERMS = Namespace("http://purl.org/dc/terms/")
 
@@ -31,10 +34,13 @@ def convert(csv_path: pathlib.Path, out_path: pathlib.Path) -> int:
         slug = row["diplotype"].replace("/", "_")
         group = EX[f"group/{slug}"]
         datum = EX[f"threshold/{slug}"]
-        diplotype = EX[f"diplotype/{slug}"]
-
-        g.add((diplotype, RDF.type, OBO["HTO_0000015"]))
-        g.add((diplotype, RDFS.label, Literal(row["diplotype"])))
+        known = DIPLOTYPES.get(row["diplotype"].strip())
+        if known:
+            diplotype = OBO[f"HTO_{known}"]
+        else:
+            diplotype = EX[f"diplotype/{slug}"]
+            g.add((diplotype, RDF.type, OBO["HTO_0000015"]))
+            g.add((diplotype, RDFS.label, Literal(row["diplotype"])))
         group_n = (row.get("n") or "").strip()
         group_label = f'{row["population"]}, TAS2R38 {row["diplotype"]}'
         if group_n:

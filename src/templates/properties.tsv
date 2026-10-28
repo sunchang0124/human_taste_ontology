@@ -40,5 +40,7 @@ HTO:0000092	level rank	owl:AnnotationProperty			The position of an ordinal inten
 HTO:0000093	source statement	owl:DataProperty	HTO:0000400		The free-text statement of where a taste profile entry's claim comes from.	HTO:0000000	
 HTO:0000094	has evidence type	owl:ObjectProperty	HTO:0000400	HTO:0000240	Relates a taste profile entry to the kind of evidence its claim rests on.	HTO:0000000	
 HTO:0000095	interaction condition	owl:AnnotationProperty			The concentrations, matched intensities or reversals under which a taste interaction was observed.	HTO:0000000	
-HTO:0000096	group defined by status	owl:ObjectProperty	HTO:0000223	HTO:0000011	Relates a phenotype-defined taster group to the taster status that defines its membership.	HTO:0000000	
+HTO:0000096	group defined by status	owl:AnnotationProperty			Names the taster status class that defines a phenotype-defined taster group's membership. An annotation property so that the status stays a class rather than being punned as an individual.	HTO:0000000	
 HTO:0000097	group defined by diplotype	owl:ObjectProperty	HTO:0000222	HTO:0000015	Relates a genotype-defined taster group to the diplotype that defines its membership.	HTO:0000000	
+HTO:0000600	has haplotype	owl:ObjectProperty	HTO:0000015	HTO:0000028	Relates a diplotype to one of the two haplotypes that compose it; asserted twice for a homozygote.	HTO:0000000	
+HTO:0000605	defined by variant	owl:AnnotationProperty			The dbSNP variants that define a haplotype, as a semicolon-separated list of rsIDs. Allele letters are deliberately not recorded: TAS2R38 is on the minus strand and the amino acid states are stated in each haplotype's definition instead.	HTO:0000000	

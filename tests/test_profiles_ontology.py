@@ -52,7 +52,7 @@ NEW_PROPERTIES = {
     "0000093": ("source statement", OWL.DatatypeProperty, "HTO:0000400", None),
     "0000094": ("has evidence type", OWL.ObjectProperty, "HTO:0000400", "HTO:0000240"),
     "0000095": ("interaction condition", OWL.AnnotationProperty, None, None),
-    "0000096": ("group defined by status", OWL.ObjectProperty, "HTO:0000223", "HTO:0000011"),
+    "0000096": ("group defined by status", OWL.AnnotationProperty, None, None),
     "0000097": ("group defined by diplotype", OWL.ObjectProperty, "HTO:0000222", "HTO:0000015"),
 }
 
