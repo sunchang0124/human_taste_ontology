@@ -133,8 +133,8 @@ classes, 39 receptor genes, 52 existential restrictions, 29 axiom annotations).
   `detected by receptor` axioms on qualities, each annotated with the PMID
   whose abstract was read for it (`cq15` lists them). The TAS2R38 model is
   generalised: `HTO:0000027 taste receptor diplotype` is the parent of
-  `HTO:0000015 TAS2R38 diplotype`, six haplotypes (PAV, AVI, AAV, PVI, AAI,
-  PAI) and the three common diplotypes are named individuals, and genotype
+  `HTO:0000015 TAS2R38 diplotype`, the five haplotypes of PMID:12595690 (PAV, AVI,
+  AAV, PVI, AAI) and the three common diplotypes are named individuals, and genotype
   taster groups point at those individuals.
 - **Layer 1 — Percept core** (`src/templates/core.tsv`). Reifies a perception
   so it can carry a rater, a scale, a value and provenance: tasting event,
@@ -222,9 +222,9 @@ first-class claim too — it just has to say so honestly as its `source_type`.
 
 **Interactions.** Some qualities change how strongly another quality reads —
 sweetness commonly suppresses bitterness, for instance. HTO ships twelve such
-rules as **classes** under `HTO:0000410 taste interaction` (itself under
+rules as **classes** under `HTO:0000410 taste interaction observation`, via
 `HTO:0000420 suppression interaction` or `HTO:0000421 enhancement
-interaction`), each defined by existential restrictions naming its agent and
+interaction`, each defined by existential restrictions naming its agent and
 target quality, always with a direction (never "sweet and bitter interact,"
 always "sweetness suppresses bitterness"). The evidence is kept apart from
 the rule: `src/interactions/observations.tsv` holds one row per cited study,
@@ -303,8 +303,8 @@ information content entity) has four subclasses: `HTO:0000400 taste profile
 entry` (a food carries a quality at a level), `HTO:0000430 tastant taste
 claim` (a compound elicits a quality, optionally at a concentration and for a
 taster group), `HTO:0000431 food composition claim` (a food contains a
-compound), and `HTO:0000410 taste interaction` (an observation that one
-quality altered another). All four carry `HTO:0000094 has evidence type`
+compound), and `HTO:0000410 taste interaction observation` (one cited
+observation that one quality altered another). All four carry `HTO:0000094 has evidence type`
 (one of `literature`, `panel data`, `expert assertion`, `personal tasting`,
 mapped to ECO in `mappings/hto-eco.sssom.tsv`), `HTO:0000093 source
 statement`, and — whenever the source is a PMID or DOI —
@@ -377,8 +377,8 @@ written, and `docs/findings.md` §4 records what each supports.
   class-valued link an annotation property. Property punning (one IRI as two
   property kinds) was never legal and the Makefile's `tmp/qualities.owl` rule
   still prevents it.
-- **Receptors are HGNC genes, imported by identifier.** The Protein Ontology
-  resolves "TAS2R38 (human)" to an HGNC gene IRI, and the databases HTO will
+- **Receptors are HGNC genes, imported by identifier.** OLS resolves the Protein
+  Ontology's "TAS2R38 (human)" entry to an HGNC gene IRI, and the databases HTO will
   be populated from (BitterDB, Guide to Pharmacology, ChemTastesDB) key on
   gene symbols. HTO asserts membership of its grouping classes on those IRIs
   and never redefines them.
