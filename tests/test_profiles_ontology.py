@@ -218,6 +218,6 @@ def test_every_interaction_row_is_complete():
 
 def test_interaction_rules_reach_the_release_as_classes():
     g = graph()
-    built = {s for s in g.subjects(RDF.type, OWL.Class)
-             if str(s).startswith(HTO + "00004") and 411 <= int(str(s)[-7:]) <= 419}
+    built = {s for s in g.subjects(RDFS.subClassOf, term("0000420"))} | \
+            {s for s in g.subjects(RDFS.subClassOf, term("0000421"))}
     assert len(built) == len(interaction_rows())

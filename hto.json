@@ -115,6 +115,15 @@
         }
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/CHEBI_75832",
+      "lbl" : "iron(2+) sulfate (anhydrous)",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A compound of iron and sulfate in which the ratio of iron(2+) to sulfate ions is 1:1. Various hydrates occur naturally - most commonly the heptahydrate, which loses water to form the tetrahydrate at 57°C and the monohydrate at 65°C."
+        }
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/CHEBI_8502",
       "lbl" : "6-propyl-2-thiouracil",
       "type" : "CLASS",
@@ -901,6 +910,20 @@
         } ]
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000126",
+      "lbl" : "alkaline taste",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "The candidate taste quality elicited by alkaline solutions such as sodium bicarbonate, described as soapy or lye-like; listed as a taste descriptor by ISO 5492 but without an established receptor."
+        },
+        "comments" : [ "Included because sensory panels record it; no receptor or transduction evidence is asserted." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "ISO 5492:2008"
+        } ]
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/HTO_0000130",
       "lbl" : "bitterness subtype",
       "type" : "CLASS",
@@ -1174,6 +1197,34 @@
         "definition" : {
           "val" : "The hedonic taste quality of being unpleasant to taste for a given perceiver, whether innately or through learning."
         },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000163",
+      "lbl" : "warming sensation",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "The chemesthetic quality of warmth in the absence of a temperature change, elicited at low intensity by capsaicinoids, gingerols and ethanol."
+        },
+        "comments" : [ "Distinguished from pungency (HTO:0000142) by intensity and the absence of pain; panels record both." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000164",
+      "lbl" : "numbing sensation",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "The chemesthetic quality of reduced sensation in part of the mouth, elicited by sanshool and by local anaesthetics such as eugenol."
+        },
+        "comments" : [ "Distinguished from tingling (HTO:0000144), which is a vibratory paraesthesia rather than a loss of sensation." ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
@@ -1512,6 +1563,45 @@
       "meta" : {
         "definition" : {
           "val" : "A taste interaction in which the presence of the agent quality raises the perceived intensity of the target quality."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000422",
+      "lbl" : "sweetness suppresses metallic taste",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A taste interaction in which the presence of sweetness lowers the perceived intensity of metallic taste."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000423",
+      "lbl" : "sourness suppresses metallic taste",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A taste interaction in which the presence of sourness lowers the perceived intensity of metallic taste."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000424",
+      "lbl" : "saltiness suppresses metallic taste",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A taste interaction in which the presence of saltiness lowers the perceived intensity of metallic taste."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -3460,6 +3550,10 @@
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/CHEBI_75832",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/CHEBI_8502",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
@@ -3889,6 +3983,10 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000120"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000126",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000120"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000130",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000114"
@@ -4057,6 +4155,14 @@
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000162",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000160"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000163",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000140"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000164",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000140"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000200",
       "pred" : "is_a",
@@ -4233,6 +4339,42 @@
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000421",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000410"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000422",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000420"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000422",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000087",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000111"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000422",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000088",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000123"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000423",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000420"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000423",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000087",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000112"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000423",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000088",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000123"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000424",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000420"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000424",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000087",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000113"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000424",
+      "pred" : "http://purl.obolibrary.org/obo/HTO_0000088",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000123"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000430",
       "pred" : "is_a",

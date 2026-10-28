@@ -23,6 +23,9 @@ supports the rule -- resolution is necessary, not sufficient.
 | `HTO:0000417` bitterness suppresses sweetness | bitterness | suppresses | sweetness | 1 |
 | `HTO:0000418` thiourea bitterness suppresses sweetness | thiourea bitterness | suppresses | sweetness | 1 |
 | `HTO:0000419` sourness enhances saltiness | sourness | enhances | saltiness | 1 |
+| `HTO:0000422` sweetness suppresses metallic taste | sweetness | suppresses | metallic taste | 1 |
+| `HTO:0000423` sourness suppresses metallic taste | sourness | suppresses | metallic taste | 1 |
+| `HTO:0000424` saltiness suppresses metallic taste | saltiness | suppresses | metallic taste | 1 |
 
 ## Observations
 
@@ -37,3 +40,6 @@ supports the rule -- resolution is necessary, not sufficient.
 | `obs-417-pmid11595676` | `HTO:0000417` | quinine, sucrose | Factorial combinations of four sucrose and four quinine hydrochloride concentrations; the suppression of sweetness appeared at the highest quinine concentration in PROP super-tasters and medium-tasters, and was absent in non-tasters. | PMID:11595676 |
 | `obs-418-pmid479396` | `HTO:0000418` | N-phenylthiourea, sucrose | Mixtures of phenylthiocarbamide and sucrose; suppression of sweetness was stronger in PTC tasters than in non-tasters and tracked perceived bitterness rather than PTC concentration, which the authors read as evidence for neural inhibition rather than a chemical or receptor-level interaction. | PMID:479396 |
 | `obs-419-pmid37648516` | `HTO:0000419` | citric acid, sodium chloride | 3 mM citric acid added to 75 mM and to 100 mM sodium chloride in a sensory evaluation; salty taste intensity rose for the 100 mM solution, and the authors conclude the addition may enhance saltiness rather than reporting the rise at both concentrations. | PMID:37648516 |
+| `obs-422-pmid38147162` | `HTO:0000422` | sucrose, iron(2+) sulfate (anhydrous) | Suprathreshold ferrous sulfate rated alone and in binary mixture with sucrose by 121 participants; metallic ratings were significantly lower for every binary mixture than for ferrous sulfate alone, and at 0.3 mM ferrous sulfate sucrose was the most effective suppressor, ahead of citric acid and sodium chloride. At 1.0 mM all three tastants were equally effective. | PMID:38147162 |
+| `obs-423-pmid38147162` | `HTO:0000423` | citric acid, iron(2+) sulfate (anhydrous) | Suprathreshold ferrous sulfate rated alone and in binary mixture with citric acid by 121 participants; metallic ratings were significantly lower for the mixture than for ferrous sulfate alone. At 0.3 mM ferrous sulfate citric acid was the second most effective suppressor after sucrose; at 1.0 mM all three tastants tested were equally effective. | PMID:38147162 |
+| `obs-424-pmid38147162` | `HTO:0000424` | sodium chloride, iron(2+) sulfate (anhydrous) | Suprathreshold ferrous sulfate rated alone and in binary mixture with sodium chloride by 121 participants; metallic ratings were significantly lower for the mixture than for ferrous sulfate alone. At 0.3 mM ferrous sulfate sodium chloride was the least effective of the three suppressors tested; at 1.0 mM all three were equally effective. | PMID:38147162 |

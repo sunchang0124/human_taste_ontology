@@ -46,6 +46,10 @@
   rdfs:label "N-phenylthiourea" ;
   obo:IAO_0000115 "A member of the class of thioureas that is thiourea in which one of the hydrogens is replaced by a phenyl group. Depending on their genetic makeup, humans find it either very bitter-tasting or tasteless. This unusual property resulted in <em>N</em>-phenylthiourea being used in paternity testing prior to the advent of DNA testing." .
 
+<http://purl.obolibrary.org/obo/CHEBI_75832> a owl:Class ;
+  rdfs:label "iron(2+) sulfate (anhydrous)" ;
+  obo:IAO_0000115 "A compound of iron and sulfate in which the ratio of iron(2+) to sulfate ions is 1:1. Various hydrates occur naturally - most commonly the heptahydrate, which loses water to form the tetrahydrate at 57°C and the monohydrate at 65°C." .
+
 <http://purl.obolibrary.org/obo/CHEBI_8502> a owl:Class ;
   rdfs:label "6-propyl-2-thiouracil" ;
   obo:IAO_0000115 "A pyrimidinethione consisting of uracil in which the 2-oxo group is substituted by a thio group and the hydrogen at position 6 is substituted by a propyl group." .

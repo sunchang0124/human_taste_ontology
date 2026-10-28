@@ -92,3 +92,33 @@
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     prov:wasDerivedFrom <https://identifiers.org/pubmed:37648516> .
 
+<https://w3id.org/hto/data/interaction/obs-422-pmid38147162> a obo:HTO_0000422 ;
+    obo:HTO_0000090 obo:CHEBI_17992,
+        obo:CHEBI_75832 ;
+    obo:HTO_0000093 "PMID:38147162" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000095 "Suprathreshold ferrous sulfate rated alone and in binary mixture with sucrose by 121 participants; metallic ratings were significantly lower for every binary mixture than for ferrous sulfate alone, and at 0.3 mM ferrous sulfate sucrose was the most effective suppressor, ahead of citric acid and sodium chloride. At 1.0 mM all three tastants were equally effective." ;
+    dcterms:source <https://identifiers.org/pubmed:38147162> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38147162> .
+
+<https://w3id.org/hto/data/interaction/obs-423-pmid38147162> a obo:HTO_0000423 ;
+    obo:HTO_0000090 obo:CHEBI_30769,
+        obo:CHEBI_75832 ;
+    obo:HTO_0000093 "PMID:38147162" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000095 "Suprathreshold ferrous sulfate rated alone and in binary mixture with citric acid by 121 participants; metallic ratings were significantly lower for the mixture than for ferrous sulfate alone. At 0.3 mM ferrous sulfate citric acid was the second most effective suppressor after sucrose; at 1.0 mM all three tastants tested were equally effective." ;
+    dcterms:source <https://identifiers.org/pubmed:38147162> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38147162> .
+
+<https://w3id.org/hto/data/interaction/obs-424-pmid38147162> a obo:HTO_0000424 ;
+    obo:HTO_0000090 obo:CHEBI_26710,
+        obo:CHEBI_75832 ;
+    obo:HTO_0000093 "PMID:38147162" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000095 "Suprathreshold ferrous sulfate rated alone and in binary mixture with sodium chloride by 121 participants; metallic ratings were significantly lower for the mixture than for ferrous sulfate alone. At 0.3 mM ferrous sulfate sodium chloride was the least effective of the three suppressors tested; at 1.0 mM all three were equally effective." ;
+    dcterms:source <https://identifiers.org/pubmed:38147162> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38147162> .
+
