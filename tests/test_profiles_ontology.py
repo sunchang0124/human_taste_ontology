@@ -38,7 +38,7 @@ NEW_PROPERTIES = {
     "0000086": ("contains tastant", OWL.ObjectProperty, None, "CHEBI:24431"),
     "0000087": ("interaction agent", OWL.ObjectProperty, "HTO:0000410", "HTO:0000100"),
     "0000088": ("interaction target", OWL.ObjectProperty, "HTO:0000410", "HTO:0000100"),
-    "0000089": ("interaction effect", OWL.ObjectProperty, "HTO:0000410", "HTO:0000230"),
+    "0000089": ("obsolete interaction effect", OWL.ObjectProperty, None, None),
     "0000090": ("demonstrated with", OWL.ObjectProperty, "HTO:0000410", "CHEBI:24431"),
     "0000091": ("explained by interaction", OWL.ObjectProperty, "HTO:0000400", "HTO:0000410"),
     "0000092": ("level rank", OWL.AnnotationProperty, None, None),
@@ -111,7 +111,6 @@ def test_chemical_entity_is_imported():
 VOCABULARY = {
     "0000200": ["0000201", "0000202", "0000203", "0000204", "0000205"],
     "0000210": ["0000211", "0000212", "0000213", "0000214"],
-    "0000230": ["0000231", "0000232"],
     "0000240": ["0000241", "0000242", "0000243", "0000244"],
 }
 RANKS = {"0000201": 0, "0000202": 1, "0000203": 2, "0000204": 3, "0000205": 4}
@@ -207,21 +206,18 @@ def test_at_least_one_interaction_rule_ships():
 
 
 def test_every_interaction_row_is_complete():
-    """A rule missing its compound pair or its citation is an unsupported claim.
-    Every psychophysics result is about sucrose versus quinine, not sweet versus
-    bitter, so demonstrated_with is mandatory."""
+    """Each rule names its agent, target and effect class. Compound pairs and
+    citations live on the observations (src/interactions/observations.tsv),
+    checked by tests/test_interactions.py."""
     for row in interaction_rows():
         rule = row["ID"]
-        for column in ("LABEL", "agent", "target", "effect", "demonstrated_with",
-                       "condition", "citation"):
+        for column in ("LABEL", "agent", "target", "effect"):
             assert (row.get(column) or "").strip(), f"{rule}: {column} is empty"
-        assert row["effect"] in ("HTO:0000231", "HTO:0000232"), f"{rule}: bad effect"
-        assert len([c for c in row["demonstrated_with"].split("|") if c.strip()]) >= 2, \
-            f"{rule}: demonstrated_with needs at least two compounds"
-        assert row["citation"].startswith(("PMID:", "doi:")), f"{rule}: unsourced"
+        assert row["effect"] in ("HTO:0000420", "HTO:0000421"), f"{rule}: bad effect"
 
 
-def test_interaction_individuals_reach_the_release():
+def test_interaction_rules_reach_the_release_as_classes():
     g = graph()
-    built = set(g.subjects(RDF.type, term("0000410")))
+    built = {s for s in g.subjects(RDF.type, OWL.Class)
+             if str(s).startswith(HTO + "00004") and 411 <= int(str(s)[-7:]) <= 419}
     assert len(built) == len(interaction_rows())

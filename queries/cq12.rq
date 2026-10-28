@@ -3,18 +3,20 @@ PREFIX obo:  <http://purl.obolibrary.org/obo/>
 PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX ex:   <https://w3id.org/hto/data/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
 
-# What suppresses bitterness, on what evidence, demonstrated with what? A rule
-# without its compound pair and citation is an unsupported claim, so all three
-# are returned together.
-SELECT ?agentLabel ?targetLabel ?compoundLabel ?condition ?citation
+# What suppresses bitterness, on what evidence, demonstrated with what compounds?
+# Rules are classes (TBox); observations are instance data (ABox). Both together.
+SELECT ?ruleLabel ?agentLabel ?targetLabel ?obs ?compoundLabel ?condition ?source
 WHERE {
-  ?rule rdf:type hto:0000410 ;
-        hto:0000087 ?agent ; hto:0000088 ?target ; hto:0000089 hto:0000231 .
+  ?rule rdfs:subClassOf hto:0000420 ;
+        rdfs:subClassOf ?ra , ?rt ; rdfs:label ?ruleLabel .
+  ?ra owl:onProperty hto:0000087 ; owl:someValuesFrom ?agent .
+  ?rt owl:onProperty hto:0000088 ; owl:someValuesFrom ?target .
   ?target rdfs:subClassOf* hto:0000114 ; rdfs:label ?targetLabel .
   ?agent rdfs:label ?agentLabel .
-  OPTIONAL { ?rule hto:0000090 ?compound . ?compound rdfs:label ?compoundLabel }
-  OPTIONAL { ?rule hto:0000095 ?condition }
-  OPTIONAL { ?rule obo:IAO_0000119 ?citation }
-} ORDER BY ?agentLabel
+  ?obs rdf:type ?rule .
+  OPTIONAL { ?obs hto:0000090 ?compound . ?compound rdfs:label ?compoundLabel }
+  OPTIONAL { ?obs hto:0000095 ?condition }
+  OPTIONAL { ?obs prov:wasDerivedFrom ?source }
+} ORDER BY ?ruleLabel ?obs

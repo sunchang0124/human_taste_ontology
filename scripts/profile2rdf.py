@@ -11,11 +11,10 @@ ontology, so the converter runs without Java and without a build.
 """
 from __future__ import annotations
 import argparse, csv, pathlib, re, sys
-from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef
-
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-OBO = Namespace("http://purl.obolibrary.org/obo/")
-EX = Namespace("https://w3id.org/hto/data/")
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from rdflib import Graph, Literal, RDF, RDFS, URIRef  # noqa: E402
+from hto_common import (OBO, EX, ROOT, EVIDENCE, PMID_RE, DOI_RE, hto, curie_to_iri,  # noqa: E402
+                        sheet_rows, template_rows, add_provenance, load_curator, bind_all)
 
 LEVELS = {"absent": "0000201", "slight": "0000202", "moderate": "0000203",
           "strong": "0000204", "intense": "0000205"}
@@ -33,8 +32,6 @@ GROUPS = {"general population": "0000221",
           "prop non-taster": "0000227", "prop non-taster group": "0000227",
           "prop medium-taster": "0000228", "prop medium-taster group": "0000228",
           "prop super-taster": "0000229", "prop super-taster group": "0000229"}
-EVIDENCE = {"literature": "0000241", "panel data": "0000242",
-            "expert assertion": "0000243", "personal tasting": "0000244"}
 
 # Accepted for continuity, rewritten to the post-coordinated form. See the
 # rdfs:comment on each term in src/templates/qualities.tsv. Checked before the
@@ -44,8 +41,6 @@ EVIDENCE = {"literature": "0000241", "panel data": "0000242",
 PRECOORDINATED = {"lingering bitterness": ("0000114", "finish"),
                   "delayed bitterness": ("0000114", "finish")}
 
-PMID_RE = re.compile(r"^PMID:\d+$")
-DOI_RE = re.compile(r"^doi:10\.\d{4,9}/\S+$", re.IGNORECASE)
 FOODON_RE = re.compile(r"^FOODON:\d+$")
 CHEBI_RE = re.compile(r"^CHEBI:\d+$")
 
@@ -57,67 +52,8 @@ class ProfileError(Exception):
     pass
 
 
-def hto(local: str) -> URIRef:
-    return OBO[f"HTO_{local}"]
-
-
-def curie_to_iri(curie: str) -> URIRef:
-    prefix, local = curie.split(":", 1)
-    return OBO[f"{prefix}_{local}"]
-
-
 def slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.strip().lower()).strip("-")
-
-
-class _CommentStrippingReader:
-    """Feed ``csv.DictReader`` while remembering where each record really began.
-
-    The ``#`` comment lines are dropped here rather than by a generator wrapped
-    around the file, so that the line numbers in error messages are the ones a
-    person sees in their editor. ``data/profile_sheet.csv`` ships with thirteen
-    comment lines, so numbering the post-filter stream would misdirect every
-    error a newcomer filling in the shipped template ever gets.
-    """
-
-    def __init__(self, handle):
-        self._handle = handle
-        self._pending: list[int] = []
-
-    def __iter__(self):
-        for number, line in enumerate(self._handle, start=1):
-            if line.lstrip().startswith("#"):
-                continue
-            self._pending.append(number)
-            yield line
-
-    def take(self) -> int:
-        """The physical file line on which the record just parsed began."""
-        number = self._pending[0] if self._pending else 0
-        self._pending.clear()
-        return number
-
-
-def sheet_rows(handle):
-    """Return (fieldnames, iterator of (physical line number, row dict))."""
-    tracker = _CommentStrippingReader(handle)
-    reader = csv.DictReader(tracker)
-    fieldnames = list(reader.fieldnames or ())
-    tracker.take()                     # discard the header's own line number
-
-    def rows():
-        for row in reader:
-            yield tracker.take(), row
-
-    return fieldnames, rows()
-
-
-def template_rows(name: str) -> list[dict]:
-    path = ROOT / "src" / "templates" / name
-    if not path.exists():
-        return []
-    with open(path) as fh:
-        return list(csv.DictReader(fh, delimiter="\t"))[1:]
 
 
 def load_qualities() -> dict[str, str]:
@@ -142,8 +78,8 @@ def convert(profiles_csv: pathlib.Path, out_path: pathlib.Path,
     qualities, interactions = load_qualities(), load_interactions()
     errors: list[str] = []
     graph = Graph()
-    graph.bind("hto", OBO)
-    graph.bind("ex", EX)
+    bind_all(graph)
+    curator = load_curator()
     seen: set[tuple] = set()
     unmapped: dict[str, str] = {}
     written = 0

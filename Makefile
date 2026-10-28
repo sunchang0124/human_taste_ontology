@@ -79,6 +79,7 @@ validate: build
 	$(PYTHON) scripts/profile2rdf.py data/raw/example_profiles.csv data/rdf/profiles.ttl \
 	    --tastants data/raw/example_food_tastants.csv \
 	    --gap-report docs/needs-foodon.md
+	$(PYTHON) scripts/interactions2rdf.py
 	$(PYTHON) scripts/validate.py
 
 test: report validate

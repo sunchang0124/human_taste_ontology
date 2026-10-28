@@ -25,6 +25,9 @@ def main() -> int:
     ap.add_argument("--profiles", type=pathlib.Path,
                     default=ROOT / "data" / "rdf" / "profiles.ttl",
                     help="taste profile instance graph (default data/rdf/profiles.ttl)")
+    ap.add_argument("--interactions", type=pathlib.Path,
+                    default=ROOT / "data" / "rdf" / "interactions.ttl",
+                    help="interaction observation graph (default data/rdf/interactions.ttl)")
     args = ap.parse_args()
 
     g = Graph()
@@ -44,6 +47,11 @@ def main() -> int:
         g.parse(profiles, format="turtle")
     else:
         print(f"note: {profiles} absent; cq09-cq14 will be empty")
+
+    if args.interactions.exists():
+        g.parse(args.interactions, format="turtle")
+    else:
+        print(f"note: {args.interactions} absent; cq12 will be empty")
 
     # The SSSOM bridge layer, converted by scripts/mappings2rdf.py. cq04, cq05
     # and cq08 join against it; without it they answer a different question.
