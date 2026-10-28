@@ -4,7 +4,7 @@ ROBOT = $(JAVA) -jar bin/robot.jar
 PREFIX = --prefix "HTO: http://purl.obolibrary.org/obo/HTO_" --prefix "HGNC: https://identifiers.org/hgnc/"
 TEMPLATES = $(wildcard src/templates/*.tsv)
 
-.PHONY: all build reason report test clean imports interactions-doc verify-citations profiles
+.PHONY: all build reason report test clean imports interactions-doc verify-citations profiles metrics
 
 all: build
 
@@ -82,7 +82,10 @@ validate: build
 	$(PYTHON) scripts/interactions2rdf.py
 	$(PYTHON) scripts/validate.py
 
-test: report validate
+metrics: validate
+	$(PYTHON) scripts/metrics.py
+
+test: report validate metrics
 	$(PYTHON) -m pytest tests/ -q
 
 clean:

@@ -1,14 +1,14 @@
 ID	LABEL	TYPE	SC %	group defined by status	group defined by diplotype	level rank	definition	definition source	deprecated
 ID	LABEL	TYPE	SC %	AI HTO:0000096	I HTO:0000097	AT HTO:0000092^^xsd:integer	A IAO:0000115	A IAO:0000119	AT owl:deprecated^^xsd:boolean
-HTO:0000200	taste intensity level	owl:Class					An ordinal degree at which a perceptual taste quality is reported to be present in a kind of food or drink.	HTO:0000000	
-HTO:0000210	tasting phase	owl:Class					A stage of a single tasting, from the first contact of the sample with the tongue to the sensation remaining after swallowing.	HTO:0000000	
-HTO:0000220	taster group	owl:Class					A group of human tasters sharing a characteristic relevant to how they perceive taste.	HTO:0000000	
+HTO:0000200	taste intensity level	owl:Class	IAO:0000030				An ordinal degree at which a perceptual taste quality is reported to be present in a kind of food or drink.	HTO:0000000	
+HTO:0000210	tasting phase	owl:Class	IAO:0000030				A stage of a single tasting, from the first contact of the sample with the tongue to the sensation remaining after swallowing.	HTO:0000000	
+HTO:0000220	taster group	owl:Class	OBI:0000181				A group of human tasters sharing a characteristic relevant to how they perceive taste.	HTO:0000000	
 HTO:0000222	genotype-defined taster group	owl:Class	HTO:0000220				A taster group whose membership is defined by a genotype at a taste receptor locus.	HTO:0000000	
 HTO:0000223	phenotype-defined taster group	owl:Class	HTO:0000220				A taster group whose membership is defined by a measured taste phenotype rather than by genotype.	HTO:0000000	
 HTO:0000230	obsolete taste interaction effect	owl:Class					OBSOLETE. Replaced by the classes HTO:0000420 suppression interaction and HTO:0000421 enhancement interaction.	HTO:0000000	true
-HTO:0000240	evidence type	owl:Class					The kind of evidence on which a taste profile entry's claim rests.	HTO:0000000	
+HTO:0000240	evidence type	owl:Class	IAO:0000030				The kind of evidence on which a taste profile entry's claim rests.	HTO:0000000	
 HTO:0000400	taste profile entry	owl:Class	HTO:0000440				One line of the taste profile of a kind of food or drink: a single quality, at a single ordinal level, at a single phase of the tasting, holding for a single group of tasters, from a single source.	HTO:0000000	
-HTO:0000410	taste interaction	owl:Class					A class of observations in which the presence of one perceptual taste quality alters the perceived intensity of another, established by cited studies using named chemical stimuli; each rule is a subclass naming its agent and target.	HTO:0000000	
+HTO:0000410	taste interaction	owl:Class	HTO:0000440				A class of observations in which the presence of one perceptual taste quality alters the perceived intensity of another, established by cited studies using named chemical stimuli; each rule is a subclass naming its agent and target.	HTO:0000000	
 HTO:0000201	absent	HTO:0000200				0	The intensity level at which a quality is reported not to be perceptible at all.	HTO:0000000	
 HTO:0000202	slight	HTO:0000200				1	The intensity level at which a quality is reported as just perceptible.	HTO:0000000	
 HTO:0000203	moderate	HTO:0000200				2	The intensity level at which a quality is reported as clearly present without dominating.	HTO:0000000	

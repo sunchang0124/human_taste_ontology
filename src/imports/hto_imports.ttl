@@ -357,6 +357,10 @@
   rdfs:label "assay" ;
   obo:IAO_0000115 "A planned process that has the objective to produce information about a material entity (the evaluant) by examining it." .
 
+<http://purl.obolibrary.org/obo/OBI_0000181> a owl:Class ;
+  rdfs:label "population" ;
+  obo:IAO_0000115 "a population is a collection of individuals from the same taxonomic class living, counted or sampled at a particular site or in a particular area" .
+
 <http://purl.obolibrary.org/obo/OBI_0001000> a owl:Class ;
   rdfs:label "questionnaire" ;
   obo:IAO_0000115 "A document with a set of printed or written questions with a choice of answers, devised for the purposes of a survey or statistical study." .

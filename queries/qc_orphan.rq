@@ -1,13 +1,16 @@
 PREFIX hto:  <http://purl.obolibrary.org/obo/HTO_>
+PREFIX obo:  <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 
-# Every HTO class must have at least one asserted parent. The three terms in the
-# allow-list are deliberate HTO roots: no imported term is a suitable parent for
-# a role, a material stimulus, or a palate-cleansing process.
+# Every HTO class must reach one of the imported parents HTO builds on, or one
+# of the three deliberate HTO roots. Reachability, not merely 'has a parent'.
 SELECT ?term WHERE {
-  ?term a owl:Class .
-  FILTER(STRSTARTS(STR(?term), "http://purl.obolibrary.org/obo/HTO_"))
-  FILTER NOT EXISTS { ?term rdfs:subClassOf ?parent }
-  FILTER(?term NOT IN (hto:0000002, hto:0000003, hto:0000018))
+  ?term a owl:Class . FILTER(STRSTARTS(STR(?term), "http://purl.obolibrary.org/obo/HTO_"))
+  FILTER NOT EXISTS { ?term owl:deprecated true }
+  FILTER NOT EXISTS {
+    ?term rdfs:subClassOf* ?root .
+    FILTER(?root IN (obo:PATO_0001241, obo:IAO_0000030, obo:IAO_0000032, obo:OBI_0000070,
+                     obo:OBA_VT0001986, obo:OBI_0000181, obo:SO_0000704, hto:0000002, hto:0000003, hto:0000018))
+  }
 }

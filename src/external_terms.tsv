@@ -103,3 +103,4 @@ UO:0000000	uo	unit, range of 'concentration unit'
 UO:0000063	uo	millimolar
 UO:0000064	uo	micromolar
 CHEBI:75832	chebi	iron(2+) sulfate, metallic taste stimulus
+OBI:0000181	obi	population, parent of taster group

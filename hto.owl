@@ -2154,7 +2154,7 @@
     <!-- http://purl.obolibrary.org/obo/HTO_0000200 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000200">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115>An ordinal degree at which a perceptual taste quality is reported to be present in a kind of food or drink.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>taste intensity level</rdfs:label>
@@ -2165,7 +2165,7 @@
     <!-- http://purl.obolibrary.org/obo/HTO_0000210 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000210">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115>A stage of a single tasting, from the first contact of the sample with the tongue to the sensation remaining after swallowing.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>tasting phase</rdfs:label>
@@ -2176,7 +2176,7 @@
     <!-- http://purl.obolibrary.org/obo/HTO_0000220 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000220">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0000181"/>
         <obo:IAO_0000115>A group of human tasters sharing a characteristic relevant to how they perceive taste.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>taster group</rdfs:label>
@@ -2221,7 +2221,7 @@
     <!-- http://purl.obolibrary.org/obo/HTO_0000240 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000240">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
         <obo:IAO_0000115>The kind of evidence on which a taste profile entry&apos;s claim rests.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>evidence type</rdfs:label>
@@ -2309,7 +2309,7 @@
     <!-- http://purl.obolibrary.org/obo/HTO_0000410 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000410">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/HTO_0000440"/>
         <obo:IAO_0000115>A class of observations in which the presence of one perceptual taste quality alters the perceived intensity of another, established by cited studies using named chemical stimuli; each rule is a subclass naming its agent and target.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>taste interaction</rdfs:label>
@@ -2825,6 +2825,16 @@
         <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
         <obo:IAO_0000115>A planned process that has the objective to produce information about a material entity (the evaluant) by examining it.</obo:IAO_0000115>
         <rdfs:label>assay</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/OBI_0000181 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/OBI_0000181">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <obo:IAO_0000115>a population is a collection of individuals from the same taxonomic class living, counted or sampled at a particular site or in a particular area</obo:IAO_0000115>
+        <rdfs:label>population</rdfs:label>
     </owl:Class>
     
 

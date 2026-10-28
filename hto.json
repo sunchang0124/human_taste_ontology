@@ -1833,6 +1833,15 @@
         }
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/OBI_0000181",
+      "lbl" : "population",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "a population is a collection of individuals from the same taxonomic class living, counted or sampled at a particular site or in a particular area"
+        }
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/OBI_0001000",
       "lbl" : "questionnaire",
       "type" : "CLASS",
@@ -4166,15 +4175,15 @@
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000200",
       "pred" : "is_a",
-      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000210",
       "pred" : "is_a",
-      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000220",
       "pred" : "is_a",
-      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+      "obj" : "http://purl.obolibrary.org/obo/OBI_0000181"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000222",
       "pred" : "is_a",
@@ -4190,7 +4199,7 @@
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000240",
       "pred" : "is_a",
-      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000300",
       "pred" : "is_a",
@@ -4222,7 +4231,7 @@
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000410",
       "pred" : "is_a",
-      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000440"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000411",
       "pred" : "is_a",
@@ -4453,6 +4462,10 @@
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/OBI_0000070",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/OBI_0000181",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {

@@ -1,0 +1,3 @@
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+# QC: no IRI is both a class and a named individual. Must return nothing.
+SELECT ?term WHERE { ?term a owl:Class , owl:NamedIndividual . FILTER(isIRI(?term)) }
