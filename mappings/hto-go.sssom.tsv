@@ -1,7 +1,7 @@
 # mapping_set_id: https://w3id.org/hto/mappings/hto-go
 # mapping_set_title: HTO to GO
 # license: https://creativecommons.org/licenses/by/4.0/
-# creator_id: "orcid:0000-0000-0000-0000"
+# creator_id: "orcid:0000-0001-8325-8848"
 # mapping_date: "2026-09-17"
 subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification
 HTO:0000111	sweetness	skos:relatedMatch	GO:0050916	sensory perception of sweet taste	semapv:ManualMappingCuration
