@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Run the competency questions against the ontology plus the instance data.
+"""Run the competency questions against the ontology, the instance data and the
+kg/tastant-*.ttl knowledge-graph files.
 
 A competency question that returns nothing means the ontology cannot answer a
 question it was built to answer, so this exits non-zero. The two qc_*.rq
@@ -28,6 +29,8 @@ def main() -> int:
     ap.add_argument("--interactions", type=pathlib.Path,
                     default=ROOT / "data" / "rdf" / "interactions.ttl",
                     help="interaction observation graph (default data/rdf/interactions.ttl)")
+    ap.add_argument("--kg", type=pathlib.Path, default=ROOT / "kg",
+                    help="directory of tastant-*.ttl knowledge-graph files (default kg/)")
     args = ap.parse_args()
 
     g = Graph()
@@ -52,6 +55,12 @@ def main() -> int:
         g.parse(args.interactions, format="turtle")
     else:
         print(f"note: {args.interactions} absent; cq12 will be empty")
+
+    kg_files = sorted(args.kg.glob("tastant-*.ttl")) if args.kg.exists() else []
+    for f in kg_files:
+        g.parse(f, format="turtle")
+    if not kg_files:
+        print(f"note: no tastant-*.ttl in {args.kg}; cq17-cq20 will be empty")
 
     # The SSSOM bridge layer, converted by scripts/mappings2rdf.py. cq04, cq05
     # and cq08 join against it; without it they answer a different question.

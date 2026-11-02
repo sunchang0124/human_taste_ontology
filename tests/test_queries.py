@@ -11,7 +11,7 @@ def test_validate_runs_all_competency_questions(tmp_path):
     r = subprocess.run([sys.executable, "scripts/validate.py", "--data", str(data)],
                        cwd=ROOT, capture_output=True, text=True)
     assert r.returncode == 0, r.stdout + r.stderr
-    assert r.stdout.count("PASS") >= 16, r.stdout
+    assert r.stdout.count("PASS") >= 20, r.stdout
 
 def test_every_cq_file_is_valid_sparql():
     import rdflib.plugins.sparql as sp

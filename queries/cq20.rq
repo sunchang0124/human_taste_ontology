@@ -1,0 +1,22 @@
+PREFIX hto:  <http://purl.obolibrary.org/obo/HTO_>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+# Receptor evidence without a taste claim: compounds shown to activate a receptor
+# whose detected quality nobody has claimed for them. Candidates for tasting.
+SELECT DISTINCT ?compound (SAMPLE(?lbl) AS ?compoundLabel) ?geneLabel ?qualityLabel
+WHERE {
+  ?claim rdf:type hto:0000434 ; hto:0000601 ?compound ; hto:0000609 ?gene .
+  ?gene rdfs:label ?geneLabel .
+  ?compound rdfs:label ?lbl .
+  ?quality rdfs:subClassOf ?r . ?r owl:onProperty hto:0000062 ; owl:someValuesFrom ?g .
+  ?gene rdfs:subClassOf* ?g .
+  ?quality rdfs:label ?qualityLabel .
+  FILTER NOT EXISTS {
+    ?t rdf:type hto:0000430 ; hto:0000601 ?compound ; hto:0000602 ?q2 .
+    ?quality rdfs:subClassOf* ?q2 .
+  }
+}
+GROUP BY ?compound ?geneLabel ?qualityLabel
+ORDER BY ?geneLabel ?compoundLabel

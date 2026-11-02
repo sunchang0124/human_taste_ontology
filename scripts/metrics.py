@@ -38,6 +38,30 @@ def main(out: pathlib.Path) -> int:
     for ttl in sorted((ROOT / "data" / "rdf").glob("*.ttl")):
         d = rdflib.Graph(); d.parse(ttl, format="turtle")
         lines.append(f"| `{ttl.relative_to(ROOT)}` | {len(d)} |")
+    kg = rdflib.Graph()
+    for ttl in sorted((ROOT / "kg").glob("tastant-*.ttl")):
+        kg.parse(ttl, format="turtle")
+    if len(kg):
+        P = lambda l: rdflib.URIRef(HTO + l)
+        compounds = set(kg.objects(None, P("0000601")))
+        chebi = sum(1 for c in compounds if str(c).startswith("http://purl.obolibrary.org/obo/CHEBI_"))
+        pubchem = sum(1 for c in compounds if "pubchem.compound" in str(c))
+        kg_rows = [("compounds (distinct nodes)", len(compounds)), ("  resolved to ChEBI", chebi),
+                   ("  PubChem only", pubchem), ("  local or ChEMBL-only nodes", len(compounds) - chebi - pubchem),
+                   ("tastant taste claims", len(set(kg.subjects(RDF.type, P("0000430"))))),
+                   ("tastant taste absence claims", len(set(kg.subjects(RDF.type, P("0000432"))))),
+                   ("receptor activation claims", len(set(kg.subjects(RDF.type, P("0000434"))))),
+                   ("receptor inhibition claims", len(set(kg.subjects(RDF.type, P("0000435"))))),
+                   ("receptor ligand claims (direction unstated)", len(set(kg.subjects(RDF.type, P("0000433"))))),
+                   ("distinct PubMed sources", len({o for o in kg.objects(None, rdflib.URIRef("http://www.w3.org/ns/prov#wasDerivedFrom")) if "pubmed" in str(o)})),
+                   ("distinct DOI sources", len({o for o in kg.objects(None, rdflib.URIRef("http://www.w3.org/ns/prov#wasDerivedFrom")) if "doi.org" in str(o)}))]
+        lines += ["", "| Tastant KG | Count |", "|---|---|"] + [f"| {k} | {v} |" for k, v in kg_rows]
+        by_gene = collections.Counter()
+        for claim, gene in kg.subject_objects(P("0000609")):
+            by_gene[str(gene).rsplit("/", 1)[1]] += 1
+        labels = {str(s).rsplit("/", 1)[1]: str(l) for s, l in g.subject_objects(RDFS.label) if str(s).startswith("https://identifiers.org/hgnc/")}
+        lines += ["", "| Receptor claims by gene | Count |", "|---|---|"] + \
+                 [f"| {labels.get(k, k)} | {v} |" for k, v in by_gene.most_common()]
     out.write_text("\n".join(lines) + "\n"); print(f"wrote {out}"); return 0
 
 

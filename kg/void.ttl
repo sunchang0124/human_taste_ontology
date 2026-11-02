@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/hto/data/dataset/tastant-chemtastes> a void:Dataset ;
+    dcterms:description "Derived from ChemTastesDB v2.1 (Zenodo 10.5281/zenodo.15051366, CC BY 4.0)." ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-11-02"^^xsd:date ;
+    dcterms:source <https://doi.org/10.5281/zenodo.15051366> ;
+    dcterms:title "HTO Tastant KG: ChemTastesDB taste claims" ;
+    void:classes 5 ;
+    void:dataDump <https://github.com/sunchang0124/human_taste_ontology/raw/main/kg/tastant-chemtastes.ttl> ;
+    void:entities 8658 ;
+    void:properties 19 ;
+    void:triples 71116 ;
+    void:vocabulary obo:hto.owl .
+
+<https://w3id.org/hto/data/dataset/tastant-receptors> a void:Dataset ;
+    dcterms:description "Derived from the IUPHAR/BPS Guide to PHARMACOLOGY (ODbL / CC BY-SA 4.0) and ChEMBL (CC BY-SA 3.0)." ;
+    dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dcterms:modified "2026-11-02"^^xsd:date ;
+    dcterms:source <https://www.ebi.ac.uk/chembl/>,
+        <https://www.guidetopharmacology.org/> ;
+    dcterms:title "HTO Tastant KG: receptor ligand claims" ;
+    void:classes 6 ;
+    void:dataDump <https://github.com/sunchang0124/human_taste_ontology/raw/main/kg/tastant-receptors.ttl> ;
+    void:entities 1645 ;
+    void:properties 19 ;
+    void:triples 13839 ;
+    void:vocabulary obo:hto.owl .
+

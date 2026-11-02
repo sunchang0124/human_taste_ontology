@@ -1,0 +1,20 @@
+PREFIX hto:  <http://purl.obolibrary.org/obo/HTO_>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+# Where does the source literature disagree? A compound claimed both to elicit
+# and not to elicit the same quality (different references in ChemTastesDB).
+# One row per (compound, quality) pair that has claims of both polarities;
+# written as a single scan with GROUP BY because rdflib takes ~40 s on the
+# equivalent self-join of present and absent claims.
+SELECT ?compound ?qualityLabel (SAMPLE(?p) AS ?present) (SAMPLE(?a) AS ?absent)
+WHERE {
+  ?c hto:0000601 ?compound ; hto:0000602 ?quality ; rdf:type ?cls .
+  FILTER(?cls = hto:0000430 || ?cls = hto:0000432)
+  BIND(IF(?cls = hto:0000430, ?c, ?unbound) AS ?p)
+  BIND(IF(?cls = hto:0000432, ?c, ?unbound) AS ?a)
+  ?quality rdfs:label ?qualityLabel .
+}
+GROUP BY ?compound ?qualityLabel
+HAVING (COUNT(DISTINCT ?cls) = 2)
+ORDER BY ?qualityLabel ?compound

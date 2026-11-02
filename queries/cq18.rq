@@ -1,0 +1,13 @@
+PREFIX hto:  <http://purl.obolibrary.org/obo/HTO_>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+# How many compounds does the Tastant KG claim for each quality, present and absent?
+SELECT ?qualityLabel ?polarity (COUNT(DISTINCT ?compound) AS ?n)
+WHERE {
+  VALUES (?cls ?polarity) { (hto:0000430 "present") (hto:0000432 "absent") }
+  ?claim rdf:type ?cls ; hto:0000601 ?compound ; hto:0000602 ?quality .
+  ?quality rdfs:label ?qualityLabel .
+}
+GROUP BY ?qualityLabel ?polarity
+ORDER BY DESC(?n)
