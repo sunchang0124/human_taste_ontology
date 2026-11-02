@@ -95,7 +95,10 @@ def resolve(rows: list[dict], cache: dict[str, dict], http=http_default, sleep: 
         key = row["key"]
         if key in out:
             continue
-        rec = {"key": key, "name": row.get("name", ""), "cid": (row.get("cid") or "").strip(),
+        cid_in = (row.get("cid") or "").strip()
+        if cid_in.isdigit() and int(cid_in) == 0:   # GtoPdb's "no CID" marker
+            cid_in = ""
+        rec = {"key": key, "name": row.get("name", ""), "cid": cid_in,
                "cid_status": "", "chebi": "", "chembl": "", "gtopdb": "", "inchikey": (row.get("inchikey") or "")}
         if rec["cid"].isdigit():
             rec["cid_status"] = "db"

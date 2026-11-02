@@ -101,3 +101,9 @@ def test_shipped_receptor_graph_covers_tas2r38_agonists():
     tas2r38 = [c for c in g.subjects(T("0000609"), rdflib.URIRef(HGNC + "9584")) if (c, RDF.type, T("0000434")) in g]
     assert len(tas2r38) >= 5
     assert len(set(g.subjects(RDF.type, T("0000434")))) + len(set(g.subjects(RDF.type, T("0000435")))) >= 200
+
+def test_html_markup_in_gtopdb_names_is_stripped_from_labels(tmp_path):
+    r, g = convert(tmp_path, [row(**{"Ligand ID": "6792", "Ligand": "&Delta;<sup>9</sup>-tetrahydrocannabinol"})])
+    assert r.returncode == 0, r.stderr
+    node = rdflib.URIRef("https://identifiers.org/pubchem.compound:1986")
+    assert (node, RDFS.label, rdflib.Literal("Δ9-tetrahydrocannabinol")) in g

@@ -7,7 +7,7 @@ gene IRI plan 1 imported, `ligand action` = the source's own word, potency as
 value + type when the source gives one. Evidence type is database record (D-K3);
 derivation is each PMID the source lists, else the source's own record page."""
 from __future__ import annotations
-import argparse, collections, csv, json, pathlib, sys
+import argparse, collections, csv, html, json, pathlib, re, sys
 from decimal import Decimal
 from rdflib import Graph, Literal, RDF, RDFS, URIRef
 from rdflib.namespace import DCTERMS, XSD
@@ -48,8 +48,13 @@ def potency(row: dict) -> tuple[Decimal | None, str]:
     return None, ""
 
 
+def plain_name(name: str) -> str:
+    """GtoPdb names carry HTML (Ca<sup>2+</sup>, &Delta;<sup>9</sup>-THC); labels do not."""
+    return html.unescape(re.sub(r"<[^>]+>", "", name or "")).strip()
+
+
 def describe_compound(g: Graph, node: URIRef, label: str, xrefs: list[str]) -> None:
-    g.add((node, RDFS.label, Literal(label)))
+    g.add((node, RDFS.label, Literal(plain_name(label))))
     for x in xrefs:
         g.add((node, OBOINOWL.hasDbXref, Literal(x)))
     if not str(node).startswith(str(OBO)):

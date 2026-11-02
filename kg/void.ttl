@@ -25,8 +25,8 @@
     dcterms:title "HTO Tastant KG: receptor ligand claims" ;
     void:classes 6 ;
     void:dataDump <https://github.com/sunchang0124/human_taste_ontology/raw/main/kg/tastant-receptors.ttl> ;
-    void:entities 1645 ;
+    void:entities 1655 ;
     void:properties 19 ;
-    void:triples 13839 ;
+    void:triples 13859 ;
     void:vocabulary obo:hto.owl .
 

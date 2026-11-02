@@ -67,7 +67,7 @@ def compound_node(key: str, ids: dict[str, dict], fallback_cid: str = "") -> URI
     cid = (row.get("cid") or "").strip() or fallback_cid.strip()
     if chebi:
         return OBO[chebi.replace(":", "_")]
-    if cid.isdigit():
+    if cid.isdigit() and int(cid) > 0:          # GtoPdb writes CID 0 for "no PubChem record"
         return URIRef(PUBCHEM + cid)
     source, local = key.split(":", 1)
     return EX[f"compound/{source}/{local}"]

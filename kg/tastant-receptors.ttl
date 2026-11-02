@@ -8605,7 +8605,7 @@
 <https://w3id.org/hto/data/claim/gtopdb/10434/2599/1> a obo:HTO_0000435 ;
     obo:HTO_0000093 "GtoPdb 2026.3.1: compound 5b  [PMID: 31287314] — Inhibitor at CA4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
-    obo:HTO_0000601 <https://identifiers.org/pubchem.compound:0> ;
+    obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/10434> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1375> ;
     obo:HTO_0000610 "inhibitor" ;
     obo:HTO_0000611 6.03 ;
@@ -8689,7 +8689,7 @@
 <https://w3id.org/hto/data/claim/gtopdb/10588/3104/1> a obo:HTO_0000435 ;
     obo:HTO_0000093 "GtoPdb 2026.3.1: peptide 5A — Antagonist at CD36 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
-    obo:HTO_0000601 <https://identifiers.org/pubchem.compound:0> ;
+    obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/10588> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1663> ;
     obo:HTO_0000610 "antagonist" ;
     dcterms:source <https://identifiers.org/pubmed:26994575>,
@@ -9169,7 +9169,7 @@
 <https://w3id.org/hto/data/claim/gtopdb/12435/659/1> a obo:HTO_0000434 ;
     obo:HTO_0000093 "GtoPdb 2026.3.1: L-Phe-Phe-Phe — Agonist at TAS2R1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
-    obo:HTO_0000601 <https://identifiers.org/pubchem.compound:0> ;
+    obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/12435> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14909> ;
     obo:HTO_0000610 "agonist" ;
     obo:HTO_0000611 3.43 ;
@@ -9755,7 +9755,7 @@
 <https://w3id.org/hto/data/claim/gtopdb/12467/678/1> a obo:HTO_0000434 ;
     obo:HTO_0000093 "GtoPdb 2026.3.1: Cyclolinopeptide 1-Mso,3-Met-CL6 — Agonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
-    obo:HTO_0000601 <https://identifiers.org/pubchem.compound:0> ;
+    obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/12467> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
     obo:HTO_0000610 "agonist" ;
     obo:HTO_0000611 5.53 ;
@@ -9965,7 +9965,7 @@
 <https://w3id.org/hto/data/claim/gtopdb/12544/507/1> a obo:HTO_0000434 ;
     obo:HTO_0000093 "GtoPdb 2026.3.1: RhTx — Activator at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
-    obo:HTO_0000601 <https://identifiers.org/pubchem.compound:0> ;
+    obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/12544> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
     obo:HTO_0000610 "activator" ;
     obo:HTO_0000611 6.28 ;
@@ -9991,7 +9991,7 @@
 <https://w3id.org/hto/data/claim/gtopdb/12546/507/1> a obo:HTO_0000433 ;
     obo:HTO_0000093 "GtoPdb 2026.3.1: s-RhTx — Allosteric modulator at TRPV1 (human). Potentiation of the effect of 10 nM capsaicin on channel activity" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
-    obo:HTO_0000601 <https://identifiers.org/pubchem.compound:0> ;
+    obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/12546> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
     obo:HTO_0000610 "allosteric modulator" ;
     obo:HTO_0000611 6.05 ;
@@ -10061,7 +10061,7 @@
 <https://w3id.org/hto/data/claim/gtopdb/13047/3104/1> a obo:HTO_0000433 ;
     obo:HTO_0000093 "GtoPdb 2026.3.1: thrombospondin 1 — None at CD36 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
-    obo:HTO_0000601 <https://identifiers.org/pubchem.compound:0> ;
+    obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/13047> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1663> ;
     obo:HTO_0000610 "none" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=13047>,
@@ -10165,7 +10165,7 @@
 <https://w3id.org/hto/data/claim/gtopdb/14009/54/1> a obo:HTO_0000433 ;
     obo:HTO_0000093 "GtoPdb 2026.3.1: nanobody Nb4 — Allosteric modulator at CASR (human). Determined in a IP1 assay" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
-    obo:HTO_0000601 <https://identifiers.org/pubchem.compound:0> ;
+    obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/14009> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
     obo:HTO_0000610 "allosteric modulator" ;
     obo:HTO_0000611 6.70 ;
@@ -10179,7 +10179,7 @@
 <https://w3id.org/hto/data/claim/gtopdb/14010/54/1> a obo:HTO_0000433 ;
     obo:HTO_0000093 "GtoPdb 2026.3.1: nanobody NB32 — Allosteric modulator at CASR (human). Measuring intracellular Ca2+ mobilization" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
-    obo:HTO_0000601 <https://identifiers.org/pubchem.compound:0> ;
+    obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/14010> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
     obo:HTO_0000610 "allosteric modulator" ;
     obo:HTO_0000611 6.69 ;
@@ -11069,7 +11069,7 @@
 <https://w3id.org/hto/data/claim/gtopdb/4164/485/1> a obo:HTO_0000434 ;
     obo:HTO_0000093 "GtoPdb 2026.3.1: Cu<sup>2+</sup> — Activator at TRPA1 (human). Sodium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
-    obo:HTO_0000601 <https://identifiers.org/pubchem.compound:0> ;
+    obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/4164> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
     obo:HTO_0000610 "activator" ;
     obo:HTO_0000611 5.89 ;
@@ -11987,7 +11987,7 @@
 <https://w3id.org/hto/data/claim/gtopdb/707/54/1> a obo:HTO_0000434 ;
     obo:HTO_0000093 "GtoPdb 2026.3.1: Ca<sup>2+</sup> — Agonist at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
-    obo:HTO_0000601 <https://identifiers.org/pubchem.compound:0> ;
+    obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/707> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
     obo:HTO_0000610 "agonist" ;
     obo:HTO_0000611 2.40 ;
@@ -12563,7 +12563,7 @@ obo:CHEBI_15368 rdfs:label "acrolein" ;
     oboInOwl:hasDbXref "GtoPdb:2418",
         "PubChem:7847" .
 
-obo:CHEBI_15378 rdfs:label "H<sup>+</sup>" ;
+obo:CHEBI_15378 rdfs:label "H+" ;
     oboInOwl:hasDbXref "GtoPdb:2346",
         "PubChem:1038" .
 
@@ -12668,11 +12668,11 @@ obo:CHEBI_232895 rdfs:label "HC030031" ;
     oboInOwl:hasDbXref "GtoPdb:4211",
         "PubChem:1150897" .
 
-obo:CHEBI_25812 rdfs:label "O<sub>3</sub>" ;
+obo:CHEBI_25812 rdfs:label "O3" ;
     oboInOwl:hasDbXref "GtoPdb:6297",
         "PubChem:24823" .
 
-obo:CHEBI_27432 rdfs:label "&alpha;-linolenic acid" ;
+obo:CHEBI_27432 rdfs:label "α-linolenic acid" ;
     oboInOwl:hasDbXref "GtoPdb:1049",
         "PubChem:5280934" .
 
@@ -12790,7 +12790,7 @@ obo:CHEBI_48967 rdfs:label "eriodictyol chalcone" ;
     oboInOwl:hasDbXref "GtoPdb:12443",
         "PubChem:5461154" .
 
-obo:CHEBI_49701 rdfs:label "La<sup>3+</sup>" ;
+obo:CHEBI_49701 rdfs:label "La3+" ;
     oboInOwl:hasDbXref "GtoPdb:2434",
         "PubChem:104897" .
 
@@ -12973,7 +12973,7 @@ obo:CHEBI_93259 rdfs:label "GW9508" ;
     oboInOwl:hasDbXref "GtoPdb:1050",
         "PubChem:11595431" .
 
-obo:CHEBI_9577 rdfs:label "(-)-&alpha;-thujone" ;
+obo:CHEBI_9577 rdfs:label "(-)-α-thujone" ;
     oboInOwl:hasDbXref "GtoPdb:5344",
         "PubChem:261491" .
 
@@ -13166,7 +13166,7 @@ obo:CHEBI_9577 rdfs:label "(-)-&alpha;-thujone" ;
         "PubChem:16095384" .
 
 <https://identifiers.org/pubchem.compound:161880> a obo:CHEBI_24431 ;
-    rdfs:label "4-Nitrophenyl-&beta;-D-mannopyranoside" ;
+    rdfs:label "4-Nitrophenyl-β-D-mannopyranoside" ;
     oboInOwl:hasDbXref "GtoPdb:12453",
         "PubChem:161880" .
 
@@ -13423,7 +13423,7 @@ obo:CHEBI_9577 rdfs:label "(-)-&alpha;-thujone" ;
     oboInOwl:hasDbXref "ChEMBL:CHEMBL5276181" .
 
 <https://identifiers.org/pubchem.compound:31193> a obo:CHEBI_24431 ;
-    rdfs:label "Cd<sup>2+</sup>" ;
+    rdfs:label "Cd2+" ;
     oboInOwl:hasDbXref "GtoPdb:2440",
         "PubChem:31193" .
 
@@ -13556,7 +13556,7 @@ obo:CHEBI_9577 rdfs:label "(-)-&alpha;-thujone" ;
     oboInOwl:hasDbXref "ChEMBL:CHEMBL3900023" .
 
 <https://identifiers.org/pubchem.compound:53321936> a obo:CHEBI_24431 ;
-    rdfs:label "[<sup>3</sup>H]A778317" ;
+    rdfs:label "[3H]A778317" ;
     oboInOwl:hasDbXref "GtoPdb:4076",
         "PubChem:53321936" .
 
@@ -14834,7 +14834,7 @@ obo:CHEBI_9577 rdfs:label "(-)-&alpha;-thujone" ;
         "PubChem:89576" .
 
 <https://identifiers.org/pubchem.compound:90471461> a obo:CHEBI_24431 ;
-    rdfs:label "3&beta;-hydroxydihydrocostunolide" ;
+    rdfs:label "3β-hydroxydihydrocostunolide" ;
     oboInOwl:hasDbXref "GtoPdb:12472",
         "PubChem:90471461" .
 
@@ -14857,6 +14857,61 @@ obo:CHEBI_9577 rdfs:label "(-)-&alpha;-thujone" ;
     rdfs:label "grifolic acid" ;
     oboInOwl:hasDbXref "GtoPdb:5588",
         "PubChem:9976563" .
+
+<https://w3id.org/hto/data/compound/gtopdb/10434> a obo:CHEBI_24431 ;
+    rdfs:label "compound 5b  [PMID: 31287314]" ;
+    oboInOwl:hasDbXref "GtoPdb:10434",
+        "PubChem:0" .
+
+<https://w3id.org/hto/data/compound/gtopdb/10588> a obo:CHEBI_24431 ;
+    rdfs:label "peptide 5A" ;
+    oboInOwl:hasDbXref "GtoPdb:10588",
+        "PubChem:0" .
+
+<https://w3id.org/hto/data/compound/gtopdb/12435> a obo:CHEBI_24431 ;
+    rdfs:label "L-Phe-Phe-Phe" ;
+    oboInOwl:hasDbXref "GtoPdb:12435",
+        "PubChem:0" .
+
+<https://w3id.org/hto/data/compound/gtopdb/12467> a obo:CHEBI_24431 ;
+    rdfs:label "Cyclolinopeptide 1-Mso,3-Met-CL6" ;
+    oboInOwl:hasDbXref "GtoPdb:12467",
+        "PubChem:0" .
+
+<https://w3id.org/hto/data/compound/gtopdb/12544> a obo:CHEBI_24431 ;
+    rdfs:label "RhTx" ;
+    oboInOwl:hasDbXref "GtoPdb:12544",
+        "PubChem:0" .
+
+<https://w3id.org/hto/data/compound/gtopdb/12546> a obo:CHEBI_24431 ;
+    rdfs:label "s-RhTx" ;
+    oboInOwl:hasDbXref "GtoPdb:12546",
+        "PubChem:0" .
+
+<https://w3id.org/hto/data/compound/gtopdb/13047> a obo:CHEBI_24431 ;
+    rdfs:label "thrombospondin 1" ;
+    oboInOwl:hasDbXref "GtoPdb:13047",
+        "PubChem:0" .
+
+<https://w3id.org/hto/data/compound/gtopdb/14009> a obo:CHEBI_24431 ;
+    rdfs:label "nanobody Nb4" ;
+    oboInOwl:hasDbXref "GtoPdb:14009",
+        "PubChem:0" .
+
+<https://w3id.org/hto/data/compound/gtopdb/14010> a obo:CHEBI_24431 ;
+    rdfs:label "nanobody NB32" ;
+    oboInOwl:hasDbXref "GtoPdb:14010",
+        "PubChem:0" .
+
+<https://w3id.org/hto/data/compound/gtopdb/4164> a obo:CHEBI_24431 ;
+    rdfs:label "Cu2+" ;
+    oboInOwl:hasDbXref "GtoPdb:4164",
+        "PubChem:0" .
+
+<https://w3id.org/hto/data/compound/gtopdb/707> a obo:CHEBI_24431 ;
+    rdfs:label "Ca2+" ;
+    oboInOwl:hasDbXref "GtoPdb:707",
+        "PubChem:0" .
 
 obo:CHEBI_15409 rdfs:label "(-)-menthol" ;
     oboInOwl:hasDbXref "GtoPdb:2430",
@@ -14890,7 +14945,7 @@ obo:CHEBI_17698 rdfs:label "chloramphenicol" ;
     oboInOwl:hasDbXref "GtoPdb:10901",
         "PubChem:5959" .
 
-obo:CHEBI_181441 rdfs:label "(&plusmn;)-Equol" ;
+obo:CHEBI_181441 rdfs:label "(±)-Equol" ;
     oboInOwl:hasDbXref "GtoPdb:12441",
         "PubChem:382975" .
 
@@ -14962,7 +15017,7 @@ obo:CHEBI_6360 rdfs:label "lactucopicrin" ;
     oboInOwl:hasDbXref "GtoPdb:12499",
         "PubChem:174880" .
 
-obo:CHEBI_66964 rdfs:label "&Delta;<sup>9</sup>-tetrahydrocannabinol" ;
+obo:CHEBI_66964 rdfs:label "Δ9-tetrahydrocannabinol" ;
     oboInOwl:hasDbXref "GtoPdb:2424",
         "PubChem:16078" .
 
@@ -14996,7 +15051,7 @@ obo:CHEBI_8502 rdfs:label "PROPYLTHIOURACIL",
         "GtoPdb:6650",
         "PubChem:657298" .
 
-obo:CHEBI_8809 rdfs:label "[<sup>3</sup>H]resiniferatoxin",
+obo:CHEBI_8809 rdfs:label "[3H]resiniferatoxin",
         "resiniferatoxin" ;
     oboInOwl:hasDbXref "GtoPdb:2491",
         "GtoPdb:4091",
@@ -15362,7 +15417,7 @@ obo:CHEBI_65408 rdfs:label "andrographolide" ;
         "PubChem:5318517" .
 
 obo:CHEBI_8083 rdfs:label "CHEMBL4105357",
-        "Phenyl-&beta;-D-glucopyranoside" ;
+        "Phenyl-β-D-glucopyranoside" ;
     oboInOwl:hasDbXref "ChEMBL:CHEMBL4105357",
         "GtoPdb:12455",
         "PubChem:65080" .
@@ -15439,31 +15494,6 @@ obo:CHEBI_28973 rdfs:label "STRYCHNINE",
 <https://identifiers.org/pubchem.compound:23259348> a obo:CHEBI_24431 ;
     rdfs:label "CHEMBL4440983" ;
     oboInOwl:hasDbXref "ChEMBL:CHEMBL4440983" .
-
-<https://identifiers.org/pubchem.compound:0> a obo:CHEBI_24431 ;
-    rdfs:label "Ca<sup>2+</sup>",
-        "Cu<sup>2+</sup>",
-        "Cyclolinopeptide 1-Mso,3-Met-CL6",
-        "L-Phe-Phe-Phe",
-        "RhTx",
-        "compound 5b  [PMID: 31287314]",
-        "nanobody NB32",
-        "nanobody Nb4",
-        "peptide 5A",
-        "s-RhTx",
-        "thrombospondin 1" ;
-    oboInOwl:hasDbXref "GtoPdb:10434",
-        "GtoPdb:10588",
-        "GtoPdb:12435",
-        "GtoPdb:12467",
-        "GtoPdb:12544",
-        "GtoPdb:12546",
-        "GtoPdb:13047",
-        "GtoPdb:14009",
-        "GtoPdb:14010",
-        "GtoPdb:4164",
-        "GtoPdb:707",
-        "PubChem:0" .
 
 <https://identifiers.org/pubchem.compound:68344426> a obo:CHEBI_24431 ;
     rdfs:label "CHEMBL4582048" ;

@@ -67,3 +67,10 @@ def test_inchikey_rows_use_the_inchikey_route():
                      cache={}, http=http, sleep=0)
     assert out["chembl:CHEMBL399121"]["cid"] == "72281" and out["chembl:CHEMBL399121"]["chebi"] == "CHEBI:28230"
     assert b'"inchikey"' in http.calls[0][1]
+
+def test_cid_zero_is_treated_as_missing():
+    http = fake_http([(404, "Status: 404")])
+    out = rc.resolve([{"key": "gtopdb:707", "name": "Ca2+", "cid": "0", "smiles": "[Ca+2]", "inchikey": ""}],
+                     cache={}, http=http, sleep=0)
+    assert out["gtopdb:707"]["cid"] == "" and out["gtopdb:707"]["cid_status"] == "none"
+    assert "pubchem" in http.calls[0][0]          # it tried the SMILES route, not UniChem with 0
