@@ -1,0 +1,9 @@
+action	class	note
+Agonist	HTO:0000434	
+Activator	HTO:0000434	ion channels (TRPV1, TRPA1, TRPM8)
+Antagonist	HTO:0000435	
+Channel blocker	HTO:0000435	
+Inhibitor	HTO:0000435	enzymes (CA4) and transporters
+Gating inhibitor	HTO:0000435	
+Allosteric modulator	HTO:0000433	direction not stated in the Type column; kept on the parent class
+None	HTO:0000433	GtoPdb left the type empty
