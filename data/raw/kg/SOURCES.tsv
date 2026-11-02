@@ -1,0 +1,4 @@
+file	url	version	licence	retrieved	sha256
+ChemTastesDB_database.xlsx	https://doi.org/10.5281/zenodo.15051366	2.1 (2025-03-19)	CC BY 4.0 (Zenodo metadata; readme text contradicts itself, see spec R6)	2026-11-02	ee65aa4a0f3559ebf396d054dc488da572ecec33e18530cf0d71ee2e2a0b011d
+ChemTastesDB_references.xlsx	https://doi.org/10.5281/zenodo.15051366	2.1 (2025-03-19)	CC BY 4.0 (Zenodo metadata; readme text contradicts itself, see spec R6)	2026-11-02	c9df316529880cc666ad0c4f0f2c8691ebf16a9437cb3045600b55c7cef0c8a9
+ChemTastesDB_readme.pdf	https://doi.org/10.5281/zenodo.15051366	2.1 (2025-03-19)	CC BY 4.0 (Zenodo metadata; readme text contradicts itself, see spec R6)	2026-11-02	0d2de6cb6dfeea47fe1f7b1bbd3f4a59add312c64812c1c39dc58181a0cab1b9
