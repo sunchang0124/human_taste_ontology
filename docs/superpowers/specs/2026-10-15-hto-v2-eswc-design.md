@@ -120,23 +120,54 @@ questions stay and are extended, not replaced.
 - Schema diagram (SVG) of the four layers plus chain.
 - `CITATION.cff`, `SUSTAINABILITY.md` (maintainer, release cadence, issue policy).
 
-## 4. KG1 — Tastant KG
+## 4. KG1 — Tastant KG (revised 2026-11-02)
 
-- **Source:** ChemTastesDB March-2025 release, Zenodo 10.5281/zenodo.15051366,
-  CC BY 4.0, 4075 compounds: name, PubChem CID, CAS, SMILES, taste class
-  (sweet 1313, bitter 1615, umami 220, sour 49, salty 16, multitaste 179,
-  tasteless 232, non-sweet 304, non-bitter 28, miscellaneous 119), reference.
-- **Pipeline** `scripts/kg/chemtastes2rdf.py`: XLSX → one `tastant taste claim`
-  per (compound, class); class→HTO quality map in `src/kg/chemtastes_classes.tsv`
-  (multitaste expands using the per-compound notes where present, else a single
-  `multitaste` claim flagged for curation; non-sweet/non-bitter become absence
-  claims; miscellaneous excluded and counted).
-- **Identifier resolution:** PubChem CID → ChEBI via UniChem (cached, offline-
-  reproducible from a committed mapping file); unresolved stay PubChem IRIs.
-- **Receptors:** TAS2R–ligand pairs from open sources only (GtoPdb pages where
-  downloadable; the papers behind HTO's own receptor axioms). BitterDB: by-ID
-  cross-reference until permission is granted.
-- **Outputs:** `kg/tastant.ttl`, VoID description, counts table, Zenodo DOI.
+Two files, split by licence so neither contaminates the other:
+
+- **`kg/tastant-chemtastes.ttl` (CC BY 4.0).** Source: ChemTastesDB v2.1,
+  Zenodo 10.5281/zenodo.15051366 (published 2025-03-19), 4075 compounds with
+  name, PubChem CID (1692 rows have none), CAS, canonical SMILES, a free-text
+  `Taste` descriptor (87 distinct tokens after normalisation) and a `Class taste`
+  (Bitterness 1615, Sweetness 1313, Non-sweetness 304, Tastelessness 232,
+  Umaminess 220, Multitaste 179, Miscellaneous 119, Sourness 49, Non-bitterness 28,
+  Saltiness 16), plus 145 reference codes resolved to citation strings.
+  Pipeline `scripts/kg/chemtastes2rdf.py`: the `Taste` descriptor (not the coarse
+  class) is tokenised against a committed map `src/kg/chemtastes_descriptors.tsv`
+  → one `HTO:0000430 tastant taste claim` per (compound, quality) for present
+  qualities and one `HTO:0000432 tastant taste absence claim` for non-sweet /
+  non-bitter / tasteless; chemesthetic descriptors (astringent, cooling, pungent,
+  heating, tingling) map to HTO chemesthetic qualities instead of being dropped.
+  An unmapped token fails the build. Each claim carries evidence type
+  `HTO:0000245 database record` (→ ECO:0000311 imported information), the
+  ChemTastesDB record as `source statement`, `prov:wasDerivedFrom` the Zenodo DOI
+  and every reference DOI resolved through Crossref (`src/kg/chemtastes_references.tsv`),
+  and `prov:wasAttributedTo` the ChemTastesDB agent. HTO did not re-read the
+  primary sources; the evidence type says so.
+- **`kg/tastant-receptors.ttl` (CC BY-SA 4.0).** Compound → receptor-gene claims
+  from two open sources: IUPHAR/BPS Guide to PHARMACOLOGY 2026.3.1 (`interactions.csv`,
+  ODbL + CC BY-SA 4.0; 296 human rows on HTO's 39 genes, 235 ligands all with
+  PubChem CIDs, 268 rows with PMIDs) and ChEMBL 37 (CC BY-SA 3.0, upgradeable to
+  4.0; 27 human taste-receptor targets, EC50/IC50 rows with a pChEMBL value).
+  Classes: `HTO:0000433 receptor ligand claim` with subclasses `HTO:0000434 receptor
+  activation claim` (agonist, activator; EC50) and `HTO:0000435 receptor inhibition
+  claim` (antagonist, channel blocker, inhibitor; IC50); properties `claim receptor`,
+  `ligand action`, `potency value`, `potency type`. BitterDB (CC BY-NC-ND) is not
+  used; permission is still worth asking for a later release.
+- **Identifier resolution:** PubChem CID → UniChem (ChEBI, ChEMBL, GtoPdb, InChIKey);
+  rows without a CID go SMILES → PubChem PUG REST → CID first. The whole mapping is
+  a committed cache (`src/kg/compound_ids.tsv`) so the build is offline-reproducible;
+  compounds resolve to `obo:CHEBI_n` when ChEBI knows them, else to
+  `https://identifiers.org/pubchem.compound:CID`, else to a `https://w3id.org/hto/data/compound/chemtastes/ID`
+  node carrying the SMILES.
+- **Showcase question (cq17):** which compounds activate TAS2R38, which quality that
+  receptor detects, and which TAS2R38 diplotype groups therefore perceive them
+  differently. Answering it needs one ontology axiom added here: `HTO:0000015
+  TAS2R38 diplotype ⊑ diplotype of gene some HGNC:9584`.
+- **Validation:** SHACL shapes for every claim class (`shapes/claims.shacl.ttl`),
+  run by `scripts/shacl_check.py` in `make validate` over all instance graphs.
+- **Outputs:** the two Turtle files, `kg/void.ttl` (VoID + licences + source versions),
+  `kg/README.md`, KG rows in `docs/qa/metrics.md`, gap report
+  `docs/kg/chemtastes-gaps.md`. Zenodo DOI in plan 4.
 
 ## 5. KG2 — Perception-evidence KG
 
@@ -168,6 +199,10 @@ questions stay and are extended, not replaced.
    coverage of qualities / events / receptors / genotype / evidence / open licence.
 4. **Expert review** — 2–3 sensory or taste-genetics scientists check a sample of
    claims and the lexicon; candidates to be named by Chang.
+5. **Data validation** — SHACL shapes over every instance graph, run in `make validate`
+   and reported in the paper (added 2026-11-02).
+6. **Literature coverage** — HTO qualities scored against taste descriptors extracted
+   from ~30 recent sensory papers (plan 4; added 2026-11-02).
 
 ## 7. Paper (15 pages, LNCS)
 
@@ -201,3 +236,12 @@ what OBI/IAO parents already give.
   ISO 5492 and a published sensory lexicon; say so.
 - **R5 ESWC 2027 Resources track changes rules** (anonymity, page limit) → re-check
   the CfP when published; the paper is written to the 2026 criteria until then.
+- **R6 ChemTastesDB licence text is self-contradictory** (added 2026-11-02): the Zenodo
+  record and the readme heading say CC BY 4.0, but the readme then lists NonCommercial
+  and NoDerivatives clauses. Ship under CC BY 4.0 as the Zenodo metadata states, cite
+  Rojas et al. 2022 and the DOI, and email the maintainer (Cristian Rojas) to confirm;
+  the ChemTastesDB-derived file is kept separate so it can be withdrawn without
+  touching the receptor file.
+- **R7 Resolver rate limits** (added 2026-11-02): ~2400 UniChem calls, ~1700 PubChem
+  SMILES lookups and 145 Crossref queries. All results are committed caches; the
+  build never needs the network. Resolvers sleep between calls and resume from cache.
