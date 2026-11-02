@@ -4,7 +4,7 @@ ROBOT = $(JAVA) -jar bin/robot.jar
 PREFIX = --prefix "HTO: http://purl.obolibrary.org/obo/HTO_" --prefix "HGNC: https://identifiers.org/hgnc/"
 TEMPLATES = $(wildcard src/templates/*.tsv)
 
-.PHONY: all build reason report test clean imports interactions-doc verify-citations profiles metrics
+.PHONY: all build reason report test clean imports interactions-doc verify-citations profiles metrics kg
 
 all: build
 
@@ -81,8 +81,9 @@ validate: build
 	    --gap-report docs/needs-foodon.md
 	$(PYTHON) scripts/interactions2rdf.py
 	$(PYTHON) scripts/validate.py
+	$(PYTHON) scripts/shacl_check.py
 
-metrics: validate
+metrics: validate kg
 	$(PYTHON) scripts/metrics.py
 
 test: report validate metrics
@@ -105,3 +106,10 @@ profiles:
 	$(PYTHON) scripts/profile2rdf.py data/raw/example_profiles.csv data/rdf/profiles.ttl \
 	    --tastants data/raw/example_food_tastants.csv \
 	    --gap-report docs/needs-foodon.md
+
+# Knowledge graphs. Converters are offline; the caches they read were written
+# by the resolve_* scripts (network) and are committed.
+kg: build
+	$(PYTHON) scripts/kg/chemtastes2rdf.py
+	$(PYTHON) scripts/kg/receptors2rdf.py --chembl data/raw/kg/chembl_activities.json
+	$(PYTHON) scripts/kg/void.py
