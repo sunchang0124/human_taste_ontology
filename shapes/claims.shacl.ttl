@@ -1,0 +1,52 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix hto:  <http://purl.obolibrary.org/obo/HTO_> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix shp:  <https://w3id.org/hto/shapes/> .
+
+# Every taste claim (HTO:0000440 and, via scripts/shacl_check.py's superclass
+# typing, every subclass instance) says what kind of evidence it rests on, in
+# what words, and who asserted it.
+shp:ClaimShape a sh:NodeShape ; sh:targetClass hto:0000440 ;
+  sh:property [ sh:path hto:0000094 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+                sh:in ( hto:0000241 hto:0000242 hto:0000243 hto:0000244 hto:0000245 ) ;
+                sh:message "claim needs exactly one HTO:0000094 evidence type from the closed list" ] ;
+  sh:property [ sh:path hto:0000093 ; sh:minCount 1 ; sh:datatype xsd:string ;
+                sh:message "claim needs an HTO:0000093 source statement" ] ;
+  sh:property [ sh:path prov:wasAttributedTo ; sh:minCount 1 ; sh:nodeKind sh:IRI ;
+                sh:message "claim needs prov:wasAttributedTo" ] .
+
+# Database-derived claims must point at something resolvable.
+shp:TastantClaimShape a sh:NodeShape ; sh:targetClass hto:0000430 , hto:0000432 ;
+  sh:property [ sh:path hto:0000601 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:message "HTO:0000601 claim compound: exactly one IRI" ] ;
+  sh:property [ sh:path hto:0000602 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+                sh:pattern "^http://purl\\.obolibrary\\.org/obo/HTO_00001[0-9]{2}$" ;
+                sh:message "HTO:0000602 claim quality: exactly one HTO perceptual quality (HTO:00001xx)" ] ;
+  sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:nodeKind sh:IRI ; sh:message "tastant claim needs prov:wasDerivedFrom" ] .
+
+shp:ReceptorClaimShape a sh:NodeShape ; sh:targetClass hto:0000433 ;
+  sh:property [ sh:path hto:0000601 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:message "HTO:0000601 claim compound: exactly one IRI" ] ;
+  sh:property [ sh:path hto:0000609 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+                sh:pattern "^https://identifiers\\.org/hgnc/[0-9]+$" ; sh:message "HTO:0000609 claim receptor: exactly one HGNC gene IRI" ] ;
+  sh:property [ sh:path hto:0000610 ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:message "HTO:0000610 ligand action: exactly one string" ] ;
+  sh:property [ sh:path hto:0000611 ; sh:maxCount 1 ; sh:datatype xsd:decimal ; sh:message "HTO:0000611 potency value must be one xsd:decimal" ] ;
+  sh:property [ sh:path hto:0000612 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:message "HTO:0000612 potency type must be one string" ] ;
+  sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:nodeKind sh:IRI ; sh:message "receptor claim needs prov:wasDerivedFrom" ] ;
+  sh:sparql [ sh:message "potency value and potency type must occur together" ;
+              sh:select """SELECT $this WHERE {
+                { $this <http://purl.obolibrary.org/obo/HTO_0000611> ?v . FILTER NOT EXISTS { $this <http://purl.obolibrary.org/obo/HTO_0000612> ?t } }
+                UNION
+                { $this <http://purl.obolibrary.org/obo/HTO_0000612> ?t . FILTER NOT EXISTS { $this <http://purl.obolibrary.org/obo/HTO_0000611> ?v } } }""" ] .
+
+shp:InteractionObservationShape a sh:NodeShape ; sh:targetClass hto:0000410 ;
+  sh:property [ sh:path hto:0000090 ; sh:minCount 2 ; sh:nodeKind sh:IRI ; sh:message "observation names at least two compounds (HTO:0000090)" ] ;
+  sh:property [ sh:path hto:0000095 ; sh:minCount 1 ; sh:maxCount 1 ; sh:message "observation has one condition (HTO:0000095)" ] ;
+  sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:nodeKind sh:IRI ] .
+
+shp:CompositionClaimShape a sh:NodeShape ; sh:targetClass hto:0000431 ;
+  sh:property [ sh:path hto:0000601 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path hto:0000603 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] .
+
+shp:ProfileEntryShape a sh:NodeShape ; sh:targetClass hto:0000400 ;
+  sh:property [ sh:path hto:0000081 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path hto:0000082 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] .
