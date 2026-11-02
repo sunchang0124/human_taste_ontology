@@ -52,3 +52,5 @@ obo:HTO_0000243 skos:closeMatch obo:ECO_0000205 .
 
 obo:HTO_0000244 skos:broadMatch obo:ECO_0000006 .
 
+obo:HTO_0000245 skos:closeMatch obo:ECO_0000311 .
+

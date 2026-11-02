@@ -45,8 +45,14 @@ HTO:0000097	group defined by diplotype	owl:ObjectProperty	HTO:0000222	HTO:000001
 HTO:0000600	has haplotype	owl:ObjectProperty	HTO:0000015	HTO:0000028	Relates a diplotype to one of the two haplotypes that compose it; asserted twice for a homozygote.	HTO:0000000	
 HTO:0000605	defined by variant	owl:AnnotationProperty			The dbSNP variants that define a haplotype, as a semicolon-separated list of rsIDs. Allele letters are deliberately not recorded: TAS2R38 is on the minus strand and the amino acid states are stated in each haplotype's definition instead.	HTO:0000000	
 HTO:0000601	claim compound	owl:ObjectProperty		CHEBI:24431	Relates a tastant taste claim or a food composition claim to the chemical entity it is about.	HTO:0000000	
-HTO:0000602	claim quality	owl:ObjectProperty	HTO:0000430	HTO:0000100	Relates a tastant taste claim to the perceptual taste quality it asserts the compound elicits.	HTO:0000000	
+HTO:0000602	claim quality	owl:ObjectProperty	HTO:0000440	HTO:0000100	Relates a tastant taste claim or a tastant taste absence claim to the perceptual taste quality it is about.	HTO:0000000	
 HTO:0000603	claim food	owl:ObjectProperty	HTO:0000431		Relates a food composition claim to the kind of food or drink it is about.	HTO:0000000	
 HTO:0000604	claim taster group	owl:ObjectProperty	HTO:0000430	HTO:0000220	Relates a tastant taste claim to the group of tasters for whom it is asserted to hold.	HTO:0000000	
 HTO:0000606	concentration value	owl:DataProperty	HTO:0000430		The numeric concentration at which a tastant taste claim was observed.	HTO:0000000	
 HTO:0000607	concentration unit	owl:ObjectProperty	HTO:0000430	UO:0000000	Relates a tastant taste claim's concentration value to its unit.	HTO:0000000	
+HTO:0000608	canonical SMILES	owl:DataProperty			The canonical SMILES string of a chemical entity as given by the source database.	HTO:0000000	
+HTO:0000609	claim receptor	owl:ObjectProperty	HTO:0000433	SO:0000704	Relates a receptor ligand claim to the gene whose product the chemical entity acts on.	HTO:0000000	
+HTO:0000610	ligand action	owl:DataProperty	HTO:0000433		The action word the source database assigns to the ligand at the receptor, for example agonist, antagonist, activator, channel blocker, allosteric modulator.	HTO:0000000	
+HTO:0000611	potency value	owl:DataProperty	HTO:0000433		A negative log molar potency or affinity reported by the source, for example a pEC50 of 5.68.	HTO:0000000	
+HTO:0000612	potency type	owl:DataProperty	HTO:0000433		The measure the potency value expresses, for example pEC50, pIC50, pKi; suffixed (bound) when the source reports an inequality.	HTO:0000000	
+HTO:0000613	diplotype of gene	owl:ObjectProperty	HTO:0000027	SO:0000704	Relates a taste receptor diplotype to the gene whose two haplotypes it records.	HTO:0000000	

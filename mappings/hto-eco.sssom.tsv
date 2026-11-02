@@ -8,3 +8,4 @@ HTO:0000241	literature	skos:closeMatch	ECO:0000269	experimental evidence used in
 HTO:0000242	panel data	skos:closeMatch	ECO:0000006	experimental evidence	semapv:ManualMappingCuration	Ratings collected from a sensory panel.
 HTO:0000243	expert assertion	skos:closeMatch	ECO:0000205	curator inference	semapv:ManualMappingCuration	A domain expert's judgement unaccompanied by data.
 HTO:0000244	personal tasting	skos:broadMatch	ECO:0000006	experimental evidence	semapv:ManualMappingCuration	One person's own tasting; experimental in form, n=1 in weight.
+HTO:0000245	database record	skos:closeMatch	ECO:0000311	imported information	semapv:ManualMappingCuration	A claim copied from a curated database (ChemTastesDB, GtoPdb, ChEMBL) whose primary sources HTO did not re-read.

@@ -87,6 +87,10 @@
   rdfs:label "experimental evidence used in manual assertion" ;
   obo:IAO_0000115 "A type of experimental evidence that is used in a manual assertion." .
 
+<http://purl.obolibrary.org/obo/ECO_0000311> a owl:Class ;
+  rdfs:label "imported information" ;
+  obo:IAO_0000115 "A type of documented statement evidence that is based on work performed by a person or group prior to a use by a different person or group." .
+
 <http://purl.obolibrary.org/obo/FOODON_00003027> a owl:Class ;
   rdfs:label "pomelo fruit" ;
   obo:IAO_0000115 "A whole fruit of a pomelo tree (Citrus maximus)" .

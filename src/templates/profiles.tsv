@@ -36,3 +36,8 @@ HTO:0000421	enhancement interaction	owl:Class	HTO:0000410				A taste interaction
 HTO:0000440	taste claim	owl:Class	IAO:0000030				An information content entity asserting something about taste — a food's profile, a compound's taste, or a food's composition — that carries its own evidence type and source.	HTO:0000000	
 HTO:0000430	tastant taste claim	owl:Class	HTO:0000440				A taste claim that a chemical entity elicits a perceptual taste quality, optionally at a stated concentration and for a stated taster group.	HTO:0000000	
 HTO:0000431	food composition claim	owl:Class	HTO:0000440				A taste claim that a kind of food or drink contains a chemical entity capable of eliciting a taste quality.	HTO:0000000	
+HTO:0000245	database record	HTO:0000240					Evidence consisting of a record in a curated third-party database, re-stated by HTO without re-reading the primary source the database cites.	HTO:0000000	
+HTO:0000432	tastant taste absence claim	owl:Class	HTO:0000440				A taste claim that a chemical entity does not elicit a perceptual taste quality under the conditions of the cited observation; the quality named by claim quality is the one found absent.	HTO:0000000	
+HTO:0000433	receptor ligand claim	owl:Class	HTO:0000440				A taste claim that a chemical entity binds to or modulates the product of a taste receptor or chemesthetic sensor gene, as observed in a cited assay.	HTO:0000000	
+HTO:0000434	receptor activation claim	owl:Class	HTO:0000433				A receptor ligand claim in which the chemical entity activates the receptor (agonist, activator).	HTO:0000000	
+HTO:0000435	receptor inhibition claim	owl:Class	HTO:0000433				A receptor ligand claim in which the chemical entity inhibits the receptor (antagonist, channel blocker, inhibitor).	HTO:0000000	

@@ -13,7 +13,8 @@ DCTERMS = Namespace("http://purl.org/dc/terms/")
 IDENTIFIERS = "https://identifiers.org/"
 
 EVIDENCE = {"literature": "0000241", "panel data": "0000242",
-            "expert assertion": "0000243", "personal tasting": "0000244"}
+            "expert assertion": "0000243", "personal tasting": "0000244",
+            "database record": "0000245"}
 PMID_RE = re.compile(r"^PMID:(\d+)$")
 DOI_RE = re.compile(r"^doi:(10\.\d{4,9}/\S+)$", re.IGNORECASE)
 
