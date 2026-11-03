@@ -8491,11 +8491,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/chembl> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10274/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: ASP7663 — Activator at TRPA1 (human). Ligand-induced increase in intracellular Ca<sup>2+</sup> in HEK293 cells expressing hTRPA1." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: ASP7663 — activator (activation) at TRPA1 (human). Ligand-induced increase in intracellular Ca<sup>2+</sup> in HEK293 cells expressing hTRPA1." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:44232532> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 6.29 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:24291101>,
@@ -8505,11 +8505,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10275/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: JT010 — Activator at TRPA1 (human). Ligand-induced calcium influx in TRPA1-transfected HEK293 cells." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: JT010 — activator (activation) at TRPA1 (human). Ligand-induced calcium influx in TRPA1-transfected HEK293 cells." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:18524489> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 9.19 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:26630251>,
@@ -8519,11 +8519,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10276/485/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: AM-0902 — Channel blocker at TRPA1 (human). Antagonism of activator-induced calcium flux measuring <sup>45</sup>Ca<sup>2+</sup>." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: AM-0902 — channel blocker (antagonist) at TRPA1 (human). Antagonism of activator-induced calcium flux measuring <sup>45</sup>Ca<sup>2+</sup>." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:73297271> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (antagonist)" ;
     obo:HTO_0000611 7.70 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:26942860>,
@@ -8533,11 +8533,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10293/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: polygodial — Activator at TRPA1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: polygodial — activator (activation) at TRPA1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_8305 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 6.40 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:18550530>,
@@ -8547,7 +8547,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10298/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: naringenin — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: naringenin — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_50202 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -8561,11 +8561,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10300/500/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: PF-05105679 — Channel blocker at TRPM8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: PF-05105679 — channel blocker (antagonist) at TRPM8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_755641 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (antagonist)" ;
     obo:HTO_0000611 6.99 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:25893043>,
@@ -8575,7 +8575,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10362/661/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: abscisic acid — Antagonist at TAS2R4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: abscisic acid — antagonist at TAS2R4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_22152 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14911> ;
@@ -8589,13 +8589,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10433/2599/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: compound 5a [PMID: 31287314] — Inhibitor at CA4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: compound 5a [PMID: 31287314] — inhibitor (inhibition) at CA4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:10512636> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1375> ;
-    obo:HTO_0000610 "inhibitor" ;
+    obo:HTO_0000610 "inhibitor (inhibition)" ;
     obo:HTO_0000611 5.00 ;
-    obo:HTO_0000612 "pKi" ;
+    obo:HTO_0000612 "pKi (bound)" ;
     dcterms:source <https://identifiers.org/pubmed:31287314>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=2599> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -8603,11 +8603,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10434/2599/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: compound 5b  [PMID: 31287314] — Inhibitor at CA4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: compound 5b  [PMID: 31287314] — inhibitor (inhibition) at CA4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/10434> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1375> ;
-    obo:HTO_0000610 "inhibitor" ;
+    obo:HTO_0000610 "inhibitor (inhibition)" ;
     obo:HTO_0000611 6.03 ;
     obo:HTO_0000612 "pKi" ;
     dcterms:source <https://identifiers.org/pubmed:31287314>,
@@ -8617,11 +8617,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/1049/127/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: &alpha;-linolenic acid — Agonist at FFAR4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: α-linolenic acid — agonist (full agonist) at FFAR4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_27432 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19061> ;
-    obo:HTO_0000610 "agonist" ;
+    obo:HTO_0000610 "agonist (full agonist)" ;
     obo:HTO_0000611 5.50 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:22519963>,
@@ -8631,11 +8631,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/1050/127/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: GW9508 — Agonist at FFAR4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: GW9508 — agonist (partial agonist) at FFAR4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_93259 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19061> ;
-    obo:HTO_0000610 "agonist" ;
+    obo:HTO_0000610 "agonist (partial agonist)" ;
     obo:HTO_0000611 5.46 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:16702987>,
@@ -8647,11 +8647,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/1052/127/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: linoleic acid — Agonist at FFAR4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: linoleic acid — agonist (full agonist) at FFAR4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_17351 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19061> ;
-    obo:HTO_0000610 "agonist" ;
+    obo:HTO_0000610 "agonist (full agonist)" ;
     obo:HTO_0000611 5.89 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:16702987>,
@@ -8661,11 +8661,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/1052/500/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: linoleic acid — Channel blocker at TRPM8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: linoleic acid — channel blocker (none) at TRPM8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_17351 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=1052>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=500> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -8673,11 +8673,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/1054/127/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: oleic acid — Agonist at FFAR4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: oleic acid — agonist (full agonist) at FFAR4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_16196 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19061> ;
-    obo:HTO_0000610 "agonist" ;
+    obo:HTO_0000610 "agonist (full agonist)" ;
     obo:HTO_0000611 4.70 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:22282525>,
@@ -8687,7 +8687,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10588/3104/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: peptide 5A — Antagonist at CD36 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: peptide 5A — antagonist at CD36 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/10588> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1663> ;
@@ -8699,11 +8699,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10589/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: compound 18c [PMID:19143533] — Allosteric modulator at CASR (human). Measuring antagonism of internal calcium mobilization in HEK293 cells expressing human CaSR in a FLIPR assay, using external calcium as agonist." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: compound 18c [PMID:19143533] — allosteric modulator (negative) at CASR (human). Measuring antagonism of internal calcium mobilization in HEK293 cells expressing human CaSR in a FLIPR assay, using external calcium as agonist." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:11410354> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (negative)" ;
     obo:HTO_0000611 7.12 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:19143533>,
@@ -8713,11 +8713,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10590/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: (R)-2h [PMID:19625189] — Allosteric modulator at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: (R)-2h [PMID:19625189] — allosteric modulator (negative) at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:135948915> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (negative)" ;
     obo:HTO_0000611 7.39 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:19625189>,
@@ -8727,11 +8727,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10696/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: AXT914 — Allosteric modulator at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: AXT914 — allosteric modulator (negative) at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_759910 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (negative)" ;
     obo:HTO_0000611 8.85 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:21526895>,
@@ -8741,7 +8741,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10698/500/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: KPR-5714 — Antagonist at TRPM8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: KPR-5714 — antagonist at TRPM8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:135138454> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
@@ -8755,7 +8755,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10901/664/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: chloramphenicol — Agonist at TAS2R8 (human). Threshold=30 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: chloramphenicol — agonist at TAS2R8 (human). Threshold=30 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_17698 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14915> ;
@@ -8767,7 +8767,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10901/680/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: chloramphenicol — Agonist at TAS2R41 (human). Threshold=300 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: chloramphenicol — agonist at TAS2R41 (human). Threshold=300 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_17698 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18883> ;
@@ -8779,7 +8779,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10918/665/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: ofloxacin — Agonist at TAS2R9 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: ofloxacin — agonist at TAS2R9 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_194135 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14917> ;
@@ -8793,7 +8793,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10930/671/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: tobramycin — Agonist at TAS2R20 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: tobramycin — agonist at TAS2R20 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_28864 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19109> ;
@@ -8807,7 +8807,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10934/676/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: dapsone — Agonist at TAS2R40 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: dapsone — agonist at TAS2R40 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_4325 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18885> ;
@@ -8819,7 +8819,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/11027/664/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: oleuropein — Agonist at TAS2R8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: oleuropein — agonist at TAS2R8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_7747 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14915> ;
@@ -8833,7 +8833,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/11195/127/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: TUG-1197 — Agonist at FFAR4 (human). Determined in a Ca2+ mobilization assay." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: TUG-1197 — agonist at FFAR4 (human). Determined in a Ca2+ mobilization assay." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:86280676> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19061> ;
@@ -8847,7 +8847,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/11503/659/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: nirmatrelvir — Agonist at TAS2R1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: nirmatrelvir — agonist at TAS2R1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_170007 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14909> ;
@@ -8859,11 +8859,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/11576/507/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: zucapsaicin — Activator at TRPV1 (human). Agonist activity at human TRPV1, determined as increase in [45]Ca<sup>2+</sup> uptake in CHO cells expressing the ion channel" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: zucapsaicin — activator (activation) at TRPV1 (human). Agonist activity at human TRPV1, determined as increase in [45]Ca<sup>2+</sup> uptake in CHO cells expressing the ion channel" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_135952 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 7.55 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:31702924>,
@@ -8873,11 +8873,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12235/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: upacicalcet — Allosteric modulator at CASR (human). Competition binding assay, dispalcement of [3H]-upacicalcet from hCaSR by unlabelled upacicalcet" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: upacicalcet — allosteric modulator (positive) at CASR (human). Competition binding assay, dispalcement of [3H]-upacicalcet from hCaSR by unlabelled upacicalcet" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_760333 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 8.09 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:36122913>,
@@ -8887,7 +8887,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12422/659/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: cohumulone — Agonist at TAS2R1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: cohumulone — agonist at TAS2R1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_175443 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14909> ;
@@ -8901,7 +8901,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12422/676/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: cohumulone — Agonist at TAS2R40 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: cohumulone — agonist at TAS2R40 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_175443 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18885> ;
@@ -8915,7 +8915,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12423/661/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: stevioside — Agonist at TAS2R4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: stevioside — agonist at TAS2R4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_9271 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14911> ;
@@ -8929,7 +8929,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12424/659/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — Agonist at TAS2R1 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — agonist at TAS2R1 (human). Threshold=100 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_164890 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14909> ;
@@ -8941,7 +8941,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12424/661/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — Agonist at TAS2R4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — agonist at TAS2R4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_164890 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14911> ;
@@ -8955,7 +8955,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12424/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — Agonist at TAS2R14 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — agonist at TAS2R14 (human). Threshold=100 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_164890 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -8967,7 +8967,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12424/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — Agonist at TAS2R39 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — agonist at TAS2R39 (human). Threshold=100 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_164890 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -8979,7 +8979,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12424/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — Agonist at TAS2R46 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — agonist at TAS2R46 (human). Threshold=100 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_164890 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -8991,7 +8991,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12425/662/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 1,10-Phenanthroline — Agonist at TAS2R5 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 1,10-Phenanthroline — agonist at TAS2R5 (human). Threshold=100 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_44975 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14912> ;
@@ -9003,7 +9003,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12426/662/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: Procyanidin C2 — Agonist at TAS2R5 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: Procyanidin C2 — agonist at TAS2R5 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_75644 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14912> ;
@@ -9017,7 +9017,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12427/663/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: malvidin-3-glucoside — Agonist at TAS2R7 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: malvidin-3-glucoside — agonist at TAS2R7 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_31799 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14913> ;
@@ -9031,7 +9031,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12428/664/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: parthenolide — Agonist at TAS2R8 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: parthenolide — agonist at TAS2R8 (human). Threshold=100 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_7939 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14915> ;
@@ -9043,7 +9043,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12428/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: parthenolide — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: parthenolide — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_7939 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9057,7 +9057,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12429/664/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: S6821 — Antagonist at TAS2R8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: S6821 — antagonist at TAS2R8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:57422431> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14915> ;
@@ -9071,7 +9071,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12430/664/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: S7958 — Antagonist at TAS2R8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: S7958 — antagonist at TAS2R8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:53374958> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14915> ;
@@ -9085,7 +9085,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12431/666/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: bergapten — Agonist at TAS2R10 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: bergapten — agonist at TAS2R10 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:2355> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14918> ;
@@ -9099,7 +9099,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12432/666/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: cucurbitacin B — Agonist at TAS2R10 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: cucurbitacin B — agonist at TAS2R10 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_3941 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14918> ;
@@ -9113,7 +9113,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12433/666/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: denatonium — Agonist at TAS2R10 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: denatonium — agonist at TAS2R10 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_95255 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14918> ;
@@ -9127,7 +9127,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12433/667/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: denatonium — Agonist at TAS2R13 (human). Threshold=30 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: denatonium — agonist at TAS2R13 (human). Threshold=30 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_95255 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14919> ;
@@ -9139,7 +9139,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12433/673/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: denatonium — Agonist at TAS2R30 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: denatonium — agonist at TAS2R30 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_95255 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19112> ;
@@ -9153,7 +9153,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12433/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: denatonium — Agonist at TAS2R46 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: denatonium — agonist at TAS2R46 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_95255 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -9167,7 +9167,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12435/659/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Phe-Phe-Phe — Agonist at TAS2R1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Phe-Phe-Phe — agonist at TAS2R1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/12435> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14909> ;
@@ -9181,7 +9181,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12436/663/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: grandinin — Agonist at TAS2R7 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: grandinin — agonist at TAS2R7 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:492392> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14913> ;
@@ -9195,7 +9195,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12437/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: coumestrol — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: coumestrol — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_3908 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9209,7 +9209,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12438/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: aristolochic acid — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: aristolochic acid — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_2825 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9225,7 +9225,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12438/674/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: aristolochic acid — Agonist at TAS2R31 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: aristolochic acid — agonist at TAS2R31 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_2825 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19113> ;
@@ -9239,7 +9239,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12438/678/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: aristolochic acid — Agonist at TAS2R43 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: aristolochic acid — agonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_2825 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
@@ -9253,7 +9253,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12440/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: datiscetin — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: datiscetin — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_75107 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9267,7 +9267,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12440/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: datiscetin — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: datiscetin — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_75107 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -9281,7 +9281,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12441/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: (&plusmn;)-Equol — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: (±)-Equol — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_181441 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9295,7 +9295,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12441/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: (&plusmn;)-Equol — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: (±)-Equol — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_181441 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -9309,7 +9309,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12442/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: (+/-)-Eriodictyol — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: (+/-)-Eriodictyol — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_91645 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9323,7 +9323,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12443/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: eriodictyol chalcone — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: eriodictyol chalcone — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_48967 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9337,7 +9337,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12444/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: homoeriodictyol — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: homoeriodictyol — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:3512637> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9351,7 +9351,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12445/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: lupulone — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: lupulone — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_6574 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9365,7 +9365,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12446/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: nobiletin — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: nobiletin — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_7602 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9379,7 +9379,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12447/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: N-octanoyl-L-homoserine lactone — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: N-octanoyl-L-homoserine lactone — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_195581 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9393,7 +9393,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12448/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: santonin — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: santonin — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_16363 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9407,7 +9407,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12449/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: silibinin — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: silibinin — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_9144 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9421,7 +9421,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12450/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: tributyrin — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: tributyrin — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_35020 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -9435,7 +9435,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12451/669/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: D-(-)-Amygdalin — Agonist at TAS2R16 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: D-(-)-Amygdalin — agonist at TAS2R16 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:2180> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14921> ;
@@ -9449,7 +9449,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12452/669/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: beta-gentiobiose — Agonist at TAS2R16 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: beta-gentiobiose — agonist at TAS2R16 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_71422 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14921> ;
@@ -9463,7 +9463,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12453/669/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 4-Nitrophenyl-&beta;-D-mannopyranoside — Agonist at TAS2R16 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 4-Nitrophenyl-β-D-mannopyranoside — agonist at TAS2R16 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:161880> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14921> ;
@@ -9477,7 +9477,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12454/669/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: salicin — Agonist at TAS2R16 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: salicin — agonist at TAS2R16 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_17814 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14921> ;
@@ -9491,7 +9491,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12455/669/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: Phenyl-&beta;-D-glucopyranoside — Agonist at TAS2R16 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: Phenyl-β-D-glucopyranoside — agonist at TAS2R16 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_8083 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14921> ;
@@ -9505,7 +9505,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12456/669/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: sinigrin — Agonist at TAS2R16 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: sinigrin — agonist at TAS2R16 (human). Threshold=100 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:6911854> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14921> ;
@@ -9517,7 +9517,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12456/682/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: sinigrin — Agonist at TAS2R38 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: sinigrin — agonist at TAS2R38 (human). Threshold=100 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:6911854> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/9584> ;
@@ -9529,7 +9529,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12457/671/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: methoxsalen — Agonist at TAS2R20 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: methoxsalen — agonist at TAS2R20 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_18358 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19109> ;
@@ -9543,7 +9543,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12458/673/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: absinthin — Agonist at TAS2R30 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: absinthin — agonist at TAS2R30 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_2366 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19112> ;
@@ -9557,7 +9557,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12458/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: absinthin — Agonist at TAS2R46 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: absinthin — agonist at TAS2R46 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_2366 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -9571,7 +9571,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12459/673/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: amarogentin — Agonist at TAS2R30 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: amarogentin — agonist at TAS2R30 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_2622 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19112> ;
@@ -9585,7 +9585,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12459/677/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: amarogentin — Agonist at TAS2R50 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: amarogentin — agonist at TAS2R50 (human). Threshold=100 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_2622 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18882> ;
@@ -9597,7 +9597,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12459/678/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: amarogentin — Agonist at TAS2R43 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: amarogentin — agonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_2622 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
@@ -9611,7 +9611,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12459/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: amarogentin — Agonist at TAS2R46 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: amarogentin — agonist at TAS2R46 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_2622 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -9625,7 +9625,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12460/674/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: acesulfame — Agonist at TAS2R31 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: acesulfame — agonist at TAS2R31 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_83501 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19113> ;
@@ -9639,7 +9639,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12460/678/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: acesulfame — Agonist at TAS2R43 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: acesulfame — agonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_83501 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
@@ -9653,7 +9653,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12461/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: epigallocatechin — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: epigallocatechin — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_42255 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -9667,7 +9667,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12462/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: epicatechin gallate — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: epicatechin gallate — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_70255 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -9681,11 +9681,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12463/500/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: scutellarein — Channel blocker at TRPM8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: scutellarein — channel blocker (none) at TRPM8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_9062 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     obo:HTO_0000611 5.77 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:33877504>,
@@ -9695,7 +9695,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12463/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: scutellarein — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: scutellarein — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_9062 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -9709,7 +9709,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12464/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: theaflavin — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: theaflavin — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_136609 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -9723,7 +9723,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12465/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: theaflavin-3′-O-gallate — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: theaflavin-3′-O-gallate — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:135458101> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -9737,7 +9737,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12466/675/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 6-Methylflavone — Antagonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 6-Methylflavone — antagonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_228412 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -9753,7 +9753,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12467/678/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: Cyclolinopeptide 1-Mso,3-Met-CL6 — Agonist at TAS2R43 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: Cyclolinopeptide 1-Mso,3-Met-CL6 — agonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/12467> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
@@ -9767,7 +9767,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12468/678/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: grosheimin — Agonist at TAS2R43 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: grosheimin — agonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_5547 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
@@ -9781,7 +9781,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12468/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: grosheimin — Agonist at TAS2R46 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: grosheimin — agonist at TAS2R46 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_5547 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -9795,7 +9795,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12469/678/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: bengalensol — Agonist at TAS2R43 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: bengalensol — agonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:102129367> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
@@ -9809,7 +9809,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12469/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: bengalensol — Agonist at TAS2R46 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: bengalensol — agonist at TAS2R46 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:102129367> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -9823,7 +9823,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12470/674/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: cyclamate — Antagonist at TAS2R31 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: cyclamate — antagonist at TAS2R31 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15964 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19113> ;
@@ -9837,7 +9837,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12470/678/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: cyclamate — Antagonist at TAS2R43 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: cyclamate — antagonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15964 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
@@ -9851,7 +9851,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12471/678/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 3-methylhexanal — Antagonist at TAS2R43 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 3-methylhexanal — antagonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_88822 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
@@ -9865,7 +9865,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12472/679/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 3&beta;-hydroxydihydrocostunolide — Antagonist at TAS2R46 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 3β-hydroxydihydrocostunolide — antagonist at TAS2R46 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:90471461> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -9879,7 +9879,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12495/682/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: goitrin — Agonist at TAS2R38 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: goitrin — agonist at TAS2R38 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_183227 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/9584> ;
@@ -9893,7 +9893,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12496/682/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: phenylthiocarbamide — Agonist at TAS2R38 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: phenylthiocarbamide — agonist at TAS2R38 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_46261 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/9584> ;
@@ -9907,7 +9907,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12497/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: (-)-Epicatechin — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: (-)-Epicatechin — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_90 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -9921,7 +9921,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12498/678/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: aloin — Agonist at TAS2R43 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: aloin — agonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_73222 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
@@ -9935,7 +9935,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12499/678/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: lactucopicrin — Agonist at TAS2R43 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: lactucopicrin — agonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_6360 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
@@ -9949,7 +9949,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12499/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: lactucopicrin — Agonist at TAS2R46 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: lactucopicrin — agonist at TAS2R46 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_6360 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -9963,11 +9963,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12544/507/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: RhTx — Activator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: RhTx — activator (activation) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/12544> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 6.28 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:26420335>,
@@ -9977,11 +9977,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12545/507/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: MRS-1477 — Allosteric modulator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: MRS-1477 — allosteric modulator (positive) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:9843337> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     dcterms:source <https://identifiers.org/pubmed:22005042>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=507> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -9989,11 +9989,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12546/507/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: s-RhTx — Allosteric modulator at TRPV1 (human). Potentiation of the effect of 10 nM capsaicin on channel activity" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: s-RhTx — allosteric modulator (positive) at TRPV1 (human). Potentiation of the effect of 10 nM capsaicin on channel activity" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/12546> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 6.05 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:36596769>,
@@ -10003,11 +10003,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12568/485/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: GDC-0334 — Channel blocker at TRPA1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: GDC-0334 — channel blocker (inhibition) at TRPA1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:122490062> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (inhibition)" ;
     obo:HTO_0000611 8.77 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:33620419>,
@@ -10017,11 +10017,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12755/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: mavatrep — Channel blocker at TRPV1 (human). Antagonism of capsaicin-induced hTRPV1 current in HEK293 cells by patch clamp assay" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: mavatrep — channel blocker (antagonist) at TRPV1 (human). Antagonism of capsaicin-induced hTRPV1 current in HEK293 cells by patch clamp assay" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:17751090> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (antagonist)" ;
     obo:HTO_0000611 7.64 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:25850459>,
@@ -10031,11 +10031,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12757/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: A-1165442 — Channel blocker at TRPV1 (human). Antagonism of capsaicin-induced activation of hTRPV1" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: A-1165442 — channel blocker (antagonist) at TRPV1 (human). Antagonism of capsaicin-induced activation of hTRPV1" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:46191567> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (antagonist)" ;
     obo:HTO_0000611 8.05 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:25100568>,
@@ -10045,11 +10045,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12895/485/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: nedizantrep — Antagonist at TRPA1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: nedizantrep — antagonist (inhibition) at TRPA1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_759872 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "antagonist" ;
+    obo:HTO_0000610 "antagonist (inhibition)" ;
     obo:HTO_0000611 8.03 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=12895>,
@@ -10059,11 +10059,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/13047/3104/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: thrombospondin 1 — None at CD36 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: thrombospondin 1 — none (binding) at CD36 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/13047> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1663> ;
-    obo:HTO_0000610 "none" ;
+    obo:HTO_0000610 "none (binding)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=13047>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=3104> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10071,11 +10071,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/13093/2599/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: salvianolic acid A — Inhibitor at CA4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: salvianolic acid A — inhibitor (inhibition) at CA4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_9017 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1375> ;
-    obo:HTO_0000610 "inhibitor" ;
+    obo:HTO_0000610 "inhibitor (inhibition)" ;
     obo:HTO_0000611 7.17 ;
     obo:HTO_0000612 "pKi" ;
     dcterms:source <https://identifiers.org/pubmed:26498393>,
@@ -10085,7 +10085,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/13326/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: compound 28.1 [PMID: 36847646] — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: compound 28.1 [PMID: 36847646] — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:167312460> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -10097,11 +10097,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/13326/668/2> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: compound 28.1 [PMID: 36847646] — Allosteric modulator at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: compound 28.1 [PMID: 36847646] — allosteric modulator (positive) at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:167312460> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 7.14 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:36847646>,
@@ -10111,7 +10111,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/13863/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: oligoporin D — Agonist at TAS2R46 (human). Determined in HEK 293T-G&alpga;16gust44 cells expressing hTAS2R46" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: oligoporin D — agonist at TAS2R46 (human). Determined in HEK 293T-G&alpga;16gust44 cells expressing hTAS2R46" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:175670498> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -10125,7 +10125,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/13864/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: infractopicrin — Agonist at TAS2R14 (human). Threshold= 1 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: infractopicrin — agonist at TAS2R14 (human). Threshold= 1 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:46228996> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -10137,7 +10137,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/13899/657/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: aspartame — Agonist at TAS1R2 (human). G-protein coupling determined using a cell-based calcium assay in cells co-expressing the G protein Gα15-Gust44 plus TAS1R2 and TAS1R3" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: aspartame — agonist at TAS1R2 (human). G-protein coupling determined using a cell-based calcium assay in cells co-expressing the G protein Gα15-Gust44 plus TAS1R2 and TAS1R3" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_195544 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14905> ;
@@ -10149,11 +10149,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/13900/658/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: lactisole — Allosteric modulator at TAS1R3 (human). Measuring inhibition of aspartame-induced sweet receptor activation" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: lactisole — allosteric modulator (negative) at TAS1R3 (human). Measuring inhibition of aspartame-induced sweet receptor activation" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_173971 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/15661> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (negative)" ;
     obo:HTO_0000611 4.19 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:30883570>,
@@ -10163,11 +10163,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/14009/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: nanobody Nb4 — Allosteric modulator at CASR (human). Determined in a IP1 assay" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: nanobody Nb4 — allosteric modulator (positive) at CASR (human). Determined in a IP1 assay" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/14009> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 6.70 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:39522703>,
@@ -10177,11 +10177,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/14010/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: nanobody NB32 — Allosteric modulator at CASR (human). Measuring intracellular Ca2+ mobilization" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: nanobody NB32 — allosteric modulator (negative) at CASR (human). Measuring intracellular Ca2+ mobilization" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/14010> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (negative)" ;
     obo:HTO_0000611 6.69 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:38154264>,
@@ -10191,7 +10191,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/14053/668/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: LF22 — Antagonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: LF22 — antagonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:176516520> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -10203,7 +10203,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/14054/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: tenofovir alafenamide — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: tenofovir alafenamide — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_90926 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -10215,7 +10215,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/14380/54/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: gosicalcetide — Agonist at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: gosicalcetide — agonist at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:177897105> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
@@ -10229,7 +10229,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2291/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: picrotoxinin — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: picrotoxinin — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_8206 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -10243,7 +10243,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2291/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: picrotoxinin — Agonist at TAS2R46 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: picrotoxinin — agonist at TAS2R46 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_8206 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -10257,11 +10257,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2330/500/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: clotrimazole — Channel blocker at TRPM8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: clotrimazole — channel blocker (none) at TRPM8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_3764 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=2330>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=500> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10269,11 +10269,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2346/507/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: H<sup>+</sup> — Activator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: H+ — activator (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15378 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (none)" ;
     obo:HTO_0000611 5.40 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=2346>,
@@ -10283,11 +10283,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2364/500/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: anandamide — Channel blocker at TRPM8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: anandamide — channel blocker (none) at TRPM8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:5281969> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=2364>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=500> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10295,11 +10295,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2364/507/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: anandamide — Activator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: anandamide — activator (activation) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:5281969> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 5.00 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:12761211>,
@@ -10309,11 +10309,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2364/507/2> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: anandamide — Activator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: anandamide — activator (agonist) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:5281969> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (agonist)" ;
     obo:HTO_0000611 5.90 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:10694225>,
@@ -10323,7 +10323,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2367/661/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: colchicine — Agonist at TAS2R4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: colchicine — agonist at TAS2R4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_27882 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14911> ;
@@ -10337,7 +10337,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2367/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: colchicine — Agonist at TAS2R46 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: colchicine — agonist at TAS2R46 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_27882 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -10351,11 +10351,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2418/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: acrolein — Activator at TRPA1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: acrolein — activator (agonist) at TRPA1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15368 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (agonist)" ;
     obo:HTO_0000611 5.30 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:16564016>,
@@ -10365,11 +10365,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2419/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: allicin — Activator at TRPA1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: allicin — activator (agonist) at TRPA1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_28411 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (agonist)" ;
     obo:HTO_0000611 5.10 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:16103371>,
@@ -10379,11 +10379,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2419/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: allicin — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: allicin — channel blocker (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_28411 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=2419>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=507> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10391,11 +10391,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2420/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: allyl isothiocyanate — Activator at TRPA1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: allyl isothiocyanate — activator (activation) at TRPA1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_73224 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 4.20 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:17164327>,
@@ -10405,11 +10405,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2422/507/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: camphor — Activator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: camphor — activator (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_36773 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=2422>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=507> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10417,11 +10417,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2424/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: &Delta;<sup>9</sup>-tetrahydrocannabinol — Activator at TRPA1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: Δ9-tetrahydrocannabinol — activator (agonist) at TRPA1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_66964 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (agonist)" ;
     obo:HTO_0000611 4.90 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:14712238>,
@@ -10431,11 +10431,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2424/500/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: &Delta;<sup>9</sup>-tetrahydrocannabinol — Channel blocker at TRPM8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: Δ9-tetrahydrocannabinol — channel blocker (none) at TRPM8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_66964 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=2424>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=500> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10443,13 +10443,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2430/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: (-)-menthol — Activator at TRPA1 (human). Calcium imaging, patch clamp" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: (-)-menthol — activator (partial agonist) at TRPA1 (human). Calcium imaging, patch clamp" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15409 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (partial agonist)" ;
     obo:HTO_0000611 4.25 ;
-    obo:HTO_0000612 "pEC50" ;
+    obo:HTO_0000612 "pEC50 (midpoint of range 4.0–4.5)" ;
     dcterms:source <https://identifiers.org/pubmed:17855602>,
         <https://identifiers.org/pubmed:18815250>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=485> ;
@@ -10459,11 +10459,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2430/500/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: (-)-menthol — Activator at TRPM8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: (-)-menthol — activator (none) at TRPM8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15409 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (none)" ;
     obo:HTO_0000611 4.60 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:15306801>,
@@ -10473,11 +10473,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2432/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: ruthenium red — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: ruthenium red — channel blocker (antagonist) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:656819> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (antagonist)" ;
     obo:HTO_0000611 7.00 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:11226139>,
@@ -10487,13 +10487,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2432/507/2> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: ruthenium red — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: ruthenium red — channel blocker (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:656819> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     obo:HTO_0000611 6.85 ;
-    obo:HTO_0000612 "pIC50" ;
+    obo:HTO_0000612 "pIC50 (midpoint of range 6.7–7.0)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=2432>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=507> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10501,11 +10501,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2433/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 2-APB — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 2-APB — channel blocker (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_131184 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=2433>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=507> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10513,11 +10513,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2434/500/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: La<sup>3+</sup> — Channel blocker at TRPM8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: La3+ — channel blocker (none) at TRPM8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_49701 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=2434>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=500> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10525,11 +10525,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2440/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: Cd<sup>2+</sup> — Activator at TRPA1 (human). Sodium and calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: Cd2+ — activator (activation) at TRPA1 (human). Sodium and calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:31193> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 5.85 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:19416844>,
@@ -10541,11 +10541,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2443/500/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: ACAA — Channel blocker at TRPM8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: ACAA — channel blocker (none) at TRPM8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_139349 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=2443>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=500> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10553,7 +10553,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2447/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: flufenamic acid — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: flufenamic acid — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_42638 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -10569,11 +10569,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2460/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: BCTC — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: BCTC — channel blocker (antagonist) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_190962 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (antagonist)" ;
     obo:HTO_0000611 7.50 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:24055075>,
@@ -10583,11 +10583,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2461/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: capsazepine — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: capsazepine — channel blocker (antagonist) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_70773 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (antagonist)" ;
     obo:HTO_0000611 7.40 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:11226139>,
@@ -10597,11 +10597,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2486/507/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: capsaicin — Activator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: capsaicin — activator (agonist) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_3374 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (agonist)" ;
     obo:HTO_0000611 7.50 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:15306801>,
@@ -10611,11 +10611,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2488/507/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: olvanil — Activator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: olvanil — activator (agonist) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_177616 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (agonist)" ;
     obo:HTO_0000611 7.70 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:11301059>,
@@ -10625,13 +10625,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2489/507/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: piperine — Activator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: piperine — activator (agonist) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_28821 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (agonist)" ;
     obo:HTO_0000611 4.70 ;
-    obo:HTO_0000612 "pEC50" ;
+    obo:HTO_0000612 "pEC50 (midpoint of range 4.400000095367432–5.0)" ;
     dcterms:source <https://identifiers.org/pubmed:15685214>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=507> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10639,11 +10639,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2491/507/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: resiniferatoxin — Activator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: resiniferatoxin — activator (agonist) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_8809 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (agonist)" ;
     obo:HTO_0000611 8.40 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:11301059>,
@@ -10653,11 +10653,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2494/507/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: diphenylboronic anhydride — Activator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: diphenylboronic anhydride — activator (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:596810> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=2494>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=507> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10665,11 +10665,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2499/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: thymol — Activator at TRPA1 (human). FLIPR calcium influx assay" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: thymol — activator (activation) at TRPA1 (human). FLIPR calcium influx assay" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_27607 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 4.70 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:18334983>,
@@ -10679,7 +10679,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2510/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: quinine — Agonist at TAS2R14 (human). Threshold=10 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: quinine — agonist at TAS2R14 (human). Threshold=10 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15854 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -10691,7 +10691,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2510/676/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: quinine — Agonist at TAS2R40 (human). Threshold=10 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: quinine — agonist at TAS2R40 (human). Threshold=10 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15854 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18885> ;
@@ -10703,11 +10703,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2585/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: nicotine — Activator at TRPA1 (human). Patch clamp" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: nicotine — activator (activation) at TRPA1 (human). Patch clamp" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_17688 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 4.80 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:19749751>,
@@ -10717,11 +10717,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/265/500/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 5-benzyloxytryptamine — Channel blocker at TRPM8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 5-benzyloxytryptamine — channel blocker (none) at TRPM8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:89576> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=265>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=500> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10729,11 +10729,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2806/127/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: myristic acid — Agonist at FFAR4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: myristic acid — agonist (full agonist) at FFAR4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_28875 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19061> ;
-    obo:HTO_0000610 "agonist" ;
+    obo:HTO_0000610 "agonist (full agonist)" ;
     obo:HTO_0000611 5.20 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:22282525>,
@@ -10743,7 +10743,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2826/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: genistein — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: genistein — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_28088 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -10757,7 +10757,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2826/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: genistein — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: genistein — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_28088 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -10771,7 +10771,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/328/665/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: pirenzepine — Agonist at TAS2R9 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: pirenzepine — agonist at TAS2R9 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_8247 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14917> ;
@@ -10785,11 +10785,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/33/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: apomorphine — Activator at TRPA1 (human). Calcium imaging, patch clamp" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: apomorphine — activator (activation) at TRPA1 (human). Calcium imaging, patch clamp" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_48538 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 5.10 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:23220749>,
@@ -10799,11 +10799,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/3308/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: cinacalcet — Allosteric modulator at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: cinacalcet — allosteric modulator (positive) at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_48390 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 7.30 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:14593085>,
@@ -10813,13 +10813,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/3308/54/2> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: cinacalcet — Allosteric modulator at CASR (human). Ca<sup>2+</sup><sub>i</sub> release" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: cinacalcet — allosteric modulator (positive) at CASR (human). Ca<sup>2+</sup><sub>i</sub> release" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_48390 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 6.25 ;
-    obo:HTO_0000612 "pKB" ;
+    obo:HTO_0000612 "pKB (midpoint of range 5.900000095367432–6.599999904632568)" ;
     dcterms:source <https://identifiers.org/pubmed:22210744>,
         <https://identifiers.org/pubmed:23372019>,
         <https://identifiers.org/pubmed:25220431>,
@@ -10833,11 +10833,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/3390/507/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 5S-HETE — Activator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 5S-HETE — activator (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_28209 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=3390>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=507> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10845,7 +10845,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/347/666/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: strychnine — Agonist at TAS2R10 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: strychnine — agonist at TAS2R10 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_28973 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14918> ;
@@ -10859,7 +10859,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/347/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: strychnine — Agonist at TAS2R46 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: strychnine — agonist at TAS2R46 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_28973 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -10873,13 +10873,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/3947/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: AC265347 — Allosteric modulator at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: AC265347 — allosteric modulator (positive) at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:52943938> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 7.85 ;
-    obo:HTO_0000612 "pEC50" ;
+    obo:HTO_0000612 "pEC50 (midpoint of range 7.599999904632568–8.100000381469727)" ;
     dcterms:source <https://identifiers.org/pubmed:21239511>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=54> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10887,13 +10887,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/3947/54/2> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: AC265347 — Allosteric modulator at CASR (human). Ca<sup>2+</sup><sub>i</sub> release" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: AC265347 — allosteric modulator (positive) at CASR (human). Ca<sup>2+</sup><sub>i</sub> release" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:52943938> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 6.35 ;
-    obo:HTO_0000612 "pKB" ;
+    obo:HTO_0000612 "pKB (midpoint of range 6.300000190734863–6.400000095367432)" ;
     dcterms:source <https://identifiers.org/pubmed:25220431>,
         <https://identifiers.org/pubmed:27002221>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=54> ;
@@ -10903,11 +10903,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4076/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: [<sup>3</sup>H]A778317 — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: [3H]A778317 — channel blocker (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:53321936> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     obo:HTO_0000611 8.50 ;
     obo:HTO_0000612 "pKd" ;
     dcterms:source <https://identifiers.org/pubmed:17660385>,
@@ -10917,11 +10917,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4091/507/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: [<sup>3</sup>H]resiniferatoxin — Activator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: [3H]resiniferatoxin — activator (activation) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_8809 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=4091>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=507> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -10929,11 +10929,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4109/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 5'-iodoresiniferatoxin — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 5'-iodoresiniferatoxin — channel blocker (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:6324614> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     obo:HTO_0000611 8.40 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=4109>,
@@ -10943,11 +10943,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4110/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 6-iodo-nordihydrocapsaicin — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 6-iodo-nordihydrocapsaicin — channel blocker (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:24881008> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     obo:HTO_0000611 8.00 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=4110>,
@@ -10957,11 +10957,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4117/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: A425619 — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: A425619 — channel blocker (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:8068410> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     obo:HTO_0000611 8.30 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:15837819>,
@@ -10971,7 +10971,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/412/674/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: sakuranetin — Antagonist at TAS2R31 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: sakuranetin — antagonist at TAS2R31 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_28927 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19113> ;
@@ -10985,11 +10985,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4120/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: A778317 — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: A778317 — channel blocker (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:17757384> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     obo:HTO_0000611 8.30 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:17660385>,
@@ -10999,11 +10999,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4129/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: AMG517 — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: AMG517 — channel blocker (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_748783 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     obo:HTO_0000611 9.00 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:20307063>,
@@ -11013,11 +11013,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4132/500/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: AMTB — Channel blocker at TRPM8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: AMTB — channel blocker (none) at TRPM8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:16095384> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     dcterms:source <https://identifiers.org/pubmed:18562636>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=500> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -11025,11 +11025,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4134/485/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: AP18 — Channel blocker at TRPA1 (human). Fluorometric Imaging Plate Reader (FLIRP) calcium-influx assay" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: AP18 — channel blocker (inhibition) at TRPA1 (human). Fluorometric Imaging Plate Reader (FLIRP) calcium-influx assay" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:9584673> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (inhibition)" ;
     obo:HTO_0000611 5.50 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:18086313>,
@@ -11039,11 +11039,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4134/485/2> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: AP18 — Gating inhibitor at TRPA1 (human). Fluorometric Imaging Plate Reader (FLIRP) calcium-influx assay" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: AP18 — gating inhibitor (inhibition) at TRPA1 (human). Fluorometric Imaging Plate Reader (FLIRP) calcium-influx assay" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:9584673> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "gating inhibitor" ;
+    obo:HTO_0000610 "gating inhibitor (inhibition)" ;
     obo:HTO_0000611 5.51 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:18086313>,
@@ -11053,11 +11053,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4158/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: chlorobenzylidene malononitrile — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: chlorobenzylidene malononitrile — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_188626 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 6.70 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:18501939>,
@@ -11067,11 +11067,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4164/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: Cu<sup>2+</sup> — Activator at TRPA1 (human). Sodium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: Cu2+ — activator (activation) at TRPA1 (human). Sodium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/4164> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 5.89 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:19416844>,
@@ -11083,11 +11083,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4211/485/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: HC030031 — Gating inhibitor at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: HC030031 — gating inhibitor (inhibition) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_232895 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "gating inhibitor" ;
+    obo:HTO_0000610 "gating inhibitor (inhibition)" ;
     obo:HTO_0000611 5.20 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:17686976>,
@@ -11097,11 +11097,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4228/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: JNJ17203212 — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: JNJ17203212 — channel blocker (antagonist) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:11339118> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (antagonist)" ;
     obo:HTO_0000611 7.80 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:15771431>,
@@ -11111,11 +11111,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4261/500/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: NADA — Channel blocker at TRPM8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: NADA — channel blocker (none) at TRPM8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_31231 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=4261>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=500> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -11123,11 +11123,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4261/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: NADA — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: NADA — channel blocker (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_31231 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=4261>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=507> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -11135,11 +11135,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4270/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: NPPB — Activator at TRPA1 (human). FLIPR calcium influx assay" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: NPPB — activator (activation) at TRPA1 (human). FLIPR calcium influx assay" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_34457 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 6.49 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:20226176>,
@@ -11149,11 +11149,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4283/507/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: phenylacetylrinvanil — Activator at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: phenylacetylrinvanil — activator (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:57340639> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (none)" ;
     dcterms:source <https://identifiers.org/pubmed:15356216>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=507> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -11161,7 +11161,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4285/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: phloretin — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: phloretin — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_17276 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -11175,7 +11175,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4285/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: phloretin — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: phloretin — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_17276 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -11189,11 +11189,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4309/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: SB366791 — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: SB366791 — channel blocker (none) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:667594> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (none)" ;
     obo:HTO_0000611 8.24 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:14654105>,
@@ -11203,11 +11203,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4310/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: SB452533 — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: SB452533 — channel blocker (antagonist) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:9842609> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (antagonist)" ;
     obo:HTO_0000611 7.70 ;
     obo:HTO_0000612 "pKB" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=4310>,
@@ -11217,11 +11217,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4311/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: SB705498 — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: SB705498 — channel blocker (antagonist) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_748743 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (antagonist)" ;
     obo:HTO_0000611 7.10 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:17392405>,
@@ -11231,11 +11231,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4339/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: URB597 — Activator at TRPA1 (human). Fluorometric Imaging Plate Reader (FLIRP) calcium-influx assay" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: URB597 — activator (agonist) at TRPA1 (human). Fluorometric Imaging Plate Reader (FLIRP) calcium-influx assay" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_188061 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (agonist)" ;
     obo:HTO_0000611 4.60 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:17314320>,
@@ -11245,7 +11245,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4357/669/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: probenecid — Antagonist at TAS2R16 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: probenecid — antagonist at TAS2R16 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_8426 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14921> ;
@@ -11259,7 +11259,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4357/682/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: probenecid — Antagonist at TAS2R38 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: probenecid — antagonist at TAS2R38 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_8426 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/9584> ;
@@ -11273,7 +11273,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4548/659/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: taurolithocholic acid-3-sulphate — Agonist at TAS2R1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: taurolithocholic acid-3-sulphate — agonist at TAS2R1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_36259 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14909> ;
@@ -11285,7 +11285,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4548/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: taurolithocholic acid-3-sulphate — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: taurolithocholic acid-3-sulphate — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_36259 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -11297,7 +11297,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4548/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: taurolithocholic acid-3-sulphate — Agonist at TAS2R46 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: taurolithocholic acid-3-sulphate — agonist at TAS2R46 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_36259 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -11309,7 +11309,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/4811/665/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: procainamide — Agonist at TAS2R9 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: procainamide — agonist at TAS2R9 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_8428 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14917> ;
@@ -11323,7 +11323,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/5215/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: luteolin — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: luteolin — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15864 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -11337,7 +11337,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/5215/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: luteolin — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: luteolin — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15864 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -11351,7 +11351,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/5344/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: (-)-&alpha;-thujone — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: (-)-α-thujone — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_9577 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -11365,7 +11365,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/5432/674/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: saccharin — Agonist at TAS2R31 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: saccharin — agonist at TAS2R31 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_32111 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19113> ;
@@ -11379,7 +11379,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/5432/678/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: saccharin — Agonist at TAS2R43 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: saccharin — agonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_32111 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
@@ -11393,7 +11393,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/5535/660/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: chloroquine — Agonist at TAS2R3 (human). Threshold=10 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: chloroquine — agonist at TAS2R3 (human). Threshold=10 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_3638 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14910> ;
@@ -11405,11 +11405,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/5587/127/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: NCG21 — Agonist at FFAR4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: NCG21 — agonist (full agonist) at FFAR4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:25098573> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19061> ;
-    obo:HTO_0000610 "agonist" ;
+    obo:HTO_0000610 "agonist (full agonist)" ;
     obo:HTO_0000611 5.92 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:19007110>,
@@ -11419,11 +11419,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/5588/127/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: grifolic acid — Agonist at FFAR4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: grifolic acid — agonist (partial agonist) at FFAR4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:9976563> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19061> ;
-    obo:HTO_0000610 "agonist" ;
+    obo:HTO_0000610 "agonist (partial agonist)" ;
     obo:HTO_0000611 4.95 ;
     obo:HTO_0000612 "pA2" ;
     dcterms:source <https://identifiers.org/pubmed:19471906>,
@@ -11433,11 +11433,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/5589/127/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: grifolic acid methyl ether — Agonist at FFAR4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: grifolic acid methyl ether — agonist (partial agonist) at FFAR4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:11531145> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19061> ;
-    obo:HTO_0000610 "agonist" ;
+    obo:HTO_0000610 "agonist (partial agonist)" ;
     obo:HTO_0000611 5.01 ;
     obo:HTO_0000612 "pA2" ;
     dcterms:source <https://identifiers.org/pubmed:19471906>,
@@ -11449,11 +11449,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6276/485/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: TCS 5861528 — Gating inhibitor at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: TCS 5861528 — gating inhibitor (inhibition) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:2873523> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "gating inhibitor" ;
+    obo:HTO_0000610 "gating inhibitor (inhibition)" ;
     obo:HTO_0000611 4.80 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:19512877>,
@@ -11463,11 +11463,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6277/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: acetaldehyde — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: acetaldehyde — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15343 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 4.10 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:17970723>,
@@ -11477,11 +11477,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6280/485/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: A-967079 — Channel blocker at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: A-967079 — channel blocker (inhibition) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:42641861> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (inhibition)" ;
     obo:HTO_0000611 7.20 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:21402443>,
@@ -11491,11 +11491,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6281/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: salirasib — Activator at TRPA1 (human). FLIPR calcium-influx assay" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: salirasib — activator (activation) at TRPA1 (human). FLIPR calcium-influx assay" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_177460 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 5.30 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:18171730>,
@@ -11505,11 +11505,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6285/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: omega-chloroacetophenone — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: omega-chloroacetophenone — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:10757> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 6.60 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:18501939>,
@@ -11519,11 +11519,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6287/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: isovelleral — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: isovelleral — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_6070 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 6.30 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:18550530>,
@@ -11533,11 +11533,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6290/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: methyl isocyanate — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: methyl isocyanate — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_59059 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 4.60 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:19036859>,
@@ -11547,11 +11547,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6291/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 1,6-hexamethylene diisocyanate — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 1,6-hexamethylene diisocyanate — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_53578 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 5.60 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:19036859>,
@@ -11561,11 +11561,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6292/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: chloropicrin — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: chloropicrin — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_39285 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 6.70 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:19036859>,
@@ -11575,11 +11575,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6293/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: bromoacetone — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: bromoacetone — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_51845 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 6.00 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:19036859>,
@@ -11589,11 +11589,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6294/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: benzyl bromide — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: benzyl bromide — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_59858 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 4.90 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:19036859>,
@@ -11603,11 +11603,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6295/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: dibutyl phthalate — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: dibutyl phthalate — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_34687 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 4.60 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:19135264>,
@@ -11617,11 +11617,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6296/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: nitrooleic acid — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: nitrooleic acid — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_86329 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 5.70 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:19171673>,
@@ -11631,11 +11631,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6297/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: O<sub>3</sub> — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: O3 — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_25812 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 5.50 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:20008466>,
@@ -11645,11 +11645,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6298/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 1'-acetoxychavicol acetate — Activator at TRPA1 (human). FlexStation 2 Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 1'-acetoxychavicol acetate — activator (activation) at TRPA1 (human). FlexStation 2 Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_469 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 6.80 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:20699565>,
@@ -11659,7 +11659,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6300/678/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: citronellal — Antagonist at TAS2R43 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: citronellal — antagonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_47856 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
@@ -11673,11 +11673,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6302/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: artepillin C — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: artepillin C — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:5472440> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 5.74 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:23133611>,
@@ -11687,13 +11687,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6303/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: methylglyoxal — Activator at TRPA1 (human). Calcium imaging, patch clamp" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: methylglyoxal — activator (activation) at TRPA1 (human). Calcium imaging, patch clamp" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_17158 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 4.25 ;
-    obo:HTO_0000612 "pEC50" ;
+    obo:HTO_0000612 "pEC50 (midpoint of range 2.5–6.0)" ;
     dcterms:source <https://identifiers.org/pubmed:22133672>,
         <https://identifiers.org/pubmed:22701540>,
         <https://identifiers.org/pubmed:22740698>,
@@ -11705,11 +11705,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6306/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: auranofin — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: auranofin — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:70788951> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 6.00 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:23220116>,
@@ -11719,11 +11719,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6307/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: benzoquinone — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: benzoquinone — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_16509 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 6.40 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:22109525>,
@@ -11733,11 +11733,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6308/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: oleocanthal — Activator at TRPA1 (human). Patch clamp" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: oleocanthal — activator (activation) at TRPA1 (human). Patch clamp" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:11652416> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 5.60 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:21248124>,
@@ -11747,11 +11747,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6309/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: PF-4840154 — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: PF-4840154 — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:53380803> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 7.60 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:21741838>,
@@ -11761,11 +11761,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6347/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: AMG 9810 — Channel blocker at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: AMG 9810 — channel blocker (inhibition) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:680502> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "channel blocker" ;
+    obo:HTO_0000610 "channel blocker (inhibition)" ;
     obo:HTO_0000611 7.80 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:15615864>,
@@ -11775,7 +11775,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6412/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: vanillin — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: vanillin — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_18346 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -11789,7 +11789,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6412/671/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: vanillin — Agonist at TAS2R20 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: vanillin — agonist at TAS2R20 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_18346 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19109> ;
@@ -11803,7 +11803,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6412/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: vanillin — Agonist at TAS2R39 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: vanillin — agonist at TAS2R39 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_18346 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -11817,11 +11817,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6472/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: dibenzoxazepine — Activator at TRPA1 (human). Calcium imaging" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: dibenzoxazepine — activator (activation) at TRPA1 (human). Calcium imaging" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:9213> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 7.20 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:18501939>,
@@ -11831,11 +11831,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6473/485/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: morphanthridine — Activator at TRPA1 (human). Patch clamp" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: morphanthridine — activator (activation) at TRPA1 (human). Patch clamp" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:10878016> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/497> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (activation)" ;
     obo:HTO_0000611 7.10 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:18501939>,
@@ -11845,7 +11845,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6510/661/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: azithromycin — Agonist at TAS2R4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: azithromycin — agonist at TAS2R4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_2955 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14911> ;
@@ -11859,7 +11859,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6649/682/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: methimazole — Agonist at TAS2R38 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: methimazole — agonist at TAS2R38 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_50673 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/9584> ;
@@ -11873,7 +11873,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6650/682/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: propylthiouracil — Agonist at TAS2R38 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: propylthiouracil — agonist at TAS2R38 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_8502 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/9584> ;
@@ -11887,11 +11887,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6784/500/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: tacrolimus — Activator at TRPM8 (human). FURA2AM experiments, human TRPM8" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: tacrolimus — activator (agonist) at TRPM8 (human). FURA2AM experiments, human TRPM8" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_61049 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
-    obo:HTO_0000610 "activator" ;
+    obo:HTO_0000610 "activator (agonist)" ;
     obo:HTO_0000611 4.85 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:30545944>,
@@ -11901,13 +11901,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6792/2599/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: acetazolamide — Inhibitor at CA4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: acetazolamide — inhibitor (inhibition) at CA4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_27690 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1375> ;
-    obo:HTO_0000610 "inhibitor" ;
+    obo:HTO_0000610 "inhibitor (inhibition)" ;
     obo:HTO_0000611 7.37 ;
-    obo:HTO_0000612 "pKi" ;
+    obo:HTO_0000612 "pKi (midpoint of range 7.130000114440918–7.599999904632568)" ;
     dcterms:source <https://identifiers.org/pubmed:15603956>,
         <https://identifiers.org/pubmed:20605094>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=2599> ;
@@ -11917,11 +11917,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6807/2599/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: diclofenamide — Inhibitor at CA4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: diclofenamide — inhibitor (inhibition) at CA4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_101085 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1375> ;
-    obo:HTO_0000610 "inhibitor" ;
+    obo:HTO_0000610 "inhibitor (inhibition)" ;
     obo:HTO_0000611 4.82 ;
     obo:HTO_0000612 "pKi" ;
     dcterms:source <https://identifiers.org/pubmed:17125255>,
@@ -11931,11 +11931,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6828/2599/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: methazolamide — Inhibitor at CA4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: methazolamide — inhibitor (inhibition) at CA4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:4100> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1375> ;
-    obo:HTO_0000610 "inhibitor" ;
+    obo:HTO_0000610 "inhibitor (inhibition)" ;
     obo:HTO_0000611 7.62 ;
     obo:HTO_0000612 "pKi" ;
     dcterms:source <https://identifiers.org/pubmed:16039848>,
@@ -11945,11 +11945,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6849/2599/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: topiramate — Inhibitor at CA4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: topiramate — inhibitor (inhibition) at CA4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_63631 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1375> ;
-    obo:HTO_0000610 "inhibitor" ;
+    obo:HTO_0000610 "inhibitor (inhibition)" ;
     obo:HTO_0000611 7.37 ;
     obo:HTO_0000612 "pKi" ;
     dcterms:source <https://identifiers.org/pubmed:16039848>,
@@ -11959,7 +11959,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6953/659/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: dextromethorphan — Agonist at TAS2R1 (human). Threshold=10 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: dextromethorphan — agonist at TAS2R1 (human). Threshold=10 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_4470 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14909> ;
@@ -11971,7 +11971,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/7002/662/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: epigallocatechin-3-gallate — Agonist at TAS2R5 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: epigallocatechin-3-gallate — agonist at TAS2R5 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_4806 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14912> ;
@@ -11985,11 +11985,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/707/54/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: Ca<sup>2+</sup> — Agonist at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: Ca2+ — agonist (full agonist) at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://w3id.org/hto/data/compound/gtopdb/707> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "agonist" ;
+    obo:HTO_0000610 "agonist (full agonist)" ;
     obo:HTO_0000611 2.40 ;
     obo:HTO_0000612 "pKd" ;
     dcterms:source <https://identifiers.org/pubmed:7531693>,
@@ -11999,7 +11999,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/7074/674/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: famotidine — Agonist at TAS2R31 (human). Threshold=300 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: famotidine — agonist at TAS2R31 (human). Threshold=300 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_4975 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19113> ;
@@ -12011,11 +12011,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/710/54/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: spermine — Agonist at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: spermine — agonist (full agonist) at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15746 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "agonist" ;
+    obo:HTO_0000610 "agonist (full agonist)" ;
     obo:HTO_0000611 3.50 ;
     obo:HTO_0000612 "pKd" ;
     dcterms:source <https://identifiers.org/pubmed:9357776>,
@@ -12025,7 +12025,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/712/54/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: compound (S)-3h [PMID: 15686947] — Antagonist at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: compound (S)-3h [PMID: 15686947] — antagonist at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:11710462> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
@@ -12039,7 +12039,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/713/54/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 2-methyl-3-phenethyl-3H-pyrimidin-4-one — Antagonist at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 2-methyl-3-phenethyl-3H-pyrimidin-4-one — antagonist at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:135515453> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
@@ -12053,11 +12053,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/714/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: calhex 231 — Allosteric modulator at CASR (human). Inhibition of 9mM Ca<sup>2+</sup><sub>o</sub>-mediated IP accumulation" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: calhex 231 — allosteric modulator (negative) at CASR (human). Inhibition of 9mM Ca<sup>2+</sup><sub>o</sub>-mediated IP accumulation" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:11849514> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (negative)" ;
     obo:HTO_0000611 6.40 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:14506236>,
@@ -12067,11 +12067,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/7147/2599/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: chlorthalidone — Inhibitor at CA4 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: chlorthalidone — inhibitor (inhibition) at CA4 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_3654 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1375> ;
-    obo:HTO_0000610 "inhibitor" ;
+    obo:HTO_0000610 "inhibitor (inhibition)" ;
     obo:HTO_0000611 6.71 ;
     obo:HTO_0000612 "pKi" ;
     dcterms:source <https://identifiers.org/pubmed:19119014>,
@@ -12081,13 +12081,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/716/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: NPS 2143 — Allosteric modulator at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: NPS 2143 — allosteric modulator (negative) at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:6918446> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (negative)" ;
     obo:HTO_0000611 7.25 ;
-    obo:HTO_0000612 "pIC50" ;
+    obo:HTO_0000612 "pIC50 (midpoint of range 7.099999904632568–7.400000095367432)" ;
     dcterms:source <https://identifiers.org/pubmed:11561095>,
         <https://identifiers.org/pubmed:15686947>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=54> ;
@@ -12097,13 +12097,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/716/54/2> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: NPS 2143 — Allosteric modulator at CASR (human). Ca<sup>2+</sup><sub>i</sub> release" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: NPS 2143 — allosteric modulator (negative) at CASR (human). Ca<sup>2+</sup><sub>i</sub> release" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:6918446> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (negative)" ;
     obo:HTO_0000611 6.45 ;
-    obo:HTO_0000612 "pKB" ;
+    obo:HTO_0000612 "pKB (midpoint of range 6.199999809265137–6.699999809265137)" ;
     dcterms:source <https://identifiers.org/pubmed:22210744>,
         <https://identifiers.org/pubmed:23372019>,
         <https://identifiers.org/pubmed:27002221>,
@@ -12115,7 +12115,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/7163/667/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: diphenidol — Agonist at TAS2R13 (human). Threshold=30 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: diphenidol — agonist at TAS2R13 (human). Threshold=30 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_4638 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14919> ;
@@ -12127,7 +12127,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/7163/671/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: diphenidol — Agonist at TAS2R20 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: diphenidol — agonist at TAS2R20 (human). Threshold=100 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_4638 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19109> ;
@@ -12139,13 +12139,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/717/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: L-tryptophan — Allosteric modulator at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: L-tryptophan — allosteric modulator (positive) at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_16828 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 3.50 ;
-    obo:HTO_0000612 "pKd" ;
+    obo:HTO_0000612 "pKd (midpoint of range 2.6–4.4)" ;
     dcterms:source <https://identifiers.org/pubmed:10781086>,
         <https://identifiers.org/pubmed:15234970>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=54> ;
@@ -12155,11 +12155,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/718/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: tecalcet — Allosteric modulator at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: tecalcet — allosteric modulator (positive) at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_748282 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 6.50 ;
     obo:HTO_0000612 "pKd" ;
     dcterms:source <https://identifiers.org/pubmed:9520489>,
@@ -12169,13 +12169,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/718/54/2> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: tecalcet — Allosteric modulator at CASR (human). Ca<sup>2+</sup><sub>i</sub> release" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: tecalcet — allosteric modulator (positive) at CASR (human). Ca<sup>2+</sup><sub>i</sub> release" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_748282 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 6.40 ;
-    obo:HTO_0000612 "pKB" ;
+    obo:HTO_0000612 "pKB (midpoint of range 6.199999809265137–6.599999904632568)" ;
     dcterms:source <https://identifiers.org/pubmed:22210744>,
         <https://identifiers.org/pubmed:25220431>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=54> ;
@@ -12185,11 +12185,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/719/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: calindol — Allosteric modulator at CASR (human). Ca<sup>2+</sup><sub>i</sub> release" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: calindol — allosteric modulator (positive) at CASR (human). Ca<sup>2+</sup><sub>i</sub> release" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:9882793> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 6.30 ;
     obo:HTO_0000612 "pKB" ;
     dcterms:source <https://identifiers.org/pubmed:25220431>,
@@ -12199,13 +12199,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/719/54/2> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: calindol — Allosteric modulator at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: calindol — allosteric modulator (positive) at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:9882793> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 6.25 ;
-    obo:HTO_0000612 "pKd" ;
+    obo:HTO_0000612 "pKd (midpoint of range 6.0–6.5)" ;
     dcterms:source <https://identifiers.org/pubmed:14976203>,
         <https://identifiers.org/pubmed:15149704>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=54> ;
@@ -12215,7 +12215,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/7608/663/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: cromoglicic acid — Agonist at TAS2R7 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: cromoglicic acid — agonist at TAS2R7 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_59773 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14913> ;
@@ -12229,7 +12229,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/7608/671/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: cromoglicic acid — Agonist at TAS2R20 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: cromoglicic acid — agonist at TAS2R20 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_59773 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19109> ;
@@ -12243,11 +12243,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/7820/507/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: AZD1386 — Inhibitor at TRPV1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: AZD1386 — inhibitor (inhibition) at TRPV1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:24752296> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/12716> ;
-    obo:HTO_0000610 "inhibitor" ;
+    obo:HTO_0000610 "inhibitor (inhibition)" ;
     obo:HTO_0000611 7.60 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=7820>,
@@ -12257,11 +12257,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/8375/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: etelcalcetide — Allosteric modulator at CASR (human). Measuring ligand induced IP<sub>1</sub> accumulation." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: etelcalcetide — allosteric modulator (positive) at CASR (human). Measuring ligand induced IP<sub>1</sub> accumulation." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_134700 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 4.60 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:23674604>,
@@ -12271,7 +12271,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/8418/127/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: compound A [PMID 24997608] — Agonist at FFAR4 (human). Fluorometric calcium assay using FLIPR methodology." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: compound A [PMID 24997608] — agonist at FFAR4 (human). Fluorometric calcium assay using FLIPR methodology." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:73777063> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19061> ;
@@ -12285,7 +12285,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/86/666/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: haloperidol — Agonist at TAS2R10 (human). Threshold=30 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: haloperidol — agonist at TAS2R10 (human). Threshold=30 &mu;M" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_5613 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14918> ;
@@ -12297,7 +12297,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/8741/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: resveratrol — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: resveratrol — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:445154> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -12311,7 +12311,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/8804/659/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: ritonavir — Agonist at TAS2R1 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: ritonavir — agonist at TAS2R1 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_45409 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14909> ;
@@ -12323,7 +12323,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/8804/664/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: ritonavir — Agonist at TAS2R8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: ritonavir — agonist at TAS2R8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_45409 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14915> ;
@@ -12335,7 +12335,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/8804/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: ritonavir — Agonist at TAS2R14 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: ritonavir — agonist at TAS2R14 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_45409 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -12347,11 +12347,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/9042/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: evocalcet — Allosteric modulator at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: evocalcet — allosteric modulator (positive) at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_757091 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (positive)" ;
     obo:HTO_0000611 7.03 ;
     obo:HTO_0000612 "pEC50" ;
     dcterms:source <https://identifiers.org/pubmed:29724589>,
@@ -12361,7 +12361,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/9112/674/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: GIV3727 — Antagonist at TAS2R31 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: GIV3727 — antagonist at TAS2R31 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:25099817> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19113> ;
@@ -12375,7 +12375,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/9112/676/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: GIV3727 — Antagonist at TAS2R40 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: GIV3727 — antagonist at TAS2R40 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:25099817> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18885> ;
@@ -12389,7 +12389,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/9112/678/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: GIV3727 — Antagonist at TAS2R43 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: GIV3727 — antagonist at TAS2R43 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:25099817> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18875> ;
@@ -12403,13 +12403,13 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/9473/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: ronacaleret — Allosteric modulator at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: ronacaleret — allosteric modulator (negative) at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_749219 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (negative)" ;
     obo:HTO_0000611 6.65 ;
-    obo:HTO_0000612 "pIC50" ;
+    obo:HTO_0000612 "pIC50 (midpoint of range 6.5–6.800000190734863)" ;
     dcterms:source <https://identifiers.org/pubmed:19442519>,
         <https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=54> ;
     prov:wasAttributedTo <https://w3id.org/hto/data/agent/gtopdb> ;
@@ -12417,11 +12417,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/9474/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: encaleret — Allosteric modulator at CASR (human). Inhibition of 5 mM Ca<sup>2+</sup>-mediated luciferase reporter activity" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: encaleret — allosteric modulator (negative) at CASR (human). Inhibition of 5 mM Ca<sup>2+</sup>-mediated luciferase reporter activity" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_749959 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (negative)" ;
     obo:HTO_0000611 7.90 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:24900301>,
@@ -12431,11 +12431,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/9475/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: ATF936 — Allosteric modulator at CASR (human). Inhibition of 2.5 mM Ca<sup>2+</sup>-mediated Ca<sup>2+</sup><sub>i</sub> release" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: ATF936 — allosteric modulator (negative) at CASR (human). Inhibition of 2.5 mM Ca<sup>2+</sup>-mediated Ca<sup>2+</sup><sub>i</sub> release" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:10158373> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (negative)" ;
     obo:HTO_0000611 8.90 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:20158186>,
@@ -12445,11 +12445,11 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/9476/54/1> a obo:HTO_0000433 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: SB-423562 — Allosteric modulator at CASR (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: SB-423562 — allosteric modulator (negative) at CASR (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_749153 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/1514> ;
-    obo:HTO_0000610 "allosteric modulator" ;
+    obo:HTO_0000610 "allosteric modulator (negative)" ;
     obo:HTO_0000611 7.10 ;
     obo:HTO_0000612 "pIC50" ;
     dcterms:source <https://identifiers.org/pubmed:19786130>,
@@ -12459,7 +12459,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/9675/664/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: andrographolide — Agonist at TAS2R8 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: andrographolide — agonist at TAS2R8 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_65408 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14915> ;
@@ -12473,7 +12473,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/9675/677/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: andrographolide — Agonist at TAS2R50 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: andrographolide — agonist at TAS2R50 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_65408 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18882> ;
@@ -12487,7 +12487,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/9675/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: andrographolide — Agonist at TAS2R46 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: andrographolide — agonist at TAS2R46 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_65408 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -12501,7 +12501,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/97/671/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: ritanserin — Agonist at TAS2R20 (human)." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: ritanserin — agonist at TAS2R20 (human)." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_64195 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19109> ;
@@ -12515,7 +12515,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/9774/500/1> a obo:HTO_0000435 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: elismetrep — Antagonist at TRPM8 (human). Inhibition of menthol-induced intracellular calcium mobilisation using HEK293 cells stably expressing hTRPM8." ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: elismetrep — antagonist at TRPM8 (human). Inhibition of menthol-induced intracellular calcium mobilisation using HEK293 cells stably expressing hTRPM8." ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_755701 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/17961> ;
@@ -14860,58 +14860,47 @@ obo:CHEBI_9577 rdfs:label "(-)-α-thujone" ;
 
 <https://w3id.org/hto/data/compound/gtopdb/10434> a obo:CHEBI_24431 ;
     rdfs:label "compound 5b  [PMID: 31287314]" ;
-    oboInOwl:hasDbXref "GtoPdb:10434",
-        "PubChem:0" .
+    oboInOwl:hasDbXref "GtoPdb:10434" .
 
 <https://w3id.org/hto/data/compound/gtopdb/10588> a obo:CHEBI_24431 ;
     rdfs:label "peptide 5A" ;
-    oboInOwl:hasDbXref "GtoPdb:10588",
-        "PubChem:0" .
+    oboInOwl:hasDbXref "GtoPdb:10588" .
 
 <https://w3id.org/hto/data/compound/gtopdb/12435> a obo:CHEBI_24431 ;
     rdfs:label "L-Phe-Phe-Phe" ;
-    oboInOwl:hasDbXref "GtoPdb:12435",
-        "PubChem:0" .
+    oboInOwl:hasDbXref "GtoPdb:12435" .
 
 <https://w3id.org/hto/data/compound/gtopdb/12467> a obo:CHEBI_24431 ;
     rdfs:label "Cyclolinopeptide 1-Mso,3-Met-CL6" ;
-    oboInOwl:hasDbXref "GtoPdb:12467",
-        "PubChem:0" .
+    oboInOwl:hasDbXref "GtoPdb:12467" .
 
 <https://w3id.org/hto/data/compound/gtopdb/12544> a obo:CHEBI_24431 ;
     rdfs:label "RhTx" ;
-    oboInOwl:hasDbXref "GtoPdb:12544",
-        "PubChem:0" .
+    oboInOwl:hasDbXref "GtoPdb:12544" .
 
 <https://w3id.org/hto/data/compound/gtopdb/12546> a obo:CHEBI_24431 ;
     rdfs:label "s-RhTx" ;
-    oboInOwl:hasDbXref "GtoPdb:12546",
-        "PubChem:0" .
+    oboInOwl:hasDbXref "GtoPdb:12546" .
 
 <https://w3id.org/hto/data/compound/gtopdb/13047> a obo:CHEBI_24431 ;
     rdfs:label "thrombospondin 1" ;
-    oboInOwl:hasDbXref "GtoPdb:13047",
-        "PubChem:0" .
+    oboInOwl:hasDbXref "GtoPdb:13047" .
 
 <https://w3id.org/hto/data/compound/gtopdb/14009> a obo:CHEBI_24431 ;
     rdfs:label "nanobody Nb4" ;
-    oboInOwl:hasDbXref "GtoPdb:14009",
-        "PubChem:0" .
+    oboInOwl:hasDbXref "GtoPdb:14009" .
 
 <https://w3id.org/hto/data/compound/gtopdb/14010> a obo:CHEBI_24431 ;
     rdfs:label "nanobody NB32" ;
-    oboInOwl:hasDbXref "GtoPdb:14010",
-        "PubChem:0" .
+    oboInOwl:hasDbXref "GtoPdb:14010" .
 
 <https://w3id.org/hto/data/compound/gtopdb/4164> a obo:CHEBI_24431 ;
     rdfs:label "Cu2+" ;
-    oboInOwl:hasDbXref "GtoPdb:4164",
-        "PubChem:0" .
+    oboInOwl:hasDbXref "GtoPdb:4164" .
 
 <https://w3id.org/hto/data/compound/gtopdb/707> a obo:CHEBI_24431 ;
     rdfs:label "Ca2+" ;
-    oboInOwl:hasDbXref "GtoPdb:707",
-        "PubChem:0" .
+    oboInOwl:hasDbXref "GtoPdb:707" .
 
 obo:CHEBI_15409 rdfs:label "(-)-menthol" ;
     oboInOwl:hasDbXref "GtoPdb:2430",
@@ -15507,7 +15496,8 @@ obo:CHEBI_64317 rdfs:label "ISOPROTERENOL" ;
     prov:wasAssociatedWith <https://orcid.org/0000-0001-8325-8848> .
 
 <https://w3id.org/hto/data/agent/gtopdb> a prov:Agent ;
-    dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/>,
+        <https://opendatacommons.org/licenses/odbl/1-0/> ;
     foaf:homepage <https://www.guidetopharmacology.org/> ;
     foaf:name "IUPHAR/BPS Guide to PHARMACOLOGY" .
 

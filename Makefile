@@ -72,7 +72,7 @@ build: $(MODULES) | tmp
 report: build
 	$(ROBOT) report --input hto.owl --profile src/report_profile.txt --base-iri "http://purl.obolibrary.org/obo/HTO_" --output tmp/report.tsv --fail-on ERROR
 
-validate: build
+validate: build kg
 	$(PYTHON) scripts/mappings2rdf.py
 	$(PYTHON) scripts/sheet2rdf.py data/raw/example_tasting.csv data/rdf/example.ttl --session example
 	$(PYTHON) scripts/published2rdf.py data/raw/published_tas2r38_prop.csv data/rdf/published.ttl

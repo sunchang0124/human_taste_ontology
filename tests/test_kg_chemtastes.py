@@ -55,7 +55,10 @@ def test_claims_carry_database_record_evidence_and_sources(tmp_path):
     c = rdflib.URIRef("https://w3id.org/hto/data/claim/chemtastes/0001/0000111/present")
     assert (c, T("0000094"), T("0000245")) in g
     assert (c, PROV.wasDerivedFrom, rdflib.URIRef("https://doi.org/10.5281/zenodo.15051366")) in g
-    assert (c, PROV.wasDerivedFrom, rdflib.URIRef("https://doi.org/10.1126/science.959816")) in g
+    # the record's references are cited, not claimed as derivation: a record with
+    # "Sweet(8); Non-sweet" cites papers that support only one of its two claims
+    assert (c, DCT.references, rdflib.URIRef("https://doi.org/10.1126/science.959816")) in g
+    assert (c, PROV.wasDerivedFrom, rdflib.URIRef("https://doi.org/10.1126/science.959816")) not in g
     assert (c, PROV.wasAttributedTo, rdflib.URIRef("https://w3id.org/hto/data/agent/chemtastesdb")) in g
     assert (c, PROV.wasGeneratedBy, None) in g
     stmt = str(next(g.objects(c, T("0000093"))))
@@ -94,4 +97,41 @@ def test_doi_with_angle_brackets_is_percent_encoded(tmp_path):
     rows = ROWS + [("0011", "Odd", 3, "3", "CCC", "Sweet", "Sweetness", "Wiley2001")]
     r, g = build(tmp_path, rows, IDS + "chemtastes:0011\tOdd\t3\tdb\t\t\t\t\n", refs); assert r.returncode == 0, r.stderr
     c = rdflib.URIRef("https://w3id.org/hto/data/claim/chemtastes/0011/0000111/present")
-    assert (c, PROV.wasDerivedFrom, rdflib.URIRef("https://doi.org/10.1002/1521-3838(200105)20:1%3C3::aid-qsar3%3E3.0.co;2-h")) in g
+    assert (c, DCT.references, rdflib.URIRef("https://doi.org/10.1002/1521-3838(200105)20:1%3C3::aid-qsar3%3E3.0.co;2-h")) in g
+
+
+def test_ambiguous_record_gets_a_local_node_linked_to_the_flat_pubchem_record(tmp_path):
+    ids = IDS + "chemtastes:0012\tIsomer\t\tambiguous\t\t\t\t\t14558756\n"
+    ids = ids.replace("key\tname\tcid\tcid_status\tchebi\tchembl\tgtopdb\tinchikey\n", "key\tname\tcid\tcid_status\tchebi\tchembl\tgtopdb\tinchikey\tflat_cid\n")
+    rows = ROWS + [("0012", "Isomer", "*", "*", "OC1CCCCC1O", "Sweet", "Sweetness", "Acton1976")]
+    r, g = build(tmp_path, rows, ids); assert r.returncode == 0, r.stderr
+    node = rdflib.URIRef("https://w3id.org/hto/data/compound/chemtastes/0012")
+    assert (None, T("0000601"), node) in g
+    assert (node, rdflib.URIRef("http://www.geneontology.org/formats/oboInOwl#hasDbXref"), rdflib.Literal("PubChem:14558756")) in g
+    assert any("stereo" in str(o) for o in g.objects(node, RDFS.comment))
+
+def test_gap_report_lists_nodes_shared_by_records_that_disagree(tmp_path):
+    rows = ROWS + [("0013", "Dup C", 999, "1-1-3", "CCC", "Bitter", "Bitterness", "Acton1976")]
+    r, _ = build(tmp_path, rows, IDS + "chemtastes:0013\tDup C\t999\tdb\t\t\t\t\n"); assert r.returncode == 0, r.stderr
+    text = (tmp_path / "gaps.md").read_text()
+    assert "pubchem.compound:999" in text and "0005" in text and "0006" in text and "0013" in text
+
+def test_no_smiles_resolved_node_in_the_shipped_graph_carries_conflicting_records():
+    """The stereo guard's job: records merged through a stereo-flat SMILES hit must
+    not disagree on taste. Shared CIDs that ChemTastesDB itself assigned (db route)
+    are the source's own and are listed in docs/kg/chemtastes-gaps.md instead."""
+    import csv, collections
+    ids = {r["key"]: r for r in csv.DictReader(open(ROOT / "src/kg/compound_ids.tsv"), delimiter="\t")}
+    g = rdflib.Graph(); g.parse(ROOT / "kg" / "tastant-chemtastes.ttl", format="turtle")
+    by_node = collections.defaultdict(lambda: collections.defaultdict(set))
+    for claim, node in g.subject_objects(T("0000601")):
+        rec = str(claim).split("/")[-3]; pol = str(claim).split("/")[-1]; q = str(claim).split("/")[-2]
+        by_node[node][rec].add((q, pol))
+    bad = []
+    for node, recs in by_node.items():
+        if len(recs) < 2 or len({frozenset(v) for v in recs.values()}) < 2:
+            continue
+        routes = {ids[f"chemtastes:{rec}"]["cid_status"] for rec in recs}
+        if "smiles" in routes:
+            bad.append((str(node), sorted(recs)))
+    assert not bad, bad[:5]

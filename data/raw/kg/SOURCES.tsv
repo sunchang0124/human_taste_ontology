@@ -2,3 +2,6 @@ file	url	version	licence	retrieved	sha256
 ChemTastesDB_database.xlsx	https://doi.org/10.5281/zenodo.15051366	2.1 (2025-03-19)	CC BY 4.0 (Zenodo metadata; readme text contradicts itself, see spec R6)	2026-11-02	ee65aa4a0f3559ebf396d054dc488da572ecec33e18530cf0d71ee2e2a0b011d
 ChemTastesDB_references.xlsx	https://doi.org/10.5281/zenodo.15051366	2.1 (2025-03-19)	CC BY 4.0 (Zenodo metadata; readme text contradicts itself, see spec R6)	2026-11-02	c9df316529880cc666ad0c4f0f2c8691ebf16a9437cb3045600b55c7cef0c8a9
 ChemTastesDB_readme.pdf	https://doi.org/10.5281/zenodo.15051366	2.1 (2025-03-19)	CC BY 4.0 (Zenodo metadata; readme text contradicts itself, see spec R6)	2026-11-02	0d2de6cb6dfeea47fe1f7b1bbd3f4a59add312c64812c1c39dc58181a0cab1b9
+chembl_activities.json	https://www.ebi.ac.uk/chembl/api/data/activity.json	ChEMBL_37	CC BY-SA 3.0	2026-11-02	5896f986bc969aee326f544d0833786a0b262905ff150d8efa78ba2624f95520
+gtopdb_taste_interactions.csv	https://www.guidetopharmacology.org/download.jsp	2026.3.1 - published: 2026-10-12	ODbL 1.0 (database) / CC BY-SA 4.0 (contents)	2026-11-02	82835a42a7e9d5eb1f512b07f289fd727acc415d842f77906043b4a3c280c041
+gtopdb_taste_ligands.csv	https://www.guidetopharmacology.org/download.jsp	2026.3.1 - published: 2026-10-12	ODbL 1.0 (database) / CC BY-SA 4.0 (contents)	2026-11-02	3c0aaeb81e99a1bc6e8734c6b1d6bbd7d34a22f6cadc362ecb1e317a2fc66291

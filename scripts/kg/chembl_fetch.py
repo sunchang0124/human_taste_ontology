@@ -5,7 +5,9 @@ data/raw/kg/chembl_activities.json. Keeps EC50/IC50 rows with a pChEMBL value
 from __future__ import annotations
 import argparse, csv, datetime, json, pathlib, sys, time, urllib.request
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from kg_common import RAW, SRC  # noqa: E402
+from kg_common import RAW, SRC, record_source  # noqa: E402
+
+CHEMBL_LICENCE = "CC BY-SA 3.0"
 
 API = "https://www.ebi.ac.uk/chembl/api/data"
 KEEP_TYPES = ("EC50", "IC50")
@@ -54,6 +56,7 @@ def main() -> int:
     status = get(f"{API}/status.json")
     a.out.write_text(json.dumps({"chembl_version": status["chembl_db_version"], "fetched": datetime.date.today().isoformat(),
                                  "activities": acts, "molecules": molecules, "documents": documents}, indent=1))
+    record_source(a.out, f"{API}/activity.json", status["chembl_db_version"], CHEMBL_LICENCE)
     print(f"wrote {a.out}: {len(acts)} activities, {len(molecules)} molecules, {len(documents)} documents", file=sys.stderr)
     return 0
 

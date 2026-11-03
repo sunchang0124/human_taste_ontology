@@ -4,21 +4,22 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/hto/data/dataset/tastant-chemtastes> a void:Dataset ;
-    dcterms:description "Derived from ChemTastesDB v2.1 (Zenodo 10.5281/zenodo.15051366, CC BY 4.0)." ;
+    dcterms:description "Derived from ChemTastesDB v2.1 (published 2025-03-19; Zenodo 10.5281/zenodo.15051366, CC BY 4.0)." ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:modified "2026-11-02"^^xsd:date ;
     dcterms:source <https://doi.org/10.5281/zenodo.15051366> ;
     dcterms:title "HTO Tastant KG: ChemTastesDB taste claims" ;
     void:classes 5 ;
     void:dataDump <https://github.com/sunchang0124/human_taste_ontology/raw/main/kg/tastant-chemtastes.ttl> ;
-    void:entities 8658 ;
-    void:properties 19 ;
-    void:triples 71116 ;
+    void:entities 8728 ;
+    void:properties 21 ;
+    void:triples 67636 ;
     void:vocabulary obo:hto.owl .
 
 <https://w3id.org/hto/data/dataset/tastant-receptors> a void:Dataset ;
-    dcterms:description "Derived from the IUPHAR/BPS Guide to PHARMACOLOGY (ODbL / CC BY-SA 4.0) and ChEMBL (CC BY-SA 3.0)." ;
-    dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dcterms:description "Derived from the IUPHAR/BPS Guide to PHARMACOLOGY 2026.3.1 - published: 2026-10-12 (ODbL 1.0 database, CC BY-SA 4.0 contents) and ChEMBL_37 (CC BY-SA 3.0)." ;
+    dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/>,
+        <https://opendatacommons.org/licenses/odbl/1-0/> ;
     dcterms:modified "2026-11-02"^^xsd:date ;
     dcterms:source <https://www.ebi.ac.uk/chembl/>,
         <https://www.guidetopharmacology.org/> ;
@@ -27,6 +28,6 @@
     void:dataDump <https://github.com/sunchang0124/human_taste_ontology/raw/main/kg/tastant-receptors.ttl> ;
     void:entities 1655 ;
     void:properties 19 ;
-    void:triples 13859 ;
+    void:triples 13849 ;
     void:vocabulary obo:hto.owl .
 

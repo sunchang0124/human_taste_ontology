@@ -5,7 +5,10 @@ comment line is kept as line 1 of each output; receptors2rdf reads it."""
 from __future__ import annotations
 import argparse, csv, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from kg_common import RAW, ROOT, hgnc_by_symbol  # noqa: E402
+from kg_common import RAW, ROOT, hgnc_by_symbol, record_source  # noqa: E402
+
+GTOPDB_LICENCE = "ODbL 1.0 (database) / CC BY-SA 4.0 (contents)"
+GTOPDB_DOWNLOAD = "https://www.guidetopharmacology.org/download.jsp"
 
 
 def read_gtopdb(path: pathlib.Path) -> tuple[str, list[dict], list[str]]:
@@ -31,6 +34,12 @@ def extract(interactions: pathlib.Path, ligands: pathlib.Path, out_dir: pathlib.
     out_dir.mkdir(parents=True, exist_ok=True)
     write_gtopdb(out_dir / "gtopdb_taste_interactions.csv", v, cols, kept)
     write_gtopdb(out_dir / "gtopdb_taste_ligands.csv", lv, lcols, lkept)
+    if out_dir == RAW:
+        import datetime
+        version = v.lstrip('"# ').rstrip('"').replace("GtoPdb Version: ", "")
+        retrieved = datetime.date.fromtimestamp(interactions.stat().st_mtime).isoformat()   # download date, not extract date
+        for name in ("gtopdb_taste_interactions.csv", "gtopdb_taste_ligands.csv"):
+            record_source(out_dir / name, GTOPDB_DOWNLOAD, version, GTOPDB_LICENCE, retrieved=retrieved)
     return len(kept)
 
 

@@ -14,7 +14,8 @@ import openpyxl
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kg_common import RAW, SRC  # noqa: E402
 
-COLUMNS = ["key", "name", "cid", "cid_status", "chebi", "chembl", "gtopdb", "inchikey"]
+COLUMNS = ["key", "name", "cid", "cid_status", "chebi", "chembl", "gtopdb", "inchikey", "flat_cid"]
+PUBCHEM_STEREO = "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/property/UndefinedAtomStereoCount,UndefinedBondStereoCount/JSON"
 UNICHEM = "https://www.ebi.ac.uk/unichem/api/v1/compounds"
 PUBCHEM_SMILES = "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/smiles/cids/TXT"
 UA = {"User-Agent": "HTO-kg/0.1 (https://github.com/sunchang0124/human_taste_ontology)"}
@@ -66,6 +67,21 @@ def pubchem_cids_for_smiles(smiles: str, http=http_default) -> list[str]:
     return [l.strip() for l in text.splitlines() if l.strip() and l.strip() != "0"]
 
 
+def pubchem_undefined_stereo(cid: str, http=http_default) -> int | None:
+    """How many stereocentres/stereobonds PubChem leaves undefined on this record.
+    ChemTastesDB's SMILES carry no stereochemistry, so a SMILES hit is the flat
+    parent record; when that parent has undefined stereo it may stand for
+    several isomers (review focus 1). None when PubChem does not answer."""
+    status, text = http(PUBCHEM_STEREO, data=urllib.parse.urlencode({"cid": cid}).encode(),
+                        headers={"Content-Type": "application/x-www-form-urlencoded"})
+    if status != 200:
+        return None
+    props = ((json.loads(text) or {}).get("PropertyTable") or {}).get("Properties") or []
+    if not props:
+        return None
+    return int(props[0].get("UndefinedAtomStereoCount") or 0) + int(props[0].get("UndefinedBondStereoCount") or 0)
+
+
 def unichem(kind: str, value: str, http=http_default) -> dict:
     payload = {"type": kind, "compound": str(value)}
     if kind == "sourceID":
@@ -99,13 +115,18 @@ def resolve(rows: list[dict], cache: dict[str, dict], http=http_default, sleep: 
         if cid_in.isdigit() and int(cid_in) == 0:   # GtoPdb's "no CID" marker
             cid_in = ""
         rec = {"key": key, "name": row.get("name", ""), "cid": cid_in,
-               "cid_status": "", "chebi": "", "chembl": "", "gtopdb": "", "inchikey": (row.get("inchikey") or "")}
+               "cid_status": "", "chebi": "", "chembl": "", "gtopdb": "", "inchikey": (row.get("inchikey") or ""),
+               "flat_cid": ""}
         if rec["cid"].isdigit():
             rec["cid_status"] = "db"
         elif row.get("smiles"):
             cids = pubchem_cids_for_smiles(row["smiles"], http); time.sleep(sleep)
             if len(cids) == 1:
-                rec["cid"], rec["cid_status"] = cids[0], "smiles"
+                undefined = pubchem_undefined_stereo(cids[0], http); time.sleep(sleep)
+                if undefined:
+                    rec["cid"], rec["cid_status"], rec["flat_cid"] = "", "ambiguous", cids[0]
+                else:
+                    rec["cid"], rec["cid_status"] = cids[0], "smiles"
             else:
                 rec["cid"], rec["cid_status"] = "", ("ambiguous" if len(cids) > 1 else "none")
         else:
@@ -149,6 +170,7 @@ def main() -> int:
     ap.add_argument("--cache", type=pathlib.Path, default=SRC / "compound_ids.tsv")
     ap.add_argument("--sleep", type=float, default=0.25)
     ap.add_argument("--checkpoint", type=int, default=100, help="save every N new rows")
+    ap.add_argument("--redo-status", default="", help="drop cached rows with this cid_status and resolve them again")
     a = ap.parse_args()
     rows: list[dict] = []
     if a.chemtastes:
@@ -166,6 +188,8 @@ def main() -> int:
             rows.append({"key": f"chembl:{mid}", "name": m.get("pref_name") or "", "cid": "",
                          "smiles": "", "inchikey": m.get("inchikey") or ""})
     cache = load_cache(a.cache)
+    if a.redo_status:
+        cache = {k: v for k, v in cache.items() if v.get("cid_status") != a.redo_status}
     todo = [r for r in rows if r["key"] not in cache]
     print(f"{len(rows)} rows, {len(todo)} to resolve", file=sys.stderr)
     for i in range(0, len(todo), a.checkpoint):
@@ -177,6 +201,7 @@ def main() -> int:
     for r in cache.values():
         statuses[r["cid_status"]] = statuses.get(r["cid_status"], 0) + 1
     print(f"wrote {a.cache}: {len(cache)} rows; cid_status {statuses}; "
+          f"ambiguous-with-flat-cid {sum(1 for r in cache.values() if r.get('flat_cid'))}; "
           f"chebi {sum(1 for r in cache.values() if r['chebi'])}", file=sys.stderr)
     return 0
 

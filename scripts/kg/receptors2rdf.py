@@ -36,16 +36,31 @@ def pmids(cell: str) -> list[str]:
 
 
 def potency(row: dict) -> tuple[Decimal | None, str]:
+    """(value, type). The type says when the value is not a plain measurement:
+    '(bound)' when the source's relation is an inequality (review focus 5), and
+    '(midpoint of range lo–hi)' when the source gives only a range."""
     units = (row.get("Affinity Units") or "").strip()
     if not units or units == "-":
         return None, ""
+    relation = (row.get("Original Affinity Relation") or "").strip()
+    bound = f" (bound)" if relation and relation != "=" else ""
     med = (row.get("Affinity Median") or "").strip()
     if med:
-        return Decimal(med).quantize(Decimal("0.01")), units
+        return Decimal(med).quantize(Decimal("0.01")), units + bound
     hi, lo = (row.get("Affinity High") or "").strip(), (row.get("Affinity Low") or "").strip()
     if hi and lo:
-        return ((Decimal(hi) + Decimal(lo)) / 2).quantize(Decimal("0.01")), units
+        return ((Decimal(hi) + Decimal(lo)) / 2).quantize(Decimal("0.01")), f"{units} (midpoint of range {lo}–{hi}){bound}"
     return None, ""
+
+
+def action_word(row: dict) -> str:
+    """The source's Type, plus its Action when that adds something (positive /
+    negative allosteric modulator, partial agonist)."""
+    t = (row.get("Type") or "None").strip() or "None"
+    a = (row.get("Action") or "").strip()
+    if a and a.lower() != t.lower():
+        return f"{t.lower()} ({a.lower()})"
+    return t.lower()
 
 
 def plain_name(name: str) -> str:
@@ -78,16 +93,17 @@ def convert_gtopdb(interactions: pathlib.Path, ligands: pathlib.Path, ids: dict,
             errors.append(f"{r['Target Gene Symbol']} is not an HTO receptor gene"); continue
         key = f"gtopdb:{r['Ligand ID']}"; l = lig.get(r["Ligand ID"], {})
         node = compound_node(key, ids, fallback_cid=l.get("PubChem CID", ""))
-        describe_compound(g, node, r["Ligand"], [f"GtoPdb:{r['Ligand ID']}"] + ([f"PubChem:{l['PubChem CID']}"] if l.get("PubChem CID") else []))
+        cid = (l.get("PubChem CID") or "").strip()
+        describe_compound(g, node, r["Ligand"], [f"GtoPdb:{r['Ligand ID']}"] + ([f"PubChem:{cid}"] if cid.isdigit() and int(cid) > 0 else []))
         pair = (r["Ligand ID"], r["Target ID"]); seen[pair] += 1
         claim = EX[f"claim/gtopdb/{pair[0]}/{pair[1]}/{seen[pair]}"]
         g.add((claim, RDF.type, hto(actions[action])))
         g.add((claim, hto("0000601"), node)); g.add((claim, hto("0000609"), gene))
-        g.add((claim, hto("0000610"), Literal(action.lower())))
+        g.add((claim, hto("0000610"), Literal(action_word(r))))
         val, kind = potency(r)
         if val is not None:
             g.add((claim, hto("0000611"), Literal(str(val), datatype=XSD.decimal))); g.add((claim, hto("0000612"), Literal(kind)))
-        stmt = f"GtoPdb {ver}: {r['Ligand']} — {action} at {r['Target Gene Symbol']} (human). {r.get('Assay Description') or ''}".strip()
+        stmt = f"GtoPdb {ver}: {plain_name(r['Ligand'])} — {action_word(r)} at {r['Target Gene Symbol']} (human). {r.get('Assay Description') or ''}".strip()
         add_provenance(g, claim, stmt, DATABASE_RECORD, None)
         sources = [URIRef(f"{IDENTIFIERS}pubmed:{p}") for p in pmids(r.get("PubMed ID"))] or [URIRef(LIGAND_PAGE + r["Ligand ID"])]
         for s in sources:

@@ -5,5 +5,5 @@ Antagonist	HTO:0000435
 Channel blocker	HTO:0000435	
 Inhibitor	HTO:0000435	enzymes (CA4) and transporters
 Gating inhibitor	HTO:0000435	
-Allosteric modulator	HTO:0000433	direction not stated in the Type column; kept on the parent class
+Allosteric modulator	HTO:0000433	the Action column says positive or negative and is kept in ligand action; the claim stays on the parent class because a modulator does not activate or inhibit the receptor on its own
 None	HTO:0000433	GtoPdb left the type empty

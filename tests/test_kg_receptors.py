@@ -8,7 +8,7 @@ def T(l): return rdflib.URIRef(HTO + l)
 HGNC = "https://identifiers.org/hgnc/"
 
 INTERACTION_COLS = ["Target", "Target ID", "Target Gene Symbol", "Target UniProt ID", "Target Species", "Ligand ID", "Ligand",
-                    "Ligand Type", "Type", "Action", "Affinity Units", "Affinity High", "Affinity Median", "Affinity Low",
+                    "Ligand Type", "Type", "Action", "Affinity Units", "Affinity High", "Affinity Median", "Affinity Low", "Original Affinity Relation",
                     "Assay Description", "PubMed ID"]
 def interactions_csv(tmp_path, rows):
     p = tmp_path / "interactions.csv"
@@ -107,3 +107,39 @@ def test_html_markup_in_gtopdb_names_is_stripped_from_labels(tmp_path):
     assert r.returncode == 0, r.stderr
     node = rdflib.URIRef("https://identifiers.org/pubchem.compound:1986")
     assert (node, RDFS.label, rdflib.Literal("Δ9-tetrahydrocannabinol")) in g
+
+def test_allosteric_modulator_keeps_the_source_direction_word(tmp_path):
+    r, g = convert(tmp_path, [row(Type="Allosteric modulator", Action="Positive")]); assert r.returncode == 0, r.stderr
+    c = rdflib.URIRef("https://w3id.org/hto/data/claim/gtopdb/12496/682/1")
+    assert (c, RDF.type, T("0000433")) in g
+    assert (c, T("0000610"), rdflib.Literal("allosteric modulator (positive)")) in g
+
+def test_partial_agonist_action_is_kept_next_to_the_type(tmp_path):
+    _, g = convert(tmp_path, [row(Type="Agonist", Action="Partial agonist")])
+    c = rdflib.URIRef("https://w3id.org/hto/data/claim/gtopdb/12496/682/1")
+    assert (c, RDF.type, T("0000434")) in g and (c, T("0000610"), rdflib.Literal("agonist (partial agonist)")) in g
+
+def test_gtopdb_inequality_relation_marks_the_potency_as_a_bound(tmp_path):
+    """Review focus 5 holds for GtoPdb too: 'compound 5a' at CA4 has relation '>'."""
+    _, g = convert(tmp_path, [row(**{"Target Gene Symbol": "CA4", "Target ID": "2599", "Affinity Units": "pKi",
+                                     "Affinity Median": "5.0", "Original Affinity Relation": ">"})])
+    c = rdflib.URIRef("https://w3id.org/hto/data/claim/gtopdb/12496/2599/1")
+    assert (c, T("0000612"), rdflib.Literal("pKi (bound)")) in g
+
+def test_gtopdb_range_midpoint_is_labelled_as_such(tmp_path):
+    _, g = convert(tmp_path, [row(**{"Affinity Units": "pKi", "Affinity Median": "", "Affinity High": "4.4", "Affinity Low": "2.6"})])
+    c = rdflib.URIRef("https://w3id.org/hto/data/claim/gtopdb/12496/682/1")
+    assert (c, T("0000611"), rdflib.Literal("3.50", datatype=rdflib.XSD.decimal)) in g
+    assert (c, T("0000612"), rdflib.Literal("pKi (midpoint of range 2.6–4.4)")) in g
+
+def test_cid_zero_ligand_gets_no_pubchem_xref(tmp_path):
+    inter = interactions_csv(tmp_path, [row(**{"Ligand ID": "707", "Ligand": "Ca<sup>2+</sup>"})])
+    lig = ligands_csv(tmp_path, [{"Ligand ID": "707", "Name": "Ca<sup>2+</sup>", "PubChem CID": "0", "SMILES": "", "InChIKey": ""}])
+    ids = tmp_path / "ids.tsv"; ids.write_text("key\tname\tcid\tcid_status\tchebi\tchembl\tgtopdb\tinchikey\n")
+    out = tmp_path / "r.ttl"
+    subprocess.run([sys.executable, "scripts/kg/receptors2rdf.py", "--gtopdb", str(inter), "--gtopdb-ligands", str(lig),
+                    "--ids", str(ids), "--out", str(out)], cwd=ROOT, capture_output=True, text=True)
+    g = rdflib.Graph(); g.parse(out, format="turtle")
+    node = rdflib.URIRef("https://w3id.org/hto/data/compound/gtopdb/707")
+    assert (node, RDFS.label, rdflib.Literal("Ca2+")) in g
+    assert (node, rdflib.URIRef("http://www.geneontology.org/formats/oboInOwl#hasDbXref"), rdflib.Literal("PubChem:0")) not in g

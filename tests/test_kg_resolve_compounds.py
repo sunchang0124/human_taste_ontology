@@ -33,11 +33,11 @@ def test_row_with_cid_goes_straight_to_unichem():
     assert len(http.calls) == 1 and "unichem" in http.calls[0][0]
 
 def test_row_without_cid_resolves_smiles_first():
-    http = fake_http([(200, "1366\n"), (200, UNICHEM_HIT)])
+    http = fake_http([(200, "1366\n"), (200, STEREO_DEFINED), (200, UNICHEM_HIT)])
     out = rc.resolve([{"key": "chemtastes:3217", "name": "x", "cid": "", "smiles": "NC1(CCCC1)C(O)=O", "inchikey": ""}],
                      cache={}, http=http, sleep=0)
     assert out["chemtastes:3217"]["cid"] == "1366" and out["chemtastes:3217"]["cid_status"] == "smiles"
-    assert "pubchem" in http.calls[0][0]
+    assert "pubchem" in http.calls[0][0] and "UndefinedAtomStereoCount" in http.calls[1][0]
 
 def test_ambiguous_smiles_gets_no_cid():
     """Review focus 1: several CIDs for one SMILES is not a match."""
@@ -74,3 +74,24 @@ def test_cid_zero_is_treated_as_missing():
                      cache={}, http=http, sleep=0)
     assert out["gtopdb:707"]["cid"] == "" and out["gtopdb:707"]["cid_status"] == "none"
     assert "pubchem" in http.calls[0][0]          # it tried the SMILES route, not UniChem with 0
+
+STEREO_UNDEFINED = json.dumps({"PropertyTable": {"Properties": [{"CID": 14558756, "UndefinedAtomStereoCount": 9, "UndefinedBondStereoCount": 0}]}})
+STEREO_DEFINED = json.dumps({"PropertyTable": {"Properties": [{"CID": 1366, "UndefinedAtomStereoCount": 0, "UndefinedBondStereoCount": 0}]}})
+
+def test_smiles_hit_with_undefined_stereo_is_ambiguous_and_keeps_the_flat_cid():
+    """Review focus 1 on real data: ChemTastesDB SMILES carry no stereochemistry, so
+    PubChem's single hit is the stereo-unspecified parent, which may stand for
+    several isomers that taste differently. It is not the claim compound."""
+    http = fake_http([(200, "14558756\n"), (200, STEREO_UNDEFINED)])
+    out = rc.resolve([{"key": "chemtastes:0100", "name": "x", "cid": "", "smiles": "OC1CCCCC1O", "inchikey": ""}],
+                     cache={}, http=http, sleep=0)
+    r = out["chemtastes:0100"]
+    assert (r["cid"], r["cid_status"], r["flat_cid"]) == ("", "ambiguous", "14558756")
+    assert len(http.calls) == 2                      # no UniChem call for an ambiguous row
+
+def test_smiles_hit_with_defined_stereo_is_kept():
+    http = fake_http([(200, "1366\n"), (200, STEREO_DEFINED), (200, UNICHEM_HIT)])
+    out = rc.resolve([{"key": "chemtastes:3217", "name": "x", "cid": "", "smiles": "NC1(CCCC1)C(O)=O", "inchikey": ""}],
+                     cache={}, http=http, sleep=0)
+    assert out["chemtastes:3217"]["cid"] == "1366" and out["chemtastes:3217"]["cid_status"] == "smiles"
+    assert out["chemtastes:3217"]["flat_cid"] == ""

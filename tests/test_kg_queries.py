@@ -46,9 +46,21 @@ def test_void_describes_both_files_with_licences():
     void = rdflib.Namespace("http://rdfs.org/ns/void#"); dct = rdflib.Namespace("http://purl.org/dc/terms/")
     ds = list(g.subjects(rdflib.RDF.type, void.Dataset)); assert len(ds) == 2
     lic = {str(o) for d in ds for o in g.objects(d, dct.license)}
-    assert lic == {"https://creativecommons.org/licenses/by/4.0/", "https://creativecommons.org/licenses/by-sa/4.0/"}
+    assert lic == {"https://creativecommons.org/licenses/by/4.0/", "https://creativecommons.org/licenses/by-sa/4.0/",
+                   "https://opendatacommons.org/licenses/odbl/1-0/"}      # ODbL: the Guide's database licence
     assert all(int(next(g.objects(d, void.triples))) > 1000 for d in ds)
 
 def test_metrics_report_kg_rows():
     text = (ROOT / "docs" / "qa" / "metrics.md").read_text()
     assert "Tastant KG" in text and "tastant taste claims" in text and "receptor activation claims" in text
+
+def test_void_names_source_versions_and_the_odbl_licence_and_is_date_stable():
+    g = rdflib.Graph(); g.parse(ROOT / "kg" / "void.ttl", format="turtle")
+    dct = rdflib.Namespace("http://purl.org/dc/terms/")
+    receptors = rdflib.URIRef("https://w3id.org/hto/data/dataset/tastant-receptors")
+    lic = {str(o) for o in g.objects(receptors, dct.license)}
+    assert "https://opendatacommons.org/licenses/odbl/1-0/" in lic and "https://creativecommons.org/licenses/by-sa/4.0/" in lic
+    text = " ".join(str(o) for o in g.objects(receptors, dct.description))
+    assert "2026.3.1" in text and "ChEMBL_37" in text
+    chem = rdflib.URIRef("https://w3id.org/hto/data/dataset/tastant-chemtastes")
+    assert str(g.value(chem, dct.modified)) == "2026-11-02"   # the retrieval date from SOURCES.tsv, not today

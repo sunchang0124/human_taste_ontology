@@ -593,11 +593,22 @@ What the build taught, in the order it came up; the counts are those of
   claims, and a confirmation request to the maintainer is drafted in
   `docs/kg/chemtastesdb-licence-email.md` (not yet sent).
 - **Compound resolution** (`src/kg/compound_ids.tsv`, committed so the build is
-  offline). Of 4,075 ChemTastesDB records, 2,383 carried a PubChem CID; of the
-  1,692 without one, 967 resolved from their canonical SMILES to exactly one
-  CID, 725 are unknown to PubChem (the PUG REST service returns no CID; they
-  keep a local node with the SMILES), and none were stereo-ambiguous. UniChem
-  gave ChEBI ids for 1,222 of the records. The Guide to PHARMACOLOGY ligands
+  offline). Of 4,075 ChemTastesDB records, 2,383 carried a PubChem CID. None
+  of the 4,075 canonical SMILES carries stereochemistry, so for the 1,692
+  records without a CID a SMILES lookup returns PubChem's stereo-unspecified
+  parent record, and the plan's guard against several CIDs per SMILES never
+  fired; the first build therefore merged epimers and enantiomers that
+  ChemTastesDB lists separately (77 shared nodes, 20 with conflicting tastes,
+  caught by the review). The resolver now asks PubChem how many stereocentres
+  the parent leaves undefined: 227 parents are fully defined and are used as
+  the node, 740 are not and the record keeps a local node with the parent CID
+  as a cross-reference (`cid_status = ambiguous`), and 725 flat SMILES match
+  no PubChem record (local node with the SMILES). Thirteen nodes still hold
+  two records because ChemTastesDB itself gives one CID to both members of a
+  stereoisomer pair; the seven that disagree on taste are listed in
+  `docs/kg/chemtastes-gaps.md`, and a test refuses any shared node that came
+  through the SMILES route. UniChem gave ChEBI ids for 1,219 of the records.
+  The Guide to PHARMACOLOGY ligands
   (232) all carried CIDs except eleven ions, peptides and nanobodies that the
   Guide marks with CID 0, which the first build had collapsed into one node;
   CID 0 now means no identifier. The 499 ChEMBL molecules resolved through
@@ -626,23 +637,35 @@ What the build taught, in the order it came up; the counts are those of
   EC50/IC50 rows with a pChEMBL value on the 27 human taste-receptor targets
   (547 IC50, 91 EC50, all exact values), from 499 molecules and 11 documents,
   only 4 of which have a PubMed id. Together: 286 activation, 616 inhibition
-  and 29 direction-unstated claims; TAS2R8 (378) and TAS2R14 (214) dominate
-  because of ChEMBL screening series.
+  and 29 claims on the parent class (the 28 allosteric modulators, whose
+  positive or negative direction the Guide gives in its `Action` column and
+  the KG keeps in `ligand action`, plus one untyped row); TAS2R8 (378) and
+  TAS2R14 (214) dominate because of ChEMBL screening series. One Guide row
+  reports an inequality and 14 report only a range; their `potency type` says
+  "(bound)" or "(midpoint of range)". The Guide's downloads are ODbL for the
+  database and CC BY-SA 4.0 for the contents, and the receptor file is
+  labelled with both.
 - **The showcase answers.** `cq17` returns 14 rows: TAS2R38 agonists
   (phenylthiocarbamide and 6-propyl-2-thiouracil from the Guide, isoproterenol,
   acetylthiourea, thiocarbanilide and others from ChEMBL) linked through the
   ontology's `detected by receptor` and `diplotype of gene` axioms to thiourea
   bitterness and to the PAV/PAV, PAV/AVI and AVI/AVI taster groups. `cq20`
-  returns 164 compounds with receptor-activation evidence but no taste claim
-  for the quality that receptor detects (42 at TAS2R14, 35 at TRPA1); the list
-  is a set of candidates for tasting, not a prediction that they taste that
-  way. `cq19` finds 76 compound–quality pairs where ChemTastesDB's references
+  returns compounds with receptor-activation evidence but no taste claim for
+  the quality that receptor detects; the list is a set of candidates for
+  tasting, not a prediction that they taste that way, and it matches by node,
+  so salts and stereoisomers of a compound that does carry a claim appear
+  separately (denatonium is listed although its benzoate is in
+  ChemTastesDB). `cq19` finds 73 compound–quality pairs where ChemTastesDB's references
   disagree on presence.
 - **Evidence honesty.** All 5,596 KG claims carry `HTO:0000245 database record`
   (ECO:0000311 imported information). HTO did not read the 145 ChemTastesDB
   references or the Guide's and ChEMBL's papers; the PMIDs and DOIs are there
   so a reader can, and plan 4's literature coverage study is where some of
-  them become `literature` claims.
+  them become `literature` claims. ChemTastesDB's references are attached as
+  `dcterms:references`, not `prov:wasDerivedFrom`: the database lists them per
+  record, and a record with both a present and an absent claim (73 records,
+  for example "Sweet(8); Non-sweet") cites papers that support only one of
+  them.
 - **What KG1 does not do.** No concentrations (ChemTastesDB has none); no
   BitterDB (CC BY-NC-ND); no food links (that is the profile layer); no
   reasoning over the merged graph, which is validated by SHACL

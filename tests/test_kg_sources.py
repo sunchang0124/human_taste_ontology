@@ -19,3 +19,12 @@ def test_every_listed_file_exists_with_the_recorded_hash():
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
         assert digest == r["sha256"], f"{r['file']}: hash changed since SOURCES.tsv was written"
         assert r["licence"] and r["url"].startswith("https://") and r["version"]
+
+def test_sources_tsv_records_the_receptor_source_files_too():
+    """The GtoPdb extracts and the ChEMBL fetch are inputs the build reads; they
+    carry the same hash, version and licence record as the ChemTastesDB files."""
+    by = {r["file"]: r for r in rows()}
+    for f in ("gtopdb_taste_interactions.csv", "gtopdb_taste_ligands.csv", "chembl_activities.json"):
+        assert f in by, f
+    assert "ODbL" in by["gtopdb_taste_interactions.csv"]["licence"] and "2026.3.1" in by["gtopdb_taste_interactions.csv"]["version"]
+    assert "CC BY-SA 3.0" in by["chembl_activities.json"]["licence"] and "ChEMBL_37" in by["chembl_activities.json"]["version"]

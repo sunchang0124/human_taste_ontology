@@ -36,6 +36,7 @@ def convert(xlsx: pathlib.Path, ids_path: pathlib.Path, refs_path: pathlib.Path,
     activity = new_activity(g, "chemtastes2rdf", curator, [CHEMTASTES_DOI])
     counts = collections.Counter(); skipped = collections.Counter(); status = collections.Counter()
     errors = []
+    records_by_node: dict = collections.defaultdict(dict)   # node -> {record id: (name, route, frozenset(pairs))}
     for row in read_chemtastes(xlsx):
         key = row["key"]; local_id = key.split(":")[1]
         try:
@@ -59,6 +60,13 @@ def convert(xlsx: pathlib.Path, ids_path: pathlib.Path, refs_path: pathlib.Path,
             g.add((node, OBOINOWL.hasDbXref, Literal(f"CAS:{row['cas']}")))
         if not str(node).startswith(str(OBO)):
             g.add((node, RDF.type, CHEMICAL_ENTITY))
+        if idrow.get("cid_status") == "ambiguous" and idrow.get("flat_cid"):
+            g.add((node, OBOINOWL.hasDbXref, Literal(f"PubChem:{idrow['flat_cid']}")))
+            g.add((node, RDFS.comment, Literal(
+                f"ChemTastesDB gives this record a SMILES without stereochemistry; PubChem's matching record "
+                f"CID {idrow['flat_cid']} has undefined stereocentres and may stand for several isomers, so the "
+                f"claims stay on this record-level node (cross-reference only).")))
+        records_by_node[node][local_id] = (row["name"], idrow.get("cid_status") or "none", frozenset(pairs))
         codes = [ref_code(t) for t in row["refs"].split(";") if t.strip()]
         statement = f"ChemTastesDB v2.1 record {local_id} ({row['name']}): Taste = {row['taste']}; Class = {row['cls']}; refs = {row['refs']}"
         for quality, polarity in sorted(pairs):
@@ -67,10 +75,12 @@ def convert(xlsx: pathlib.Path, ids_path: pathlib.Path, refs_path: pathlib.Path,
             g.add((claim, hto("0000601"), node)); g.add((claim, hto("0000602"), hto(quality)))
             add_provenance(g, claim, statement, DATABASE_RECORD, None)      # writes 0000093 / 0000094 only
             g.add((claim, PROV.wasDerivedFrom, CHEMTASTES_DOI)); g.add((claim, DCTERMS.source, CHEMTASTES_DOI))
+            # The record's references are cited (dcterms:references), not claimed as
+            # derivation: ChemTastesDB lists them per record, and a record such as
+            # "Sweet(8); Non-sweet" cites papers that support only one of its claims.
             for code in codes:
                 if code in dois:
-                    doi = URIRef("https://doi.org/" + doi_path(dois[code]))
-                    g.add((claim, PROV.wasDerivedFrom, doi)); g.add((claim, DCTERMS.source, doi))
+                    g.add((claim, DCTERMS.references, URIRef("https://doi.org/" + doi_path(dois[code]))))
             g.add((claim, PROV.wasAttributedTo, AGENTS["chemtastesdb"])); g.add((claim, PROV.wasGeneratedBy, activity))
             counts[polarity] += 1
     if errors:
@@ -81,6 +91,17 @@ def convert(xlsx: pathlib.Path, ids_path: pathlib.Path, refs_path: pathlib.Path,
              "| Compound resolution (cid_status) | Records |", "|---|---|"] + [f"| {k} | {v} |" for k, v in sorted(status.items())]
     lines += ["", "| Descriptor token skipped (not a taste quality) | Occurrences |", "|---|---|"] + \
              [f"| {k} | {v} |" for k, v in skipped.most_common()]
+    shared = {n: r for n, r in records_by_node.items() if len(r) > 1}
+    conflicting = {n: r for n, r in shared.items() if len({v[2] for v in r.values()}) > 1}
+    lines += ["", f"## Compound nodes shared by several records: {len(shared)} ({len(conflicting)} with differing claims)", "",
+              "ChemTastesDB assigns the same PubChem CID to some stereoisomer pairs (route `db`); the SMILES route "
+              "only merges records whose PubChem record has fully defined stereochemistry. Nodes whose records "
+              "disagree on taste:", "",
+              "| Node | Records (route): claims |", "|---|---|"]
+    for n in sorted(conflicting, key=str):
+        cells = "; ".join(f"{rid} {name} ({route}): " + ", ".join(sorted(f"{q}/{pol}" for q, pol in pairs))
+                          for rid, (name, route, pairs) in sorted(conflicting[n].items()))
+        lines.append(f"| `{n}` | {cells} |")
     gap_report.parent.mkdir(parents=True, exist_ok=True); gap_report.write_text("\n".join(lines) + "\n")
     return {"triples": len(g), **counts, "status": dict(status)}
 

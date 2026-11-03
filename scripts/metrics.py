@@ -54,7 +54,8 @@ def main(out: pathlib.Path) -> int:
                    ("receptor inhibition claims", len(set(kg.subjects(RDF.type, P("0000435"))))),
                    ("receptor ligand claims (direction unstated)", len(set(kg.subjects(RDF.type, P("0000433"))))),
                    ("distinct PubMed sources", len({o for o in kg.objects(None, rdflib.URIRef("http://www.w3.org/ns/prov#wasDerivedFrom")) if "pubmed" in str(o)})),
-                   ("distinct DOI sources", len({o for o in kg.objects(None, rdflib.URIRef("http://www.w3.org/ns/prov#wasDerivedFrom")) if "doi.org" in str(o)}))]
+                   ("distinct DOI sources (derived from or cited)", len({o for p in ("http://www.w3.org/ns/prov#wasDerivedFrom", "http://purl.org/dc/terms/references")
+                                                                          for o in kg.objects(None, rdflib.URIRef(p)) if "doi.org" in str(o)}))]
         lines += ["", "| Tastant KG | Count |", "|---|---|"] + [f"| {k} | {v} |" for k, v in kg_rows]
         by_gene = collections.Counter()
         for claim, gene in kg.subject_objects(P("0000609")):

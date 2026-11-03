@@ -13,8 +13,8 @@ published database content. Built 2026-11-02 by the scripts under
 | `void.ttl` | VoID description of both files: triples, entities, licence, sources | |
 
 The files are separate because their licences differ (CC BY 4.0 versus
-CC BY-SA 4.0); nothing derived from one source is written into the other
-file. `docs/qa/metrics.md` holds the full counts, `docs/kg/chemtastes-gaps.md`
+ODbL / CC BY-SA 4.0); nothing derived from one source is written into the
+other file. `docs/qa/metrics.md` holds the full counts, `docs/kg/chemtastes-gaps.md`
 the conversion gaps.
 
 ## 2. Licences and attribution
@@ -22,7 +22,7 @@ the conversion gaps.
 | File | Licence | Derived from | Cite |
 |---|---|---|---|
 | `tastant-chemtastes.ttl` | CC BY 4.0 | ChemTastesDB v2.1, published 2025-03-19, Zenodo [10.5281/zenodo.15051366](https://doi.org/10.5281/zenodo.15051366) | Rojas, C., Ballabio, D., Pacheco Sarmiento, K., Pacheco Jaramillo, E., Mendoza, M., & García, F. (2022). ChemTastesDB: A curated database of molecular tastants. *Food Chemistry: Molecular Sciences*, 4, 100090. https://doi.org/10.1016/j.fochms.2022.100090 |
-| `tastant-receptors.ttl` | CC BY-SA 4.0 | IUPHAR/BPS Guide to PHARMACOLOGY 2026.3.1 (published 2026-10-12; ODbL and CC BY-SA 4.0), https://www.guidetopharmacology.org/ ; ChEMBL 37 (CC BY-SA 3.0), https://www.ebi.ac.uk/chembl/ | Guide to PHARMACOLOGY and ChEMBL as their sites ask; each claim carries the source record page and, where the source gives one, the PubMed id |
+| `tastant-receptors.ttl` | ODbL 1.0 (database) and CC BY-SA 4.0 (contents), as the Guide to PHARMACOLOGY licenses its downloads; the ChEMBL rows are CC BY-SA 3.0, upgradeable to 4.0 | IUPHAR/BPS Guide to PHARMACOLOGY 2026.3.1 (published 2026-10-12), https://www.guidetopharmacology.org/ ; ChEMBL 37, https://www.ebi.ac.uk/chembl/ | Guide to PHARMACOLOGY and ChEMBL as their sites ask; each claim carries the source record page and, where the source gives one, the PubMed id |
 
 **ChemTastesDB licence note.** The Zenodo record states CC BY 4.0, and the
 readme's licence section is headed "Creative Commons Attribution 4.0", but the
@@ -43,10 +43,13 @@ cites, so none of these claims is `literature` evidence in HTO's sense
 (ECO:0000269, where the curator read the abstract). What a reader can follow
 instead:
 
-- `prov:wasDerivedFrom` the Zenodo DOI and, for 98 of ChemTastesDB's 145
-  reference codes, the reference's DOI matched through Crossref
-  (`src/kg/chemtastes_references.tsv`; the 47 unmatched are books and book
-  chapters without a DOI).
+- `prov:wasDerivedFrom` the Zenodo DOI. The references a record cites are
+  attached as `dcterms:references` (for 98 of ChemTastesDB's 145 reference
+  codes, the DOI matched through Crossref in `src/kg/chemtastes_references.tsv`;
+  the 47 unmatched are books and book chapters without a DOI). They are
+  cited, not claimed as derivation, because ChemTastesDB lists references per
+  record: a record such as "Sweet(8); Non-sweet" cites papers that support only
+  one of its two claims, and the record does not say which.
 - `prov:wasDerivedFrom` each PubMed id a Guide to PHARMACOLOGY row lists, or
   the ligand's record page when it lists none; `dcterms:source` also names the
   target page.
@@ -86,17 +89,24 @@ From `docs/qa/metrics.md` (generated):
 
 | Measure | Count |
 |---|---|
-| compounds (distinct nodes) | 4,629 |
-| resolved to ChEBI | 1,306 |
-| PubChem only | 2,590 |
-| local or ChEMBL-only nodes | 733 |
+| compounds (distinct nodes) | 4,699 |
+| resolved to ChEBI | 1,303 |
+| PubChem only | 1,923 |
+| local or ChEMBL-only nodes | 1,473 |
 | distinct PubMed sources | 168 |
-| distinct DOI sources | 99 |
+| distinct DOI sources (derived from or cited) | 99 |
 
 ChemTastesDB record resolution (`docs/kg/chemtastes-gaps.md`): 2,383 records
-had a PubChem CID; 967 of the 1,692 without one were found from their SMILES
-with a single CID; 725 are unknown to PubChem and get local nodes; none were
-stereo-ambiguous. Receptor claims by gene are listed in `docs/qa/metrics.md`;
+had a PubChem CID. ChemTastesDB's SMILES carry no stereochemistry, so for the
+1,692 records without a CID the SMILES lookup returns PubChem's
+stereo-unspecified parent record: 227 of those parents have fully defined
+stereochemistry and are used as the node; 740 have undefined stereocentres
+and may stand for several isomers, so the record keeps a local node with the
+parent CID as a cross-reference only (`cid_status = ambiguous`); for 725 the
+flat SMILES matches no PubChem record. Thirteen nodes still hold more than
+one record because ChemTastesDB assigns one CID to both members of a
+stereoisomer pair; the seven whose records disagree on taste are listed in
+the gap report. Receptor claims by gene are listed in `docs/qa/metrics.md`;
 the largest are TAS2R8 (378, mostly ChEMBL IC50 rows), TAS2R14 (214) and
 TAS2R46 (49).
 
@@ -119,10 +129,13 @@ taster groups. Five of its fourteen rows:
 
 - `cq18.rq` counts compounds per quality and polarity (15 rows).
 - `cq19.rq` lists compounds claimed both to elicit and not to elicit the same
-  quality, where ChemTastesDB's references disagree (76 pairs).
+  quality, where ChemTastesDB's references disagree (73 pairs).
 - `cq20.rq` lists compounds with receptor-activation evidence whose detected
-  quality nobody has claimed for them: candidates for tasting, not predictions
-  (164 rows; 42 at TAS2R14, 35 at TRPA1).
+  quality nobody has claimed for them: candidates for tasting, not predictions.
+  The match is by compound node, so a salt or a stereoisomer of a compound
+  that does carry a taste claim is listed separately (denatonium, held by
+  ChemTastesDB only as its salts, appears as a bitterness candidate); read the
+  list as a screen to check by hand.
 
 ```bash
 .venv/bin/python scripts/validate.py       # all twenty competency questions over ontology + data + KG
@@ -136,12 +149,17 @@ taster groups. Five of its fourteen rows:
 - "Tasteless" and "neutral" are modelled as absence of `HTO:0000110 basic taste
   quality`, not as five separate absence claims.
 - When UniChem lists several ChEBI ids for one PubChem CID, the first is
-  taken.
+  taken. Stereo-flat records (740) are not merged with their isomers, so a
+  query by compound may have to follow the `PubChem:` cross-reference.
 - ChEMBL rows from patents cite the document report card only; ChEMBL potency
   rows are limited to EC50/IC50 with a pChEMBL value, so the direction word
   (`agonist (EC50)`, `antagonist (IC50)`) is inferred from the measure type.
-- 53 Guide to PHARMACOLOGY rows carry no potency; 29 rows (allosteric
-  modulators, one untyped) stay on the parent class because the source does
-  not state a direction.
+- 53 Guide to PHARMACOLOGY rows carry no potency. The 28 allosteric-modulator
+  rows keep the source's direction in `ligand action` ("allosteric modulator
+  (positive)" or "(negative)") but stay on the parent class `receptor ligand
+  claim`, because a modulator alone neither activates nor inhibits the
+  receptor; one untyped row stays there too. A potency computed from a range
+  says so in `potency type` ("midpoint of range"), and one reported as an
+  inequality says "(bound)".
 - ChemTastesDB gives no concentrations, so no claim carries one.
 - BitterDB is not used (CC BY-NC-ND).
