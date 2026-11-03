@@ -574,3 +574,76 @@ Recorded while planning and executing
   convention and is deliberate: the zero-punning guarantee is a property of
   `hto.owl`, the OWL 2 DL release, not of the merged RDF graphs, which are
   queried with SPARQL and not reasoned over.
+
+## 10. KG1 build notes (November 2026)
+
+The Tastant KG (`kg/`, plan 2 of 4) turns two open databases into HTO claims.
+What the build taught, in the order it came up; the counts are those of
+`docs/qa/metrics.md` and `docs/kg/chemtastes-gaps.md` on 2026-11-02.
+
+- **The ChemTastesDB licence text contradicts itself.** The Zenodo record
+  (10.5281/zenodo.15051366) says CC BY 4.0, and the readme's licence section
+  opens "The ChemTasteDB is distributed with a Creative Commons Attribution
+  4.0 licence", but the same section continues "NonCommercial - You may not
+  use the material for commercial purposes. NoDerivatives - If you remix,
+  transform, or build upon the material, you may not distribute the modified
+  material." Those two clauses belong to CC BY-NC-ND and would forbid exactly
+  this derived file. The KG ships under CC BY 4.0 as the Zenodo metadata
+  states, in its own file so it can be withdrawn without touching the receptor
+  claims, and a confirmation request to the maintainer is drafted in
+  `docs/kg/chemtastesdb-licence-email.md` (not yet sent).
+- **Compound resolution** (`src/kg/compound_ids.tsv`, committed so the build is
+  offline). Of 4,075 ChemTastesDB records, 2,383 carried a PubChem CID; of the
+  1,692 without one, 967 resolved from their canonical SMILES to exactly one
+  CID, 725 are unknown to PubChem (the PUG REST service returns no CID; they
+  keep a local node with the SMILES), and none were stereo-ambiguous. UniChem
+  gave ChEBI ids for 1,222 of the records. The Guide to PHARMACOLOGY ligands
+  (232) all carried CIDs except eleven ions, peptides and nanobodies that the
+  Guide marks with CID 0, which the first build had collapsed into one node;
+  CID 0 now means no identifier. The 499 ChEMBL molecules resolved through
+  their InChIKey, 15 of them to ChEBI.
+- **Crossref matching** (`src/kg/chemtastes_references.tsv`). 98 of the 145
+  reference codes matched a Crossref record whose title appears verbatim in
+  the citation and whose year agrees; the 47 unmatched are books and book
+  chapters without a DOI (Belitz 2009 *Food chemistry*; the chapters of
+  O'Brien Nabors' *Alternative sweeteners*). One matched DOI,
+  `10.1002/1521-3838(200105)20:1<3::aid-qsar3>3.0.co;2-h`, contains characters
+  an IRI may not, and is percent-encoded in the graph.
+- **Descriptor decisions that were judgement calls** (`src/kg/chemtastes_descriptors.tsv`,
+  46 rows). *Acrid*, *burning*, *hot* and *scratchy* map to pungency;
+  *heating* to warming sensation; *savory*, *msg-like*, *brothy* and
+  *delicious taste* to umami; *umami increased* and *umami-enhancing* are
+  skipped because they describe modulation of another stimulus, not the
+  compound's own taste; *tasteless* and *neutral* become one absence claim on
+  `HTO:0000110 basic taste quality`; *sulphurous*, *menthol*, *soapy*,
+  *aniline- or hydrocarbon-like* and *like fresh walnut* are skipped as odour
+  or flavour notes. An unmapped token fails the converter, and a test over the
+  shipped spreadsheet keeps the map complete.
+- **Receptor sources.** The Guide to PHARMACOLOGY 2026.3.1 holds 293 human
+  rows on HTO's 39 genes, 53 of them without a potency; 142 agonist, 53
+  activator, 35 channel-blocker, 28 allosteric-modulator, 22 antagonist, 9
+  inhibitor, 3 gating-inhibitor rows and one untyped row. ChEMBL 37 holds 638
+  EC50/IC50 rows with a pChEMBL value on the 27 human taste-receptor targets
+  (547 IC50, 91 EC50, all exact values), from 499 molecules and 11 documents,
+  only 4 of which have a PubMed id. Together: 286 activation, 616 inhibition
+  and 29 direction-unstated claims; TAS2R8 (378) and TAS2R14 (214) dominate
+  because of ChEMBL screening series.
+- **The showcase answers.** `cq17` returns 14 rows: TAS2R38 agonists
+  (phenylthiocarbamide and 6-propyl-2-thiouracil from the Guide, isoproterenol,
+  acetylthiourea, thiocarbanilide and others from ChEMBL) linked through the
+  ontology's `detected by receptor` and `diplotype of gene` axioms to thiourea
+  bitterness and to the PAV/PAV, PAV/AVI and AVI/AVI taster groups. `cq20`
+  returns 164 compounds with receptor-activation evidence but no taste claim
+  for the quality that receptor detects (42 at TAS2R14, 35 at TRPA1); the list
+  is a set of candidates for tasting, not a prediction that they taste that
+  way. `cq19` finds 76 compound–quality pairs where ChemTastesDB's references
+  disagree on presence.
+- **Evidence honesty.** All 5,596 KG claims carry `HTO:0000245 database record`
+  (ECO:0000311 imported information). HTO did not read the 145 ChemTastesDB
+  references or the Guide's and ChEMBL's papers; the PMIDs and DOIs are there
+  so a reader can, and plan 4's literature coverage study is where some of
+  them become `literature` claims.
+- **What KG1 does not do.** No concentrations (ChemTastesDB has none); no
+  BitterDB (CC BY-NC-ND); no food links (that is the profile layer); no
+  reasoning over the merged graph, which is validated by SHACL
+  (`shapes/claims.shacl.ttl`) and queried with SPARQL.

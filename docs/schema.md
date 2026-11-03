@@ -11,6 +11,10 @@ classDiagram
     class TasteReceptorGene["HTO:0000500 taste receptor gene"]
     class Quality["HTO:0000100 perceptual taste quality"]
     class TastantClaim["HTO:0000430 tastant taste claim"]
+    class AbsenceClaim["HTO:0000432 tastant taste absence claim"]
+    class ReceptorClaim["HTO:0000433 receptor ligand claim"]
+    class ActivationClaim["HTO:0000434 receptor activation claim"]
+    class InhibitionClaim["HTO:0000435 receptor inhibition claim"]
     class CompositionClaim["HTO:0000431 food composition claim"]
     class ProfileEntry["HTO:0000400 taste profile entry"]
     class Interaction["HTO:0000410 taste interaction (rule class)"]
@@ -31,6 +35,15 @@ classDiagram
     HGNC_gene --|> TasteReceptorGene : subClassOf
     Quality --> TasteReceptorGene : detected by receptor (cited axiom)
     TasteClaim <|-- TastantClaim
+    TasteClaim <|-- AbsenceClaim
+    TasteClaim <|-- ReceptorClaim
+    ReceptorClaim <|-- ActivationClaim
+    ReceptorClaim <|-- InhibitionClaim
+    AbsenceClaim --> ChEBI : claim compound
+    AbsenceClaim --> Quality : claim quality (found absent)
+    ReceptorClaim --> ChEBI : claim compound
+    ReceptorClaim --> HGNC_gene : claim receptor
+    Diplotype --> HGNC_gene : diplotype of gene
     TasteClaim <|-- CompositionClaim
     TasteClaim <|-- ProfileEntry
     TasteClaim <|-- Interaction
@@ -61,3 +74,10 @@ contains a compound (composition claim), the compound elicits a quality
 (tastant claim), the quality is detected by a receptor gene (cited axiom),
 and a taster group defined by that gene's diplotype carries its own level
 for the quality (profile entry). `queries/cq16.rq` walks it.
+
+The Tastant KG (`kg/`, November 2026) adds the lower branch: a receptor
+activation or inhibition claim links a compound to a receptor gene with the
+source's action word and potency, an absence claim records that a compound was
+found not to elicit a quality, and `diplotype of gene` lets a query go from a
+gene to the diplotype groups defined on it. `queries/cq17.rq` walks that chain
+from TAS2R38 agonists to the PAV/AVI taster groups.

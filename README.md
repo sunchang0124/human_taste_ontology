@@ -93,7 +93,8 @@ requirements.txt`; rdflib 7 and pytest 7 or newer).
 bash scripts/setup.sh   # downloads the pinned ROBOT 1.9.10 jar
 make build               # templates -> reasoned hto.owl, hto.obo, hto.json
 make test                 # report (QC) + validate (competency questions) + pytest
-make validate             # build the instance data and run the sixteen competency questions
+make validate             # build the instance data, run the twenty competency questions and the SHACL shapes
+make kg                   # rebuild the Tastant KG (kg/tastant-*.ttl) offline from the committed caches
 ```
 
 `make build && make validate` and `make test` both currently succeed with zero
@@ -299,14 +300,18 @@ you to discover:**
 
 Everything HTO asserts about taste that is not a definition is a **claim**,
 and every claim says where it comes from. `HTO:0000440 taste claim` (an IAO
-information content entity) has four subclasses: `HTO:0000400 taste profile
+information content entity) has these subclasses: `HTO:0000400 taste profile
 entry` (a food carries a quality at a level), `HTO:0000430 tastant taste
 claim` (a compound elicits a quality, optionally at a concentration and for a
-taster group), `HTO:0000431 food composition claim` (a food contains a
-compound), and `HTO:0000410 taste interaction observation` (one cited
-observation that one quality altered another). All four carry `HTO:0000094 has evidence type`
+taster group), `HTO:0000432 tastant taste absence claim` (a compound was found
+not to elicit a quality), `HTO:0000431 food composition claim` (a food contains a
+compound), `HTO:0000410 taste interaction observation` (one cited
+observation that one quality altered another), and `HTO:0000433 receptor
+ligand claim` with its subclasses `receptor activation claim` and `receptor
+inhibition claim` (a compound acts on the product of a receptor gene, with the
+source's action word and potency). All of them carry `HTO:0000094 has evidence type`
 (one of `literature`, `panel data`, `expert assertion`, `personal tasting`,
-mapped to ECO in `mappings/hto-eco.sssom.tsv`), `HTO:0000093 source
+`database record`, mapped to ECO in `mappings/hto-eco.sssom.tsv`), `HTO:0000093 source
 statement`, and — whenever the source is a PMID or DOI —
 `prov:wasDerivedFrom` and `dcterms:source` pointing at the resolvable IRI,
 plus `prov:wasAttributedTo` the curator in `src/curators.tsv`. The helper
@@ -319,6 +324,34 @@ to `docs/verified-citations.tsv`; a test refuses any receptor axiom whose
 citation is not in that file. Resolution is necessary, not sufficient: the
 abstract of every citation was read before the row that cites it was
 written, and `docs/findings.md` §4 records what each supports.
+
+## Knowledge graphs
+
+HTO ships with the **Tastant KG**, two Turtle files under `kg/` that
+instantiate the claim classes with published database content:
+
+- `kg/tastant-chemtastes.ttl` (CC BY 4.0): one `tastant taste claim` or
+  `tastant taste absence claim` per compound and quality in ChemTastesDB v2.1
+  (Zenodo 10.5281/zenodo.15051366), read from its free-text taste descriptor
+  through a committed descriptor map, with compounds resolved to ChEBI or
+  PubChem identifiers.
+- `kg/tastant-receptors.ttl` (CC BY-SA 4.0): one `receptor activation claim`
+  or `receptor inhibition claim` per ligand–receptor row of the IUPHAR/BPS
+  Guide to PHARMACOLOGY and per EC50/IC50 potency row of ChEMBL on the human
+  taste receptors, each pointing at the gene IRI the ontology already imports.
+
+Every KG claim carries the evidence type `HTO:0000245 database record`
+(ECO:0000311 imported information): HTO re-states what the source database
+says and did not re-read its primary papers, but `prov:wasDerivedFrom` links
+the Zenodo record, the Crossref-matched reference DOIs, the PubMed ids and the
+source record pages so a reader can. The files are separate because their
+licences differ. `make kg` rebuilds both offline from committed caches; the
+network steps (PubChem, UniChem, Crossref, ChEMBL) write those caches and are
+documented in `kg/README.md`, together with the showcase question
+`queries/cq17.rq`: which compounds activate TAS2R38, which quality that
+receptor detects, and which TAS2R38 diplotype groups therefore perceive them
+differently. SHACL shapes for every claim class (`shapes/claims.shacl.ttl`)
+run in `make validate`.
 
 ## Changes since v1
 
@@ -403,6 +436,10 @@ written, and `docs/findings.md` §4 records what each supports.
   **CC BY 4.0**.
 - Everything under `scripts/` and `tests/` is licensed under the **MIT
   License**.
+- The knowledge-graph files carry their sources' licences:
+  `kg/tastant-chemtastes.ttl` is **CC BY 4.0** (ChemTastesDB) and
+  `kg/tastant-receptors.ttl` is **CC BY-SA 4.0** (Guide to PHARMACOLOGY,
+  ChEMBL); see `kg/README.md` for attribution.
 - See `LICENSE` for the full text of both.
 - **HTO's PURLs do not resolve.** `http://purl.obolibrary.org/obo/HTO_*`
   IRIs are used throughout the ontology as the OBO Foundry expects, but OBO
