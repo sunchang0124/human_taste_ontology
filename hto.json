@@ -18,7 +18,7 @@
         "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
         "val" : "Developed at BioHackathon 2026, Matsuyama, Japan. The HTO prefix is not yet registered with the OBO Foundry, so HTO PURLs do not resolve."
       } ],
-      "version" : "http://purl.obolibrary.org/obo/hto/2026-11-02/hto.owl"
+      "version" : "http://purl.obolibrary.org/obo/hto/2026-11-20/hto.owl"
     },
     "nodes" : [ {
       "id" : "http://purl.obolibrary.org/obo/CHEBI_15854",
@@ -1440,6 +1440,19 @@
         } ]
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000306",
+      "lbl" : "category intensity scale",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A rating scale with a fixed number of ordered categories, each standing for a degree of perceived intensity, for example a nine-point or thirteen-point intensity scale."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/HTO_0000400",
       "lbl" : "taste profile entry",
       "type" : "CLASS",
@@ -1719,6 +1732,58 @@
       "meta" : {
         "definition" : {
           "val" : "A receptor ligand claim in which the chemical entity inhibits the receptor (antagonist, channel blocker, inhibitor)."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000436",
+      "lbl" : "group result claim",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A taste claim that a published study reports a summary result — a threshold, an intensity rating or a count of taster statuses — for a group of human tasters, carrying the value as printed, its statistic and unit, and the place in the publication it was read from."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000437",
+      "lbl" : "group threshold claim",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A group result claim stating a summary of the taste thresholds measured for a chemical entity in a group of tasters."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000438",
+      "lbl" : "group intensity claim",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A group result claim stating a summary of the intensity ratings a group of tasters gave to a perceptual taste quality of a chemical stimulus, alone or in a mixture with a named agent."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000439",
+      "lbl" : "taster status distribution claim",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A group result claim stating how many, or what share, of a group of tasters were assigned a given taster status."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -2930,7 +2995,7 @@
       "propertyType" : "OBJECT",
       "meta" : {
         "definition" : {
-          "val" : "Relates a tastant taste claim's concentration value to its unit."
+          "val" : "Relates a taste claim's concentration value to its unit."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -2959,6 +3024,76 @@
       "meta" : {
         "definition" : {
           "val" : "Relates a taste receptor diplotype to the gene whose two haplotypes it records."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000614",
+      "lbl" : "reported for group",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "Relates a group result claim to the group of tasters the result summarises."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000615",
+      "lbl" : "reported in study",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "Relates a group result claim to the study in which the summarised measurements were made."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000625",
+      "lbl" : "mixture agent",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "Relates a group intensity claim about a target stimulus rated in a mixture to the chemical entity added to the target."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000627",
+      "lbl" : "claim taster status",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "Relates a taster status distribution claim to the taster status whose frequency it states."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000629",
+      "lbl" : "supports rule",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "Relates a group intensity claim about a target rated in a mixture to the taste interaction rule the result bears on."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -3084,7 +3219,7 @@
       "propertyType" : "DATA",
       "meta" : {
         "definition" : {
-          "val" : "The numeric concentration at which a tastant taste claim was observed."
+          "val" : "The numeric concentration of the chemical entity at which a taste claim was observed."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -3141,6 +3276,160 @@
       "meta" : {
         "definition" : {
           "val" : "The measure the potency value expresses, for example pEC50, pIC50, pKi; suffixed (bound) when the source reports an inequality."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000616",
+      "lbl" : "summary value",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The number a group result claim states, exactly as printed in the source, without conversion or back-transformation."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000617",
+      "lbl" : "summary statistic",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The kind of summary the summary value is, for example mean, median, geometric mean, least-squares mean, count or percentage."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000618",
+      "lbl" : "dispersion value",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The measure of spread printed beside a summary value, for example a standard deviation; an interquartile range or range printed as two bounds is kept in the source locator's printed cell rather than here."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000619",
+      "lbl" : "dispersion type",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The kind of spread the dispersion value expresses: SD, SE, IQR, range, or unstated when the source does not say."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000620",
+      "lbl" : "value unit",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The unit or rating scale in which the summary value is expressed, as the source states it, for example mM, gLMS (0-100) or nine-point category scale."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000621",
+      "lbl" : "group size",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The number of tasters in a study group, as the source reports it."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000622",
+      "lbl" : "source locator",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The place in the cited publication from which a group result was read, as the publication numbers it, for example Table 2."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000623",
+      "lbl" : "stimulus form",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The form in which the stimulus was presented, as the source states it, for example aqueous solution or filter paper disk, including any dose not expressible as a molar concentration."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000624",
+      "lbl" : "measurement method",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The psychophysical procedure by which the summarised measurements were obtained, as the source names it, for example three-alternative forced choice staircase."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000626",
+      "lbl" : "mixture condition",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The amount of the mixture agent present, as the source prints it."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "HTO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/HTO_0000628",
+      "lbl" : "threshold kind",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "Whether a group threshold claim concerns a detection threshold, a recognition threshold, or a threshold the source does not specify."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -4454,6 +4743,10 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/OBI_0000070"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000306",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000008"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000400",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000440"
@@ -4637,6 +4930,22 @@
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000435",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/HTO_0000433"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000436",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000440"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000437",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000436"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000438",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000436"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/HTO_0000439",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/HTO_0000436"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/HTO_0000440",
       "pred" : "is_a",
@@ -5195,7 +5504,7 @@
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000220" ]
     }, {
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000607",
-      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000430" ],
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000440" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/UO_0000000" ]
     }, {
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000609",
@@ -5205,6 +5514,24 @@
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000613",
       "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000027" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/SO_0000704" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000614",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000436" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000220" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000615",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000436" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000017" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000625",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000438" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/CHEBI_24431" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000627",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000439" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000629",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000438" ]
     }, {
       "predicateId" : "http://purl.obolibrary.org/obo/HTO_0000057",
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/HTO_0000011" ]

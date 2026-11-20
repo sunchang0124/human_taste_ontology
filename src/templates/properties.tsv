@@ -48,11 +48,27 @@ HTO:0000601	claim compound	owl:ObjectProperty		CHEBI:24431	Relates a tastant tas
 HTO:0000602	claim quality	owl:ObjectProperty	HTO:0000440	HTO:0000100	Relates a tastant taste claim or a tastant taste absence claim to the perceptual taste quality it is about.	HTO:0000000	
 HTO:0000603	claim food	owl:ObjectProperty	HTO:0000431		Relates a food composition claim to the kind of food or drink it is about.	HTO:0000000	
 HTO:0000604	claim taster group	owl:ObjectProperty	HTO:0000430	HTO:0000220	Relates a tastant taste claim to the group of tasters for whom it is asserted to hold.	HTO:0000000	
-HTO:0000606	concentration value	owl:DataProperty	HTO:0000430		The numeric concentration at which a tastant taste claim was observed.	HTO:0000000	
-HTO:0000607	concentration unit	owl:ObjectProperty	HTO:0000430	UO:0000000	Relates a tastant taste claim's concentration value to its unit.	HTO:0000000	
+HTO:0000606	concentration value	owl:DataProperty	HTO:0000440		The numeric concentration of the chemical entity at which a taste claim was observed.	HTO:0000000	
+HTO:0000607	concentration unit	owl:ObjectProperty	HTO:0000440	UO:0000000	Relates a taste claim's concentration value to its unit.	HTO:0000000	
 HTO:0000608	canonical SMILES	owl:DataProperty			The canonical SMILES string of a chemical entity as given by the source database.	HTO:0000000	
 HTO:0000609	claim receptor	owl:ObjectProperty	HTO:0000433	SO:0000704	Relates a receptor ligand claim to the gene whose product the chemical entity acts on.	HTO:0000000	
 HTO:0000610	ligand action	owl:DataProperty	HTO:0000433		The action word the source database assigns to the ligand at the receptor, for example agonist, antagonist, activator, channel blocker, allosteric modulator.	HTO:0000000	
 HTO:0000611	potency value	owl:DataProperty	HTO:0000433		A negative log molar potency or affinity reported by the source, for example a pEC50 of 5.68.	HTO:0000000	
 HTO:0000612	potency type	owl:DataProperty	HTO:0000433		The measure the potency value expresses, for example pEC50, pIC50, pKi; suffixed (bound) when the source reports an inequality.	HTO:0000000	
 HTO:0000613	diplotype of gene	owl:ObjectProperty	HTO:0000027	SO:0000704	Relates a taste receptor diplotype to the gene whose two haplotypes it records.	HTO:0000000	
+HTO:0000614	reported for group	owl:ObjectProperty	HTO:0000436	HTO:0000220	Relates a group result claim to the group of tasters the result summarises.	HTO:0000000	
+HTO:0000615	reported in study	owl:ObjectProperty	HTO:0000436	HTO:0000017	Relates a group result claim to the study in which the summarised measurements were made.	HTO:0000000	
+HTO:0000616	summary value	owl:DataProperty	HTO:0000436	xsd:decimal	The number a group result claim states, exactly as printed in the source, without conversion or back-transformation.	HTO:0000000	
+HTO:0000617	summary statistic	owl:DataProperty	HTO:0000436	xsd:string	The kind of summary the summary value is, for example mean, median, geometric mean, least-squares mean, count or percentage.	HTO:0000000	
+HTO:0000618	dispersion value	owl:DataProperty	HTO:0000436	xsd:decimal	The measure of spread printed beside a summary value, for example a standard deviation; an interquartile range or range printed as two bounds is kept in the source locator's printed cell rather than here.	HTO:0000000	
+HTO:0000619	dispersion type	owl:DataProperty	HTO:0000436	xsd:string	The kind of spread the dispersion value expresses: SD, SE, IQR, range, or unstated when the source does not say.	HTO:0000000	
+HTO:0000620	value unit	owl:DataProperty	HTO:0000436	xsd:string	The unit or rating scale in which the summary value is expressed, as the source states it, for example mM, gLMS (0-100) or nine-point category scale.	HTO:0000000	
+HTO:0000621	group size	owl:DataProperty	HTO:0000220	xsd:integer	The number of tasters in a study group, as the source reports it.	HTO:0000000	
+HTO:0000622	source locator	owl:DataProperty	HTO:0000436	xsd:string	The place in the cited publication from which a group result was read, as the publication numbers it, for example Table 2.	HTO:0000000	
+HTO:0000623	stimulus form	owl:DataProperty	HTO:0000436	xsd:string	The form in which the stimulus was presented, as the source states it, for example aqueous solution or filter paper disk, including any dose not expressible as a molar concentration.	HTO:0000000	
+HTO:0000624	measurement method	owl:DataProperty	HTO:0000436	xsd:string	The psychophysical procedure by which the summarised measurements were obtained, as the source names it, for example three-alternative forced choice staircase.	HTO:0000000	
+HTO:0000625	mixture agent	owl:ObjectProperty	HTO:0000438	CHEBI:24431	Relates a group intensity claim about a target stimulus rated in a mixture to the chemical entity added to the target.	HTO:0000000	
+HTO:0000626	mixture condition	owl:DataProperty	HTO:0000438	xsd:string	The amount of the mixture agent present, as the source prints it.	HTO:0000000	
+HTO:0000627	claim taster status	owl:ObjectProperty	HTO:0000439		Relates a taster status distribution claim to the taster status whose frequency it states.	HTO:0000000	
+HTO:0000628	threshold kind	owl:DataProperty	HTO:0000437	xsd:string	Whether a group threshold claim concerns a detection threshold, a recognition threshold, or a threshold the source does not specify.	HTO:0000000	
+HTO:0000629	supports rule	owl:ObjectProperty	HTO:0000438		Relates a group intensity claim about a target rated in a mixture to the taste interaction rule the result bears on.	HTO:0000000	
