@@ -169,22 +169,33 @@ Two files, split by licence so neither contaminates the other:
   `kg/README.md`, KG rows in `docs/qa/metrics.md`, gap report
   `docs/kg/chemtastes-gaps.md`. Zenodo DOI in plan 4.
 
-## 5. KG2 — Perception-evidence KG
+## 5. KG2 — Perception-evidence KG (revised 2026-11-11)
 
-- **Scope:** 15–25 published human studies, each value traceable to a table or
-  figure. Three families:
-  1. TAS2R38 × PROP/PTC thresholds and intensities (Aoki 2023 with numbers read from
-     the PDF; Bufe 2005; Kim 2003; Hayes 2008; others found by search).
-  2. Binary mixture interactions — the nine existing rules' source tables, plus
-     the verified-but-dropped candidates in findings §4.1.
-  3. PROP taster-status distributions and basic-taste thresholds by population.
-- **Model:** HTO percept core — `tasting session` (the study), `taster group` as
-  participant, `detection/recognition threshold datum`, `intensity rating` on the
-  named scale, `taste interaction observation` — all with ECO + PROV.
-- **Curation sheet** `data/raw/published/*.csv` (one per paper) → `scripts/kg/published2rdf.py`
-  (generalises the v1 script). `make verify-citations` must pass before a sheet is
-  merged.
-- **Outputs:** `kg/perception.ttl`, VoID, Zenodo DOI.
+- **Scope:** 24 published human studies, each value traceable to a table or a
+  passage of the text. Values are never read off figures. Three families:
+  1. TAS2R38 × PROP/PTC thresholds and intensities by diplotype — 9 papers found
+     by search. The papers first named here do not qualify: Aoki 2023 and Bufe
+     2005 give per-diplotype values in figures only; Kim 2003 and Hayes 2008 have
+     no open full text.
+  2. Binary mixture interactions — 4 papers that tabulate ratings alone and in
+     mixture, covering 8 of the 12 rules. Five of the existing observations' own
+     sources are paywalled or figure-only and contribute no numbers.
+  3. PROP taster-status distributions (5 papers) and basic-taste thresholds by
+     population (6 papers).
+- **Model:** a published group result is a claim: `group result claim` ⊑ `taste
+  claim`, with subclasses for thresholds, intensity ratings and taster-status
+  distributions, reported for a `taster group` in a `tasting session` (the study),
+  with statistic, value, dispersion, unit and a source locator — all with ECO +
+  PROV, evidence type `literature`. The single-taster datum classes stay for
+  tasting-sheet data.
+- **Curation sheet** `data/raw/published/pmid<id>.csv` (one per paper, one row per
+  printed number) plus `studies.tsv` → `scripts/kg/published2rdf.py` (replaces the
+  v1 script). `make verify-citations` must pass before a sheet is merged.
+- **Checking:** each row carries the cell as printed; `scripts/kg/check_published.py`
+  confirms it occurs in the fetched full text and stamps the row. Rows from sources
+  that cannot be fetched mechanically wait for a human stamp. Unstamped rows are
+  left out of the graph and listed in `docs/kg/perception-gaps.md`.
+- **Outputs:** `kg/perception.ttl` (CC BY 4.0), VoID, gap report, Zenodo DOI in plan 4.
 
 ## 6. Evaluation
 
@@ -242,6 +253,11 @@ what OBI/IAO parents already give.
   Rojas et al. 2022 and the DOI, and email the maintainer (Cristian Rojas) to confirm;
   the ChemTastesDB-derived file is kept separate so it can be withdrawn without
   touching the receptor file.
+- **R8 Few papers tabulate** (added 2026-11-11): of about 400 full texts examined,
+  24 give group-level numbers in a table or in the text, and several of those are
+  selected samples, patient groups or transformed values. KG2 is therefore small
+  (about 190 rows) and says so; 7 papers need a human check because their full
+  text cannot be fetched mechanically.
 - **R7 Resolver rate limits** (added 2026-11-02): ~2400 UniChem calls, ~1700 PubChem
   SMILES lookups and 145 Crossref queries. All results are committed caches; the
   build never needs the network. Resolvers sleep between calls and resume from cache.
