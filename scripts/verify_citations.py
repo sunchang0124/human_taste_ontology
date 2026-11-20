@@ -38,6 +38,12 @@ def main(argv=None) -> int:
     for path in sources():
         for pmid in PMID.findall(path.read_text()):
             found.setdefault(pmid, []).append(path.name)
+    registry = ROOT / "data" / "raw" / "published" / "studies.tsv"
+    if registry.exists():      # the study registry lists bare numbers in its pmid column
+        with open(registry, newline="") as fh:
+            for row in csv.DictReader(fh, delimiter="\t"):
+                if row["pmid"].strip().isdigit():
+                    found.setdefault(row["pmid"].strip(), []).append(registry.name)
     for pmid in args.extra:
         found.setdefault(pmid.replace("PMID:", ""), []).append("--extra")
     if not found:
