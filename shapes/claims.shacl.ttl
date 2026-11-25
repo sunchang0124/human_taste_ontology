@@ -1,6 +1,6 @@
 @prefix sh:   <http://www.w3.org/ns/shacl#> .
 @prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
-@prefix hto:  <http://purl.obolibrary.org/obo/HTO_> .
+@prefix hto:  <https://w3id.org/hto/HTO_> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix shp:  <https://w3id.org/hto/shapes/> .
 
@@ -20,7 +20,7 @@ shp:ClaimShape a sh:NodeShape ; sh:targetClass hto:0000440 ;
 shp:TastantClaimShape a sh:NodeShape ; sh:targetClass hto:0000430 , hto:0000432 ;
   sh:property [ sh:path hto:0000601 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:message "HTO:0000601 claim compound: exactly one IRI" ] ;
   sh:property [ sh:path hto:0000602 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
-                sh:pattern "^http://purl\\.obolibrary\\.org/obo/HTO_00001[0-9]{2}$" ;
+                sh:pattern "^https://w3id\\.org/hto/HTO_00001[0-9]{2}$" ;
                 sh:message "HTO:0000602 claim quality: exactly one HTO perceptual quality (HTO:00001xx)" ] ;
   sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:nodeKind sh:IRI ; sh:message "tastant claim needs prov:wasDerivedFrom" ] .
 
@@ -34,9 +34,9 @@ shp:ReceptorClaimShape a sh:NodeShape ; sh:targetClass hto:0000433 ;
   sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:nodeKind sh:IRI ; sh:message "receptor claim needs prov:wasDerivedFrom" ] ;
   sh:sparql [ sh:message "potency value and potency type must occur together" ;
               sh:select """SELECT $this WHERE {
-                { $this <http://purl.obolibrary.org/obo/HTO_0000611> ?v . FILTER NOT EXISTS { $this <http://purl.obolibrary.org/obo/HTO_0000612> ?t } }
+                { $this <https://w3id.org/hto/HTO_0000611> ?v . FILTER NOT EXISTS { $this <https://w3id.org/hto/HTO_0000612> ?t } }
                 UNION
-                { $this <http://purl.obolibrary.org/obo/HTO_0000612> ?t . FILTER NOT EXISTS { $this <http://purl.obolibrary.org/obo/HTO_0000611> ?v } } }""" ] .
+                { $this <https://w3id.org/hto/HTO_0000612> ?t . FILTER NOT EXISTS { $this <https://w3id.org/hto/HTO_0000611> ?v } } }""" ] .
 
 shp:InteractionObservationShape a sh:NodeShape ; sh:targetClass hto:0000410 ;
   sh:property [ sh:path hto:0000090 ; sh:minCount 2 ; sh:nodeKind sh:IRI ; sh:message "observation names at least two compounds (HTO:0000090)" ] ;
@@ -65,9 +65,9 @@ shp:GroupResultShape a sh:NodeShape ; sh:targetClass hto:0000436 ;
   sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:nodeKind sh:IRI ; sh:message "group result needs prov:wasDerivedFrom" ] ;
   sh:sparql [ sh:message "dispersion value and dispersion type must occur together" ;
               sh:select """SELECT $this WHERE {
-                { $this <http://purl.obolibrary.org/obo/HTO_0000618> ?v . FILTER NOT EXISTS { $this <http://purl.obolibrary.org/obo/HTO_0000619> ?t } }
+                { $this <https://w3id.org/hto/HTO_0000618> ?v . FILTER NOT EXISTS { $this <https://w3id.org/hto/HTO_0000619> ?t } }
                 UNION
-                { $this <http://purl.obolibrary.org/obo/HTO_0000619> ?t . FILTER NOT EXISTS { $this <http://purl.obolibrary.org/obo/HTO_0000618> ?v } } }""" ] .
+                { $this <https://w3id.org/hto/HTO_0000619> ?t . FILTER NOT EXISTS { $this <https://w3id.org/hto/HTO_0000618> ?v } } }""" ] .
 
 shp:GroupThresholdShape a sh:NodeShape ; sh:targetClass hto:0000437 ;
   sh:property [ sh:path hto:0000628 ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "detection" "recognition" "unspecified" ) ;

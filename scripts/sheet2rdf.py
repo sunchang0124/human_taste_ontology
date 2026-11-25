@@ -15,7 +15,8 @@ from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef, XSD
 
 OBO = Namespace("http://purl.obolibrary.org/obo/")
 EX = Namespace("https://w3id.org/hto/data/")
-HTO = {n: OBO[f"HTO_{n}"] for n in (
+HTO_NS = "https://w3id.org/hto/HTO_"
+HTO = {n: URIRef(HTO_NS + n) for n in (
     "0000001", "0000003", "0000005", "0000006", "0000007", "0000011", "0000012",
     "0000013", "0000014", "0000017", "0000021", "0000022", "0000023", "0000050",
     "0000051", "0000052", "0000053", "0000054", "0000055", "0000056", "0000057",
@@ -23,10 +24,10 @@ HTO = {n: OBO[f"HTO_{n}"] for n in (
     "0000302")}
 
 QUALITY_COLUMNS = {
-    "sweetness":   OBO["HTO_0000111"],
-    "sourness":    OBO["HTO_0000112"],
-    "bitterness":  OBO["HTO_0000114"],
-    "astringency": OBO["HTO_0000141"],
+    "sweetness":   URIRef(HTO_NS + "0000111"),
+    "sourness":    URIRef(HTO_NS + "0000112"),
+    "bitterness":  URIRef(HTO_NS + "0000114"),
+    "astringency": URIRef(HTO_NS + "0000141"),
 }
 PROP_STATUS = {"none": HTO["0000012"], "medium": HTO["0000013"], "strong": HTO["0000014"]}
 
@@ -73,7 +74,7 @@ def load_samples(path: pathlib.Path) -> dict:
             if ":" not in curie:
                 raise SheetError(f"sample {sid}: foodon_id {curie!r} is not a CURIE")
             prefix, local = curie.split(":", 1)
-            samples[sid] = (OBO[f"{prefix}_{local}"], (row.get("label") or "").strip())
+            samples[sid] = (URIRef(HTO_NS + local) if prefix == "HTO" else OBO[f"{prefix}_{local}"], (row.get("label") or "").strip())
     return samples
 
 

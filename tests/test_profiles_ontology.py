@@ -4,7 +4,7 @@ import rdflib
 from rdflib.namespace import OWL, RDF, RDFS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "http://purl.obolibrary.org/obo/HTO_"
+HTO = "https://w3id.org/hto/HTO_"
 
 
 def graph():
@@ -18,10 +18,11 @@ def term(local):
 
 
 def curie_iri(curie):
-    """Resolve any OBO-style CURIE (HTO:, CHEBI:, ...) to its full IRI. Both
-    prefixes used here share the http://purl.obolibrary.org/obo/PREFIX_LOCAL
-    pattern, so one resolver covers both."""
+    """Resolve a CURIE to its full IRI: HTO terms under https://w3id.org/hto/,
+    imported OBO terms under the OBO PURL base."""
     prefix, local = curie.split(":", 1)
+    if prefix == "HTO":
+        return rdflib.URIRef(f"https://w3id.org/hto/HTO_{local}")
     return rdflib.URIRef(f"http://purl.obolibrary.org/obo/{prefix}_{local}")
 
 
@@ -228,6 +229,6 @@ def test_obsolete_classes_with_one_successor_name_it():
     O = "http://purl.obolibrary.org/obo/"
     replaced = rdflib.URIRef(O + "IAO_0100001")
     for old, new in (("0000231", "0000420"), ("0000232", "0000421")):
-        assert (rdflib.URIRef(O + "HTO_" + old), replaced, rdflib.URIRef(O + "HTO_" + new)) in g
+        assert (rdflib.URIRef("https://w3id.org/hto/HTO_" + old), replaced, rdflib.URIRef("https://w3id.org/hto/HTO_" + new)) in g
     assert (replaced, RDF.type, OWL.AnnotationProperty) in g
     assert (replaced, RDFS.label, None) in g

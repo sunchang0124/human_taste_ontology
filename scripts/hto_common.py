@@ -7,6 +7,7 @@ from rdflib import Graph, Literal, Namespace, URIRef
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OBO = Namespace("http://purl.obolibrary.org/obo/")
+HTO_NS = "https://w3id.org/hto/HTO_"
 EX = Namespace("https://w3id.org/hto/data/")
 PROV = Namespace("http://www.w3.org/ns/prov#")
 DCTERMS = Namespace("http://purl.org/dc/terms/")
@@ -20,13 +21,15 @@ DOI_RE = re.compile(r"^doi:(10\.\d{4,9}/\S+)$", re.IGNORECASE)
 
 
 def hto(local: str) -> URIRef:
-    return OBO[f"HTO_{local}"]
+    return URIRef(HTO_NS + local)
 
 
 def curie_to_iri(curie: str) -> URIRef:
     prefix, local = curie.strip().split(":", 1)
     if prefix.upper() == "HGNC":
         return URIRef(f"{IDENTIFIERS}hgnc/{local}")
+    if prefix.upper() == "HTO":
+        return URIRef(HTO_NS + local)
     return OBO[f"{prefix}_{local}"]
 
 

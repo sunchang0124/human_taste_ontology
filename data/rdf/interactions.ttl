@@ -1,124 +1,125 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <https://w3id.org/hto/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 
-<https://w3id.org/hto/data/interaction/obs-411-pmid25381313> a obo:HTO_0000411 ;
-    obo:HTO_0000090 obo:CHEBI_15854,
+<https://w3id.org/hto/data/interaction/obs-411-pmid25381313> a ns1:HTO_0000411 ;
+    dcterms:source <https://identifiers.org/pubmed:25381313> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:25381313> ;
+    ns1:HTO_0000090 obo:CHEBI_15854,
         obo:CHEBI_17992 ;
-    obo:HTO_0000093 "PMID:25381313" ;
-    obo:HTO_0000094 obo:HTO_0000241 ;
-    obo:HTO_0000095 "Sucrose added to quinine and rated by children and adults using forced-choice paired comparison; adults additionally rated each solution on the general Labeled Magnitude Scale and were genotyped. In adults, sucrose reduced bitterness ratings from moderate to weak, and those adults carrying the sensitive form of TAS1R3 reported the larger reduction." ;
+    ns1:HTO_0000093 "PMID:25381313" ;
+    ns1:HTO_0000094 ns1:HTO_0000241 ;
+    ns1:HTO_0000095 "Sucrose added to quinine and rated by children and adults using forced-choice paired comparison; adults additionally rated each solution on the general Labeled Magnitude Scale and were genotyped. In adults, sucrose reduced bitterness ratings from moderate to weak, and those adults carrying the sensitive form of TAS1R3 reported the larger reduction." .
+
+<https://w3id.org/hto/data/interaction/obs-412-pmid25381313> a ns1:HTO_0000412 ;
     dcterms:source <https://identifiers.org/pubmed:25381313> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
-    prov:wasDerivedFrom <https://identifiers.org/pubmed:25381313> .
-
-<https://w3id.org/hto/data/interaction/obs-412-pmid25381313> a obo:HTO_0000412 ;
-    obo:HTO_0000090 obo:CHEBI_17992,
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:25381313> ;
+    ns1:HTO_0000090 obo:CHEBI_17992,
         obo:CHEBI_27732 ;
-    obo:HTO_0000093 "PMID:25381313" ;
-    obo:HTO_0000094 obo:HTO_0000241 ;
-    obo:HTO_0000095 "Sucrose added to caffeine and rated by children and adults using forced-choice paired comparison; adults additionally rated each solution on the general Labeled Magnitude Scale and were genotyped, and among those adults the ones carrying the sensitive form of TAS1R3 reported the greater reduction for caffeine." ;
+    ns1:HTO_0000093 "PMID:25381313" ;
+    ns1:HTO_0000094 ns1:HTO_0000241 ;
+    ns1:HTO_0000095 "Sucrose added to caffeine and rated by children and adults using forced-choice paired comparison; adults additionally rated each solution on the general Labeled Magnitude Scale and were genotyped, and among those adults the ones carrying the sensitive form of TAS1R3 reported the greater reduction for caffeine." .
+
+<https://w3id.org/hto/data/interaction/obs-413-pmid25381313> a ns1:HTO_0000413 ;
     dcterms:source <https://identifiers.org/pubmed:25381313> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
-    prov:wasDerivedFrom <https://identifiers.org/pubmed:25381313> .
-
-<https://w3id.org/hto/data/interaction/obs-413-pmid25381313> a obo:HTO_0000413 ;
-    obo:HTO_0000090 obo:CHEBI_17992,
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:25381313> ;
+    ns1:HTO_0000090 obo:CHEBI_17992,
         obo:CHEBI_8502 ;
-    obo:HTO_0000093 "PMID:25381313" ;
-    obo:HTO_0000094 obo:HTO_0000241 ;
-    obo:HTO_0000095 "Sucrose added to 6-n-propylthiouracil and rated by children and adults, using forced-choice paired comparison; suppression held for every bitter agent tested, but the further moderation of it by TAS2R38 sensitivity did not reach statistical significance for PROP." ;
-    dcterms:source <https://identifiers.org/pubmed:25381313> ;
-    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
-    prov:wasDerivedFrom <https://identifiers.org/pubmed:25381313> .
+    ns1:HTO_0000093 "PMID:25381313" ;
+    ns1:HTO_0000094 ns1:HTO_0000241 ;
+    ns1:HTO_0000095 "Sucrose added to 6-n-propylthiouracil and rated by children and adults, using forced-choice paired comparison; suppression held for every bitter agent tested, but the further moderation of it by TAS2R38 sensitivity did not reach statistical significance for PROP." .
 
-<https://w3id.org/hto/data/interaction/obs-414-pmid7878097> a obo:HTO_0000414 ;
-    obo:HTO_0000090 obo:CHEBI_15854,
-        obo:CHEBI_26710 ;
-    obo:HTO_0000093 "PMID:7878097" ;
-    obo:HTO_0000094 obo:HTO_0000241 ;
-    obo:HTO_0000095 "Sodium chloride mixed with quinine hydrochloride and rated by functional measurement with a two-stimulus procedure; the suppression is asymmetric, quinine having almost no suppressive effect on the saltiness of sodium chloride in return." ;
+<https://w3id.org/hto/data/interaction/obs-414-pmid7878097> a ns1:HTO_0000414 ;
     dcterms:source <https://identifiers.org/pubmed:7878097> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
-    prov:wasDerivedFrom <https://identifiers.org/pubmed:7878097> .
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:7878097> ;
+    ns1:HTO_0000090 obo:CHEBI_15854,
+        obo:CHEBI_26710 ;
+    ns1:HTO_0000093 "PMID:7878097" ;
+    ns1:HTO_0000094 ns1:HTO_0000241 ;
+    ns1:HTO_0000095 "Sodium chloride mixed with quinine hydrochloride and rated by functional measurement with a two-stimulus procedure; the suppression is asymmetric, quinine having almost no suppressive effect on the saltiness of sodium chloride in return." .
 
-<https://w3id.org/hto/data/interaction/obs-415-pmid2011446> a obo:HTO_0000415 ;
-    obo:HTO_0000090 obo:CHEBI_17992,
-        obo:CHEBI_30769 ;
-    obo:HTO_0000093 "PMID:2011446" ;
-    obo:HTO_0000094 obo:HTO_0000241 ;
-    obo:HTO_0000095 "Sweeteners matched for perceived sweetness, sucrose among them, mixed with each of four citric acid concentrations and rated by functional measurement with a two-stimulus procedure; equisweet sweeteners suppressed sourness equally across the concentration range, so the suppression tracks perceived sweetness rather than sweetener concentration." ;
+<https://w3id.org/hto/data/interaction/obs-415-pmid2011446> a ns1:HTO_0000415 ;
     dcterms:source <https://identifiers.org/pubmed:2011446> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
-    prov:wasDerivedFrom <https://identifiers.org/pubmed:2011446> .
-
-<https://w3id.org/hto/data/interaction/obs-416-pmid33050242> a obo:HTO_0000416 ;
-    obo:HTO_0000090 obo:CHEBI_17992,
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:2011446> ;
+    ns1:HTO_0000090 obo:CHEBI_17992,
         obo:CHEBI_30769 ;
-    obo:HTO_0000093 "PMID:33050242" ;
-    obo:HTO_0000094 obo:HTO_0000241 ;
-    obo:HTO_0000095 "Citric acid mixed with sucrose in aqueous solution and rated by consumers in China and in Denmark; the suppression of sucrose sweetness did not differ between the two cultures, and consumer clusters differed significantly in sweetness and sourness intensity ratings, from which the authors infer only that individual differences might affect how sweet–sour interactions are perceived." ;
+    ns1:HTO_0000093 "PMID:2011446" ;
+    ns1:HTO_0000094 ns1:HTO_0000241 ;
+    ns1:HTO_0000095 "Sweeteners matched for perceived sweetness, sucrose among them, mixed with each of four citric acid concentrations and rated by functional measurement with a two-stimulus procedure; equisweet sweeteners suppressed sourness equally across the concentration range, so the suppression tracks perceived sweetness rather than sweetener concentration." .
+
+<https://w3id.org/hto/data/interaction/obs-416-pmid33050242> a ns1:HTO_0000416 ;
     dcterms:source <https://identifiers.org/pubmed:33050242> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
-    prov:wasDerivedFrom <https://identifiers.org/pubmed:33050242> .
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:33050242> ;
+    ns1:HTO_0000090 obo:CHEBI_17992,
+        obo:CHEBI_30769 ;
+    ns1:HTO_0000093 "PMID:33050242" ;
+    ns1:HTO_0000094 ns1:HTO_0000241 ;
+    ns1:HTO_0000095 "Citric acid mixed with sucrose in aqueous solution and rated by consumers in China and in Denmark; the suppression of sucrose sweetness did not differ between the two cultures, and consumer clusters differed significantly in sweetness and sourness intensity ratings, from which the authors infer only that individual differences might affect how sweet–sour interactions are perceived." .
 
-<https://w3id.org/hto/data/interaction/obs-417-pmid11595676> a obo:HTO_0000417 ;
-    obo:HTO_0000090 obo:CHEBI_15854,
-        obo:CHEBI_17992 ;
-    obo:HTO_0000093 "PMID:11595676" ;
-    obo:HTO_0000094 obo:HTO_0000241 ;
-    obo:HTO_0000095 "Factorial combinations of four sucrose and four quinine hydrochloride concentrations; the suppression of sweetness appeared at the highest quinine concentration in PROP super-tasters and medium-tasters, and was absent in non-tasters." ;
+<https://w3id.org/hto/data/interaction/obs-417-pmid11595676> a ns1:HTO_0000417 ;
     dcterms:source <https://identifiers.org/pubmed:11595676> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
-    prov:wasDerivedFrom <https://identifiers.org/pubmed:11595676> .
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:11595676> ;
+    ns1:HTO_0000090 obo:CHEBI_15854,
+        obo:CHEBI_17992 ;
+    ns1:HTO_0000093 "PMID:11595676" ;
+    ns1:HTO_0000094 ns1:HTO_0000241 ;
+    ns1:HTO_0000095 "Factorial combinations of four sucrose and four quinine hydrochloride concentrations; the suppression of sweetness appeared at the highest quinine concentration in PROP super-tasters and medium-tasters, and was absent in non-tasters." .
 
-<https://w3id.org/hto/data/interaction/obs-418-pmid479396> a obo:HTO_0000418 ;
-    obo:HTO_0000090 obo:CHEBI_17992,
-        obo:CHEBI_46261 ;
-    obo:HTO_0000093 "PMID:479396" ;
-    obo:HTO_0000094 obo:HTO_0000241 ;
-    obo:HTO_0000095 "Mixtures of phenylthiocarbamide and sucrose; suppression of sweetness was stronger in PTC tasters than in non-tasters and tracked perceived bitterness rather than PTC concentration, which the authors read as evidence for neural inhibition rather than a chemical or receptor-level interaction." ;
+<https://w3id.org/hto/data/interaction/obs-418-pmid479396> a ns1:HTO_0000418 ;
     dcterms:source <https://identifiers.org/pubmed:479396> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
-    prov:wasDerivedFrom <https://identifiers.org/pubmed:479396> .
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:479396> ;
+    ns1:HTO_0000090 obo:CHEBI_17992,
+        obo:CHEBI_46261 ;
+    ns1:HTO_0000093 "PMID:479396" ;
+    ns1:HTO_0000094 ns1:HTO_0000241 ;
+    ns1:HTO_0000095 "Mixtures of phenylthiocarbamide and sucrose; suppression of sweetness was stronger in PTC tasters than in non-tasters and tracked perceived bitterness rather than PTC concentration, which the authors read as evidence for neural inhibition rather than a chemical or receptor-level interaction." .
 
-<https://w3id.org/hto/data/interaction/obs-419-pmid37648516> a obo:HTO_0000419 ;
-    obo:HTO_0000090 obo:CHEBI_26710,
-        obo:CHEBI_30769 ;
-    obo:HTO_0000093 "PMID:37648516" ;
-    obo:HTO_0000094 obo:HTO_0000241 ;
-    obo:HTO_0000095 "3 mM citric acid added to 75 mM and to 100 mM sodium chloride in a sensory evaluation; salty taste intensity rose for the 100 mM solution, and the authors conclude the addition may enhance saltiness rather than reporting the rise at both concentrations." ;
+<https://w3id.org/hto/data/interaction/obs-419-pmid37648516> a ns1:HTO_0000419 ;
     dcterms:source <https://identifiers.org/pubmed:37648516> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
-    prov:wasDerivedFrom <https://identifiers.org/pubmed:37648516> .
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:37648516> ;
+    ns1:HTO_0000090 obo:CHEBI_26710,
+        obo:CHEBI_30769 ;
+    ns1:HTO_0000093 "PMID:37648516" ;
+    ns1:HTO_0000094 ns1:HTO_0000241 ;
+    ns1:HTO_0000095 "3 mM citric acid added to 75 mM and to 100 mM sodium chloride in a sensory evaluation; salty taste intensity rose for the 100 mM solution, and the authors conclude the addition may enhance saltiness rather than reporting the rise at both concentrations." .
 
-<https://w3id.org/hto/data/interaction/obs-422-pmid38147162> a obo:HTO_0000422 ;
-    obo:HTO_0000090 obo:CHEBI_17992,
-        obo:CHEBI_75832 ;
-    obo:HTO_0000093 "PMID:38147162" ;
-    obo:HTO_0000094 obo:HTO_0000241 ;
-    obo:HTO_0000095 "Suprathreshold ferrous sulfate rated alone and in binary mixture with sucrose by 121 participants; metallic ratings were significantly lower for every binary mixture than for ferrous sulfate alone, and at 0.3 mM ferrous sulfate sucrose was the most effective suppressor, ahead of citric acid and sodium chloride. At 1.0 mM all three tastants were equally effective." ;
+<https://w3id.org/hto/data/interaction/obs-422-pmid38147162> a ns1:HTO_0000422 ;
     dcterms:source <https://identifiers.org/pubmed:38147162> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
-    prov:wasDerivedFrom <https://identifiers.org/pubmed:38147162> .
-
-<https://w3id.org/hto/data/interaction/obs-423-pmid38147162> a obo:HTO_0000423 ;
-    obo:HTO_0000090 obo:CHEBI_30769,
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38147162> ;
+    ns1:HTO_0000090 obo:CHEBI_17992,
         obo:CHEBI_75832 ;
-    obo:HTO_0000093 "PMID:38147162" ;
-    obo:HTO_0000094 obo:HTO_0000241 ;
-    obo:HTO_0000095 "Suprathreshold ferrous sulfate rated alone and in binary mixture with citric acid by 121 participants; metallic ratings were significantly lower for the mixture than for ferrous sulfate alone. At 0.3 mM ferrous sulfate citric acid was the second most effective suppressor after sucrose; at 1.0 mM all three tastants tested were equally effective." ;
+    ns1:HTO_0000093 "PMID:38147162" ;
+    ns1:HTO_0000094 ns1:HTO_0000241 ;
+    ns1:HTO_0000095 "Suprathreshold ferrous sulfate rated alone and in binary mixture with sucrose by 121 participants; metallic ratings were significantly lower for every binary mixture than for ferrous sulfate alone, and at 0.3 mM ferrous sulfate sucrose was the most effective suppressor, ahead of citric acid and sodium chloride. At 1.0 mM all three tastants were equally effective." .
+
+<https://w3id.org/hto/data/interaction/obs-423-pmid38147162> a ns1:HTO_0000423 ;
     dcterms:source <https://identifiers.org/pubmed:38147162> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
-    prov:wasDerivedFrom <https://identifiers.org/pubmed:38147162> .
-
-<https://w3id.org/hto/data/interaction/obs-424-pmid38147162> a obo:HTO_0000424 ;
-    obo:HTO_0000090 obo:CHEBI_26710,
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38147162> ;
+    ns1:HTO_0000090 obo:CHEBI_30769,
         obo:CHEBI_75832 ;
-    obo:HTO_0000093 "PMID:38147162" ;
-    obo:HTO_0000094 obo:HTO_0000241 ;
-    obo:HTO_0000095 "Suprathreshold ferrous sulfate rated alone and in binary mixture with sodium chloride by 121 participants; metallic ratings were significantly lower for the mixture than for ferrous sulfate alone. At 0.3 mM ferrous sulfate sodium chloride was the least effective of the three suppressors tested; at 1.0 mM all three were equally effective." ;
+    ns1:HTO_0000093 "PMID:38147162" ;
+    ns1:HTO_0000094 ns1:HTO_0000241 ;
+    ns1:HTO_0000095 "Suprathreshold ferrous sulfate rated alone and in binary mixture with citric acid by 121 participants; metallic ratings were significantly lower for the mixture than for ferrous sulfate alone. At 0.3 mM ferrous sulfate citric acid was the second most effective suppressor after sucrose; at 1.0 mM all three tastants tested were equally effective." .
+
+<https://w3id.org/hto/data/interaction/obs-424-pmid38147162> a ns1:HTO_0000424 ;
     dcterms:source <https://identifiers.org/pubmed:38147162> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
-    prov:wasDerivedFrom <https://identifiers.org/pubmed:38147162> .
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38147162> ;
+    ns1:HTO_0000090 obo:CHEBI_26710,
+        obo:CHEBI_75832 ;
+    ns1:HTO_0000093 "PMID:38147162" ;
+    ns1:HTO_0000094 ns1:HTO_0000241 ;
+    ns1:HTO_0000095 "Suprathreshold ferrous sulfate rated alone and in binary mixture with sodium chloride by 121 participants; metallic ratings were significantly lower for the mixture than for ferrous sulfate alone. At 0.3 mM ferrous sulfate sodium chloride was the least effective of the three suppressors tested; at 1.0 mM all three were equally effective." .
 

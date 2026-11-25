@@ -1,7 +1,7 @@
 import pathlib, subprocess, sys, rdflib
 from rdflib.namespace import OWL, RDF, RDFS
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "http://purl.obolibrary.org/obo/HTO_"; OBO = "http://purl.obolibrary.org/obo/"
+HTO = "https://w3id.org/hto/HTO_"; OBO = "http://purl.obolibrary.org/obo/"
 PROV = rdflib.Namespace("http://www.w3.org/ns/prov#")
 def T(l): return rdflib.URIRef(HTO + l)
 def graph():

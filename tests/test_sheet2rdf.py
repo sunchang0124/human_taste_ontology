@@ -3,7 +3,7 @@ import rdflib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
-HTO = "http://purl.obolibrary.org/obo/HTO_"
+HTO = "https://w3id.org/hto/HTO_"
 
 def consenting_rows():
     with open(ROOT / "data/raw/example_tasting.csv") as fh:

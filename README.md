@@ -456,10 +456,12 @@ results published for groups defined by a TAS2R38 diplotype.
   `kg/tastant-receptors.ttl` is **CC BY-SA 4.0** (Guide to PHARMACOLOGY,
   ChEMBL); see `kg/README.md` for attribution.
 - See `LICENSE` for the full text of both.
-- **HTO's PURLs do not resolve.** `http://purl.obolibrary.org/obo/HTO_*`
-  IRIs are used throughout the ontology as the OBO Foundry expects, but OBO
-  Foundry registration has not happened yet — it is applied for after this
-  work, not before — so those PURLs will 404 until registration completes.
+- **HTO term IRIs resolve only once the w3id redirect is merged.** Terms are
+  `https://w3id.org/hto/HTO_*` (OBO-style local names, w3id.org base). They moved
+  there from `purl.obolibrary.org/obo/` on 2026-11-25 because HTO is not an OBO
+  Foundry ontology, so the OBO PURLs could never resolve. The redirect rules are
+  in `docs/release/w3id/`; until the pull request to w3id.org is merged the IRIs
+  return 404.
 
 ## More
 

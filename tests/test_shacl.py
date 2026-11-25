@@ -1,7 +1,7 @@
 import pathlib, subprocess, sys, rdflib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-HTO = "http://purl.obolibrary.org/obo/HTO_"
+HTO = "https://w3id.org/hto/HTO_"
 PREFIX = f"@prefix hto: <{HTO}> . @prefix prov: <http://www.w3.org/ns/prov#> . @prefix ex: <https://w3id.org/hto/data/> . @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n"
 GOOD = PREFIX + """ex:c1 a hto:0000430 ; hto:0000601 <http://purl.obolibrary.org/obo/CHEBI_17992> ; hto:0000602 hto:0000111 ;
   hto:0000093 "s" ; hto:0000094 hto:0000245 ; prov:wasDerivedFrom <https://doi.org/10.5281/zenodo.15051366> ; prov:wasAttributedTo <https://w3id.org/hto/data/agent/chemtastesdb> .

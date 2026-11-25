@@ -1,4 +1,4 @@
-PREFIX hto:  <http://purl.obolibrary.org/obo/HTO_>
+PREFIX hto:  <https://w3id.org/hto/HTO_>
 PREFIX obo:  <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX owl:  <http://www.w3.org/2002/07/owl#>
@@ -6,7 +6,7 @@ PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 # Every HTO class must reach one of the imported parents HTO builds on, or one
 # of the three deliberate HTO roots. Reachability, not merely 'has a parent'.
 SELECT ?term WHERE {
-  ?term a owl:Class . FILTER(STRSTARTS(STR(?term), "http://purl.obolibrary.org/obo/HTO_"))
+  ?term a owl:Class . FILTER(STRSTARTS(STR(?term), "https://w3id.org/hto/HTO_"))
   FILTER NOT EXISTS { ?term owl:deprecated true }
   FILTER NOT EXISTS {
     ?term rdfs:subClassOf* ?root .

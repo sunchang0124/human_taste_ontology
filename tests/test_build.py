@@ -16,7 +16,7 @@ def test_build_produces_owl():
 def test_report_has_no_errors():
     r = run(os.environ["JAVA"], "-jar", "bin/robot.jar", "report",
             "--input", "hto.owl", "--profile", "src/report_profile.txt",
-            "--base-iri", "http://purl.obolibrary.org/obo/HTO_",
+            "--base-iri", "https://w3id.org/hto/HTO_",
             "--output", "tmp/report.tsv", "--fail-on", "ERROR")
     assert r.returncode == 0, r.stdout + r.stderr
 
@@ -91,14 +91,14 @@ def test_basic_tastes_link_to_the_right_go_processes():
     import rdflib
     OBO = "http://purl.obolibrary.org/obo/"
     g = rdflib.Graph(); g.parse(ROOT / "hto.owl", format="xml")
-    perceived_via = rdflib.URIRef(OBO + "HTO_0000061")
+    perceived_via = rdflib.URIRef("https://w3id.org/hto/HTO_0000061")
 
     found = {}
     for taste, restriction in g.subject_objects(rdflib.RDFS.subClassOf):
         if (restriction, rdflib.OWL.onProperty, perceived_via) not in g:
             continue
         for filler in g.objects(restriction, rdflib.OWL.someValuesFrom):
-            found.setdefault(str(taste).replace(OBO, ""), set()).add(
+            found.setdefault(str(taste).replace("https://w3id.org/hto/", ""), set()).add(
                 str(filler).replace(OBO, ""))
 
     for taste, go in GO_PAIRINGS.items():
@@ -142,7 +142,7 @@ def test_no_hto_iri_is_both_an_object_and_a_data_property():
     declaration; the Makefile now passes tmp/properties.owl as --input.
     Computed by parsing so the whole class of defect is guarded, not one IRI."""
     import rdflib
-    HTO = "http://purl.obolibrary.org/obo/HTO_"
+    HTO = "https://w3id.org/hto/HTO_"
     g = rdflib.Graph(); g.parse(ROOT / "hto.owl", format="xml")
 
     def declared_as(kind):

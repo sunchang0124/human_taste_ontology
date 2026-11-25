@@ -1,14 +1,16 @@
 format-version: 1.2
-data-version: 2026-11-25
+data-version: https://w3id.org/hto/2026-12-01/hto.owl
 idspace: dc http://purl.org/dc/elements/1.1/ 
 idspace: dcterms http://purl.org/dc/terms/ 
-remark: Developed at BioHackathon 2026, Matsuyama, Japan. The HTO prefix is not yet registered with the OBO Foundry, so HTO PURLs do not resolve.
-ontology: hto
+idspace: hto https://w3id.org/hto/ 
+idspace: HTO https://w3id.org/hto/HTO_ "Human Taste Ontology"
+remark: Developed at BioHackathon 2026, Matsuyama, Japan. HTO term IRIs are permanent identifiers under https://w3id.org/hto/ and keep OBO-style local names (HTO_0000111).
+ontology: https://w3id.org/hto/hto.owl
 property_value: dc:description "An ontology of human taste perception: the qualities people perceive when they taste, and the tasting events in which they report them." xsd:string
 property_value: dc:license https://creativecommons.org/licenses/by/4.0/
 property_value: dc:title "Human Taste Ontology" xsd:string
 property_value: dcterms:creator "Chang Sun" xsd:string
-owl-axioms: Prefix(owl:=<http://www.w3.org/2002/07/owl#>)\nPrefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)\nPrefix(xml:=<http://www.w3.org/XML/1998/namespace>)\nPrefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)\nPrefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)\n\n\nOntology(\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_15854>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_16015>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_16226>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_16236>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_172306>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_17992>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24431>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_26710>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_27732>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_28775>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_28819>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_30769>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_32139>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_3374>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_46261>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_4917>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_75832>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_8502>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CL_0000209>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/ECO_0000006>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/ECO_0000205>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/ECO_0000269>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/ECO_0000311>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_00003027>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_00003324>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_00003554>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_00003555>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_00003732>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_03301103>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_03305428>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_03305742>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0001580>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0008150>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0008527>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0033038>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0050909>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0050913>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0050914>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0050915>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0050916>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0050917>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0090682>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HP_0000223>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HP_0000224>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HP_0031249>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HP_0041051>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000001>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000002>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000003>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000008>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000017>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000018>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000026>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000220>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000230>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000433>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000436>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000437>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000438>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HTO_0000440>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/IAO_0000030>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/IAO_0000032>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/IAO_0000109>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0001986>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0004209>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0004210>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0004211>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0004212>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0004213>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBI_0000070>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBI_0000181>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBI_0001000>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/PATO_0000001>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/PATO_0000049>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/PATO_0001241>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/PATO_0001309>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/PATO_0002325>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/PATO_0002474>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/SO_0000704>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UBERON_0000167>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UBERON_0001723>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UBERON_0001727>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UBERON_0002448>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UO_0000000>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UO_0000063>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UO_0000064>))\nDeclaration(ObjectProperty(<http://purl.obolibrary.org/obo/HTO_0000097>))\nDeclaration(ObjectProperty(<http://purl.obolibrary.org/obo/HTO_0000600>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000070>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000071>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000072>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000073>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000074>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000075>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000076>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000093>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000606>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000610>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000611>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000612>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000616>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000617>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000618>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000619>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000620>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000621>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000622>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000623>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000624>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000626>))\nDeclaration(DataProperty(<http://purl.obolibrary.org/obo/HTO_0000628>))\nDeclaration(NamedIndividual(<http://purl.obolibrary.org/obo/HTO_0000031>))\nDeclaration(NamedIndividual(<http://purl.obolibrary.org/obo/HTO_0000032>))\nDeclaration(NamedIndividual(<http://purl.obolibrary.org/obo/HTO_0000037>))\nDeclaration(NamedIndividual(<http://purl.obolibrary.org/obo/HTO_0000038>))\nDeclaration(NamedIndividual(<http://purl.obolibrary.org/obo/HTO_0000039>))\nDeclaration(NamedIndividual(<http://purl.obolibrary.org/obo/HTO_0000224>))\nDeclaration(NamedIndividual(<http://purl.obolibrary.org/obo/HTO_0000225>))\nDeclaration(NamedIndividual(<http://purl.obolibrary.org/obo/HTO_0000226>))\n\n############################\n#   Data Properties\n############################\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000070> (<http://purl.obolibrary.org/obo/HTO_0000070>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000070> <http://purl.obolibrary.org/obo/HTO_0000026>)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000071> (<http://purl.obolibrary.org/obo/HTO_0000071>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000071> <http://purl.obolibrary.org/obo/HTO_0000008>)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000072> (<http://purl.obolibrary.org/obo/HTO_0000072>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000072> <http://purl.obolibrary.org/obo/HTO_0000008>)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000073> (<http://purl.obolibrary.org/obo/HTO_0000073>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000073> <http://purl.obolibrary.org/obo/HTO_0000001>)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000074> (<http://purl.obolibrary.org/obo/HTO_0000074>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000074> <http://purl.obolibrary.org/obo/HTO_0000001>)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000075> (<http://purl.obolibrary.org/obo/HTO_0000075>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000075> <http://purl.obolibrary.org/obo/HTO_0000017>)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000076> (<http://purl.obolibrary.org/obo/HTO_0000076>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000076> <http://purl.obolibrary.org/obo/HTO_0000001>)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000093> (<http://purl.obolibrary.org/obo/HTO_0000093>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000093> <http://purl.obolibrary.org/obo/HTO_0000440>)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000606> (<http://purl.obolibrary.org/obo/HTO_0000606>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000606> <http://purl.obolibrary.org/obo/HTO_0000440>)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000610> (<http://purl.obolibrary.org/obo/HTO_0000610>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000610> <http://purl.obolibrary.org/obo/HTO_0000433>)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000611> (<http://purl.obolibrary.org/obo/HTO_0000611>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000611> <http://purl.obolibrary.org/obo/HTO_0000433>)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000612> (<http://purl.obolibrary.org/obo/HTO_0000612>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000612> <http://purl.obolibrary.org/obo/HTO_0000433>)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000616> (<http://purl.obolibrary.org/obo/HTO_0000616>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000616> <http://purl.obolibrary.org/obo/HTO_0000436>)\nDataPropertyRange(<http://purl.obolibrary.org/obo/HTO_0000616> xsd:decimal)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000617> (<http://purl.obolibrary.org/obo/HTO_0000617>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000617> <http://purl.obolibrary.org/obo/HTO_0000436>)\nDataPropertyRange(<http://purl.obolibrary.org/obo/HTO_0000617> xsd:string)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000618> (<http://purl.obolibrary.org/obo/HTO_0000618>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000618> <http://purl.obolibrary.org/obo/HTO_0000436>)\nDataPropertyRange(<http://purl.obolibrary.org/obo/HTO_0000618> xsd:decimal)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000619> (<http://purl.obolibrary.org/obo/HTO_0000619>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000619> <http://purl.obolibrary.org/obo/HTO_0000436>)\nDataPropertyRange(<http://purl.obolibrary.org/obo/HTO_0000619> xsd:string)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000620> (<http://purl.obolibrary.org/obo/HTO_0000620>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000620> <http://purl.obolibrary.org/obo/HTO_0000436>)\nDataPropertyRange(<http://purl.obolibrary.org/obo/HTO_0000620> xsd:string)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000621> (<http://purl.obolibrary.org/obo/HTO_0000621>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000621> <http://purl.obolibrary.org/obo/HTO_0000220>)\nDataPropertyRange(<http://purl.obolibrary.org/obo/HTO_0000621> xsd:integer)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000622> (<http://purl.obolibrary.org/obo/HTO_0000622>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000622> <http://purl.obolibrary.org/obo/HTO_0000436>)\nDataPropertyRange(<http://purl.obolibrary.org/obo/HTO_0000622> xsd:string)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000623> (<http://purl.obolibrary.org/obo/HTO_0000623>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000623> <http://purl.obolibrary.org/obo/HTO_0000436>)\nDataPropertyRange(<http://purl.obolibrary.org/obo/HTO_0000623> xsd:string)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000624> (<http://purl.obolibrary.org/obo/HTO_0000624>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000624> <http://purl.obolibrary.org/obo/HTO_0000436>)\nDataPropertyRange(<http://purl.obolibrary.org/obo/HTO_0000624> xsd:string)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000626> (<http://purl.obolibrary.org/obo/HTO_0000626>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000626> <http://purl.obolibrary.org/obo/HTO_0000438>)\nDataPropertyRange(<http://purl.obolibrary.org/obo/HTO_0000626> xsd:string)\n\n# Data Property: <http://purl.obolibrary.org/obo/HTO_0000628> (<http://purl.obolibrary.org/obo/HTO_0000628>)\n\nDataPropertyDomain(<http://purl.obolibrary.org/obo/HTO_0000628> <http://purl.obolibrary.org/obo/HTO_0000437>)\nDataPropertyRange(<http://purl.obolibrary.org/obo/HTO_0000628> xsd:string)\n\n\n\n############################\n#   Classes\n############################\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_15854> (<http://purl.obolibrary.org/obo/CHEBI_15854>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_15854> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_16015> (<http://purl.obolibrary.org/obo/CHEBI_16015>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16015> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_16226> (<http://purl.obolibrary.org/obo/CHEBI_16226>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16226> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_16236> (<http://purl.obolibrary.org/obo/CHEBI_16236>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16236> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_172306> (<http://purl.obolibrary.org/obo/CHEBI_172306>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_172306> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_17992> (<http://purl.obolibrary.org/obo/CHEBI_17992>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_17992> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_24431> (<http://purl.obolibrary.org/obo/CHEBI_24431>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_24431> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_26710> (<http://purl.obolibrary.org/obo/CHEBI_26710>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_26710> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_27732> (<http://purl.obolibrary.org/obo/CHEBI_27732>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27732> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_28775> (<http://purl.obolibrary.org/obo/CHEBI_28775>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28775> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_28819> (<http://purl.obolibrary.org/obo/CHEBI_28819>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28819> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_30769> (<http://purl.obolibrary.org/obo/CHEBI_30769>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_30769> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_32139> (<http://purl.obolibrary.org/obo/CHEBI_32139>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_32139> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_3374> (<http://purl.obolibrary.org/obo/CHEBI_3374>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_3374> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_46261> (<http://purl.obolibrary.org/obo/CHEBI_46261>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_46261> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_4917> (<http://purl.obolibrary.org/obo/CHEBI_4917>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_4917> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_75832> (<http://purl.obolibrary.org/obo/CHEBI_75832>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_75832> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_8502> (<http://purl.obolibrary.org/obo/CHEBI_8502>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_8502> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CL_0000209> (<http://purl.obolibrary.org/obo/CL_0000209>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CL_0000209> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/ECO_0000006> (<http://purl.obolibrary.org/obo/ECO_0000006>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/ECO_0000006> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/ECO_0000205> (<http://purl.obolibrary.org/obo/ECO_0000205>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/ECO_0000205> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/ECO_0000269> (<http://purl.obolibrary.org/obo/ECO_0000269>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/ECO_0000269> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/ECO_0000311> (<http://purl.obolibrary.org/obo/ECO_0000311>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/ECO_0000311> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_00003027> (<http://purl.obolibrary.org/obo/FOODON_00003027>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_00003027> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_00003324> (<http://purl.obolibrary.org/obo/FOODON_00003324>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_00003324> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_00003554> (<http://purl.obolibrary.org/obo/FOODON_00003554>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_00003554> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_00003555> (<http://purl.obolibrary.org/obo/FOODON_00003555>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_00003555> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_00003732> (<http://purl.obolibrary.org/obo/FOODON_00003732>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_00003732> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_03301103> (<http://purl.obolibrary.org/obo/FOODON_03301103>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_03301103> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_03305428> (<http://purl.obolibrary.org/obo/FOODON_03305428>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_03305428> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_03305742> (<http://purl.obolibrary.org/obo/FOODON_03305742>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_03305742> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0001580> (<http://purl.obolibrary.org/obo/GO_0001580>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0001580> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0008150> (<http://purl.obolibrary.org/obo/GO_0008150>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0008150> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0008527> (<http://purl.obolibrary.org/obo/GO_0008527>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0008527> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0033038> (<http://purl.obolibrary.org/obo/GO_0033038>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0033038> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0050909> (<http://purl.obolibrary.org/obo/GO_0050909>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0050909> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0050913> (<http://purl.obolibrary.org/obo/GO_0050913>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0050913> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0050914> (<http://purl.obolibrary.org/obo/GO_0050914>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0050914> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0050915> (<http://purl.obolibrary.org/obo/GO_0050915>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0050915> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0050916> (<http://purl.obolibrary.org/obo/GO_0050916>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0050916> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0050917> (<http://purl.obolibrary.org/obo/GO_0050917>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0050917> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0090682> (<http://purl.obolibrary.org/obo/GO_0090682>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0090682> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/HP_0000223> (<http://purl.obolibrary.org/obo/HP_0000223>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/HP_0000223> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/HP_0000224> (<http://purl.obolibrary.org/obo/HP_0000224>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/HP_0000224> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/HP_0031249> (<http://purl.obolibrary.org/obo/HP_0031249>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/HP_0031249> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/HP_0041051> (<http://purl.obolibrary.org/obo/HP_0041051>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/HP_0041051> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/HTO_0000002> (<http://purl.obolibrary.org/obo/HTO_0000002>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/HTO_0000002> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/HTO_0000003> (<http://purl.obolibrary.org/obo/HTO_0000003>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/HTO_0000003> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/HTO_0000018> (<http://purl.obolibrary.org/obo/HTO_0000018>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/HTO_0000018> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/HTO_0000230> (<http://purl.obolibrary.org/obo/HTO_0000230>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/HTO_0000230> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/IAO_0000030> (<http://purl.obolibrary.org/obo/IAO_0000030>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/IAO_0000030> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/IAO_0000032> (<http://purl.obolibrary.org/obo/IAO_0000032>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/IAO_0000032> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/IAO_0000109> (<http://purl.obolibrary.org/obo/IAO_0000109>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/IAO_0000109> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBA_VT0001986> (<http://purl.obolibrary.org/obo/OBA_VT0001986>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBA_VT0001986> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBA_VT0004209> (<http://purl.obolibrary.org/obo/OBA_VT0004209>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBA_VT0004209> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBA_VT0004210> (<http://purl.obolibrary.org/obo/OBA_VT0004210>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBA_VT0004210> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBA_VT0004211> (<http://purl.obolibrary.org/obo/OBA_VT0004211>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBA_VT0004211> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBA_VT0004212> (<http://purl.obolibrary.org/obo/OBA_VT0004212>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBA_VT0004212> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBA_VT0004213> (<http://purl.obolibrary.org/obo/OBA_VT0004213>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBA_VT0004213> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBI_0000070> (<http://purl.obolibrary.org/obo/OBI_0000070>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBI_0000070> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBI_0000181> (<http://purl.obolibrary.org/obo/OBI_0000181>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBI_0000181> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBI_0001000> (<http://purl.obolibrary.org/obo/OBI_0001000>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBI_0001000> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/PATO_0000001> (<http://purl.obolibrary.org/obo/PATO_0000001>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/PATO_0000001> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/PATO_0000049> (<http://purl.obolibrary.org/obo/PATO_0000049>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/PATO_0000049> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/PATO_0001241> (<http://purl.obolibrary.org/obo/PATO_0001241>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/PATO_0001241> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/PATO_0001309> (<http://purl.obolibrary.org/obo/PATO_0001309>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/PATO_0001309> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/PATO_0002325> (<http://purl.obolibrary.org/obo/PATO_0002325>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/PATO_0002325> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/PATO_0002474> (<http://purl.obolibrary.org/obo/PATO_0002474>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/PATO_0002474> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/SO_0000704> (<http://purl.obolibrary.org/obo/SO_0000704>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/SO_0000704> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UBERON_0000167> (<http://purl.obolibrary.org/obo/UBERON_0000167>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UBERON_0000167> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UBERON_0001723> (<http://purl.obolibrary.org/obo/UBERON_0001723>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UBERON_0001723> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UBERON_0001727> (<http://purl.obolibrary.org/obo/UBERON_0001727>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UBERON_0001727> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UBERON_0002448> (<http://purl.obolibrary.org/obo/UBERON_0002448>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UBERON_0002448> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UO_0000000> (<http://purl.obolibrary.org/obo/UO_0000000>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UO_0000000> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UO_0000063> (<http://purl.obolibrary.org/obo/UO_0000063>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UO_0000063> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UO_0000064> (<http://purl.obolibrary.org/obo/UO_0000064>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UO_0000064> owl:Thing)\n\n\n############################\n#   Named Individuals\n############################\n\n# Individual: <http://purl.obolibrary.org/obo/HTO_0000037> (<http://purl.obolibrary.org/obo/HTO_0000037>)\n\nObjectPropertyAssertion(<http://purl.obolibrary.org/obo/HTO_0000600> <http://purl.obolibrary.org/obo/HTO_0000037> <http://purl.obolibrary.org/obo/HTO_0000031>)\n\n# Individual: <http://purl.obolibrary.org/obo/HTO_0000038> (<http://purl.obolibrary.org/obo/HTO_0000038>)\n\nObjectPropertyAssertion(<http://purl.obolibrary.org/obo/HTO_0000600> <http://purl.obolibrary.org/obo/HTO_0000038> <http://purl.obolibrary.org/obo/HTO_0000031>)\nObjectPropertyAssertion(<http://purl.obolibrary.org/obo/HTO_0000600> <http://purl.obolibrary.org/obo/HTO_0000038> <http://purl.obolibrary.org/obo/HTO_0000032>)\n\n# Individual: <http://purl.obolibrary.org/obo/HTO_0000039> (<http://purl.obolibrary.org/obo/HTO_0000039>)\n\nObjectPropertyAssertion(<http://purl.obolibrary.org/obo/HTO_0000600> <http://purl.obolibrary.org/obo/HTO_0000039> <http://purl.obolibrary.org/obo/HTO_0000032>)\n\n# Individual: <http://purl.obolibrary.org/obo/HTO_0000224> (<http://purl.obolibrary.org/obo/HTO_0000224>)\n\nObjectPropertyAssertion(<http://purl.obolibrary.org/obo/HTO_0000097> <http://purl.obolibrary.org/obo/HTO_0000224> <http://purl.obolibrary.org/obo/HTO_0000037>)\n\n# Individual: <http://purl.obolibrary.org/obo/HTO_0000225> (<http://purl.obolibrary.org/obo/HTO_0000225>)\n\nObjectPropertyAssertion(<http://purl.obolibrary.org/obo/HTO_0000097> <http://purl.obolibrary.org/obo/HTO_0000225> <http://purl.obolibrary.org/obo/HTO_0000038>)\n\n# Individual: <http://purl.obolibrary.org/obo/HTO_0000226> (<http://purl.obolibrary.org/obo/HTO_0000226>)\n\nObjectPropertyAssertion(<http://purl.obolibrary.org/obo/HTO_0000097> <http://purl.obolibrary.org/obo/HTO_0000226> <http://purl.obolibrary.org/obo/HTO_0000039>)\n\n\n)
+owl-axioms: Prefix(owl:=<http://www.w3.org/2002/07/owl#>)\nPrefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)\nPrefix(xml:=<http://www.w3.org/XML/1998/namespace>)\nPrefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)\nPrefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)\n\n\nOntology(\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_15854>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_16015>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_16226>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_16236>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_172306>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_17992>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24431>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_26710>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_27732>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_28775>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_28819>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_30769>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_32139>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_3374>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_46261>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_4917>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_75832>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CHEBI_8502>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/CL_0000209>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/ECO_0000006>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/ECO_0000205>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/ECO_0000269>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/ECO_0000311>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_00003027>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_00003324>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_00003554>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_00003555>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_00003732>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_03301103>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_03305428>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/FOODON_03305742>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0001580>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0008150>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0008527>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0033038>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0050909>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0050913>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0050914>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0050915>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0050916>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0050917>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/GO_0090682>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HP_0000223>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HP_0000224>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HP_0031249>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/HP_0041051>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/IAO_0000030>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/IAO_0000032>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/IAO_0000109>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0001986>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0004209>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0004210>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0004211>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0004212>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBA_VT0004213>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBI_0000070>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBI_0000181>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/OBI_0001000>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/PATO_0000001>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/PATO_0000049>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/PATO_0001241>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/PATO_0001309>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/PATO_0002325>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/PATO_0002474>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/SO_0000704>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UBERON_0000167>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UBERON_0001723>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UBERON_0001727>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UBERON_0002448>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UO_0000000>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UO_0000063>))\nDeclaration(Class(<http://purl.obolibrary.org/obo/UO_0000064>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000001>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000002>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000003>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000008>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000017>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000018>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000026>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000220>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000230>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000433>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000436>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000437>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000438>))\nDeclaration(Class(<https://w3id.org/hto/HTO_0000440>))\nDeclaration(ObjectProperty(<https://w3id.org/hto/HTO_0000097>))\nDeclaration(ObjectProperty(<https://w3id.org/hto/HTO_0000600>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000070>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000071>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000072>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000073>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000074>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000075>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000076>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000093>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000606>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000610>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000611>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000612>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000616>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000617>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000618>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000619>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000620>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000621>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000622>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000623>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000624>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000626>))\nDeclaration(DataProperty(<https://w3id.org/hto/HTO_0000628>))\nDeclaration(NamedIndividual(<https://w3id.org/hto/HTO_0000031>))\nDeclaration(NamedIndividual(<https://w3id.org/hto/HTO_0000032>))\nDeclaration(NamedIndividual(<https://w3id.org/hto/HTO_0000037>))\nDeclaration(NamedIndividual(<https://w3id.org/hto/HTO_0000038>))\nDeclaration(NamedIndividual(<https://w3id.org/hto/HTO_0000039>))\nDeclaration(NamedIndividual(<https://w3id.org/hto/HTO_0000224>))\nDeclaration(NamedIndividual(<https://w3id.org/hto/HTO_0000225>))\nDeclaration(NamedIndividual(<https://w3id.org/hto/HTO_0000226>))\n\n############################\n#   Data Properties\n############################\n\n# Data Property: <https://w3id.org/hto/HTO_0000070> (<https://w3id.org/hto/HTO_0000070>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000070> <https://w3id.org/hto/HTO_0000026>)\n\n# Data Property: <https://w3id.org/hto/HTO_0000071> (<https://w3id.org/hto/HTO_0000071>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000071> <https://w3id.org/hto/HTO_0000008>)\n\n# Data Property: <https://w3id.org/hto/HTO_0000072> (<https://w3id.org/hto/HTO_0000072>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000072> <https://w3id.org/hto/HTO_0000008>)\n\n# Data Property: <https://w3id.org/hto/HTO_0000073> (<https://w3id.org/hto/HTO_0000073>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000073> <https://w3id.org/hto/HTO_0000001>)\n\n# Data Property: <https://w3id.org/hto/HTO_0000074> (<https://w3id.org/hto/HTO_0000074>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000074> <https://w3id.org/hto/HTO_0000001>)\n\n# Data Property: <https://w3id.org/hto/HTO_0000075> (<https://w3id.org/hto/HTO_0000075>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000075> <https://w3id.org/hto/HTO_0000017>)\n\n# Data Property: <https://w3id.org/hto/HTO_0000076> (<https://w3id.org/hto/HTO_0000076>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000076> <https://w3id.org/hto/HTO_0000001>)\n\n# Data Property: <https://w3id.org/hto/HTO_0000093> (<https://w3id.org/hto/HTO_0000093>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000093> <https://w3id.org/hto/HTO_0000440>)\n\n# Data Property: <https://w3id.org/hto/HTO_0000606> (<https://w3id.org/hto/HTO_0000606>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000606> <https://w3id.org/hto/HTO_0000440>)\n\n# Data Property: <https://w3id.org/hto/HTO_0000610> (<https://w3id.org/hto/HTO_0000610>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000610> <https://w3id.org/hto/HTO_0000433>)\n\n# Data Property: <https://w3id.org/hto/HTO_0000611> (<https://w3id.org/hto/HTO_0000611>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000611> <https://w3id.org/hto/HTO_0000433>)\n\n# Data Property: <https://w3id.org/hto/HTO_0000612> (<https://w3id.org/hto/HTO_0000612>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000612> <https://w3id.org/hto/HTO_0000433>)\n\n# Data Property: <https://w3id.org/hto/HTO_0000616> (<https://w3id.org/hto/HTO_0000616>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000616> <https://w3id.org/hto/HTO_0000436>)\nDataPropertyRange(<https://w3id.org/hto/HTO_0000616> xsd:decimal)\n\n# Data Property: <https://w3id.org/hto/HTO_0000617> (<https://w3id.org/hto/HTO_0000617>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000617> <https://w3id.org/hto/HTO_0000436>)\nDataPropertyRange(<https://w3id.org/hto/HTO_0000617> xsd:string)\n\n# Data Property: <https://w3id.org/hto/HTO_0000618> (<https://w3id.org/hto/HTO_0000618>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000618> <https://w3id.org/hto/HTO_0000436>)\nDataPropertyRange(<https://w3id.org/hto/HTO_0000618> xsd:decimal)\n\n# Data Property: <https://w3id.org/hto/HTO_0000619> (<https://w3id.org/hto/HTO_0000619>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000619> <https://w3id.org/hto/HTO_0000436>)\nDataPropertyRange(<https://w3id.org/hto/HTO_0000619> xsd:string)\n\n# Data Property: <https://w3id.org/hto/HTO_0000620> (<https://w3id.org/hto/HTO_0000620>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000620> <https://w3id.org/hto/HTO_0000436>)\nDataPropertyRange(<https://w3id.org/hto/HTO_0000620> xsd:string)\n\n# Data Property: <https://w3id.org/hto/HTO_0000621> (<https://w3id.org/hto/HTO_0000621>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000621> <https://w3id.org/hto/HTO_0000220>)\nDataPropertyRange(<https://w3id.org/hto/HTO_0000621> xsd:integer)\n\n# Data Property: <https://w3id.org/hto/HTO_0000622> (<https://w3id.org/hto/HTO_0000622>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000622> <https://w3id.org/hto/HTO_0000436>)\nDataPropertyRange(<https://w3id.org/hto/HTO_0000622> xsd:string)\n\n# Data Property: <https://w3id.org/hto/HTO_0000623> (<https://w3id.org/hto/HTO_0000623>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000623> <https://w3id.org/hto/HTO_0000436>)\nDataPropertyRange(<https://w3id.org/hto/HTO_0000623> xsd:string)\n\n# Data Property: <https://w3id.org/hto/HTO_0000624> (<https://w3id.org/hto/HTO_0000624>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000624> <https://w3id.org/hto/HTO_0000436>)\nDataPropertyRange(<https://w3id.org/hto/HTO_0000624> xsd:string)\n\n# Data Property: <https://w3id.org/hto/HTO_0000626> (<https://w3id.org/hto/HTO_0000626>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000626> <https://w3id.org/hto/HTO_0000438>)\nDataPropertyRange(<https://w3id.org/hto/HTO_0000626> xsd:string)\n\n# Data Property: <https://w3id.org/hto/HTO_0000628> (<https://w3id.org/hto/HTO_0000628>)\n\nDataPropertyDomain(<https://w3id.org/hto/HTO_0000628> <https://w3id.org/hto/HTO_0000437>)\nDataPropertyRange(<https://w3id.org/hto/HTO_0000628> xsd:string)\n\n\n\n############################\n#   Classes\n############################\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_15854> (<http://purl.obolibrary.org/obo/CHEBI_15854>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_15854> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_16015> (<http://purl.obolibrary.org/obo/CHEBI_16015>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16015> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_16226> (<http://purl.obolibrary.org/obo/CHEBI_16226>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16226> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_16236> (<http://purl.obolibrary.org/obo/CHEBI_16236>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_16236> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_172306> (<http://purl.obolibrary.org/obo/CHEBI_172306>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_172306> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_17992> (<http://purl.obolibrary.org/obo/CHEBI_17992>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_17992> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_24431> (<http://purl.obolibrary.org/obo/CHEBI_24431>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_24431> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_26710> (<http://purl.obolibrary.org/obo/CHEBI_26710>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_26710> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_27732> (<http://purl.obolibrary.org/obo/CHEBI_27732>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_27732> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_28775> (<http://purl.obolibrary.org/obo/CHEBI_28775>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28775> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_28819> (<http://purl.obolibrary.org/obo/CHEBI_28819>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_28819> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_30769> (<http://purl.obolibrary.org/obo/CHEBI_30769>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_30769> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_32139> (<http://purl.obolibrary.org/obo/CHEBI_32139>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_32139> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_3374> (<http://purl.obolibrary.org/obo/CHEBI_3374>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_3374> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_46261> (<http://purl.obolibrary.org/obo/CHEBI_46261>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_46261> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_4917> (<http://purl.obolibrary.org/obo/CHEBI_4917>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_4917> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_75832> (<http://purl.obolibrary.org/obo/CHEBI_75832>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_75832> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CHEBI_8502> (<http://purl.obolibrary.org/obo/CHEBI_8502>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CHEBI_8502> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/CL_0000209> (<http://purl.obolibrary.org/obo/CL_0000209>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/CL_0000209> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/ECO_0000006> (<http://purl.obolibrary.org/obo/ECO_0000006>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/ECO_0000006> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/ECO_0000205> (<http://purl.obolibrary.org/obo/ECO_0000205>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/ECO_0000205> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/ECO_0000269> (<http://purl.obolibrary.org/obo/ECO_0000269>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/ECO_0000269> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/ECO_0000311> (<http://purl.obolibrary.org/obo/ECO_0000311>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/ECO_0000311> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_00003027> (<http://purl.obolibrary.org/obo/FOODON_00003027>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_00003027> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_00003324> (<http://purl.obolibrary.org/obo/FOODON_00003324>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_00003324> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_00003554> (<http://purl.obolibrary.org/obo/FOODON_00003554>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_00003554> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_00003555> (<http://purl.obolibrary.org/obo/FOODON_00003555>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_00003555> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_00003732> (<http://purl.obolibrary.org/obo/FOODON_00003732>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_00003732> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_03301103> (<http://purl.obolibrary.org/obo/FOODON_03301103>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_03301103> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_03305428> (<http://purl.obolibrary.org/obo/FOODON_03305428>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_03305428> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/FOODON_03305742> (<http://purl.obolibrary.org/obo/FOODON_03305742>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/FOODON_03305742> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0001580> (<http://purl.obolibrary.org/obo/GO_0001580>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0001580> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0008150> (<http://purl.obolibrary.org/obo/GO_0008150>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0008150> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0008527> (<http://purl.obolibrary.org/obo/GO_0008527>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0008527> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0033038> (<http://purl.obolibrary.org/obo/GO_0033038>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0033038> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0050909> (<http://purl.obolibrary.org/obo/GO_0050909>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0050909> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0050913> (<http://purl.obolibrary.org/obo/GO_0050913>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0050913> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0050914> (<http://purl.obolibrary.org/obo/GO_0050914>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0050914> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0050915> (<http://purl.obolibrary.org/obo/GO_0050915>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0050915> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0050916> (<http://purl.obolibrary.org/obo/GO_0050916>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0050916> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0050917> (<http://purl.obolibrary.org/obo/GO_0050917>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0050917> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/GO_0090682> (<http://purl.obolibrary.org/obo/GO_0090682>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/GO_0090682> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/HP_0000223> (<http://purl.obolibrary.org/obo/HP_0000223>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/HP_0000223> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/HP_0000224> (<http://purl.obolibrary.org/obo/HP_0000224>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/HP_0000224> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/HP_0031249> (<http://purl.obolibrary.org/obo/HP_0031249>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/HP_0031249> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/HP_0041051> (<http://purl.obolibrary.org/obo/HP_0041051>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/HP_0041051> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/IAO_0000030> (<http://purl.obolibrary.org/obo/IAO_0000030>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/IAO_0000030> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/IAO_0000032> (<http://purl.obolibrary.org/obo/IAO_0000032>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/IAO_0000032> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/IAO_0000109> (<http://purl.obolibrary.org/obo/IAO_0000109>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/IAO_0000109> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBA_VT0001986> (<http://purl.obolibrary.org/obo/OBA_VT0001986>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBA_VT0001986> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBA_VT0004209> (<http://purl.obolibrary.org/obo/OBA_VT0004209>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBA_VT0004209> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBA_VT0004210> (<http://purl.obolibrary.org/obo/OBA_VT0004210>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBA_VT0004210> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBA_VT0004211> (<http://purl.obolibrary.org/obo/OBA_VT0004211>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBA_VT0004211> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBA_VT0004212> (<http://purl.obolibrary.org/obo/OBA_VT0004212>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBA_VT0004212> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBA_VT0004213> (<http://purl.obolibrary.org/obo/OBA_VT0004213>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBA_VT0004213> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBI_0000070> (<http://purl.obolibrary.org/obo/OBI_0000070>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBI_0000070> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBI_0000181> (<http://purl.obolibrary.org/obo/OBI_0000181>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBI_0000181> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/OBI_0001000> (<http://purl.obolibrary.org/obo/OBI_0001000>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/OBI_0001000> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/PATO_0000001> (<http://purl.obolibrary.org/obo/PATO_0000001>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/PATO_0000001> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/PATO_0000049> (<http://purl.obolibrary.org/obo/PATO_0000049>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/PATO_0000049> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/PATO_0001241> (<http://purl.obolibrary.org/obo/PATO_0001241>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/PATO_0001241> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/PATO_0001309> (<http://purl.obolibrary.org/obo/PATO_0001309>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/PATO_0001309> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/PATO_0002325> (<http://purl.obolibrary.org/obo/PATO_0002325>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/PATO_0002325> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/PATO_0002474> (<http://purl.obolibrary.org/obo/PATO_0002474>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/PATO_0002474> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/SO_0000704> (<http://purl.obolibrary.org/obo/SO_0000704>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/SO_0000704> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UBERON_0000167> (<http://purl.obolibrary.org/obo/UBERON_0000167>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UBERON_0000167> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UBERON_0001723> (<http://purl.obolibrary.org/obo/UBERON_0001723>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UBERON_0001723> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UBERON_0001727> (<http://purl.obolibrary.org/obo/UBERON_0001727>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UBERON_0001727> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UBERON_0002448> (<http://purl.obolibrary.org/obo/UBERON_0002448>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UBERON_0002448> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UO_0000000> (<http://purl.obolibrary.org/obo/UO_0000000>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UO_0000000> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UO_0000063> (<http://purl.obolibrary.org/obo/UO_0000063>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UO_0000063> owl:Thing)\n\n# Class: <http://purl.obolibrary.org/obo/UO_0000064> (<http://purl.obolibrary.org/obo/UO_0000064>)\n\nSubClassOf(<http://purl.obolibrary.org/obo/UO_0000064> owl:Thing)\n\n# Class: <https://w3id.org/hto/HTO_0000002> (<https://w3id.org/hto/HTO_0000002>)\n\nSubClassOf(<https://w3id.org/hto/HTO_0000002> owl:Thing)\n\n# Class: <https://w3id.org/hto/HTO_0000003> (<https://w3id.org/hto/HTO_0000003>)\n\nSubClassOf(<https://w3id.org/hto/HTO_0000003> owl:Thing)\n\n# Class: <https://w3id.org/hto/HTO_0000018> (<https://w3id.org/hto/HTO_0000018>)\n\nSubClassOf(<https://w3id.org/hto/HTO_0000018> owl:Thing)\n\n# Class: <https://w3id.org/hto/HTO_0000230> (<https://w3id.org/hto/HTO_0000230>)\n\nSubClassOf(<https://w3id.org/hto/HTO_0000230> owl:Thing)\n\n\n############################\n#   Named Individuals\n############################\n\n# Individual: <https://w3id.org/hto/HTO_0000037> (<https://w3id.org/hto/HTO_0000037>)\n\nObjectPropertyAssertion(<https://w3id.org/hto/HTO_0000600> <https://w3id.org/hto/HTO_0000037> <https://w3id.org/hto/HTO_0000031>)\n\n# Individual: <https://w3id.org/hto/HTO_0000038> (<https://w3id.org/hto/HTO_0000038>)\n\nObjectPropertyAssertion(<https://w3id.org/hto/HTO_0000600> <https://w3id.org/hto/HTO_0000038> <https://w3id.org/hto/HTO_0000031>)\nObjectPropertyAssertion(<https://w3id.org/hto/HTO_0000600> <https://w3id.org/hto/HTO_0000038> <https://w3id.org/hto/HTO_0000032>)\n\n# Individual: <https://w3id.org/hto/HTO_0000039> (<https://w3id.org/hto/HTO_0000039>)\n\nObjectPropertyAssertion(<https://w3id.org/hto/HTO_0000600> <https://w3id.org/hto/HTO_0000039> <https://w3id.org/hto/HTO_0000032>)\n\n# Individual: <https://w3id.org/hto/HTO_0000224> (<https://w3id.org/hto/HTO_0000224>)\n\nObjectPropertyAssertion(<https://w3id.org/hto/HTO_0000097> <https://w3id.org/hto/HTO_0000224> <https://w3id.org/hto/HTO_0000037>)\n\n# Individual: <https://w3id.org/hto/HTO_0000225> (<https://w3id.org/hto/HTO_0000225>)\n\nObjectPropertyAssertion(<https://w3id.org/hto/HTO_0000097> <https://w3id.org/hto/HTO_0000225> <https://w3id.org/hto/HTO_0000038>)\n\n# Individual: <https://w3id.org/hto/HTO_0000226> (<https://w3id.org/hto/HTO_0000226>)\n\nObjectPropertyAssertion(<https://w3id.org/hto/HTO_0000097> <https://w3id.org/hto/HTO_0000226> <https://w3id.org/hto/HTO_0000039>)\n\n\n)
 
 [Term]
 id: CHEBI:15854
@@ -236,6 +238,136 @@ name: Ageusia
 def: "A rare condition that is characterized by a complete loss of taste function of the tongue." []
 
 [Term]
+id: IAO:0000030
+name: information content entity
+def: "A generically dependent continuant that is about some thing." []
+
+[Term]
+id: IAO:0000032
+name: scalar measurement datum
+def: "A scalar measurement datum is a measurement datum that is composed of two parts, numerals and a unit label." []
+
+[Term]
+id: IAO:0000109
+name: measurement datum
+def: "A measurement datum is an information content entity that is a recording of the output of a measurement such as produced by a device." []
+
+[Term]
+id: OBA:VT0001986
+name: taste sensitivity trait
+def: "The sensitivity toward of a sensory perception of taste." []
+
+[Term]
+id: OBA:VT0004209
+name: sweet taste sensitivity trait
+def: "The characteristic of a sensory perception of sweet taste." []
+
+[Term]
+id: OBA:VT0004210
+name: bitter taste sensitivity trait
+def: "The characteristic of a sensory perception of bitter taste." []
+
+[Term]
+id: OBA:VT0004211
+name: sour taste sensitivity trait
+def: "The characteristic of a sensory perception of sour taste." []
+
+[Term]
+id: OBA:VT0004212
+name: salty taste sensitivity trait
+def: "The characteristic of a sensory perception of salty taste." []
+
+[Term]
+id: OBA:VT0004213
+name: umami taste sensitivity trait
+def: "The characteristic of a sensory perception of umami taste." []
+
+[Term]
+id: OBI:0000070
+name: assay
+def: "A planned process that has the objective to produce information about a material entity (the evaluant) by examining it." []
+
+[Term]
+id: OBI:0000181
+name: population
+def: "a population is a collection of individuals from the same taxonomic class living, counted or sampled at a particular site or in a particular area" []
+
+[Term]
+id: OBI:0001000
+name: questionnaire
+def: "A document with a set of printed or written questions with a choice of answers, devised for the purposes of a survey or statistical study." []
+
+[Term]
+id: PATO:0000001
+name: characteristic
+def: "The properties, attributes, or modifiers used to describe an entity or process or some aspect of an entity or process." []
+
+[Term]
+id: PATO:0000049
+name: intensity
+def: "A characteristic inhering in a bearer by virtue of the bearer's possessing or displaying a distinctive feature in type or degree or effect or force." []
+
+[Term]
+id: PATO:0001241
+name: physical object characteristic
+def: "Relational characteristics are characteristics that hold between multiple entities. Normal (monadic) characteristics such as the shape of a eyeball exist purely as a characteristic of that eyeball. A relational characteristic such as sensitivity to light is a characteristic of that eyeball (and connecting nervous system) as it relates to incoming light waves/particles." []
+
+[Term]
+id: PATO:0001309
+name: duration
+def: "A process quality inhering in a bearer by virtue of the bearer's magnitude of the temporal extent between the starting and ending point." []
+
+[Term]
+id: PATO:0002325
+name: onset quality
+def: "The temporal relation between the start of the process with respect to a reference process." []
+
+[Term]
+id: PATO:0002474
+name: bitter
+def: "A flavor quality inhering in a bearer by virtue of the bearer's having an acrid, sharp, or disagreeable flavor." []
+
+[Term]
+id: SO:0000704
+name: gene
+def: "This term is mapped to MGED. Do not obsolete without consulting MGED ontology. A gene may be considered as a unit of inheritance." []
+
+[Term]
+id: UBERON:0000167
+name: oral cavity
+def: "Anatomical cavity at the start of the digestive tract that that is enclosed by the mouth. The boundaries and contents vary depending on the species. In vertebrates, the boundaries are the oral opening, the cheeks, the palate and (if present) the palatoglossal arch - if this is not present then the mouth and pharynx form the oropharyngeal cavity. The buccal cavity contains the teeth, tongue and palate (when present)." []
+
+[Term]
+id: UBERON:0001723
+name: tongue
+def: "A muscular organ in the floor of the mouth." []
+
+[Term]
+id: UBERON:0001727
+name: taste bud
+def: "A specialized receptor organ that is a collection of cells spanning the gustatory epithelium." []
+
+[Term]
+id: UBERON:0002448
+name: fungiform papilla
+def: "Any of the mushroom-shaped papillae, which have a single taste bud at the tip, located mostly on the dorsal anterior portion of the tongue." []
+
+[Term]
+id: UO:0000000
+name: unit
+def: "A unit of measurement is a standardized quantity of a physical quality." []
+
+[Term]
+id: UO:0000063
+name: millimolar
+def: "A unit of molarity which is equal to one thousandth of a molar or 10^[-3] M." []
+
+[Term]
+id: UO:0000064
+name: micromolar
+def: "A unit of molarity which is equal to one millionth of a molar or 10^[-6] M." []
+
+[Term]
 id: HTO:0000001
 name: tasting event
 def: "A planned process in which a human taster orally samples a stimulus and reports one or more perceived taste qualities." []
@@ -336,7 +468,7 @@ id: HTO:0000015
 name: TAS2R38 diplotype
 def: "An information content entity recording the pair of TAS2R38 haplotypes carried by a person, each haplotype being the combination of the amino acid states at positions 49, 262 and 296." []
 is_a: HTO:0000027 ! taste receptor diplotype
-relationship: HTO:0000613 https://identifiers.org/hgnc/9584 {IAO:0000119="PMID:12595690", comment="The TAS2R38 diplotype records two TAS2R38 haplotypes; this axiom lets a query walk from a receptor to the genotype groups defined on it."} ! diplotype of gene TAS2R38
+relationship: HTO:0000613 https://identifiers.org/hgnc/9584 {IAO:0000119="PMID:12595690", comment="The TAS2R38 diplotype records two TAS2R38 haplotypes; this axiom lets a query walk from a receptor to the genotype groups defined on it."} ! TAS2R38
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -449,10 +581,10 @@ name: sweetness
 def: "The basic taste quality typically elicited by sucrose and other sugars, transduced by the TAS1R2 and TAS1R3 receptor pair." []
 comment: PATO has no term for this quality as of 2026-09-17; proposed to PATO. {IAO:0000119="HTO:0000000"}
 is_a: HTO:0000110 ! basic taste quality
-relationship: HTO:0000061 GO:0050916 ! perceived via sensory perception of sweet taste
-relationship: HTO:0000062 https://identifiers.org/hgnc/14905 {IAO:0000119="PMID:11509186", comment="TAS1R2 with TAS1R3 forms the sweet receptor."} ! detected by receptor TAS1R2
-relationship: HTO:0000062 https://identifiers.org/hgnc/15661 {IAO:0000119="PMID:11509186", comment="Shared subunit of the sweet and umami receptors."} ! detected by receptor TAS1R3
-relationship: HTO:0000085 CHEBI:17992 ! elicited by tastant sucrose
+relationship: HTO:0000061 GO:0050916 ! sensory perception of sweet taste
+relationship: HTO:0000062 https://identifiers.org/hgnc/14905 {IAO:0000119="PMID:11509186", comment="TAS1R2 with TAS1R3 forms the sweet receptor."} ! TAS1R2
+relationship: HTO:0000062 https://identifiers.org/hgnc/15661 {IAO:0000119="PMID:11509186", comment="Shared subunit of the sweet and umami receptors."} ! TAS1R3
+relationship: HTO:0000085 CHEBI:17992 ! sucrose
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -461,9 +593,9 @@ name: sourness
 def: "The basic taste quality typically elicited by citric acid and other acids, transduced by proton-sensitive channels of taste receptor cells." []
 comment: PATO has no term for this quality as of 2026-09-17; proposed to PATO. {IAO:0000119="HTO:0000000"}
 is_a: HTO:0000110 ! basic taste quality
-relationship: HTO:0000061 GO:0050915 ! perceived via sensory perception of sour taste
-relationship: HTO:0000062 https://identifiers.org/hgnc/19656 {IAO:0000119="PMID:29371428", comment="OTOP1 is the proton channel of sour taste cells; PMID:31543453 shows sour responses require it."} ! detected by receptor OTOP1
-relationship: HTO:0000085 CHEBI:30769 ! elicited by tastant citric acid
+relationship: HTO:0000061 GO:0050915 ! sensory perception of sour taste
+relationship: HTO:0000062 https://identifiers.org/hgnc/19656 {IAO:0000119="PMID:29371428", comment="OTOP1 is the proton channel of sour taste cells; PMID:31543453 shows sour responses require it."} ! OTOP1
+relationship: HTO:0000085 CHEBI:30769 ! citric acid
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -472,9 +604,9 @@ name: saltiness
 def: "The basic taste quality typically elicited by sodium chloride. The epithelial sodium channel is implicated in its transduction, and is well supported in rodents, but a substantial part of human salt taste is amiloride-insensitive and the channel's role in humans remains contested." []
 comment: PATO has no term for this quality as of 2026-09-17; proposed to PATO. {IAO:0000119="HTO:0000000"}
 is_a: HTO:0000110 ! basic taste quality
-relationship: HTO:0000061 GO:0050914 ! perceived via sensory perception of salty taste
-relationship: HTO:0000062 HTO:0000504 {IAO:0000119="PMID:20107438", comment="Mouse evidence for ENaC in sodium taste; the human role is contested (see HTO:0000113's definition)."} ! detected by receptor salt taste receptor gene
-relationship: HTO:0000085 CHEBI:26710 ! elicited by tastant sodium chloride
+relationship: HTO:0000061 GO:0050914 ! sensory perception of salty taste
+relationship: HTO:0000062 HTO:0000504 {IAO:0000119="PMID:20107438", comment="Mouse evidence for ENaC in sodium taste; the human role is contested (see HTO:0000113's definition)."} ! salt taste receptor gene
+relationship: HTO:0000085 CHEBI:26710 ! sodium chloride
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -483,8 +615,8 @@ name: bitterness
 def: "The basic taste quality typically elicited by quinine and by many plant alkaloids and glycosides, transduced by the TAS2R receptor family." []
 comment: Mapped to PATO:0002474 by skos:exactMatch in mappings/hto-pato.sssom.tsv. {IAO:0000119="HTO:0000000"}
 is_a: HTO:0000110 ! basic taste quality
-relationship: HTO:0000061 GO:0050913 ! perceived via sensory perception of bitter taste
-relationship: HTO:0000062 HTO:0000501 {IAO:0000119="PMID:10761935", comment="Bitterness is detected by the TAS2R family as a whole; which TAS2R detects which compound is a claim about the compound, not the quality, and lives in the tastant KG (PMID:20022913)."} ! detected by receptor bitter taste receptor gene
+relationship: HTO:0000061 GO:0050913 ! sensory perception of bitter taste
+relationship: HTO:0000062 HTO:0000501 {IAO:0000119="PMID:10761935", comment="Bitterness is detected by the TAS2R family as a whole; which TAS2R detects which compound is a claim about the compound, not the quality, and lives in the tastant KG (PMID:20022913)."} ! bitter taste receptor gene
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -493,10 +625,10 @@ name: umami
 def: "The basic taste quality typically elicited by L-glutamate and by certain ribonucleotides, transduced by the TAS1R1 and TAS1R3 receptor pair." []
 comment: PATO has no term for this quality as of 2026-09-17; proposed to PATO. {IAO:0000119="HTO:0000000"}
 is_a: HTO:0000110 ! basic taste quality
-relationship: HTO:0000061 GO:0050917 ! perceived via sensory perception of umami taste
-relationship: HTO:0000062 https://identifiers.org/hgnc/14448 {IAO:0000119="PMID:11894099", comment="TAS1R1 with TAS1R3 forms the umami (L-amino-acid) receptor."} ! detected by receptor TAS1R1
-relationship: HTO:0000062 https://identifiers.org/hgnc/15661 {IAO:0000119="PMID:11894099", comment="Shared subunit of the sweet and umami receptors."} ! detected by receptor TAS1R3
-relationship: HTO:0000085 CHEBI:16015 ! elicited by tastant L-glutamic acid
+relationship: HTO:0000061 GO:0050917 ! sensory perception of umami taste
+relationship: HTO:0000062 https://identifiers.org/hgnc/14448 {IAO:0000119="PMID:11894099", comment="TAS1R1 with TAS1R3 forms the umami (L-amino-acid) receptor."} ! TAS1R1
+relationship: HTO:0000062 https://identifiers.org/hgnc/15661 {IAO:0000119="PMID:11894099", comment="Shared subunit of the sweet and umami receptors."} ! TAS1R3
+relationship: HTO:0000085 CHEBI:16015 ! L-glutamic acid
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -512,7 +644,7 @@ id: HTO:0000121
 name: fattiness
 def: "The candidate taste quality elicited by non-esterified fatty acids, proposed under the name oleogustus and distinct from the texture of fat." []
 is_a: HTO:0000120 ! candidate taste quality
-relationship: HTO:0000062 https://identifiers.org/hgnc/1663 {IAO:0000119="PMID:22210925", comment="CD36 variation affects oral fat sensitivity; fattiness remains a candidate taste."} ! detected by receptor CD36
+relationship: HTO:0000062 https://identifiers.org/hgnc/1663 {IAO:0000119="PMID:22210925", comment="CD36 variation affects oral fat sensitivity; fattiness remains a candidate taste."} ! CD36
 property_value: IAO:0000119 "PMID:26142421" xsd:string
 
 [Term]
@@ -520,7 +652,7 @@ id: HTO:0000122
 name: kokumi
 def: "The candidate taste quality described as mouthfulness, continuity and thickness, elicited by certain gamma-glutamyl peptides acting on the calcium-sensing receptor." []
 is_a: HTO:0000120 ! candidate taste quality
-relationship: HTO:0000062 https://identifiers.org/hgnc/1514 {IAO:0000119="PMID:19892707", comment="Gamma-glutamyl peptides act on CaSR; kokumi remains a candidate taste."} ! detected by receptor CASR
+relationship: HTO:0000062 https://identifiers.org/hgnc/1514 {IAO:0000119="PMID:19892707", comment="Gamma-glutamyl peptides act on CaSR; kokumi remains a candidate taste."} ! CASR
 property_value: IAO:0000119 "PMID:39890873" xsd:string
 
 [Term]
@@ -550,7 +682,7 @@ name: alkaline taste
 def: "The candidate taste quality elicited by alkaline solutions such as sodium bicarbonate, described as soapy or lye-like; listed as a taste descriptor by ISO 5492 but without an established receptor." []
 comment: Included because sensory panels record it; no receptor or transduction evidence is asserted. {IAO:0000119="HTO:0000000"}
 is_a: HTO:0000120 ! candidate taste quality
-relationship: HTO:0000085 CHEBI:32139 ! elicited by tastant sodium hydrogencarbonate
+relationship: HTO:0000085 CHEBI:32139 ! sodium hydrogencarbonate
 property_value: IAO:0000119 "ISO 5492:2008" xsd:string
 
 [Term]
@@ -566,9 +698,9 @@ name: thiourea bitterness
 def: "The bitterness elicited by compounds bearing a thiourea group, notably phenylthiocarbamide and propylthiouracil, detected by TAS2R38." []
 comment: The quality whose perception varies most sharply between people. {IAO:0000119="HTO:0000000"}
 is_a: HTO:0000130 ! bitterness subtype
-relationship: HTO:0000062 https://identifiers.org/hgnc/9584 {IAO:0000119="PMID:12595690", comment="TAS2R38 is the locus for phenylthiocarbamide and propylthiouracil sensitivity."} ! detected by receptor TAS2R38
-relationship: HTO:0000085 CHEBI:46261 ! elicited by tastant N-phenylthiourea
-relationship: HTO:0000085 CHEBI:8502 ! elicited by tastant 6-propyl-2-thiouracil
+relationship: HTO:0000062 https://identifiers.org/hgnc/9584 {IAO:0000119="PMID:12595690", comment="TAS2R38 is the locus for phenylthiocarbamide and propylthiouracil sensitivity."} ! TAS2R38
+relationship: HTO:0000085 CHEBI:46261 ! N-phenylthiourea
+relationship: HTO:0000085 CHEBI:8502 ! 6-propyl-2-thiouracil
 property_value: IAO:0000119 "PMID:12595690" xsd:string
 
 [Term]
@@ -577,7 +709,7 @@ name: limonoid bitterness
 def: "The bitterness elicited by limonoid triterpenoids, the compound class whose bitterness develops in citrus juice after juicing and storage." []
 comment: Limonin (CHEBI:16226) is the limonoid usually named for this bitterness, and is commonly described as forming from a tasteless precursor after juicing. Both statements are editorial: PMID:25615579, the citation on this term, discusses bitter limonoids only as a class and names no individual compound, so neither is asserted here as cited fact. The elicited by tastant axiom to limonin is a curatorial modelling choice on the same footing. {IAO:0000119="HTO:0000000"}
 is_a: HTO:0000130 ! bitterness subtype
-relationship: HTO:0000085 CHEBI:16226 ! elicited by tastant limonin
+relationship: HTO:0000085 CHEBI:16226 ! limonin
 property_value: IAO:0000119 "PMID:25615579" xsd:string
 
 [Term]
@@ -585,7 +717,7 @@ id: HTO:0000133
 name: flavanone bitterness
 def: "The bitterness elicited by flavanone glycosides, notably naringin, characteristic of grapefruit and pomelo." []
 is_a: HTO:0000130 ! bitterness subtype
-relationship: HTO:0000085 CHEBI:28819 ! elicited by tastant naringin
+relationship: HTO:0000085 CHEBI:28819 ! naringin
 property_value: IAO:0000119 "PMID:9250119" xsd:string
 
 [Term]
@@ -593,7 +725,7 @@ id: HTO:0000134
 name: alkaloid bitterness
 def: "The bitterness elicited by plant alkaloids such as quinine and caffeine." []
 is_a: HTO:0000130 ! bitterness subtype
-relationship: HTO:0000085 CHEBI:27732 ! elicited by tastant caffeine
+relationship: HTO:0000085 CHEBI:27732 ! caffeine
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -624,8 +756,8 @@ id: HTO:0000142
 name: pungency
 def: "The chemesthetic quality of burning or stinging, elicited by capsaicinoids, piperine and allyl isothiocyanate." []
 is_a: HTO:0000140 ! chemesthetic quality
-relationship: HTO:0000062 https://identifiers.org/hgnc/12716 {IAO:0000119="PMID:9349813", comment="Capsaicin activates TRPV1."} ! detected by receptor TRPV1
-relationship: HTO:0000062 https://identifiers.org/hgnc/497 {IAO:0000119="PMID:14712238", comment="Allyl isothiocyanate (mustard oil) activates TRPA1."} ! detected by receptor TRPA1
+relationship: HTO:0000062 https://identifiers.org/hgnc/12716 {IAO:0000119="PMID:9349813", comment="Capsaicin activates TRPV1."} ! TRPV1
+relationship: HTO:0000062 https://identifiers.org/hgnc/497 {IAO:0000119="PMID:14712238", comment="Allyl isothiocyanate (mustard oil) activates TRPA1."} ! TRPA1
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -633,7 +765,7 @@ id: HTO:0000143
 name: cooling sensation
 def: "The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds." []
 is_a: HTO:0000140 ! chemesthetic quality
-relationship: HTO:0000062 https://identifiers.org/hgnc/17961 {IAO:0000119="PMID:11882888", comment="Menthol and cold activate TRPM8 (also PMID:11893340)."} ! detected by receptor TRPM8
+relationship: HTO:0000062 https://identifiers.org/hgnc/17961 {IAO:0000119="PMID:11882888", comment="Menthol and cold activate TRPM8 (also PMID:11893340)."} ! TRPM8
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -648,7 +780,7 @@ id: HTO:0000145
 name: carbonation bite
 def: "The chemesthetic quality elicited by dissolved carbon dioxide, arising from two distinct routes: conversion of carbon dioxide by carbonic anhydrase 4 on sour-sensing taste cells, and a separate trigeminal contribution." []
 is_a: HTO:0000140 ! chemesthetic quality
-relationship: HTO:0000062 https://identifiers.org/hgnc/1375 {IAO:0000119="PMID:19833970", comment="Carbonic anhydrase 4 on sour cells converts CO2; the trigeminal route is separate."} ! detected by receptor CA4
+relationship: HTO:0000062 https://identifiers.org/hgnc/1375 {IAO:0000119="PMID:19833970", comment="Carbonic anhydrase 4 on sour cells converts CO2; the trigeminal route is separate."} ! CA4
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -722,8 +854,8 @@ name: warming sensation
 def: "The chemesthetic quality of warmth in the absence of a temperature change, elicited at low intensity by capsaicinoids, gingerols and ethanol." []
 comment: Distinguished from pungency (HTO:0000142) by intensity and the absence of pain; panels record both. {IAO:0000119="HTO:0000000"}
 is_a: HTO:0000140 ! chemesthetic quality
-relationship: HTO:0000085 CHEBI:16236 ! elicited by tastant ethanol
-relationship: HTO:0000085 CHEBI:3374 ! elicited by tastant capsaicin
+relationship: HTO:0000085 CHEBI:16236 ! ethanol
+relationship: HTO:0000085 CHEBI:3374 ! capsaicin
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -732,8 +864,8 @@ name: numbing sensation
 def: "The chemesthetic quality of reduced sensation in part of the mouth, elicited by sanshool and by local anaesthetics such as eugenol." []
 comment: Distinguished from tingling (HTO:0000144), which is a vibratory paraesthesia rather than a loss of sensation. {IAO:0000119="HTO:0000000"}
 is_a: HTO:0000140 ! chemesthetic quality
-relationship: HTO:0000085 CHEBI:172306 ! elicited by tastant Hydroxy-alpha-sanshool
-relationship: HTO:0000085 CHEBI:4917 ! elicited by tastant eugenol
+relationship: HTO:0000085 CHEBI:172306 ! Hydroxy-alpha-sanshool
+relationship: HTO:0000085 CHEBI:4917 ! eugenol
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -853,8 +985,8 @@ id: HTO:0000411
 name: sweetness suppresses bitterness
 def: "An observation that the presence of sweetness lowers the perceived intensity of bitterness." []
 is_a: HTO:0000420 ! suppression interaction
-relationship: HTO:0000087 HTO:0000111 ! interaction agent sweetness
-relationship: HTO:0000088 HTO:0000114 ! interaction target bitterness
+relationship: HTO:0000087 HTO:0000111 ! sweetness
+relationship: HTO:0000088 HTO:0000114 ! bitterness
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -862,8 +994,8 @@ id: HTO:0000412
 name: sweetness suppresses alkaloid bitterness
 def: "An observation that the presence of sweetness lowers the perceived intensity of alkaloid bitterness." []
 is_a: HTO:0000420 ! suppression interaction
-relationship: HTO:0000087 HTO:0000111 ! interaction agent sweetness
-relationship: HTO:0000088 HTO:0000134 ! interaction target alkaloid bitterness
+relationship: HTO:0000087 HTO:0000111 ! sweetness
+relationship: HTO:0000088 HTO:0000134 ! alkaloid bitterness
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -871,8 +1003,8 @@ id: HTO:0000413
 name: sweetness suppresses thiourea bitterness
 def: "An observation that the presence of sweetness lowers the perceived intensity of thiourea bitterness." []
 is_a: HTO:0000420 ! suppression interaction
-relationship: HTO:0000087 HTO:0000111 ! interaction agent sweetness
-relationship: HTO:0000088 HTO:0000131 ! interaction target thiourea bitterness
+relationship: HTO:0000087 HTO:0000111 ! sweetness
+relationship: HTO:0000088 HTO:0000131 ! thiourea bitterness
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -880,8 +1012,8 @@ id: HTO:0000414
 name: saltiness suppresses bitterness
 def: "An observation that the presence of saltiness lowers the perceived intensity of bitterness." []
 is_a: HTO:0000420 ! suppression interaction
-relationship: HTO:0000087 HTO:0000113 ! interaction agent saltiness
-relationship: HTO:0000088 HTO:0000114 ! interaction target bitterness
+relationship: HTO:0000087 HTO:0000113 ! saltiness
+relationship: HTO:0000088 HTO:0000114 ! bitterness
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -889,8 +1021,8 @@ id: HTO:0000415
 name: sweetness suppresses sourness
 def: "An observation that the presence of sweetness lowers the perceived intensity of sourness." []
 is_a: HTO:0000420 ! suppression interaction
-relationship: HTO:0000087 HTO:0000111 ! interaction agent sweetness
-relationship: HTO:0000088 HTO:0000112 ! interaction target sourness
+relationship: HTO:0000087 HTO:0000111 ! sweetness
+relationship: HTO:0000088 HTO:0000112 ! sourness
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -898,8 +1030,8 @@ id: HTO:0000416
 name: sourness suppresses sweetness
 def: "An observation that the presence of sourness lowers the perceived intensity of sweetness." []
 is_a: HTO:0000420 ! suppression interaction
-relationship: HTO:0000087 HTO:0000112 ! interaction agent sourness
-relationship: HTO:0000088 HTO:0000111 ! interaction target sweetness
+relationship: HTO:0000087 HTO:0000112 ! sourness
+relationship: HTO:0000088 HTO:0000111 ! sweetness
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -907,8 +1039,8 @@ id: HTO:0000417
 name: bitterness suppresses sweetness
 def: "An observation that the presence of bitterness lowers the perceived intensity of sweetness." []
 is_a: HTO:0000420 ! suppression interaction
-relationship: HTO:0000087 HTO:0000114 ! interaction agent bitterness
-relationship: HTO:0000088 HTO:0000111 ! interaction target sweetness
+relationship: HTO:0000087 HTO:0000114 ! bitterness
+relationship: HTO:0000088 HTO:0000111 ! sweetness
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -916,8 +1048,8 @@ id: HTO:0000418
 name: thiourea bitterness suppresses sweetness
 def: "An observation that the presence of thiourea bitterness lowers the perceived intensity of sweetness." []
 is_a: HTO:0000420 ! suppression interaction
-relationship: HTO:0000087 HTO:0000131 ! interaction agent thiourea bitterness
-relationship: HTO:0000088 HTO:0000111 ! interaction target sweetness
+relationship: HTO:0000087 HTO:0000131 ! thiourea bitterness
+relationship: HTO:0000088 HTO:0000111 ! sweetness
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -925,8 +1057,8 @@ id: HTO:0000419
 name: sourness enhances saltiness
 def: "An observation that the presence of sourness raises the perceived intensity of saltiness." []
 is_a: HTO:0000421 ! enhancement interaction
-relationship: HTO:0000087 HTO:0000112 ! interaction agent sourness
-relationship: HTO:0000088 HTO:0000113 ! interaction target saltiness
+relationship: HTO:0000087 HTO:0000112 ! sourness
+relationship: HTO:0000088 HTO:0000113 ! saltiness
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -948,8 +1080,8 @@ id: HTO:0000422
 name: sweetness suppresses metallic taste
 def: "An observation that the presence of sweetness lowers the perceived intensity of metallic taste." []
 is_a: HTO:0000420 ! suppression interaction
-relationship: HTO:0000087 HTO:0000111 ! interaction agent sweetness
-relationship: HTO:0000088 HTO:0000123 ! interaction target metallic taste
+relationship: HTO:0000087 HTO:0000111 ! sweetness
+relationship: HTO:0000088 HTO:0000123 ! metallic taste
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -957,8 +1089,8 @@ id: HTO:0000423
 name: sourness suppresses metallic taste
 def: "An observation that the presence of sourness lowers the perceived intensity of metallic taste." []
 is_a: HTO:0000420 ! suppression interaction
-relationship: HTO:0000087 HTO:0000112 ! interaction agent sourness
-relationship: HTO:0000088 HTO:0000123 ! interaction target metallic taste
+relationship: HTO:0000087 HTO:0000112 ! sourness
+relationship: HTO:0000088 HTO:0000123 ! metallic taste
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -966,8 +1098,8 @@ id: HTO:0000424
 name: saltiness suppresses metallic taste
 def: "An observation that the presence of saltiness lowers the perceived intensity of metallic taste." []
 is_a: HTO:0000420 ! suppression interaction
-relationship: HTO:0000087 HTO:0000113 ! interaction agent saltiness
-relationship: HTO:0000088 HTO:0000123 ! interaction target metallic taste
+relationship: HTO:0000087 HTO:0000113 ! saltiness
+relationship: HTO:0000088 HTO:0000123 ! metallic taste
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
 [Term]
@@ -1106,136 +1238,6 @@ def: "A gene whose product transduces a chemesthetic quality through trigeminal 
 comment: CA4 is included: it converts CO2 on sour-sensing taste cells (PMID:19833970) and is not a trigeminal receptor.
 is_a: HTO:0000500 ! taste receptor gene
 property_value: IAO:0000119 "HTO:0000000" xsd:string
-
-[Term]
-id: IAO:0000030
-name: information content entity
-def: "A generically dependent continuant that is about some thing." []
-
-[Term]
-id: IAO:0000032
-name: scalar measurement datum
-def: "A scalar measurement datum is a measurement datum that is composed of two parts, numerals and a unit label." []
-
-[Term]
-id: IAO:0000109
-name: measurement datum
-def: "A measurement datum is an information content entity that is a recording of the output of a measurement such as produced by a device." []
-
-[Term]
-id: OBA:VT0001986
-name: taste sensitivity trait
-def: "The sensitivity toward of a sensory perception of taste." []
-
-[Term]
-id: OBA:VT0004209
-name: sweet taste sensitivity trait
-def: "The characteristic of a sensory perception of sweet taste." []
-
-[Term]
-id: OBA:VT0004210
-name: bitter taste sensitivity trait
-def: "The characteristic of a sensory perception of bitter taste." []
-
-[Term]
-id: OBA:VT0004211
-name: sour taste sensitivity trait
-def: "The characteristic of a sensory perception of sour taste." []
-
-[Term]
-id: OBA:VT0004212
-name: salty taste sensitivity trait
-def: "The characteristic of a sensory perception of salty taste." []
-
-[Term]
-id: OBA:VT0004213
-name: umami taste sensitivity trait
-def: "The characteristic of a sensory perception of umami taste." []
-
-[Term]
-id: OBI:0000070
-name: assay
-def: "A planned process that has the objective to produce information about a material entity (the evaluant) by examining it." []
-
-[Term]
-id: OBI:0000181
-name: population
-def: "a population is a collection of individuals from the same taxonomic class living, counted or sampled at a particular site or in a particular area" []
-
-[Term]
-id: OBI:0001000
-name: questionnaire
-def: "A document with a set of printed or written questions with a choice of answers, devised for the purposes of a survey or statistical study." []
-
-[Term]
-id: PATO:0000001
-name: characteristic
-def: "The properties, attributes, or modifiers used to describe an entity or process or some aspect of an entity or process." []
-
-[Term]
-id: PATO:0000049
-name: intensity
-def: "A characteristic inhering in a bearer by virtue of the bearer's possessing or displaying a distinctive feature in type or degree or effect or force." []
-
-[Term]
-id: PATO:0001241
-name: physical object characteristic
-def: "Relational characteristics are characteristics that hold between multiple entities. Normal (monadic) characteristics such as the shape of a eyeball exist purely as a characteristic of that eyeball. A relational characteristic such as sensitivity to light is a characteristic of that eyeball (and connecting nervous system) as it relates to incoming light waves/particles." []
-
-[Term]
-id: PATO:0001309
-name: duration
-def: "A process quality inhering in a bearer by virtue of the bearer's magnitude of the temporal extent between the starting and ending point." []
-
-[Term]
-id: PATO:0002325
-name: onset quality
-def: "The temporal relation between the start of the process with respect to a reference process." []
-
-[Term]
-id: PATO:0002474
-name: bitter
-def: "A flavor quality inhering in a bearer by virtue of the bearer's having an acrid, sharp, or disagreeable flavor." []
-
-[Term]
-id: SO:0000704
-name: gene
-def: "This term is mapped to MGED. Do not obsolete without consulting MGED ontology. A gene may be considered as a unit of inheritance." []
-
-[Term]
-id: UBERON:0000167
-name: oral cavity
-def: "Anatomical cavity at the start of the digestive tract that that is enclosed by the mouth. The boundaries and contents vary depending on the species. In vertebrates, the boundaries are the oral opening, the cheeks, the palate and (if present) the palatoglossal arch - if this is not present then the mouth and pharynx form the oropharyngeal cavity. The buccal cavity contains the teeth, tongue and palate (when present)." []
-
-[Term]
-id: UBERON:0001723
-name: tongue
-def: "A muscular organ in the floor of the mouth." []
-
-[Term]
-id: UBERON:0001727
-name: taste bud
-def: "A specialized receptor organ that is a collection of cells spanning the gustatory epithelium." []
-
-[Term]
-id: UBERON:0002448
-name: fungiform papilla
-def: "Any of the mushroom-shaped papillae, which have a single taste bud at the tip, located mostly on the dorsal anterior portion of the tongue." []
-
-[Term]
-id: UO:0000000
-name: unit
-def: "A unit of measurement is a standardized quantity of a physical quality." []
-
-[Term]
-id: UO:0000063
-name: millimolar
-def: "A unit of molarity which is equal to one thousandth of a molar or 10^[-3] M." []
-
-[Term]
-id: UO:0000064
-name: micromolar
-def: "A unit of molarity which is equal to one millionth of a molar or 10^[-6] M." []
 
 [Term]
 id: https://identifiers.org/hgnc/10599

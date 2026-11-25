@@ -10,7 +10,7 @@ sys.path.insert(0, str(ROOT / "scripts" / "kg"))
 import published2rdf as p2r  # noqa: E402
 import published_sheet as ps  # noqa: E402
 
-HTO = "http://purl.obolibrary.org/obo/HTO_"; OBO = "http://purl.obolibrary.org/obo/"
+HTO = "https://w3id.org/hto/HTO_"; OBO = "http://purl.obolibrary.org/obo/"
 EX = "https://w3id.org/hto/data/"
 PROV = rdflib.Namespace("http://www.w3.org/ns/prov#"); DCT = rdflib.Namespace("http://purl.org/dc/terms/")
 def T(l): return URIRef(HTO + l)

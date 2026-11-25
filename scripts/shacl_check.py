@@ -12,7 +12,7 @@ from rdflib.namespace import RDF, RDFS
 from pyshacl import validate
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = rdflib.Namespace("http://purl.obolibrary.org/obo/HTO_")
+HTO = rdflib.Namespace("https://w3id.org/hto/HTO_")
 SH = rdflib.Namespace("http://www.w3.org/ns/shacl#")
 ROOT_CLASS = HTO["0000440"]
 
@@ -32,7 +32,7 @@ def add_superclass_types(data: rdflib.Graph, ontology: rdflib.Graph) -> int:
             if isinstance(p, rdflib.URIRef):
                 out.add(p); out |= ancestors(p)
         parents[c] = out; return out
-    typed = 0
+    typed = set()
     for cls in set(data.objects(None, RDF.type)):
         if not isinstance(cls, rdflib.URIRef):
             continue
@@ -42,8 +42,8 @@ def add_superclass_types(data: rdflib.Graph, ontology: rdflib.Graph) -> int:
                 for p in anc:
                     if str(p).startswith(str(HTO)):
                         data.add((x, RDF.type, p))
-                typed += 1
-    return typed
+                typed.add(x)
+    return len(typed)
 
 
 def check(graphs: list[pathlib.Path], ontology: pathlib.Path, shapes: pathlib.Path) -> tuple[bool, str, int]:

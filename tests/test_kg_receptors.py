@@ -2,7 +2,7 @@ import csv, pathlib, subprocess, sys, rdflib
 from rdflib.namespace import RDF, RDFS
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts")); sys.path.insert(0, str(ROOT / "scripts" / "kg"))
-HTO = "http://purl.obolibrary.org/obo/HTO_"
+HTO = "https://w3id.org/hto/HTO_"
 PROV = rdflib.Namespace("http://www.w3.org/ns/prov#")
 def T(l): return rdflib.URIRef(HTO + l)
 HGNC = "https://identifiers.org/hgnc/"

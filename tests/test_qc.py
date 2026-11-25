@@ -1,7 +1,7 @@
 import pathlib, subprocess, sys, rdflib
 from rdflib.namespace import OWL, RDF
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "http://purl.obolibrary.org/obo/HTO_"
+HTO = "https://w3id.org/hto/HTO_"
 
 def test_no_class_individual_punning():
     """Review focus 5. No IRI in the release is both a class and an individual."""

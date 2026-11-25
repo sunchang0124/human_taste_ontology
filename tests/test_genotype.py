@@ -1,7 +1,7 @@
 import pathlib, rdflib
 from rdflib.namespace import OWL, RDF, RDFS
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "http://purl.obolibrary.org/obo/HTO_"
+HTO = "https://w3id.org/hto/HTO_"
 def T(l): return rdflib.URIRef(HTO + l)
 def graph():
     g = rdflib.Graph(); g.parse(ROOT / "hto.owl", format="xml"); return g

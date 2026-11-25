@@ -3,12 +3,12 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<http://purl.obolibrary.org/obo/hto.owl> a owl:Ontology ;
+<https://w3id.org/hto/hto.owl> a owl:Ontology ;
   dc:title "Human Taste Ontology" ;
   dc:description "An ontology of human taste perception: the qualities people perceive when they taste, and the tasting events in which they report them." ;
   dc:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:creator "Chang Sun" ;
-  rdfs:comment "Developed at BioHackathon 2026, Matsuyama, Japan. The HTO prefix is not yet registered with the OBO Foundry, so HTO PURLs do not resolve." .
+  rdfs:comment "Developed at BioHackathon 2026, Matsuyama, Japan. HTO term IRIs are permanent identifiers under https://w3id.org/hto/ and keep OBO-style local names (HTO_0000111)." .
 
 <http://purl.obolibrary.org/obo/IAO_0100001> a owl:AnnotationProperty ;
   rdfs:label "term replaced by" .

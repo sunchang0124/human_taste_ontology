@@ -1,7 +1,10 @@
 JAVA ?= java
 PYTHON ?= python3
 ROBOT = $(JAVA) -jar bin/robot.jar
-PREFIX = --prefix "HTO: http://purl.obolibrary.org/obo/HTO_" --prefix "HGNC: https://identifiers.org/hgnc/"
+# Release version: the date in the version IRI. Fixed per release so a rebuild
+# on another day yields the same ontology.
+VERSION ?= 2026-12-01
+PREFIX = --prefix "HTO: https://w3id.org/hto/HTO_" --prefix "HGNC: https://identifiers.org/hgnc/"
 TEMPLATES = $(wildcard src/templates/*.tsv)
 
 .PHONY: all build reason report test clean imports interactions-doc verify-citations verify-published profiles metrics kg
@@ -63,14 +66,15 @@ build: $(MODULES) | tmp
 	    $(foreach m,$(MODULES),--input $(m)) \
 	    $(if $(wildcard src/imports/hto_imports.ttl),--input src/imports/hto_imports.ttl,) \
 	  reason --reasoner ELK --equivalent-classes-allowed none \
-	  annotate --ontology-iri "http://purl.obolibrary.org/obo/hto.owl" \
-	           --version-iri "http://purl.obolibrary.org/obo/hto/$(shell date +%Y-%m-%d)/hto.owl" \
+	  annotate --ontology-iri "https://w3id.org/hto/hto.owl" \
+	           --version-iri "https://w3id.org/hto/$(VERSION)/hto.owl" \
 	  --output hto.owl
 	$(ROBOT) convert --input hto.owl --format obo --output hto.obo
+	$(PYTHON) scripts/obo_idspace.py hto.obo
 	$(ROBOT) convert --input hto.owl --format json --output hto.json
 
 report: build
-	$(ROBOT) report --input hto.owl --profile src/report_profile.txt --base-iri "http://purl.obolibrary.org/obo/HTO_" --output tmp/report.tsv --fail-on ERROR
+	$(ROBOT) report --input hto.owl --profile src/report_profile.txt --base-iri "https://w3id.org/hto/HTO_" --output tmp/report.tsv --fail-on ERROR
 
 validate: build kg
 	$(PYTHON) scripts/mappings2rdf.py
