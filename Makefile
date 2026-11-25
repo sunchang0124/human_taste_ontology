@@ -127,8 +127,10 @@ kg: build
 # WIDOCO stamps the generation date into its pages, so the output is committed
 # and regenerated only for a release.
 docs-site: build
-	rm -rf docs/widoco
-	$(JAVA) -jar bin/widoco.jar -ontFile hto.owl -outFolder docs/widoco -rewriteAll -webVowl -uniteSections -noPlaceHolderText -lang en
+	rm -rf docs/widoco tmp/widoco-out
+	$(JAVA) -jar bin/widoco.jar -ontFile hto.owl -outFolder tmp/widoco-out -rewriteAll -webVowl -uniteSections -noPlaceHolderText -lang en
+	# WIDOCO writes into a doc/ subfolder when the ontology declares a version IRI.
+	if [ -d tmp/widoco-out/doc ]; then cp -R tmp/widoco-out/doc docs/widoco; else cp -R tmp/widoco-out docs/widoco; fi
 	$(PYTHON) scripts/schema_svg.py
 	touch docs/.nojekyll
 
