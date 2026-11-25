@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use the Human Taste Ontology or its knowledge graphs, please cite this resource."
+title: "Human Taste Ontology (HTO) and taste knowledge graphs"
+abstract: >-
+  An ontology of human taste perception with two knowledge graphs: tastant
+  claims (which compound has which taste, and which receptor it activates or
+  inhibits) derived from ChemTastesDB, the Guide to PHARMACOLOGY and ChEMBL,
+  and perception evidence (thresholds, intensity ratings and taster-status
+  counts) read from published human studies.
+type: dataset
+authors:
+  - family-names: "Sun"
+    given-names: "Chang"
+    orcid: "https://orcid.org/0000-0001-8325-8848"
+    affiliation: "Department of Advanced Computing Sciences, Maastricht University"
+version: "2.0.0"
+date-released: "2026-12-01"
+url: "https://w3id.org/hto/"
+repository-code: "https://github.com/sunchang0124/human_taste_ontology"
+keywords:
+  - ontology
+  - knowledge graph
+  - taste
+  - sensory science
+  - taste receptors
+# Licences per part of the release (SPDX identifiers):
+#   CC-BY-4.0     ontology (hto.owl, hto.obo, hto.json, src/), kg/perception.ttl,
+#                 kg/tastant-chemtastes.ttl (derived from ChemTastesDB v2.1)
+#   CC-BY-SA-4.0  kg/tastant-receptors.ttl (Guide to PHARMACOLOGY contents and
+#                 ChEMBL; the Guide to PHARMACOLOGY database is ODbL-1.0)
+#   MIT           scripts/ and tests/
+license:
+  - CC-BY-4.0
+  - CC-BY-SA-4.0
+  - MIT
