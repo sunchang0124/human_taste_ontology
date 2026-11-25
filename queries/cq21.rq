@@ -1,0 +1,22 @@
+PREFIX hto:  <http://purl.obolibrary.org/obo/HTO_>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+# The chain on published data. For each compound that a database records as
+# activating TAS2R38 (KG1, receptor activation claim), which group results has
+# a published study reported for that compound in groups defined by a TAS2R38
+# diplotype (KG2)? Compounds are matched by node: the two graphs must name the
+# compound with the same IRI, so a compound known to one graph only by a
+# PubChem or local node does not join.
+SELECT ?compound (SAMPLE(?cl) AS ?compoundLabel) ?group ?diplotype ?studyLabel ?statistic ?value ?unit ?locator
+WHERE {
+  ?activation rdf:type hto:0000434 ; hto:0000601 ?compound ; hto:0000609 <https://identifiers.org/hgnc/9584> .
+  ?result hto:0000601 ?compound ; hto:0000614 ?group ; hto:0000615 ?study ;
+          hto:0000616 ?value ; hto:0000617 ?statistic ; hto:0000620 ?unit ; hto:0000622 ?locator .
+  ?group rdf:type hto:0000222 ; hto:0000065 ?d .
+  ?d rdfs:label ?diplotype .
+  ?study rdfs:label ?studyLabel .
+  OPTIONAL { ?compound rdfs:label ?cl }
+}
+GROUP BY ?result ?compound ?group ?diplotype ?studyLabel ?statistic ?value ?unit ?locator
+ORDER BY ?compound ?studyLabel ?diplotype ?locator

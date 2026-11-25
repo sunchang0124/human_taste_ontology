@@ -63,6 +63,35 @@ def main(out: pathlib.Path) -> int:
         labels = {str(s).rsplit("/", 1)[1]: str(l) for s, l in g.subject_objects(RDFS.label) if str(s).startswith("https://identifiers.org/hgnc/")}
         lines += ["", "| Receptor claims by gene | Count |", "|---|---|"] + \
                  [f"| {labels.get(k, k)} | {v} |" for k, v in by_gene.most_common()]
+    perception = ROOT / "kg" / "perception.ttl"
+    if perception.exists():
+        sys.path.insert(0, str(ROOT / "scripts" / "kg"))
+        import published_sheet as ps
+        P = lambda l: rdflib.URIRef(HTO + l)
+        pg = rdflib.Graph(); pg.parse(perception, format="turtle")
+        studies = ps.load_studies(); compounds = ps.load_compounds()
+        sheet_rows = [r for path in ps.sheet_paths() for r in ps.read_sheet(path, compounds)]
+        by_status = collections.Counter(s["status"] for s in studies.values())
+        in_graph = set(pg.subjects(RDF.type, P("0000017")))
+        countries = sorted({c.strip() for s in in_graph for o in pg.objects(s, rdflib.URIRef("http://purl.org/dc/terms/spatial"))
+                            for c in str(o).split(";")})
+        p_rows = [("studies curated", by_status["curated"]),
+                  ("  with at least one claim in the graph", len(in_graph)),
+                  ("studies examined and left out: figure-only", by_status["figure-only"]),
+                  ("studies examined and left out: no full text", by_status["no-full-text"]),
+                  ("sheet rows", len(sheet_rows)),
+                  ("group threshold claims", len(set(pg.subjects(RDF.type, P("0000437"))))),
+                  ("group intensity claims", len(set(pg.subjects(RDF.type, P("0000438"))))),
+                  ("  of which rated in a mixture", len(set(pg.subjects(P("0000625"), None)))),
+                  ("taster status distribution claims", len(set(pg.subjects(RDF.type, P("0000439"))))),
+                  ("claims checked by machine", sum(1 for r in sheet_rows if r.checked.startswith("machine:"))),
+                  ("claims checked by a person", sum(1 for r in sheet_rows if r.checked.startswith("human:"))),
+                  ("rows awaiting a human check", sum(1 for r in sheet_rows if not r.checked)),
+                  ("study groups", len({o for o in pg.objects(None, P("0000614"))})),
+                  ("  linked to a named TAS2R38 diplotype", len({g2 for g2, d in pg.subject_objects(P("0000065"))
+                                                                 if str(d) in (HTO + "0000037", HTO + "0000038", HTO + "0000039")})),
+                  ("countries", f"{len(countries)} ({', '.join(countries)})")]
+        lines += ["", "| Perception KG | Count |", "|---|---|"] + [f"| {k} | {v} |" for k, v in p_rows]
     out.write_text("\n".join(lines) + "\n"); print(f"wrote {out}"); return 0
 
 

@@ -1,0 +1,25 @@
+PREFIX hto:  <http://purl.obolibrary.org/obo/HTO_>
+PREFIX obo:  <http://purl.obolibrary.org/obo/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+# What detection thresholds for sucrose have been reported, in which
+# populations? Only results printed in a concentration unit are returned: step
+# scores and results whose unit the source does not print are left out, because
+# they cannot be set beside a concentration. Values are as printed and are not
+# converted between units.
+SELECT ?studyLabel ?country ?study ?groupLabel ?groupSize ?statistic ?value ?dispersion ?dispersionType ?unit ?method ?locator
+WHERE {
+  ?c rdf:type hto:0000437 ; hto:0000601 obo:CHEBI_17992 ; hto:0000628 "detection" ;
+     hto:0000614 ?group ; hto:0000615 ?study ;
+     hto:0000616 ?value ; hto:0000617 ?statistic ; hto:0000620 ?unit ; hto:0000622 ?locator .
+  FILTER(?unit IN ("mM", "µM", "g/L"))
+  ?group rdfs:label ?groupLabel .
+  ?study rdfs:label ?studyLabel .
+  OPTIONAL { ?group hto:0000621 ?groupSize }
+  OPTIONAL { ?study dcterms:spatial ?country }
+  OPTIONAL { ?c hto:0000618 ?dispersion ; hto:0000619 ?dispersionType }
+  OPTIONAL { ?c hto:0000624 ?method }
+}
+ORDER BY ?unit ?studyLabel ?groupLabel

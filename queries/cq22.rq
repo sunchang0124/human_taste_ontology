@@ -1,0 +1,25 @@
+PREFIX hto:  <http://purl.obolibrary.org/obo/HTO_>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# For each taste interaction rule that a published group result bears on: how
+# was the target rated alone and in the mixture, by the same group in the same
+# study? The baseline is the result for the same study, group, target compound,
+# quality, statistic and stimulus with no mixture agent.
+SELECT ?ruleLabel ?studyLabel (SAMPLE(?tl) AS ?targetLabel) ?stimulus (SAMPLE(?al) AS ?agentLabel) ?condition ?alone ?mixed ?unit ?locator
+WHERE {
+  ?m hto:0000629 ?rule ; hto:0000625 ?agent ; hto:0000626 ?condition ;
+     hto:0000601 ?target ; hto:0000602 ?quality ; hto:0000614 ?group ; hto:0000615 ?study ;
+     hto:0000616 ?mixed ; hto:0000617 ?statistic ; hto:0000620 ?unit ; hto:0000622 ?locator ; hto:0000623 ?stimulus .
+  ?b hto:0000601 ?target ; hto:0000602 ?quality ; hto:0000614 ?group ; hto:0000615 ?study ;
+     hto:0000616 ?alone ; hto:0000617 ?statistic ; hto:0000620 ?unit ; hto:0000623 ?stimulus .
+  FILTER NOT EXISTS { ?b hto:0000625 ?anyAgent }
+  OPTIONAL { ?m hto:0000606 ?mc }
+  OPTIONAL { ?b hto:0000606 ?bc }
+  FILTER((!BOUND(?mc) && !BOUND(?bc)) || (BOUND(?mc) && BOUND(?bc) && ?mc = ?bc))
+  ?rule rdfs:label ?ruleLabel .
+  ?study rdfs:label ?studyLabel .
+  OPTIONAL { ?target rdfs:label ?tl }
+  OPTIONAL { ?agent rdfs:label ?al }
+}
+GROUP BY ?m ?b ?ruleLabel ?studyLabel ?stimulus ?condition ?alone ?mixed ?unit ?locator
+ORDER BY ?ruleLabel ?studyLabel ?stimulus ?condition

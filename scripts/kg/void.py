@@ -8,6 +8,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kg_common import (CC_BY, CC_BY_SA, CHEMBL_HOME, CHEMTASTES_DOI, EX, GTOPDB_HOME, KG, ODBL, RAW, VOID,  # noqa: E402
                        bind_kg, source_retrieved)
 
+PUBMED_HOME = URIRef("https://pubmed.ncbi.nlm.nih.gov/")
 RAW_URL = "https://github.com/sunchang0124/human_taste_ontology/raw/main/kg/"
 
 
@@ -34,7 +35,19 @@ def files() -> dict:
         "tastant-receptors.ttl": ("HTO Tastant KG: receptor ligand claims", (ODBL, CC_BY_SA), [GTOPDB_HOME, CHEMBL_HOME],
                                   f"Derived from the IUPHAR/BPS Guide to PHARMACOLOGY {gt} (ODbL 1.0 database, CC BY-SA 4.0 contents) "
                                   f"and {ch} (CC BY-SA 3.0).", "gtopdb_taste_interactions.csv"),
+        "perception.ttl": ("HTO Perception-evidence KG: group results of published human taste studies", (CC_BY,), [PUBMED_HOME],
+                           "Thresholds, intensity ratings and PROP taster-status counts read from the tables and text of published "
+                           "studies, each value recorded as printed with its locator and checked against the source. "
+                           "Extracted facts and HTO's own curation; no source text.", None),
     }
+
+
+def latest_stamp() -> str | None:
+    """The latest check date in the curation sheets, so a rebuild without new checks leaves void.ttl unchanged."""
+    from published_sheet import load_compounds, read_sheet, sheet_paths
+    compounds = load_compounds()
+    stamps = [r.checked.rsplit(":", 1)[1] for p in sheet_paths() for r in read_sheet(p, compounds) if r.checked]
+    return max(stamps) if stamps else None
 
 
 def main(out: pathlib.Path = KG / "void.ttl") -> int:
@@ -55,7 +68,8 @@ def main(out: pathlib.Path = KG / "void.ttl") -> int:
         v.add((ds, VOID.classes, Literal(len(set(d.objects(None, RDF.type))), datatype=XSD.integer)))
         v.add((ds, VOID.properties, Literal(len(set(d.predicates())), datatype=XSD.integer)))
         # the source retrieval date, so a rebuild without new sources leaves void.ttl unchanged
-        v.add((ds, DCTERMS.modified, Literal(source_retrieved(source_file) or "unknown", datatype=XSD.date)))
+        modified = latest_stamp() if source_file is None else source_retrieved(source_file)
+        v.add((ds, DCTERMS.modified, Literal(modified or "unknown", datatype=XSD.date)))
         for s in sources:
             v.add((ds, DCTERMS.source, s))
     v.serialize(destination=out, format="turtle"); print(f"wrote {out}"); return 0

@@ -1,0 +1,19 @@
+PREFIX hto:  <http://purl.obolibrary.org/obo/HTO_>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+# How are PROP taster statuses distributed in the groups that published studies
+# report, and where was each study done? One row per printed count or
+# percentage; the status is the label the paper's classification maps to.
+SELECT ?studyLabel ?country ?groupLabel ?groupSize ?status ?statistic ?value ?locator
+WHERE {
+  ?c rdf:type hto:0000439 ; hto:0000627 ?statusClass ; rdfs:label ?status ;
+     hto:0000614 ?group ; hto:0000615 ?study ;
+     hto:0000616 ?value ; hto:0000617 ?statistic ; hto:0000622 ?locator .
+  ?group rdfs:label ?groupLabel .
+  ?study rdfs:label ?studyLabel .
+  OPTIONAL { ?group hto:0000621 ?groupSize }
+  OPTIONAL { ?study dcterms:spatial ?country }
+}
+ORDER BY ?country ?studyLabel ?groupLabel ?status

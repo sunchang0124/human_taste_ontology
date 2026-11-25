@@ -3,6 +3,19 @@
 @prefix void: <http://rdfs.org/ns/void#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+<https://w3id.org/hto/data/dataset/perception> a void:Dataset ;
+    dcterms:description "Thresholds, intensity ratings and PROP taster-status counts read from the tables and text of published studies, each value recorded as printed with its locator and checked against the source. Extracted facts and HTO's own curation; no source text." ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-11-25"^^xsd:date ;
+    dcterms:source <https://pubmed.ncbi.nlm.nih.gov/> ;
+    dcterms:title "HTO Perception-evidence KG: group results of published human taste studies" ;
+    void:classes 8 ;
+    void:dataDump <https://github.com/sunchang0124/human_taste_ontology/raw/main/kg/perception.ttl> ;
+    void:entities 248 ;
+    void:properties 32 ;
+    void:triples 3726 ;
+    void:vocabulary obo:hto.owl .
+
 <https://w3id.org/hto/data/dataset/tastant-chemtastes> a void:Dataset ;
     dcterms:description "Derived from ChemTastesDB v2.1 (published 2025-03-19; Zenodo 10.5281/zenodo.15051366, CC BY 4.0)." ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
