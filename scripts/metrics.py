@@ -72,7 +72,7 @@ def main(out: pathlib.Path) -> int:
         studies = ps.load_studies(); compounds = ps.load_compounds()
         sheet_rows = [r for path in ps.sheet_paths() for r in ps.read_sheet(path, compounds)]
         by_status = collections.Counter(s["status"] for s in studies.values())
-        in_graph = set(pg.subjects(RDF.type, P("0000017")))
+        in_graph = set(pg.subjects(RDF.type, P("0000441")))
         countries = sorted({c.strip() for s in in_graph for o in pg.objects(s, rdflib.URIRef("http://purl.org/dc/terms/spatial"))
                             for c in str(o).split(";")})
         p_rows = [("studies curated", by_status["curated"]),

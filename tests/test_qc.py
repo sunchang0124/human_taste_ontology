@@ -17,3 +17,16 @@ def test_qc_queries_are_empty_and_metrics_match_the_build(tmp_path):
     out = tmp_path / "m.md"
     subprocess.run([sys.executable, "scripts/metrics.py", str(out)], cwd=ROOT, check=True)
     assert out.read_text() == (ROOT / "docs" / "qa" / "metrics.md").read_text(), "run `make metrics`"
+
+
+def test_perception_metrics_count_the_studies_and_countries_in_the_graph():
+    """The study class changed from HTO:0000017 to HTO:0000441 in a review fix and
+    the metrics kept counting the old one, so both rows silently read 0."""
+    import re, rdflib
+    text = (ROOT / "docs" / "qa" / "metrics.md").read_text()
+    g = rdflib.Graph(); g.parse(ROOT / "kg" / "perception.ttl", format="turtle")
+    studies = set(g.objects(None, rdflib.URIRef("https://w3id.org/hto/HTO_0000615")))
+    assert len(studies) > 0
+    assert f"|   with at least one claim in the graph | {len(studies)} |" in text
+    m = re.search(r"\| countries \| (\d+) \(", text)
+    assert m and int(m.group(1)) > 0
