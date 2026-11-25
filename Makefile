@@ -7,7 +7,7 @@ VERSION ?= 2026-12-01
 PREFIX = --prefix "HTO: https://w3id.org/hto/HTO_" --prefix "HGNC: https://identifiers.org/hgnc/"
 TEMPLATES = $(wildcard src/templates/*.tsv)
 
-.PHONY: all build reason report test clean imports interactions-doc verify-citations verify-published profiles metrics kg
+.PHONY: all build reason report test clean imports interactions-doc verify-citations verify-published profiles metrics kg docs-site
 
 all: build
 
@@ -122,3 +122,12 @@ kg: build
 	$(PYTHON) scripts/kg/receptors2rdf.py --chembl data/raw/kg/chembl_activities.json
 	$(PYTHON) scripts/kg/published2rdf.py
 	$(PYTHON) scripts/kg/void.py
+
+# HTML documentation published from docs/ by GitHub Pages. Not part of `test`:
+# WIDOCO stamps the generation date into its pages, so the output is committed
+# and regenerated only for a release.
+docs-site: build
+	rm -rf docs/widoco
+	$(JAVA) -jar bin/widoco.jar -ontFile hto.owl -outFolder docs/widoco -rewriteAll -webVowl -uniteSections -noPlaceHolderText -lang en
+	$(PYTHON) scripts/schema_svg.py
+	touch docs/.nojekyll
