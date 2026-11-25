@@ -1,0 +1,5 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<https://w3id.org/hto/data/activity/published2rdf> a prov:Activity ;
+    prov:wasAssociatedWith <https://orcid.org/0000-0001-8325-8848> .
+

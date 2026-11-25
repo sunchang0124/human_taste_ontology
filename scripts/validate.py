@@ -20,9 +20,6 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--data", type=pathlib.Path, default=DATA,
                     help="tasting instance graph (default data/rdf/example.ttl)")
-    ap.add_argument("--published", type=pathlib.Path,
-                    default=ROOT / "data" / "rdf" / "published.ttl",
-                    help="literature instance graph (default data/rdf/published.ttl)")
     ap.add_argument("--profiles", type=pathlib.Path,
                     default=ROOT / "data" / "rdf" / "profiles.ttl",
                     help="taste profile instance graph (default data/rdf/profiles.ttl)")
@@ -40,10 +37,6 @@ def main() -> int:
         g.parse(data, format="turtle")
     else:
         print(f"note: {data} absent; competency questions over instance data will be empty")
-
-    published = args.published
-    if published.exists():
-        g.parse(published, format="turtle")
 
     profiles = args.profiles
     if profiles.exists():

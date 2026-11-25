@@ -75,7 +75,6 @@ report: build
 validate: build kg
 	$(PYTHON) scripts/mappings2rdf.py
 	$(PYTHON) scripts/sheet2rdf.py data/raw/example_tasting.csv data/rdf/example.ttl --session example
-	$(PYTHON) scripts/published2rdf.py data/raw/published_tas2r38_prop.csv data/rdf/published.ttl
 	$(PYTHON) scripts/profile2rdf.py data/raw/example_profiles.csv data/rdf/profiles.ttl \
 	    --tastants data/raw/example_food_tastants.csv \
 	    --gap-report docs/needs-foodon.md
@@ -117,4 +116,5 @@ profiles:
 kg: build
 	$(PYTHON) scripts/kg/chemtastes2rdf.py
 	$(PYTHON) scripts/kg/receptors2rdf.py --chembl data/raw/kg/chembl_activities.json
+	$(PYTHON) scripts/kg/published2rdf.py
 	$(PYTHON) scripts/kg/void.py
