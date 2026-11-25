@@ -3,6 +3,7 @@ data-version: https://w3id.org/hto/2026-12-01/hto.owl
 idspace: dc http://purl.org/dc/elements/1.1/ 
 idspace: dcterms http://purl.org/dc/terms/ 
 idspace: hto https://w3id.org/hto/ 
+idspace: oboInOwl http://www.geneontology.org/formats/oboInOwl# 
 idspace: vann http://purl.org/vocab/vann/ 
 idspace: HTO https://w3id.org/hto/HTO_ "Human Taste Ontology"
 remark: Developed at BioHackathon 2026, Matsuyama, Japan. HTO term IRIs are permanent identifiers under https://w3id.org/hto/ and keep OBO-style local names (HTO_0000111).
@@ -591,6 +592,8 @@ id: HTO:0000111
 name: sweetness
 def: "The basic taste quality typically elicited by sucrose and other sugars, transduced by the TAS1R2 and TAS1R3 receptor pair." []
 comment: PATO has no term for this quality as of 2026-09-17; proposed to PATO. {IAO:0000119="HTO:0000000"}
+synonym: "sweet" EXACT []
+synonym: "sweet taste" EXACT []
 is_a: HTO:0000110 ! basic taste quality
 relationship: HTO:0000061 GO:0050916 ! sensory perception of sweet taste
 relationship: HTO:0000062 https://identifiers.org/hgnc/14905 {IAO:0000119="PMID:11509186", comment="TAS1R2 with TAS1R3 forms the sweet receptor."} ! TAS1R2
@@ -603,6 +606,12 @@ id: HTO:0000112
 name: sourness
 def: "The basic taste quality typically elicited by citric acid and other acids, transduced by proton-sensitive channels of taste receptor cells." []
 comment: PATO has no term for this quality as of 2026-09-17; proposed to PATO. {IAO:0000119="HTO:0000000"}
+synonym: "acid" RELATED []
+synonym: "acid taste" RELATED []
+synonym: "acidity" RELATED []
+synonym: "sour" EXACT []
+synonym: "sour taste" EXACT []
+synonym: "tart" RELATED []
 is_a: HTO:0000110 ! basic taste quality
 relationship: HTO:0000061 GO:0050915 ! sensory perception of sour taste
 relationship: HTO:0000062 https://identifiers.org/hgnc/19656 {IAO:0000119="PMID:29371428", comment="OTOP1 is the proton channel of sour taste cells; PMID:31543453 shows sour responses require it."} ! OTOP1
@@ -614,6 +623,9 @@ id: HTO:0000113
 name: saltiness
 def: "The basic taste quality typically elicited by sodium chloride. The epithelial sodium channel is implicated in its transduction, and is well supported in rodents, but a substantial part of human salt taste is amiloride-insensitive and the channel's role in humans remains contested." []
 comment: PATO has no term for this quality as of 2026-09-17; proposed to PATO. {IAO:0000119="HTO:0000000"}
+synonym: "salt" RELATED []
+synonym: "salty" EXACT []
+synonym: "salty taste" EXACT []
 is_a: HTO:0000110 ! basic taste quality
 relationship: HTO:0000061 GO:0050914 ! sensory perception of salty taste
 relationship: HTO:0000062 HTO:0000504 {IAO:0000119="PMID:20107438", comment="Mouse evidence for ENaC in sodium taste; the human role is contested (see HTO:0000113's definition)."} ! salt taste receptor gene
@@ -625,6 +637,8 @@ id: HTO:0000114
 name: bitterness
 def: "The basic taste quality typically elicited by quinine and by many plant alkaloids and glycosides, transduced by the TAS2R receptor family." []
 comment: Mapped to PATO:0002474 by skos:exactMatch in mappings/hto-pato.sssom.tsv. {IAO:0000119="HTO:0000000"}
+synonym: "bitter" EXACT []
+synonym: "bitter taste" EXACT []
 is_a: HTO:0000110 ! basic taste quality
 relationship: HTO:0000061 GO:0050913 ! sensory perception of bitter taste
 relationship: HTO:0000062 HTO:0000501 {IAO:0000119="PMID:10761935", comment="Bitterness is detected by the TAS2R family as a whole; which TAS2R detects which compound is a claim about the compound, not the quality, and lives in the tastant KG (PMID:20022913)."} ! bitter taste receptor gene
@@ -635,6 +649,9 @@ id: HTO:0000115
 name: umami
 def: "The basic taste quality typically elicited by L-glutamate and by certain ribonucleotides, transduced by the TAS1R1 and TAS1R3 receptor pair." []
 comment: PATO has no term for this quality as of 2026-09-17; proposed to PATO. {IAO:0000119="HTO:0000000"}
+synonym: "savory" RELATED []
+synonym: "savoury" RELATED []
+synonym: "umami taste" EXACT []
 is_a: HTO:0000110 ! basic taste quality
 relationship: HTO:0000061 GO:0050917 ! sensory perception of umami taste
 relationship: HTO:0000062 https://identifiers.org/hgnc/14448 {IAO:0000119="PMID:11894099", comment="TAS1R1 with TAS1R3 forms the umami (L-amino-acid) receptor."} ! TAS1R1
@@ -654,6 +671,7 @@ property_value: IAO:0000119 "HTO:0000000" xsd:string
 id: HTO:0000121
 name: fattiness
 def: "The candidate taste quality elicited by non-esterified fatty acids, proposed under the name oleogustus and distinct from the texture of fat." []
+synonym: "fatty taste" RELATED []
 is_a: HTO:0000120 ! candidate taste quality
 relationship: HTO:0000062 https://identifiers.org/hgnc/1663 {IAO:0000119="PMID:22210925", comment="CD36 variation affects oral fat sensitivity; fattiness remains a candidate taste."} ! CD36
 property_value: IAO:0000119 "PMID:26142421" xsd:string
@@ -670,6 +688,7 @@ property_value: IAO:0000119 "PMID:39890873" xsd:string
 id: HTO:0000123
 name: metallic taste
 def: "The candidate taste quality elicited by certain metal salts and reported as a side effect of some medications." []
+synonym: "metallic" EXACT []
 is_a: HTO:0000120 ! candidate taste quality
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
@@ -759,6 +778,8 @@ id: HTO:0000141
 name: astringency
 def: "The chemesthetic quality of drying, roughening and puckering in the mouth, elicited by tannins and other polyphenols binding salivary proteins." []
 comment: CHEBI:74783 astringent exists but denotes a chemical role, not a perceptual quality. {IAO:0000119="HTO:0000000"}
+synonym: "astringent" EXACT []
+synonym: "astringent sensation" EXACT []
 is_a: HTO:0000140 ! chemesthetic quality
 property_value: IAO:0000119 "PMID:27640622" xsd:string
 
@@ -766,6 +787,10 @@ property_value: IAO:0000119 "PMID:27640622" xsd:string
 id: HTO:0000142
 name: pungency
 def: "The chemesthetic quality of burning or stinging, elicited by capsaicinoids, piperine and allyl isothiocyanate." []
+synonym: "hot" RELATED []
+synonym: "pungent" EXACT []
+synonym: "spiciness" RELATED []
+synonym: "spicy" RELATED []
 is_a: HTO:0000140 ! chemesthetic quality
 relationship: HTO:0000062 https://identifiers.org/hgnc/12716 {IAO:0000119="PMID:9349813", comment="Capsaicin activates TRPV1."} ! TRPV1
 relationship: HTO:0000062 https://identifiers.org/hgnc/497 {IAO:0000119="PMID:14712238", comment="Allyl isothiocyanate (mustard oil) activates TRPA1."} ! TRPA1
@@ -775,6 +800,7 @@ property_value: IAO:0000119 "HTO:0000000" xsd:string
 id: HTO:0000143
 name: cooling sensation
 def: "The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds." []
+synonym: "cooling" EXACT []
 is_a: HTO:0000140 ! chemesthetic quality
 relationship: HTO:0000062 https://identifiers.org/hgnc/17961 {IAO:0000119="PMID:11882888", comment="Menthol and cold activate TRPM8 (also PMID:11893340)."} ! TRPM8
 property_value: IAO:0000119 "HTO:0000000" xsd:string
@@ -783,6 +809,7 @@ property_value: IAO:0000119 "HTO:0000000" xsd:string
 id: HTO:0000144
 name: tingling sensation
 def: "The chemesthetic quality of vibration or numbness, elicited by alkylamides such as sanshool." []
+synonym: "tingling" EXACT []
 is_a: HTO:0000140 ! chemesthetic quality
 property_value: IAO:0000119 "HTO:0000000" xsd:string
 
@@ -812,6 +839,7 @@ property_value: IAO:0000119 "HTO:0000000" xsd:string
 id: HTO:0000152
 name: aftertaste
 def: "The temporal taste quality of a taste that persists after the stimulus has been swallowed or expectorated." []
+synonym: "after taste" EXACT []
 is_a: HTO:0000150 ! temporal taste quality
 property_value: IAO:0000119 "SNOMEDCT:110365009" xsd:string
 
@@ -864,6 +892,7 @@ id: HTO:0000163
 name: warming sensation
 def: "The chemesthetic quality of warmth in the absence of a temperature change, elicited at low intensity by capsaicinoids, gingerols and ethanol." []
 comment: Distinguished from pungency (HTO:0000142) by intensity and the absence of pain; panels record both. {IAO:0000119="HTO:0000000"}
+synonym: "warming" EXACT []
 is_a: HTO:0000140 ! chemesthetic quality
 relationship: HTO:0000085 CHEBI:16236 ! ethanol
 relationship: HTO:0000085 CHEBI:3374 ! capsaicin
@@ -874,6 +903,8 @@ id: HTO:0000164
 name: numbing sensation
 def: "The chemesthetic quality of reduced sensation in part of the mouth, elicited by sanshool and by local anaesthetics such as eugenol." []
 comment: Distinguished from tingling (HTO:0000144), which is a vibratory paraesthesia rather than a loss of sensation. {IAO:0000119="HTO:0000000"}
+synonym: "numbing" EXACT []
+synonym: "numbness" EXACT []
 is_a: HTO:0000140 ! chemesthetic quality
 relationship: HTO:0000085 CHEBI:172306 ! Hydroxy-alpha-sanshool
 relationship: HTO:0000085 CHEBI:4917 ! eugenol

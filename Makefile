@@ -7,7 +7,7 @@ VERSION ?= 2026-12-01
 PREFIX = --prefix "HTO: https://w3id.org/hto/HTO_" --prefix "HGNC: https://identifiers.org/hgnc/"
 TEMPLATES = $(wildcard src/templates/*.tsv)
 
-.PHONY: all build reason report test clean imports interactions-doc verify-citations verify-published profiles metrics kg docs-site qa-external
+.PHONY: all build reason report test clean imports interactions-doc verify-citations verify-published profiles metrics kg docs-site qa-external coverage
 
 all: build
 
@@ -140,3 +140,8 @@ qa-external: build
 	$(PYTHON) scripts/qa/oops.py --label scan
 	$(PYTHON) scripts/qa/foops.py --file --label file
 	JAVA=$(JAVA) $(PYTHON) scripts/qa/reasoning.py
+
+# Literature coverage: re-score the descriptor sheet against the current lexicon.
+coverage: build
+	$(PYTHON) scripts/coverage.py assign
+	$(PYTHON) scripts/coverage.py report

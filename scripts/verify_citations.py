@@ -38,8 +38,10 @@ def main(argv=None) -> int:
     for path in sources():
         for pmid in PMID.findall(path.read_text()):
             found.setdefault(pmid, []).append(path.name)
-    registry = ROOT / "data" / "raw" / "published" / "studies.tsv"
-    if registry.exists():      # the study registry lists bare numbers in its pmid column
+    # The study registry and the coverage-study paper list hold bare numbers in a pmid column.
+    for registry in (ROOT / "data" / "raw" / "published" / "studies.tsv", ROOT / "data" / "raw" / "coverage" / "papers.tsv"):
+        if not registry.exists():
+            continue
         with open(registry, newline="") as fh:
             for row in csv.DictReader(fh, delimiter="\t"):
                 if row["pmid"].strip().isdigit():

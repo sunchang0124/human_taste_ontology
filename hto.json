@@ -1432,6 +1432,13 @@
           "val" : "The basic taste quality typically elicited by sucrose and other sugars, transduced by the TAS1R2 and TAS1R3 receptor pair."
         },
         "comments" : [ "PATO has no term for this quality as of 2026-09-17; proposed to PATO." ],
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "sweet"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "sweet taste"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
@@ -1446,6 +1453,25 @@
           "val" : "The basic taste quality typically elicited by citric acid and other acids, transduced by proton-sensitive channels of taste receptor cells."
         },
         "comments" : [ "PATO has no term for this quality as of 2026-09-17; proposed to PATO." ],
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "sour"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "sour taste"
+        }, {
+          "pred" : "hasRelatedSynonym",
+          "val" : "acid"
+        }, {
+          "pred" : "hasRelatedSynonym",
+          "val" : "acid taste"
+        }, {
+          "pred" : "hasRelatedSynonym",
+          "val" : "acidity"
+        }, {
+          "pred" : "hasRelatedSynonym",
+          "val" : "tart"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
@@ -1460,6 +1486,16 @@
           "val" : "The basic taste quality typically elicited by sodium chloride. The epithelial sodium channel is implicated in its transduction, and is well supported in rodents, but a substantial part of human salt taste is amiloride-insensitive and the channel's role in humans remains contested."
         },
         "comments" : [ "PATO has no term for this quality as of 2026-09-17; proposed to PATO." ],
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "salty"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "salty taste"
+        }, {
+          "pred" : "hasRelatedSynonym",
+          "val" : "salt"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
@@ -1474,6 +1510,13 @@
           "val" : "The basic taste quality typically elicited by quinine and by many plant alkaloids and glycosides, transduced by the TAS2R receptor family."
         },
         "comments" : [ "Mapped to PATO:0002474 by skos:exactMatch in mappings/hto-pato.sssom.tsv." ],
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "bitter"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "bitter taste"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
@@ -1488,6 +1531,16 @@
           "val" : "The basic taste quality typically elicited by L-glutamate and by certain ribonucleotides, transduced by the TAS1R1 and TAS1R3 receptor pair."
         },
         "comments" : [ "PATO has no term for this quality as of 2026-09-17; proposed to PATO." ],
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "umami taste"
+        }, {
+          "pred" : "hasRelatedSynonym",
+          "val" : "savory"
+        }, {
+          "pred" : "hasRelatedSynonym",
+          "val" : "savoury"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
@@ -1515,6 +1568,10 @@
         "definition" : {
           "val" : "The candidate taste quality elicited by non-esterified fatty acids, proposed under the name oleogustus and distinct from the texture of fat."
         },
+        "synonyms" : [ {
+          "pred" : "hasRelatedSynonym",
+          "val" : "fatty taste"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "PMID:26142421"
@@ -1541,6 +1598,10 @@
         "definition" : {
           "val" : "The candidate taste quality elicited by certain metal salts and reported as a side effect of some medications."
         },
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "metallic"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
@@ -1689,6 +1750,13 @@
           "val" : "The chemesthetic quality of drying, roughening and puckering in the mouth, elicited by tannins and other polyphenols binding salivary proteins."
         },
         "comments" : [ "CHEBI:74783 astringent exists but denotes a chemical role, not a perceptual quality." ],
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "astringent"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "astringent sensation"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "PMID:27640622"
@@ -1702,6 +1770,19 @@
         "definition" : {
           "val" : "The chemesthetic quality of burning or stinging, elicited by capsaicinoids, piperine and allyl isothiocyanate."
         },
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "pungent"
+        }, {
+          "pred" : "hasRelatedSynonym",
+          "val" : "hot"
+        }, {
+          "pred" : "hasRelatedSynonym",
+          "val" : "spiciness"
+        }, {
+          "pred" : "hasRelatedSynonym",
+          "val" : "spicy"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
@@ -1715,6 +1796,10 @@
         "definition" : {
           "val" : "The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds."
         },
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "cooling"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
@@ -1728,6 +1813,10 @@
         "definition" : {
           "val" : "The chemesthetic quality of vibration or numbness, elicited by alkylamides such as sanshool."
         },
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "tingling"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
@@ -1780,6 +1869,10 @@
         "definition" : {
           "val" : "The temporal taste quality of a taste that persists after the stimulus has been swallowed or expectorated."
         },
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "after taste"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "SNOMEDCT:110365009"
@@ -1874,6 +1967,10 @@
           "val" : "The chemesthetic quality of warmth in the absence of a temperature change, elicited at low intensity by capsaicinoids, gingerols and ethanol."
         },
         "comments" : [ "Distinguished from pungency (HTO:0000142) by intensity and the absence of pain; panels record both." ],
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "warming"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
@@ -1888,6 +1985,13 @@
           "val" : "The chemesthetic quality of reduced sensation in part of the mouth, elicited by sanshool and by local anaesthetics such as eugenol."
         },
         "comments" : [ "Distinguished from tingling (HTO:0000144), which is a vibratory paraesthesia rather than a loss of sensation." ],
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "numbing"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "numbness"
+        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
@@ -4013,6 +4117,14 @@
       "propertyType" : "ANNOTATION"
     }, {
       "id" : "http://purl.org/vocab/vann/preferredNamespaceUri",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {

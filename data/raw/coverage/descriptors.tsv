@@ -1,0 +1,819 @@
+pmid	descriptor	locator	modality	hto_term	match	note
+42073297	sweetness	foods-15-01409-t002	taste	HTO:0000111	exact	
+42073297	salty	foods-15-01409-t002	taste	HTO:0000113	exact	
+42073297	acidity	foods-15-01409-t002	taste	HTO:0000112	related	
+42073297	bitterness	foods-15-01409-t002	taste	HTO:0000114	exact	
+42073297	umami	foods-15-01409-t002	taste	HTO:0000115	exact	
+42073297	astringency	foods-15-01409-t002	mouthfeel	HTO:0000141	exact	
+42073297	dryness	foods-15-01409-t002	mouthfeel	HTO:0000141	broader	a component of astringency
+42073297	roughness	foods-15-01409-t002	mouthfeel	HTO:0000141	broader	a component of astringency
+42073297	puckering	foods-15-01409-t002	mouthfeel	HTO:0000141	broader	a component of astringency
+42073297	numbness	foods-15-01409-t002	mouthfeel	HTO:0000164	exact	
+42073297	pungency	foods-15-01409-t002	mouthfeel	HTO:0000142	exact	
+42073297	oily	foods-15-01409-t002	mouthfeel		out of scope	tactile mouthfeel
+41965400	Durability	Tab2	aroma		out of scope	aroma
+41965400	Flowery	Tab2	aroma		out of scope	aroma
+41965400	Sweet aroma	Tab2	aroma		out of scope	aroma
+41965400	Green	Tab2	aroma		out of scope	aroma
+41965400	Tobacco	Tab2	aroma		out of scope	aroma
+41965400	Woody	Tab2	aroma		out of scope	aroma
+41965400	Chestnut	Tab2	aroma		out of scope	aroma
+41965400	Bake	Tab2	aroma		out of scope	aroma
+41965400	Sweet potato	Tab2	aroma		out of scope	aroma
+41965400	Pungent	Tab2	aroma		out of scope	aroma
+41965400	Sweet	Tab3	taste	HTO:0000111	exact	
+41965400	Bitter	Tab3	taste	HTO:0000114	exact	
+41965400	Sour	Tab3	taste	HTO:0000112	exact	
+41965400	Umami	Tab3	taste	HTO:0000115	exact	
+41965400	Concentration	Tab3	taste		out of scope	overall intensity, not a quality
+41965400	Astringent	Tab3	mouthfeel	HTO:0000141	exact	
+41965400	Thick	Tab3	mouthfeel		out of scope	tactile mouthfeel
+41965400	Dry	Tab3	mouthfeel	HTO:0000141	broader	a component of astringency
+41601356	Fruity	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Citric	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Exotic fruit	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Sweet odors	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Dried fruit	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Spices	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Aromatic herbs	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Undergrowth	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Vegetal	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Lactic	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Thiolic	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Mineral	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Off‐odors	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Peach	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Apricot	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Pear	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Apple	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Green apple	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Banana	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Red fruit	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Lemon	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Grapefruit	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Lime	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Orange	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Tropical fruit	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Pineapple	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Mango	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Honey	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Cotton candy	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Caramel	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Almond	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Walnut	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Hazelnut	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Coconut	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Saffron	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Ginger	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Cinnamon	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Vanilla	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Liquorice	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Cloves	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Anise	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Fennel	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Floral	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Rose	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Lavender	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Wildflowers	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Orange blossom	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Orchid	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Chamomile	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Citronella	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Balsamic	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Eucalyptus	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Camphor	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Mint	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Sage	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Mediterranean herbs	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Rosemary	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Hearty	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Mushroom	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Leaf	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Tomato leaf	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Celery	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Grass	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Vegetables	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Woody	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Butter	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Cheese	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Sauvignon Blanc profile	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Cat urine/box tree	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Flint	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Conceptual	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Oxidized	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Cork taint	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Rotten eggs	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Vinegar	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Smoked	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Cabbage	jsfa70465-tbl-0001	aroma		out of scope	aroma
+41601356	Sweetness	jsfa70465-tbl-0002	taste	HTO:0000111	exact	
+41601356	Bitterness	jsfa70465-tbl-0002	taste	HTO:0000114	exact	
+41601356	Saltiness	jsfa70465-tbl-0002	taste	HTO:0000113	exact	
+41601356	Acidity	jsfa70465-tbl-0002	taste	HTO:0000112	related	
+41601356	Astringency	jsfa70465-tbl-0002	mouthfeel	HTO:0000141	exact	
+41601356	Passion fruit	jsfa70465-tbl-0003	aroma		out of scope	aroma
+41601356	Toasted	jsfa70465-tbl-0003	aroma		out of scope	aroma
+41601356	Ethereal/alcohol	jsfa70465-tbl-0003	aroma		out of scope	aroma
+41601356	Spicy	jsfa70465-tbl-0003	aroma		out of scope	aroma
+41601356	Dehydrated fruit	jsfa70465-tbl-0003	aroma		out of scope	aroma
+41601356	Drying	jsfa70465-tbl-0003	mouthfeel	HTO:0000141	broader	a component of astringency
+41601356	Viscosity	jsfa70465-tbl-0003	mouthfeel		out of scope	tactile mouthfeel
+41601356	Tingling	jsfa70465-tbl-0003	mouthfeel	HTO:0000144	exact	
+41899111	Colour intensity	jcm-15-02188-t004	appearance		out of scope	appearance
+41899111	Colour uniformity	jcm-15-02188-t004	appearance		out of scope	appearance
+41899111	Clarity	jcm-15-02188-t004	appearance		out of scope	appearance
+41899111	Presence of sediment	jcm-15-02188-t004	appearance		out of scope	appearance
+41899111	Intensity of scent	jcm-15-02188-t004	aroma		out of scope	aroma
+41899111	Natural aroma	jcm-15-02188-t004	aroma		out of scope	aroma
+41899111	Purity of taste	jcm-15-02188-t004	taste		none	
+41899111	Intensity of basic taste	jcm-15-02188-t004	taste		out of scope	overall intensity, not a quality
+41899111	Undesirable notes (bitter/metallic)	jcm-15-02188-t004	taste		out of scope	composite hedonic attribute
+41899111	Harmony of flavour	jcm-15-02188-t004	flavour		out of scope	flavour note
+41899111	Undesirable notes (foreign/chemical)	jcm-15-02188-t004	flavour		out of scope	flavour note
+41899111	Intensity of aftertaste	jcm-15-02188-t004	aftertaste		out of scope	overall intensity, not a quality
+41899111	Smoothness	jcm-15-02188-t004	texture		out of scope	texture
+41899111	Creaminess	jcm-15-02188-t004	texture		out of scope	texture
+41899111	Presence of lumps/graininess	jcm-15-02188-t004	texture		out of scope	texture
+41306341	Fruit	fsn371278-tbl-0002	aroma		out of scope	aroma
+41306341	Floral	fsn371278-tbl-0002	aroma		out of scope	aroma
+41306341	Citrus	fsn371278-tbl-0002	aroma		out of scope	aroma
+41306341	Butter	fsn371278-tbl-0002	aroma		out of scope	aroma
+41306341	Vanilla	fsn371278-tbl-0002	aroma		out of scope	aroma
+41306341	Cocoa	fsn371278-tbl-0002	aroma		out of scope	aroma
+41306341	Musty	fsn371278-tbl-0002	aroma		out of scope	aroma
+41306341	Nutty	fsn371278-tbl-0002	aroma		out of scope	aroma
+41306341	Herbal	fsn371278-tbl-0002	aroma		out of scope	aroma
+41306341	Fermented	fsn371278-tbl-0002	aroma		out of scope	aroma
+41306341	Dried Fruit	fsn371278-tbl-0002	aroma		out of scope	aroma
+41306341	Bergamot	fsn371278-tbl-0002	aroma		out of scope	aroma
+41306341	Fruit	fsn371278-tbl-0002	flavour		out of scope	flavour note
+41306341	Floral	fsn371278-tbl-0002	flavour		out of scope	flavour note
+41306341	Citrus	fsn371278-tbl-0002	flavour		out of scope	flavour note
+41306341	Butter	fsn371278-tbl-0002	flavour		out of scope	flavour note
+41306341	Vanilla	fsn371278-tbl-0002	flavour		out of scope	flavour note
+41306341	Cocoa	fsn371278-tbl-0002	flavour		out of scope	flavour note
+41306341	Musty	fsn371278-tbl-0002	flavour		out of scope	flavour note
+41306341	Nutty	fsn371278-tbl-0002	flavour		out of scope	flavour note
+41306341	Herbal	fsn371278-tbl-0002	flavour		out of scope	flavour note
+41306341	Fermented	fsn371278-tbl-0002	flavour		out of scope	flavour note
+41306341	Dried Fruit	fsn371278-tbl-0002	flavour		out of scope	flavour note
+41306341	Bergamot	fsn371278-tbl-0002	flavour		out of scope	flavour note
+41306341	Sweet	fsn371278-tbl-0002	taste	HTO:0000111	exact	
+41306341	Sour	fsn371278-tbl-0002	taste	HTO:0000112	exact	
+41306341	Bitter	fsn371278-tbl-0002	taste	HTO:0000114	exact	
+41306341	Tart	fsn371278-tbl-0002	taste	HTO:0000112	related	
+41684289	Barny	jfds70925-tbl-0001	aroma		out of scope	aroma
+41684289	Beany	jfds70925-tbl-0001	aroma		out of scope	aroma
+41684289	Cardboard	jfds70925-tbl-0001	aroma		out of scope	aroma
+41684289	Cereal/grainy	jfds70925-tbl-0001	aroma		out of scope	aroma
+41684289	Cheesy	jfds70925-tbl-0001	aroma		out of scope	aroma
+41684289	Grassy	jfds70925-tbl-0001	aroma		out of scope	aroma
+41684289	Green pea	jfds70925-tbl-0001	aroma		out of scope	aroma
+41684289	Nutty	jfds70925-tbl-0001	aroma		out of scope	aroma
+41684289	Rice	jfds70925-tbl-0001	aroma		out of scope	aroma
+41684289	Starchy	jfds70925-tbl-0001	aroma		out of scope	aroma
+41684289	Bitter	jfds70925-tbl-0001	taste	HTO:0000114	exact	
+41684289	Salty	jfds70925-tbl-0001	taste	HTO:0000113	exact	
+41684289	Sweet	jfds70925-tbl-0001	taste	HTO:0000111	exact	
+41684289	Umami	jfds70925-tbl-0001	taste	HTO:0000115	exact	
+41684289	Astringent	jfds70925-tbl-0001	texture	HTO:0000141	exact	
+41684289	Mouth coating	jfds70925-tbl-0001	texture		out of scope	texture
+41684289	Powdery	jfds70925-tbl-0001	texture		out of scope	texture
+41684289	Residual coating	jfds70925-tbl-0001	texture		out of scope	texture
+41684289	Viscosity	jfds70925-tbl-0001	texture		out of scope	texture
+41154033	clarity	foods-14-03497-t005	appearance		out of scope	appearance
+41154033	acetic	foods-14-03497-t005	aroma		out of scope	aroma
+41154033	sharp	foods-14-03497-t005	aroma		out of scope	aroma
+41154033	sour	foods-14-03497-t005	aroma		out of scope	aroma
+41154033	fermentative	foods-14-03497-t005	aroma		out of scope	aroma
+41154033	sweet	foods-14-03497-t005	aroma		out of scope	aroma
+41154033	fruit	foods-14-03497-t005	aroma		out of scope	aroma
+41154033	tea	foods-14-03497-t005	aroma		out of scope	aroma
+41154033	mint	foods-14-03497-t005	aroma		out of scope	aroma
+41154033	herbal	foods-14-03497-t005	aroma		out of scope	aroma
+41154033	sour	foods-14-03497-t005	taste	HTO:0000112	exact	
+41154033	sweet	foods-14-03497-t005	taste	HTO:0000111	exact	
+41154033	acetic	foods-14-03497-t005	flavour		out of scope	flavour note
+41154033	fruit	foods-14-03497-t005	flavour		out of scope	flavour note
+41154033	tea	foods-14-03497-t005	flavour		out of scope	flavour note
+41154033	mint	foods-14-03497-t005	flavour		out of scope	flavour note
+41154033	herbal	foods-14-03497-t005	flavour		out of scope	flavour note
+41154033	sharp	foods-14-03497-t005	mouthfeel		none	
+41154033	tingling	foods-14-03497-t005	mouthfeel	HTO:0000144	exact	
+41154033	pungent	foods-14-03497-t005	mouthfeel	HTO:0000142	exact	
+40870782	Acid	foods-14-02870-t0A1	taste	HTO:0000112	related	
+40870782	Bitterness	foods-14-02870-t0A1	taste	HTO:0000114	exact	
+40870782	Sweetness	foods-14-02870-t0A1	taste	HTO:0000111	exact	
+40870782	Salty	foods-14-02870-t0A1	taste	HTO:0000113	exact	
+40870782	Umami	foods-14-02870-t0A1	taste	HTO:0000115	exact	
+40870782	Aqueous	foods-14-02870-t0A1	mouthfeel		out of scope	tactile mouthfeel
+40870782	Alcohol	foods-14-02870-t0A1	mouthfeel		none	
+40870782	Fat	foods-14-02870-t0A1	mouthfeel		out of scope	tactile mouthfeel
+40870782	Short	foods-14-02870-t002	aftertaste	HTO:0000152	broader	duration of aftertaste; HTO has aftertaste but no persistence term
+40870782	Long	foods-14-02870-t002	aftertaste	HTO:0000152	broader	duration of aftertaste; HTO has aftertaste but no persistence term
+40646985	Chocolate	foods-14-02233-t002	aroma		out of scope	aroma
+40646985	Flour	foods-14-02233-t002	aroma		out of scope	aroma
+40646985	Buttery	foods-14-02233-t002	aroma		out of scope	aroma
+40646985	Grainy	foods-14-02233-t002	aroma		out of scope	aroma
+40646985	Nutty	foods-14-02233-t002	aroma		out of scope	aroma
+40646985	Toasted	foods-14-02233-t002	aroma		out of scope	aroma
+40646985	Artificial	foods-14-02233-t002	aroma		out of scope	aroma
+40646985	Sweet aroma complex	foods-14-02233-t002	aroma		out of scope	aroma
+40646985	Off-note	foods-14-02233-t002	aroma		out of scope	aroma
+40646985	Chocolate	foods-14-02233-t002	flavour		out of scope	flavour note
+40646985	Flour	foods-14-02233-t002	flavour		out of scope	flavour note
+40646985	Buttery	foods-14-02233-t002	flavour		out of scope	flavour note
+40646985	Grainy	foods-14-02233-t002	flavour		out of scope	flavour note
+40646985	Nutty	foods-14-02233-t002	flavour		out of scope	flavour note
+40646985	Toasted	foods-14-02233-t002	flavour		out of scope	flavour note
+40646985	Artificial	foods-14-02233-t002	flavour		out of scope	flavour note
+40646985	Sweet aroma complex	foods-14-02233-t002	flavour		out of scope	flavour note
+40646985	Off-note	foods-14-02233-t002	flavour		out of scope	flavour note
+40646985	Saltiness	foods-14-02233-t002	taste	HTO:0000113	exact	
+40646985	Sweetness	foods-14-02233-t002	taste	HTO:0000111	exact	
+40646985	Bitterness	foods-14-02233-t002	taste	HTO:0000114	exact	
+40646985	Hardness	foods-14-02233-t002	texture		out of scope	texture
+40646985	Cohesiveness	foods-14-02233-t002	texture		out of scope	texture
+40646985	Fracturability	foods-14-02233-t002	texture		out of scope	texture
+40646985	Denseness	foods-14-02233-t002	texture		out of scope	texture
+40646985	Rate of melt	foods-14-02233-t002	texture		out of scope	texture
+40646985	Amount of particles	foods-14-02233-t002	texture		out of scope	texture
+40646985	Toothpack	foods-14-02233-t002	texture		out of scope	texture
+40646985	Loose particles	foods-14-02233-t002	texture		out of scope	texture
+40646985	Powdery mouthcoat	foods-14-02233-t002	mouthfeel		out of scope	tactile mouthfeel
+40646985	Oily mouthcoat	foods-14-02233-t002	mouthfeel		out of scope	tactile mouthfeel
+40646985	Astringent	foods-14-02233-t002	mouthfeel	HTO:0000141	exact	
+40646985	Aftertaste	foods-14-02233-t002	aftertaste	HTO:0000152	exact	
+40646944	beef-like	foods-14-02191-t002	flavour		out of scope	flavour note
+40646944	pork-like	foods-14-02191-t002	flavour		out of scope	flavour note
+40646944	chicken-like	foods-14-02191-t002	flavour		out of scope	flavour note
+40646944	fish-like	foods-14-02191-t002	flavour		out of scope	flavour note
+40646944	lamb/mutton-like	foods-14-02191-t002	flavour		out of scope	flavour note
+40646944	plain	foods-14-02191-t002	flavour		out of scope	flavour note
+40646944	bloody	foods-14-02191-t002	flavour		out of scope	flavour note
+40646944	rich	foods-14-02191-t002	flavour		out of scope	flavour note
+40646944	quirky	foods-14-02191-t002	flavour		out of scope	flavour note
+40646944	gamey	foods-14-02191-t002	flavour		out of scope	flavour note
+40646944	liver-like	foods-14-02191-t002	flavour		out of scope	flavour note
+40646944	full-bodied	foods-14-02191-t002	flavour		out of scope	flavour note
+40646944	light	foods-14-02191-t002	flavour		out of scope	flavour note
+40646944	sweet	foods-14-02191-t002	taste	HTO:0000111	exact	
+40646944	bitter	foods-14-02191-t002	taste	HTO:0000114	exact	
+40646944	salty	foods-14-02191-t002	taste	HTO:0000113	exact	
+40646944	sour	foods-14-02191-t002	taste	HTO:0000112	exact	
+40646944	umami	foods-14-02191-t002	taste	HTO:0000115	exact	
+40646944	having aftertaste	foods-14-02191-t002	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+40646944	chewy	foods-14-02191-t002	texture		out of scope	texture
+40646944	juicy	foods-14-02191-t002	texture		out of scope	texture
+40646944	tender	foods-14-02191-t002	texture		out of scope	texture
+40646944	dry	foods-14-02191-t002	texture		out of scope	texture
+40646944	pleasant on the tongue	foods-14-02191-t002	texture		out of scope	texture
+40646944	unpleasant on the tongue	foods-14-02191-t002	texture		out of scope	texture
+40646944	crumbly	foods-14-02191-t002	texture		out of scope	texture
+40646944	difficult to swallow	foods-14-02191-t002	texture		out of scope	texture
+40422893	intensity	metabolites-15-00317-t001	aroma		out of scope	"aroma; printed as ""intensity-od""; the suffix is the paper's attribute group"
+40422893	fatty	metabolites-15-00317-t001	aroma		out of scope	"aroma; printed as ""fatty-od""; the suffix is the paper's attribute group"
+40422893	yeast	metabolites-15-00317-t001	aroma		out of scope	"aroma; printed as ""yeast-od""; the suffix is the paper's attribute group"
+40422893	roast	metabolites-15-00317-t001	aroma		out of scope	"aroma; printed as ""roast-od""; the suffix is the paper's attribute group"
+40422893	musty	metabolites-15-00317-t001	aroma		out of scope	"aroma; printed as ""musty-od""; the suffix is the paper's attribute group"
+40422893	chicken	metabolites-15-00317-t001	aroma		out of scope	"aroma; printed as ""chicken-od""; the suffix is the paper's attribute group"
+40422893	sulfury	metabolites-15-00317-t001	aroma		out of scope	"aroma; printed as ""sulfury-od""; the suffix is the paper's attribute group"
+40422893	off-odor	metabolites-15-00317-t001	aroma		out of scope	"aroma; printed as ""off-odor-od""; the suffix is the paper's attribute group"
+40422893	intensity	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""intensity-fl""; the suffix is the paper's attribute group"
+40422893	sweet	metabolites-15-00317-t001	flavour	HTO:0000111	exact	"printed as ""sweet-fl""; the suffix is the paper's attribute group"
+40422893	sour	metabolites-15-00317-t001	flavour	HTO:0000112	exact	"printed as ""sour-fl""; the suffix is the paper's attribute group"
+40422893	bitter	metabolites-15-00317-t001	flavour	HTO:0000114	exact	"printed as ""bitter-fl""; the suffix is the paper's attribute group"
+40422893	salt	metabolites-15-00317-t001	flavour	HTO:0000113	related	"printed as ""salt-fl""; the suffix is the paper's attribute group"
+40422893	umami	metabolites-15-00317-t001	flavour	HTO:0000115	exact	"printed as ""umami-fl""; the suffix is the paper's attribute group"
+40422893	yeast	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""yeast-fl""; the suffix is the paper's attribute group"
+40422893	roast	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""roast-fl""; the suffix is the paper's attribute group"
+40422893	chicken	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""chicken-fl""; the suffix is the paper's attribute group"
+40422893	herbs	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""herbs-fl""; the suffix is the paper's attribute group"
+40422893	sulfury	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""sulfury-fl""; the suffix is the paper's attribute group"
+40422893	complex	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""complex-fl""; the suffix is the paper's attribute group"
+40422893	balance	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""balance-fl""; the suffix is the paper's attribute group"
+40422893	off-flavor	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""off-flavor-fl""; the suffix is the paper's attribute group"
+40422893	fullness	metabolites-15-00317-t001	mouthfeel		out of scope	"tactile mouthfeel; printed as ""fullness-mf""; the suffix is the paper's attribute group"
+40422893	pungent	metabolites-15-00317-t001	mouthfeel	HTO:0000142	exact	"printed as ""pungent-mf""; the suffix is the paper's attribute group"
+40422893	fatty	metabolites-15-00317-t001	mouthfeel		out of scope	"tactile mouthfeel; printed as ""fatty-mf""; the suffix is the paper's attribute group"
+40422893	astringent	metabolites-15-00317-t001	mouthfeel	HTO:0000141	exact	"printed as ""astringent-mf""; the suffix is the paper's attribute group"
+40422893	intensity	metabolites-15-00317-t001	aftertaste		out of scope	"overall intensity, not a quality; printed as ""intensity-at""; the suffix is the paper's attribute group"
+40422893	sweet	metabolites-15-00317-t001	aftertaste	HTO:0000111	exact	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""sweet-at""; the suffix is the paper's attribute group"
+40422893	salt	metabolites-15-00317-t001	aftertaste	HTO:0000113	related	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""salt-at""; the suffix is the paper's attribute group"
+40422893	bitter	metabolites-15-00317-t001	aftertaste	HTO:0000114	exact	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""bitter-at""; the suffix is the paper's attribute group"
+40422893	sour	metabolites-15-00317-t001	aftertaste	HTO:0000112	exact	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""sour-at""; the suffix is the paper's attribute group"
+40422893	length	metabolites-15-00317-t001	aftertaste	HTO:0000152	broader	"duration of aftertaste; HTO has aftertaste but no persistence term; printed as ""length-at""; the suffix is the paper's attribute group"
+40422893	mouthcoating	metabolites-15-00317-t001	mouthfeel		out of scope	"tactile mouthfeel; printed as ""mouthcoating-af""; the suffix is the paper's attribute group"
+40361592	Crust	foods-14-01509-t001	appearance		out of scope	appearance
+40361592	Shape and consistency	foods-14-01509-t001	appearance		out of scope	appearance
+40361592	Texture and paste color	foods-14-01509-t001	texture		out of scope	texture
+40361592	Taste and smell	foods-14-01509-t001	flavour		out of scope	flavour note
+40291927	Firmness	fsn370154-tbl-0005	texture		out of scope	texture
+40291927	Crunchiness	fsn370154-tbl-0005	texture		out of scope	texture
+40291927	Adhesiveness	fsn370154-tbl-0005	texture		out of scope	texture
+40291927	Gumminess	fsn370154-tbl-0005	texture		out of scope	texture
+40291927	Graininess	fsn370154-tbl-0005	texture		out of scope	texture
+40291927	Moisture	fsn370154-tbl-0005	texture		out of scope	texture
+40291927	Pungency	fsn370154-tbl-0005	mouthfeel	HTO:0000142	exact	
+40291927	Astringency	fsn370154-tbl-0005	mouthfeel	HTO:0000141	exact	
+40291927	Salty	fsn370154-tbl-0005	taste	HTO:0000113	exact	
+40291927	Acid	fsn370154-tbl-0005	taste	HTO:0000112	related	
+40291927	Bitter	fsn370154-tbl-0005	taste	HTO:0000114	exact	
+40291927	Sweet	fsn370154-tbl-0005	taste	HTO:0000111	exact	
+40291927	Umami	fsn370154-tbl-0005	taste	HTO:0000115	exact	
+40291927	Dried fruit	fsn370154-tbl-0005	aroma		out of scope	aroma
+40291927	Red fruits	fsn370154-tbl-0005	aroma		out of scope	aroma
+40291927	Honey	fsn370154-tbl-0005	aroma		out of scope	aroma
+40291927	Raisins	fsn370154-tbl-0005	aroma		out of scope	aroma
+40291927	Citrus	fsn370154-tbl-0005	aroma		out of scope	aroma
+40291927	Peanut	fsn370154-tbl-0005	aroma		out of scope	aroma
+40291927	Toasted	fsn370154-tbl-0005	aroma		out of scope	aroma
+40291927	Spicy	fsn370154-tbl-0005	aroma		out of scope	aroma
+40291927	Off odor	fsn370154-tbl-0005	aroma		out of scope	aroma
+40291927	Dried fruit	fsn370154-tbl-0005	flavour		out of scope	flavour note
+40291927	Red fruits	fsn370154-tbl-0005	flavour		out of scope	flavour note
+40291927	Honey	fsn370154-tbl-0005	flavour		out of scope	flavour note
+40291927	Raisins	fsn370154-tbl-0005	flavour		out of scope	flavour note
+40291927	Citrus	fsn370154-tbl-0005	flavour		out of scope	flavour note
+40291927	Peanut	fsn370154-tbl-0005	flavour		out of scope	flavour note
+40291927	Toasted	fsn370154-tbl-0005	flavour		out of scope	flavour note
+40291927	Spicy	fsn370154-tbl-0005	flavour		out of scope	flavour note
+40291927	Off flavor	fsn370154-tbl-0005	flavour		out of scope	flavour note
+40291927	Vegetable	fsn370154-tbl-0006	aroma		out of scope	aroma
+40291927	Cooked vegetable	fsn370154-tbl-0006	aroma		out of scope	aroma
+40291927	Herbaceous	fsn370154-tbl-0006	aroma		out of scope	aroma
+40291927	Seaweed	fsn370154-tbl-0006	aroma		out of scope	aroma
+40291927	Legumes	fsn370154-tbl-0006	aroma		out of scope	aroma
+39456388	Viscosity	foods-13-03326-t005	appearance		out of scope	appearance
+39456388	Precipitates	foods-13-03326-t005	appearance		out of scope	appearance
+39456388	Degree of color	foods-13-03326-t005	appearance		out of scope	appearance
+39456388	Greenish brown color	foods-13-03326-t005	appearance		out of scope	appearance
+39456388	Jocheong	foods-13-03326-t005	aroma		out of scope	aroma
+39456388	Sour	foods-13-03326-t005	aroma		out of scope	aroma
+39456388	Savory	foods-13-03326-t005	aroma		out of scope	aroma
+39456388	Doenjang	foods-13-03326-t005	aroma		out of scope	aroma
+39456388	Burnt	foods-13-03326-t005	aroma		out of scope	aroma
+39456388	Spicy	foods-13-03326-t005	aroma		out of scope	aroma
+39456388	Moldy	foods-13-03326-t005	aroma		out of scope	aroma
+39456388	Fish sauce	foods-13-03326-t005	aroma		out of scope	aroma
+39456388	Sweetness	foods-13-03326-t005	taste	HTO:0000111	exact	
+39456388	Sourness	foods-13-03326-t005	taste	HTO:0000112	exact	
+39456388	Bitterness	foods-13-03326-t005	taste	HTO:0000114	exact	
+39456388	Saltiness	foods-13-03326-t005	taste	HTO:0000113	exact	
+39456388	Umami	foods-13-03326-t005	taste	HTO:0000115	exact	
+39456388	Doenjang	foods-13-03326-t005	flavour		out of scope	flavour note
+39456388	Savory	foods-13-03326-t005	flavour	HTO:0000115	related	
+39456388	Fish sauce	foods-13-03326-t005	flavour		out of scope	flavour note
+39456388	Thickness	foods-13-03326-t005	mouthfeel		out of scope	tactile mouthfeel
+39456388	Spiciness	foods-13-03326-t005	mouthfeel	HTO:0000142	related	
+39456388	Astringent	foods-13-03326-t005	mouthfeel	HTO:0000141	exact	
+39456388	Sweet	foods-13-03326-t005	aftertaste	HTO:0000111	exact	
+39456388	Sour	foods-13-03326-t005	aftertaste	HTO:0000112	exact	
+39456388	Bitter	foods-13-03326-t005	aftertaste	HTO:0000114	exact	
+39456388	Salty	foods-13-03326-t005	aftertaste	HTO:0000113	exact	
+39456388	Umami	foods-13-03326-t005	aftertaste	HTO:0000115	exact	
+39456388	Savory	foods-13-03326-t005	aftertaste	HTO:0000115	related	
+39456388	Tingling	foods-13-03326-t005	mouthfeel	HTO:0000144	exact	
+39456388	Stinging	foods-13-03326-t005	mouthfeel		none	
+39456331	Fruity	foods-13-03269-t001	aroma		out of scope	aroma
+39456331	Floral	foods-13-03269-t001	aroma		out of scope	aroma
+39456331	Sweet	foods-13-03269-t001	aroma		out of scope	aroma
+39456331	Green	foods-13-03269-t001	aroma		out of scope	aroma
+39456331	Pungent	foods-13-03269-t001	aroma		out of scope	aroma
+39456331	Overripe	foods-13-03269-t001	aroma		out of scope	aroma
+39456331	Overall aroma	foods-13-03269-t001	aroma		out of scope	aroma
+39456331	Sweet	foods-13-03269-t001	taste	HTO:0000111	exact	
+39456331	Sour	foods-13-03269-t001	taste	HTO:0000112	exact	
+39456331	Bitter	foods-13-03269-t001	taste	HTO:0000114	exact	
+39063374	Almond	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Beany	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Burnt sugar	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Buttery	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Cabbage-like	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Cacao	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Cacao-like	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Cereal	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Cheesy	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Chocolate-scented	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Cucumber-like	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Earthy	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Fatty	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Fecal	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Fermented	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Floral	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Floury	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Fresh-cut grass	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Fruity	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Gammon-like	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Garlicy	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Grassy	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Greasy	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Green	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Green peas	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Herbaceous	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Iodoform	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Leguminous-plant	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Malty	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Mushroom-like	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Nutty	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Oatmeal	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Odour intensity	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Phenolic	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Popcorn-like	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Potato-like	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Rancid	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Roasted	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Roasted nut	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Root fruit	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Rubber	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Sickly	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Smoky	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Soapy	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Spicy	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Vegetable-like	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Acetone aroma	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Acorn	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Acrid	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Almond	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Aroma intensity	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Asparagus	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Astringent	foods-13-02290-t002	flavour	HTO:0000141	exact	
+39063374	Beans-like	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Beany	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Beany aroma	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Bitter	foods-13-02290-t002	flavour	HTO:0000114	exact	
+39063374	Bitter aftertaste	foods-13-02290-t002	flavour	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+39063374	Bitter taste	foods-13-02290-t002	flavour	HTO:0000114	exact	
+39063374	Brazil nut	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Brothy	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Buttery	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Cacao	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Cereal	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Chestnut	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Chocolate	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Citrus	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Compact	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Compost	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Corn	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Crunchy	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Dairy protein	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Dry	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Earthy	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Earthy aroma	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Fatty	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Fermented	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Flavour intensity	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Floral	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Fresh flavour	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Fruity	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Fruity flavour	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Grainy	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Grass-like	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Grassy	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Green	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Green apple	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Green aroma	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Green Pea	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Hay	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Hay-like	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Hazelnut	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Herby	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Iron	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Juicy	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Lard	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Leafy	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Licorice	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Malty	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Meaty	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Metallic	foods-13-02290-t002	flavour	HTO:0000123	exact	
+39063374	Milk chocolate	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Milk-like	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Mineral	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Mint	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Mouth-coating	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Mushroom	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Musty	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Nutty	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Oats	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Pea	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Pea-like	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Pepper	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Pepper (pepper-corn)	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Popcorn	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Popcorn-like	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Porous	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Potato	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Potato-like	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Pungent	foods-13-02290-t002	flavour	HTO:0000142	exact	
+39063374	Raw beans	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Roasted	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Roasty	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Root fruit	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Salt	foods-13-02290-t002	flavour	HTO:0000113	related	
+39063374	Salty	foods-13-02290-t002	flavour	HTO:0000113	exact	
+39063374	Shiitake	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Silage	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Smoky	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Soft	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Sour	foods-13-02290-t002	flavour	HTO:0000112	exact	
+39063374	Sour odour	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Spicy	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Stable	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Starchy flavour	foods-13-02290-t002	flavour		none	
+39063374	Sunflower seed	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Sweet	foods-13-02290-t002	flavour	HTO:0000111	exact	
+39063374	Sweet aroma	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Sweet taste	foods-13-02290-t002	flavour	HTO:0000111	exact	
+39063374	Tender	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Tough	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Umami	foods-13-02290-t002	flavour	HTO:0000115	exact	
+39063374	Vegan butter	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Vegetable	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Walnut	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Woody	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Yeasty	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Yellow apple	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	Acid	foods-13-02290-t002	taste	HTO:0000112	related	
+39063374	Astringent	foods-13-02290-t002	taste	HTO:0000141	exact	
+39063374	Beany	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
+39063374	Bitter	foods-13-02290-t002	taste	HTO:0000114	exact	
+39063374	Buttery	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
+39063374	Cacao	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
+39063374	Corn	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
+39063374	Earthy	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
+39063374	Fresh	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
+39063374	Grassy	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
+39063374	Green	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
+39063374	Herby	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
+39063374	Nutty	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
+39063374	Pungent	foods-13-02290-t002	taste	HTO:0000142	exact	
+39063374	Rancid	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
+39063374	Salt	foods-13-02290-t002	taste	HTO:0000113	related	
+39063374	Sour	foods-13-02290-t002	taste	HTO:0000112	exact	
+39063374	Spicy	foods-13-02290-t002	taste	HTO:0000142	related	
+39063374	Sweet	foods-13-02290-t002	taste	HTO:0000111	exact	
+39063374	Taste intensity	foods-13-02290-t002	taste		out of scope	overall intensity, not a quality
+39063374	Umami	foods-13-02290-t002	taste	HTO:0000115	exact	
+39063374	Chewiness	foods-13-02290-t002	texture		out of scope	texture
+39063374	Chewing resistance	foods-13-02290-t002	texture		out of scope	texture
+39063374	Cotyledon hardness	foods-13-02290-t002	texture		out of scope	texture
+39063374	Crispiness	foods-13-02290-t002	texture		out of scope	texture
+39063374	Crunchiness	foods-13-02290-t002	texture		out of scope	texture
+39063374	Dry	foods-13-02290-t002	texture		out of scope	texture
+39063374	Fibrousness	foods-13-02290-t002	texture		out of scope	texture
+39063374	Hard	foods-13-02290-t002	texture		out of scope	texture
+39063374	Juiciness	foods-13-02290-t002	texture		out of scope	texture
+39063374	Mealiness	foods-13-02290-t002	texture		out of scope	texture
+39063374	Mealy	foods-13-02290-t002	texture		out of scope	texture
+39063374	Moistness	foods-13-02290-t002	texture		out of scope	texture
+39063374	Residue remaining after swallowing	foods-13-02290-t002	texture		out of scope	texture
+39063374	Seed hardness	foods-13-02290-t002	texture		out of scope	texture
+39063374	Tenderness	foods-13-02290-t002	texture		out of scope	texture
+39063374	Testa toughness	foods-13-02290-t002	texture		out of scope	texture
+39063374	Uniformity in texture	foods-13-02290-t002	texture		out of scope	texture
+39063374	Exterior seed surface texture	foods-13-02290-t002	appearance		out of scope	appearance
+39063374	Green colour intensity	foods-13-02290-t002	appearance		out of scope	appearance
+39063374	Green colour uniformity	foods-13-02290-t002	appearance		out of scope	appearance
+39063374	Greenish-yellow colour	foods-13-02290-t002	appearance		out of scope	appearance
+39063374	Overall seed shape uniformity	foods-13-02290-t002	appearance		out of scope	appearance
+39063374	Seed shape	foods-13-02290-t002	appearance		out of scope	appearance
+39063374	Seed size	foods-13-02290-t002	appearance		out of scope	appearance
+39063374	Seed size uniformity	foods-13-02290-t002	appearance		out of scope	appearance
+39063374	green-peppers	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Citrus	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	fresh	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Cucumber	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	green-apple	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Green flavour	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Vegetal	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	peapods	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Honey-like	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	sweet	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Sulphur	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	sulfur	foods-13-02290-t002	aroma		out of scope	aroma
+39063374	Sulphur	foods-13-02290-t002	flavour		out of scope	flavour note
+39063374	sulfur	foods-13-02290-t002	flavour		out of scope	flavour note
+38790744	Bitter	foods-13-01444-t002	taste	HTO:0000114	exact	
+38790744	Sweet	foods-13-01444-t002	taste	HTO:0000111	exact	
+38790744	Tasteless	foods-13-01444-t002	taste		none	
+38790744	Umami	foods-13-01444-t002	taste	HTO:0000115	exact	
+38790744	Beany	foods-13-01444-t002	flavour		out of scope	flavour note
+38790744	Cereal	foods-13-01444-t002	flavour		out of scope	flavour note
+38790744	Meaty	foods-13-01444-t002	flavour		out of scope	flavour note
+38790744	Pea soup	foods-13-01444-t002	flavour		out of scope	flavour note
+38790744	Toasted	foods-13-01444-t002	flavour		out of scope	flavour note
+38790744	Chewy	foods-13-01444-t002	texture		out of scope	texture
+38790744	Crumbly	foods-13-01444-t002	texture		out of scope	texture
+38790744	Gummy	foods-13-01444-t002	texture		out of scope	texture
+38790744	Floury	foods-13-01444-t002	texture		out of scope	texture
+38790744	Juicy	foods-13-01444-t002	texture		out of scope	texture
+37893641	Mushroom identity	foods-12-03745-t001	flavour		out of scope	flavour note
+37893641	Briny	foods-12-03745-t001	flavour		out of scope	flavour note
+37893641	Bitter aromatic	foods-12-03745-t001	flavour		out of scope	flavour note
+37893641	Sour aromatic	foods-12-03745-t001	flavour		out of scope	flavour note
+37893641	Sweet aromatic	foods-12-03745-t001	flavour		out of scope	flavour note
+37893641	Dark brown	foods-12-03745-t001	flavour		out of scope	flavour note
+37893641	Meaty	foods-12-03745-t001	flavour		out of scope	flavour note
+37893641	Earthy	foods-12-03745-t001	flavour		out of scope	flavour note
+37893641	Musty	foods-12-03745-t001	flavour		out of scope	flavour note
+37893641	Woody	foods-12-03745-t001	flavour		out of scope	flavour note
+37893641	Dry	foods-12-03745-t001	flavour		out of scope	flavour note
+37893641	Sweet	foods-12-03745-t001	taste	HTO:0000111	exact	
+37893641	Sour	foods-12-03745-t001	taste	HTO:0000112	exact	
+37893641	Salty	foods-12-03745-t001	taste	HTO:0000113	exact	
+37893641	Bitter	foods-12-03745-t001	taste	HTO:0000114	exact	
+37893641	Umami	foods-12-03745-t001	taste	HTO:0000115	exact	
+37893641	Astringent	foods-12-03745-t001	mouthfeel	HTO:0000141	exact	
+37685121	Apple	foods-12-03188-t001	aroma		out of scope	aroma
+37685121	Cooked swede	foods-12-03188-t001	aroma		out of scope	aroma
+37685121	Green vegetable	foods-12-03188-t001	aroma		out of scope	aroma
+37685121	Sweetcorn	foods-12-03188-t001	aroma		out of scope	aroma
+37685121	Savoury	foods-12-03188-t001	aroma		out of scope	aroma
+37685121	Sweet	foods-12-03188-t001	aroma		out of scope	aroma
+37685121	Caramelised	foods-12-03188-t001	aroma		out of scope	aroma
+37685121	Earthy	foods-12-03188-t001	aroma		out of scope	aroma
+37685121	Starchy	foods-12-03188-t001	aroma		out of scope	aroma
+37685121	Tannin	foods-12-03188-t001	aroma		out of scope	aroma
+37685121	Burnt	foods-12-03188-t001	aroma		out of scope	aroma
+37685121	Wet	foods-12-03188-t001	aroma		out of scope	aroma
+37685121	Oily	foods-12-03188-t001	aroma		out of scope	aroma
+37685121	Salty	foods-12-03188-t001	taste	HTO:0000113	exact	
+37685121	Umami	foods-12-03188-t001	taste	HTO:0000115	exact	
+37685121	Sweet	foods-12-03188-t001	taste	HTO:0000111	exact	
+37685121	Bitter	foods-12-03188-t001	taste	HTO:0000114	exact	
+37685121	Earthy	foods-12-03188-t001	flavour		out of scope	flavour note
+37685121	Tannin	foods-12-03188-t001	flavour		out of scope	flavour note
+37685121	Burnt	foods-12-03188-t001	flavour		out of scope	flavour note
+37685121	Green vegetable	foods-12-03188-t001	flavour		out of scope	flavour note
+37685121	Cooked onion	foods-12-03188-t001	flavour		out of scope	flavour note
+37685121	Apple	foods-12-03188-t001	flavour		out of scope	flavour note
+37509802	Overall aroma	foods-12-02711-t002	aroma		out of scope	aroma
+37509802	Cocoa powder aroma	foods-12-02711-t002	aroma		out of scope	aroma
+37509802	Dark chocolate aroma	foods-12-02711-t002	aroma		out of scope	aroma
+37509802	Cream aroma	foods-12-02711-t002	aroma		out of scope	aroma
+37509802	Lactic and buttery aroma	foods-12-02711-t002	aroma		out of scope	aroma
+37509802	Burnt and smoky aroma	foods-12-02711-t002	aroma		out of scope	aroma
+37509802	Vanilla and caramel aroma	foods-12-02711-t002	aroma		out of scope	aroma
+37509802	Off odor	foods-12-02711-t002	aroma		out of scope	aroma
+37509802	Sweetness	foods-12-02711-t002	taste	HTO:0000111	exact	
+37509802	Bitterness	foods-12-02711-t002	taste	HTO:0000114	exact	
+37509802	Sourness	foods-12-02711-t002	taste	HTO:0000112	exact	
+37509802	Cocoa flavor	foods-12-02711-t002	flavour		out of scope	flavour note
+37509802	Chocolate flavor	foods-12-02711-t002	flavour		out of scope	flavour note
+37509802	Cream flavor	foods-12-02711-t002	flavour		out of scope	flavour note
+37509802	Fruity and lactic flavor	foods-12-02711-t002	flavour		out of scope	flavour note
+37509802	Burnt and smoky flavor	foods-12-02711-t002	flavour		out of scope	flavour note
+37509802	Off flavor	foods-12-02711-t002	flavour		out of scope	flavour note
+37509802	Viscosity	foods-12-02711-t002	texture		out of scope	texture
+37509802	Dusty sensation	foods-12-02711-t002	texture		out of scope	texture
+37509802	Mouth-drying	foods-12-02711-t002	mouthfeel	HTO:0000141	broader	a component of astringency
+37509802	Mouth-watering	foods-12-02711-t002	mouthfeel		out of scope	tactile mouthfeel
+37509802	Mouth-coating	foods-12-02711-t002	mouthfeel		out of scope	tactile mouthfeel
+37509802	Sour aftertaste	foods-12-02711-t002	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+37509802	Bitter aftertaste	foods-12-02711-t002	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+37509802	Sweet aftertaste	foods-12-02711-t002	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+36900514	Milk flavor	foods-12-00997-t002	flavour		out of scope	flavour note
+36900514	Milk fat	foods-12-00997-t002	mouthfeel		out of scope	tactile mouthfeel
+36900514	Cooked	foods-12-00997-t002	aroma		out of scope	aroma
+36900514	Fishy flavor	foods-12-00997-t002	aroma		out of scope	aroma
+36900514	Sweet taste	foods-12-00997-t002	taste	HTO:0000111	exact	
+36900514	Sour	foods-12-00997-t002	taste	HTO:0000112	exact	
+36900514	Saltiness	foods-12-00997-t002	taste	HTO:0000113	exact	
+36900514	Astringent	foods-12-00997-t002	mouthfeel	HTO:0000141	exact	
+36900514	Aftertaste	foods-12-00997-t002	aftertaste	HTO:0000152	exact	
+36632432	Floral	tbl4	aroma		out of scope	aroma
+36632432	Clarity	tbl4	appearance		out of scope	appearance
+36632432	Nutty	tbl4	flavour		out of scope	flavour note
+36632432	Hop	tbl4	flavour		out of scope	flavour note
+36632432	Pear	tbl4	aroma		out of scope	aroma
+36632432	Citrus	tbl4	aroma		out of scope	aroma
+36632432	Malt	tbl4	flavour		out of scope	flavour note
+36632432	Sour	tbl4	taste	HTO:0000112	exact	
+36632432	Phenolic	tbl4	flavour		out of scope	flavour note
+36632432	Fermented	tbl4	flavour		out of scope	flavour note
+36632432	Wheat	tbl4	flavour		out of scope	flavour note
+36632432	Sweet	tbl4	taste	HTO:0000111	exact	
+36632432	Metallic	tbl4	mouthfeel	HTO:0000123	exact	
+36632432	Banana	tbl4	aroma		out of scope	aroma
+36387473	Appearance	tbl1	appearance		out of scope	appearance
+36387473	Aroma	tbl1	aroma		out of scope	aroma
+36387473	Flavor	tbl1	flavour		out of scope	flavour note
+36387473	Aftertaste	tbl1	aftertaste	HTO:0000152	exact	
+36387473	Acidity	tbl1	taste	HTO:0000112	related	
+36387473	Bitterness	tbl1	taste	HTO:0000114	exact	
+36387473	Sweetness	tbl1	taste	HTO:0000111	exact	
+36387473	Mouthfeel	tbl1	mouthfeel		out of scope	tactile mouthfeel
+36387473	Taste	tbl2	taste		out of scope	overall intensity, not a quality
+36387473	Color	tbl2	appearance		out of scope	appearance
+36230046	Acidity/sourness	foods-11-02970-t003	taste	HTO:0000112	broader	composite of acidity and sourness
+36230046	Astringency	foods-11-02970-t003	mouthfeel	HTO:0000141	exact	
+36230046	Balance/equilibrium	foods-11-02970-t003	other		out of scope	not a sensory quality
+36230046	Chemical Complexity	foods-11-02970-t003	other		out of scope	not a sensory quality
+36230046	Presence and CO2 integration	foods-11-02970-t003	mouthfeel	HTO:0000145	broader	composite attribute about carbonation
+36230046	Saltines	foods-11-02970-t003	taste		none	misprint of saltiness in the source
+36230046	Structure	foods-11-02970-t003	mouthfeel		out of scope	tactile mouthfeel
+36230046	Sweetness	foods-11-02970-t003	taste	HTO:0000111	exact	
+36230046	Well-integrated alcohol/warm	foods-11-02970-t003	mouthfeel	HTO:0000163	broader	composite attribute about alcohol warmth
+36141046	Bitter	foods-11-02919-t002	taste	HTO:0000114	exact	
+36141046	Astringency	foods-11-02919-t002	mouthfeel	HTO:0000141	exact	
+36141046	Global aromatic intensity	foods-11-02919-t002	aroma		out of scope	aroma
+35682992	overall aroma intensity	ijms-23-06313-t005	aroma		out of scope	aroma
+35682992	sweet fruit	ijms-23-06313-t005	aroma		out of scope	aroma
+35682992	musty off-note	ijms-23-06313-t005	aroma		out of scope	aroma
+35682992	fishy	ijms-23-06313-t005	aroma		out of scope	aroma
+35682992	citrus	ijms-23-06313-t005	aroma		out of scope	aroma
+35682992	resistance	ijms-23-06313-t005	texture		out of scope	texture
+35682992	juiciness	ijms-23-06313-t005	texture		out of scope	texture
+35682992	dissolving	ijms-23-06313-t005	texture		out of scope	texture
+35682992	velvety	ijms-23-06313-t005	texture		out of scope	texture
+35682992	fibrous	ijms-23-06313-t005	texture		out of scope	texture
+35682992	flavour intensity	ijms-23-06313-t005	flavour		out of scope	flavour note
+35682992	sweet caramelised	ijms-23-06313-t005	flavour		out of scope	flavour note
+35682992	bitterness	ijms-23-06313-t005	flavour	HTO:0000114	exact	
+35682992	musty	ijms-23-06313-t005	flavour		out of scope	flavour note
+35682992	floral	ijms-23-06313-t005	flavour		out of scope	flavour note
+35682992	bitter	ijms-23-06313-t005	aftertaste	HTO:0000114	exact	
+35682992	sweet	ijms-23-06313-t005	aftertaste	HTO:0000111	exact	
+35682992	metallic	ijms-23-06313-t005	aftertaste	HTO:0000123	exact	
+35454661	Overall intensity	foods-11-01074-t0A1	aroma		out of scope	aroma
+35454661	Animal/barn	foods-11-01074-t0A1	aroma		out of scope	aroma
+35454661	Metallic	foods-11-01074-t0A1	aroma		out of scope	aroma
+35454661	Cooked chicken	foods-11-01074-t0A1	aroma		out of scope	aroma
+35454661	Fibrousness	foods-11-01074-t0A1	appearance		out of scope	appearance
+35454661	Overall intensity	foods-11-01074-t0A1	taste		out of scope	overall intensity, not a quality
+35454661	Sour	foods-11-01074-t0A1	taste	HTO:0000112	exact	
+35454661	Umami	foods-11-01074-t0A1	taste	HTO:0000115	exact	
+35454661	Cooked chicken	foods-11-01074-t0A1	flavour		out of scope	flavour note
+35454661	Metallic	foods-11-01074-t0A1	taste	HTO:0000123	exact	
+35454661	Aftertaste	foods-11-01074-t0A1	aftertaste	HTO:0000152	exact	
+35454661	Firmness	foods-11-01074-t0A1	texture		out of scope	texture
+35454661	Juiciness	foods-11-01074-t0A1	texture		out of scope	texture
+35454661	Cohesiveness	foods-11-01074-t0A1	texture		out of scope	texture
+35454661	Tenderness	foods-11-01074-t0A1	texture		out of scope	texture
+35454661	Crumbliness	foods-11-01074-t0A1	texture		out of scope	texture
+35053912	Coffee identity	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Roasted	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Burnt	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Acrid	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Bitter aromatic	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Smoky	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Ashy	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Woody	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Molasses	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Overall sweet	foods-11-00180-t003	flavour	HTO:0000111	broader	overall sweetness impression
+35053912	Nutty	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Dark chocolate	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Fruity	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Sour aromatic	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Pipe tobacco	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Musty/dusty	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Musty/earthy	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Creosote/tar	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Rubber	foods-11-00180-t003	flavour		out of scope	flavour note
+35053912	Bitter taste	foods-11-00180-t003	taste	HTO:0000114	exact	
+35053912	Sour taste	foods-11-00180-t003	taste	HTO:0000112	exact	
+35053912	Astringent	foods-11-00180-t003	mouthfeel	HTO:0000141	exact	
+35053912	Overall impact	foods-11-00180-t003	other		out of scope	not a sensory quality
+35053912	Balance/Blended	foods-11-00180-t003	other		out of scope	not a sensory quality
+35053912	Longevity	foods-11-00180-t003	aftertaste	HTO:0000152	broader	duration of aftertaste; HTO has aftertaste but no persistence term
+35053912	Fullness	foods-11-00180-t003	flavour		out of scope	flavour note
+36249348	Shiny	Tab3	appearance		out of scope	appearance
+36249348	Translucent/opaque	Tab3	appearance		out of scope	appearance
+36249348	Rough	Tab3	appearance		out of scope	appearance
+36249348	Turgid	Tab3	appearance		out of scope	appearance
+36249348	Marine	Tab3	aroma		out of scope	aroma
+36249348	Herbal	Tab3	aroma		out of scope	aroma
+36249348	Earthy /mouldy	Tab3	aroma		out of scope	aroma
+36249348	Mineral	Tab3	aroma		out of scope	aroma
+36249348	Caramel	Tab3	aroma		out of scope	aroma
+36249348	Sweet	Tab3	taste	HTO:0000111	exact	
+36249348	Bitter	Tab3	taste	HTO:0000114	exact	
+36249348	Salty	Tab3	taste	HTO:0000113	exact	
+36249348	Acid	Tab3	taste	HTO:0000112	related	
+36249348	Umami	Tab3	taste	HTO:0000115	exact	
+36249348	Astringent	Tab3	mouthfeel	HTO:0000141	exact	
+36249348	Slimy	Tab3	mouthfeel		out of scope	tactile mouthfeel
+36249348	Sticky	Tab3	texture		out of scope	texture
+36249348	Elastic	Tab3	texture		out of scope	texture
+36249348	Crunchy	Tab3	texture		out of scope	texture
+36249348	Cohesive	Tab3	texture		out of scope	texture
+36249348	Cartilaginous	Tab3	texture		out of scope	texture
+36249348	Hard	Tab3	texture		out of scope	texture
+36249348	Toothstick	Tab3	aftertaste		out of scope	tactile residue
+36249348	Bitter	Tab3	aftertaste	HTO:0000114	exact	
+36249348	Mineral	Tab3	aftertaste		none	
+35011238	Fresh odor	molecules-27-00005-t002	aroma		out of scope	aroma
+35011238	Natural basil odor	molecules-27-00005-t002	aroma		out of scope	aroma
+35011238	Herbal odor	molecules-27-00005-t002	aroma		out of scope	aroma
+35011238	Sweet odor	molecules-27-00005-t002	aroma		out of scope	aroma
+35011238	Pungent odor	molecules-27-00005-t002	aroma		out of scope	aroma
+35011238	Clove odor	molecules-27-00005-t002	aroma		out of scope	aroma
+35011238	Anise odor	molecules-27-00005-t002	aroma		out of scope	aroma
+35011238	Color intensity	molecules-27-00005-t002	appearance		out of scope	appearance
+35011238	Natural basil flavor	molecules-27-00005-t002	flavour		out of scope	flavour note
+35011238	Fresh flavor	molecules-27-00005-t002	flavour		out of scope	flavour note
+35011238	Herbal flavor	molecules-27-00005-t002	flavour		out of scope	flavour note
+35011238	Sweet taste	molecules-27-00005-t002	taste	HTO:0000111	exact	
+35011238	Bitter taste	molecules-27-00005-t002	taste	HTO:0000114	exact	
+35011238	Astringent sensation	molecules-27-00005-t002	mouthfeel	HTO:0000141	exact	
+35011238	Aftertaste	molecules-27-00005-t002	aftertaste	HTO:0000152	exact	
