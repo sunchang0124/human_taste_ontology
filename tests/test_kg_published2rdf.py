@@ -188,3 +188,20 @@ def test_reversed_haplotype_order_names_the_same_diplotype(tmp_path):
     g, _, _ = run(tmp_path, {"group_label": "AVI/PAV", "n": ""})
     (grp,) = [s for s in g.subjects(RDFS.label, Literal("AVI/PAV")) if "/group/" in str(s)]
     assert set(g.objects(grp, T("0000065"))) == {T("0000038")}
+
+
+def test_shipped_perception_graph_conforms():
+    import subprocess
+    r = subprocess.run([sys.executable, "scripts/shacl_check.py", "kg/perception.ttl"], cwd=ROOT, capture_output=True, text=True)
+    assert r.returncode == 0, r.stdout + r.stderr
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import shacl_check
+    assert ROOT / "kg" / "perception.ttl" in shacl_check.default_graphs()
+
+
+def test_every_shipped_claim_comes_from_a_stamped_row():
+    compounds = ps.load_compounds()
+    stamped = sum(1 for p in ps.sheet_paths() for r in ps.read_sheet(p, compounds) if r.checked)
+    g = rdflib.Graph(); g.parse(ROOT / "kg" / "perception.ttl", format="turtle")
+    claims = {s for c in ("0000437", "0000438", "0000439") for s in g.subjects(RDF.type, T(c))}
+    assert stamped > 0 and len(claims) == stamped

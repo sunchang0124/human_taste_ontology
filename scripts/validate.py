@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Run the competency questions against the ontology, the instance data and the
-kg/tastant-*.ttl knowledge-graph files.
+kg/tastant-*.ttl and kg/perception.ttl knowledge-graph files.
 
 A competency question that returns nothing means the ontology cannot answer a
 question it was built to answer, so this exits non-zero. The two qc_*.rq
@@ -27,7 +27,7 @@ def main() -> int:
                     default=ROOT / "data" / "rdf" / "interactions.ttl",
                     help="interaction observation graph (default data/rdf/interactions.ttl)")
     ap.add_argument("--kg", type=pathlib.Path, default=ROOT / "kg",
-                    help="directory of tastant-*.ttl knowledge-graph files (default kg/)")
+                    help="directory of tastant-*.ttl and perception.ttl knowledge-graph files (default kg/)")
     args = ap.parse_args()
 
     g = Graph()
@@ -49,7 +49,7 @@ def main() -> int:
     else:
         print(f"note: {args.interactions} absent; cq12 will be empty")
 
-    kg_files = sorted(args.kg.glob("tastant-*.ttl")) if args.kg.exists() else []
+    kg_files = (sorted(args.kg.glob("tastant-*.ttl")) + sorted(args.kg.glob("perception.ttl"))) if args.kg.exists() else []
     for f in kg_files:
         g.parse(f, format="turtle")
     if not kg_files:

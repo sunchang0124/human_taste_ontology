@@ -50,3 +50,35 @@ shp:CompositionClaimShape a sh:NodeShape ; sh:targetClass hto:0000431 ;
 shp:ProfileEntryShape a sh:NodeShape ; sh:targetClass hto:0000400 ;
   sh:property [ sh:path hto:0000081 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ;
   sh:property [ sh:path hto:0000082 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] .
+
+# Group results read from published studies (Perception-evidence KG). Every one
+# names its group and study, states one number with its statistic and unit, and
+# says where in the paper the number was read.
+shp:GroupResultShape a sh:NodeShape ; sh:targetClass hto:0000436 ;
+  sh:property [ sh:path hto:0000614 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:message "HTO:0000614 reported for group: exactly one IRI" ] ;
+  sh:property [ sh:path hto:0000615 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:message "HTO:0000615 reported in study: exactly one IRI" ] ;
+  sh:property [ sh:path hto:0000616 ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ; sh:message "HTO:0000616 summary value: exactly one xsd:decimal" ] ;
+  sh:property [ sh:path hto:0000617 ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:message "HTO:0000617 summary statistic: exactly one string" ] ;
+  sh:property [ sh:path hto:0000620 ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:message "HTO:0000620 value unit: exactly one string" ] ;
+  sh:property [ sh:path hto:0000622 ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:message "HTO:0000622 source locator: exactly one string" ] ;
+  sh:property [ sh:path hto:0000618 ; sh:maxCount 1 ; sh:datatype xsd:decimal ; sh:message "HTO:0000618 dispersion value must be one xsd:decimal" ] ;
+  sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:nodeKind sh:IRI ; sh:message "group result needs prov:wasDerivedFrom" ] ;
+  sh:sparql [ sh:message "dispersion value and dispersion type must occur together" ;
+              sh:select """SELECT $this WHERE {
+                { $this <http://purl.obolibrary.org/obo/HTO_0000618> ?v . FILTER NOT EXISTS { $this <http://purl.obolibrary.org/obo/HTO_0000619> ?t } }
+                UNION
+                { $this <http://purl.obolibrary.org/obo/HTO_0000619> ?t . FILTER NOT EXISTS { $this <http://purl.obolibrary.org/obo/HTO_0000618> ?v } } }""" ] .
+
+shp:GroupThresholdShape a sh:NodeShape ; sh:targetClass hto:0000437 ;
+  sh:property [ sh:path hto:0000628 ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "detection" "recognition" "unspecified" ) ;
+                sh:message "HTO:0000628 threshold kind: exactly one of detection, recognition, unspecified" ] ;
+  sh:property [ sh:path hto:0000601 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:message "HTO:0000601 claim compound: exactly one IRI" ] ;
+  sh:property [ sh:path hto:0000602 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:message "HTO:0000602 claim quality: exactly one IRI" ] .
+
+shp:GroupIntensityShape a sh:NodeShape ; sh:targetClass hto:0000438 ;
+  sh:property [ sh:path hto:0000601 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:message "HTO:0000601 claim compound: exactly one IRI" ] ;
+  sh:property [ sh:path hto:0000602 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:message "HTO:0000602 claim quality: exactly one IRI" ] ;
+  sh:property [ sh:path hto:0000625 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:message "HTO:0000625 mixture agent: at most one IRI" ] .
+
+shp:StatusDistributionShape a sh:NodeShape ; sh:targetClass hto:0000439 ;
+  sh:property [ sh:path hto:0000627 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:message "HTO:0000627 claim taster status: exactly one IRI" ] .

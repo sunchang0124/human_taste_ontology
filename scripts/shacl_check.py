@@ -18,7 +18,8 @@ ROOT_CLASS = HTO["0000440"]
 
 
 def default_graphs() -> list[pathlib.Path]:
-    return sorted((ROOT / "data" / "rdf").glob("*.ttl")) + sorted((ROOT / "kg").glob("tastant-*.ttl"))
+    return sorted((ROOT / "data" / "rdf").glob("*.ttl")) + sorted((ROOT / "kg").glob("tastant-*.ttl")) \
+        + sorted((ROOT / "kg").glob("perception.ttl"))
 
 
 def add_superclass_types(data: rdflib.Graph, ontology: rdflib.Graph) -> int:
