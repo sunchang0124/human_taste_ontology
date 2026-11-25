@@ -1413,6 +1413,151 @@
     prov:wasDerivedFrom <https://identifiers.org/pubmed:31480416> ;
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
 
+<https://w3id.org/hto/data/study/pmid33050242/result/10> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:33050242" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_15671 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid33050242/group/chinese-and-danish-consumers> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid33050242> ;
+    obo:HTO_0000616 4.70 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000620 "9-point category scale" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution, 0.114% w/v tartaric acid" ;
+    obo:HTO_0000624 "9-point category scale anchored 'Not at all' to 'Extremely'" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "2.50% w/v" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:33050242> ;
+    rdfs:comment "Sample ST." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:33050242> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid33050242/result/4> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:33050242" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid33050242/group/chinese-and-danish-consumers> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid33050242> ;
+    obo:HTO_0000616 6.32 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000620 "9-point category scale" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution, 2.50% w/v sucrose" ;
+    obo:HTO_0000624 "9-point category scale anchored 'Not at all' to 'Extremely'" ;
+    dcterms:source <https://identifiers.org/pubmed:33050242> ;
+    rdfs:comment "Sample S, sucrose alone: the baseline for the two mixture rows." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:33050242> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid33050242/result/5> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:33050242" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid33050242/group/chinese-and-danish-consumers> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid33050242> ;
+    obo:HTO_0000616 4.53 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000620 "9-point category scale" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution, 2.50% w/v sucrose" ;
+    obo:HTO_0000624 "9-point category scale anchored 'Not at all' to 'Extremely'" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.140% w/v" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:33050242> ;
+    rdfs:comment "Sample SC." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:33050242> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid33050242/result/6> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:33050242" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid33050242/group/chinese-and-danish-consumers> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid33050242> ;
+    obo:HTO_0000616 4.49 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000620 "9-point category scale" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution, 2.50% w/v sucrose" ;
+    obo:HTO_0000624 "9-point category scale anchored 'Not at all' to 'Extremely'" ;
+    obo:HTO_0000625 obo:CHEBI_15671 ;
+    obo:HTO_0000626 "0.114% w/v" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:33050242> ;
+    rdfs:comment "Sample ST." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:33050242> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid33050242/result/7> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:33050242" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid33050242/group/chinese-and-danish-consumers> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid33050242> ;
+    obo:HTO_0000616 6.42 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000620 "9-point category scale" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution, 0.140% w/v citric acid" ;
+    obo:HTO_0000624 "9-point category scale anchored 'Not at all' to 'Extremely'" ;
+    dcterms:source <https://identifiers.org/pubmed:33050242> ;
+    rdfs:comment "Sample C, citric acid alone: the baseline for the SC row." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:33050242> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid33050242/result/8> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:33050242" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid33050242/group/chinese-and-danish-consumers> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid33050242> ;
+    obo:HTO_0000616 4.79 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000620 "9-point category scale" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution, 0.140% w/v citric acid" ;
+    obo:HTO_0000624 "9-point category scale anchored 'Not at all' to 'Extremely'" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "2.50% w/v" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:33050242> ;
+    rdfs:comment "Sample SC." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:33050242> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid33050242/result/9> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:33050242" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_15671 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid33050242/group/chinese-and-danish-consumers> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid33050242> ;
+    obo:HTO_0000616 6.36 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000620 "9-point category scale" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution, 0.114% w/v tartaric acid" ;
+    obo:HTO_0000624 "9-point category scale anchored 'Not at all' to 'Extremely'" ;
+    dcterms:source <https://identifiers.org/pubmed:33050242> ;
+    rdfs:comment "Sample T, tartaric acid alone: the baseline for the ST row." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:33050242> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
 <https://w3id.org/hto/data/study/pmid34828985/result/10> a obo:HTO_0000437 ;
     obo:HTO_0000093 "PMID:34828985" ;
     obo:HTO_0000094 obo:HTO_0000241 ;
@@ -2616,6 +2761,852 @@
     prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
 
+<https://w3id.org/hto/data/study/pmid40707491/result/10> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 9.38 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.07 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 6% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "Sucrose alone: the baseline for the mixture rows at this concentration. printed holds the target concentration, the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/11> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 9.03 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.12 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 6% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.008% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/12> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 8.55 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.12 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 6% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.016% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/13> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 8.27 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.17 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 6% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.024% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/14> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 6.88 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.28 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 6% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.048% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/15> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 6.08 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.28 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 6% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.096% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/16> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 11.58 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.14 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 10% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "Sucrose alone: the baseline for the mixture rows at this concentration. printed holds the target concentration, the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/17> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 11.05 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.16 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 10% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.016% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/18> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 10.65 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.14 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 10% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.024% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/19> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 10.33 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.14 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 10% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.048% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/20> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 9.45 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.19 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 10% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.096% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/21> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 9.34 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.20 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 10% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.192% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/22> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 4.78 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.09 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.008% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "Citric acid alone: the baseline for the mixture rows at this concentration. printed holds the target concentration, the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/23> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 3.79 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.13 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.008% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "2% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/24> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 3.67 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.13 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.008% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "4% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/25> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 3.40 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.1 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.008% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "6% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/26> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 3.14 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.15 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.008% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "8% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/27> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 3.03 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.07 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.008% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "10% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/28> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 9.09 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.08 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.016% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "Citric acid alone: the baseline for the mixture rows at this concentration. printed holds the target concentration, the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/29> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 6.20 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.17 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.016% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "2% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/30> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 5.69 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.15 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.016% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "4% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/31> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 5.01 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.14 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.016% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "6% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/32> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 4.87 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.15 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.016% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "8% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/33> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 4.41 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.12 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.016% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "10% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/34> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 11.13 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.09 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.024% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "Citric acid alone: the baseline for the mixture rows at this concentration. printed holds the target concentration, the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/35> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 8.77 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.11 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.024% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "2% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/36> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 7.84 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.14 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.024% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "4% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/37> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 7.37 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.13 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.024% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "6% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/38> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 6.86 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.14 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.024% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "8% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/39> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 6.13 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.11 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 0.024% citric acid" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_17992 ;
+    obo:HTO_0000626 "10% sucrose" ;
+    obo:HTO_0000629 obo:HTO_0000415 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/4> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 4.76 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.09 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 2% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "Sucrose alone: the baseline for the mixture rows at this concentration. printed holds the target concentration, the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/5> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 4.55 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.09 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 2% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.006% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/6> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 4.38 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.08 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 2% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.008% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/7> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 4.18 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.10 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 2% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.016% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/8> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 3.97 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.11 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 2% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.024% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid40707491/result/9> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:40707491" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid40707491> ;
+    obo:HTO_0000616 3.94 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.09 ;
+    obo:HTO_0000619 "unstated" ;
+    obo:HTO_0000620 "time-intensity maximum Imax (scale range not stated)" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "aqueous solution, 2% sucrose" ;
+    obo:HTO_0000624 "time-intensity evaluation; Imax is the maximum perceived intensity" ;
+    obo:HTO_0000625 obo:CHEBI_30769 ;
+    obo:HTO_0000626 "0.032% citric acid" ;
+    obo:HTO_0000629 obo:HTO_0000416 ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    rdfs:comment "printed holds the agent concentration and the Imax cell." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
 <https://w3id.org/hto/data/study/pmid17662150/diplotype/aa-pa> a obo:HTO_0000015 ;
     rdfs:label "AA/PA" .
 
@@ -2908,6 +3899,17 @@
     obo:HTO_0000065 obo:HTO_0000037 ;
     obo:HTO_0000621 20 .
 
+<https://w3id.org/hto/data/study/pmid33050242> a obo:HTO_0000017 ;
+    rdfs:label "Junge JY 2020, Foods" ;
+    dcterms:source <https://identifiers.org/pubmed:33050242> ;
+    dcterms:spatial "China; Denmark" ;
+    rdfs:comment "259 consumers: 120 in China and 139 in Denmark" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:33050242> .
+
+<https://w3id.org/hto/data/study/pmid33050242/group/chinese-and-danish-consumers> a obo:HTO_0000220 ;
+    rdfs:label "Chinese and Danish consumers" ;
+    obo:HTO_0000621 259 .
+
 <https://w3id.org/hto/data/study/pmid36387604> a obo:HTO_0000017 ;
     rdfs:label "Lim SY 2022, Curr Res Food Sci" ;
     dcterms:source <https://identifiers.org/pubmed:36387604> ;
@@ -2961,6 +3963,17 @@
     dcterms:spatial "South Korea" ;
     rdfs:comment "297 patients aged 9-89 with self-reported normal taste, Seoul" ;
     prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> .
+
+<https://w3id.org/hto/data/study/pmid40707491> a obo:HTO_0000017 ;
+    rdfs:label "Mao Y 2025, NPJ Sci Food" ;
+    dcterms:source <https://identifiers.org/pubmed:40707491> ;
+    dcterms:spatial "China" ;
+    rdfs:comment "30 trained assessors aged 20-35" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:40707491> .
+
+<https://w3id.org/hto/data/study/pmid40707491/group/trained-assessors> a obo:HTO_0000220 ;
+    rdfs:label "trained assessors" ;
+    obo:HTO_0000621 30 .
 
 <https://w3id.org/hto/data/activity/published2rdf> a prov:Activity ;
     prov:wasAssociatedWith <https://orcid.org/0000-0001-8325-8848> .
