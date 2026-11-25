@@ -7,7 +7,7 @@ VERSION ?= 2026-12-01
 PREFIX = --prefix "HTO: https://w3id.org/hto/HTO_" --prefix "HGNC: https://identifiers.org/hgnc/"
 TEMPLATES = $(wildcard src/templates/*.tsv)
 
-.PHONY: all build reason report test clean imports interactions-doc verify-citations verify-published profiles metrics kg docs-site
+.PHONY: all build reason report test clean imports interactions-doc verify-citations verify-published profiles metrics kg docs-site qa-external
 
 all: build
 
@@ -131,3 +131,10 @@ docs-site: build
 	$(JAVA) -jar bin/widoco.jar -ontFile hto.owl -outFolder docs/widoco -rewriteAll -webVowl -uniteSections -noPlaceHolderText -lang en
 	$(PYTHON) scripts/schema_svg.py
 	touch docs/.nojekyll
+
+# External quality services and the reasoner timing. Network; not part of
+# `test`. OOPS! is often unavailable: the report then says "Not run".
+qa-external: build
+	$(PYTHON) scripts/qa/oops.py --label scan
+	$(PYTHON) scripts/qa/foops.py --file --label file
+	JAVA=$(JAVA) $(PYTHON) scripts/qa/reasoning.py

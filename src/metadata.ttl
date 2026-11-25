@@ -2,13 +2,32 @@
 @prefix dc:   <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
 
+# Both the dc: and the dcterms: forms are given: OBO tools read the first,
+# FAIR checkers and WIDOCO read the second.
 <https://w3id.org/hto/hto.owl> a owl:Ontology ;
   dc:title "Human Taste Ontology" ;
+  dcterms:title "Human Taste Ontology"@en ;
   dc:description "An ontology of human taste perception: the qualities people perceive when they taste, and the tasting events in which they report them." ;
+  dcterms:description "An ontology of human taste perception: the qualities people perceive when they taste, the tasting events in which they report them, the receptors and genotypes involved, and the claim classes that carry sourced statements about tastants and about what groups of people perceive."@en ;
   dc:license <https://creativecommons.org/licenses/by/4.0/> ;
-  dcterms:creator "Chang Sun" ;
+  dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  dc:creator "Chang Sun" ;
+  dcterms:creator <https://orcid.org/0000-0001-8325-8848> ;
+  dcterms:publisher <https://orcid.org/0000-0001-8325-8848> ;
+  dcterms:created "2026-09-17"^^xsd:date ;
+  dcterms:issued "2026-12-01"^^xsd:date ;
+  dcterms:modified "2026-12-01"^^xsd:date ;
+  owl:versionInfo "2.0.0" ;
+  vann:preferredNamespacePrefix "hto" ;
+  vann:preferredNamespaceUri "https://w3id.org/hto/" ;
+  dcterms:bibliographicCitation "Sun, C. (2026). Human Taste Ontology (HTO) and taste knowledge graphs, version 2.0.0. https://w3id.org/hto/" ;
+  dcterms:source <https://github.com/sunchang0124/human_taste_ontology> ;
   rdfs:comment "Developed at BioHackathon 2026, Matsuyama, Japan. HTO term IRIs are permanent identifiers under https://w3id.org/hto/ and keep OBO-style local names (HTO_0000111)." .
+
+<https://orcid.org/0000-0001-8325-8848> rdfs:label "Chang Sun" .
 
 <http://purl.obolibrary.org/obo/IAO_0100001> a owl:AnnotationProperty ;
   rdfs:label "term replaced by" .

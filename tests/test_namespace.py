@@ -53,3 +53,21 @@ def test_obo_file_keeps_short_hto_ids():
     text = (ROOT / "hto.obo").read_text()
     assert "\nid: HTO:0000111\n" in text
     assert "idspace: HTO https://w3id.org/hto/HTO_" in text
+
+
+def test_ontology_header_carries_the_metadata_a_fair_checker_reads():
+    g = rdflib.Graph(); g.parse(ROOT / "hto.owl")
+    onto = rdflib.URIRef("https://w3id.org/hto/hto.owl")
+    DCT = rdflib.Namespace("http://purl.org/dc/terms/")
+    VANN = rdflib.Namespace("http://purl.org/vocab/vann/")
+    assert g.value(onto, DCT.license) == rdflib.URIRef("https://creativecommons.org/licenses/by/4.0/")
+    assert str(g.value(onto, VANN.preferredNamespaceUri)) == "https://w3id.org/hto/"
+    assert str(g.value(onto, VANN.preferredNamespacePrefix)) == "hto"
+    assert str(g.value(onto, OWL.versionInfo)) == "2.0.0"
+    assert str(g.value(onto, DCT.created)) == "2026-09-17"
+    assert str(g.value(onto, DCT.issued)) == "2026-12-01"
+    assert str(g.value(onto, DCT.modified)) == "2026-12-01"
+    assert g.value(onto, DCT.creator) == rdflib.URIRef("https://orcid.org/0000-0001-8325-8848")
+    assert "Human Taste Ontology" in str(g.value(onto, DCT.title))
+    assert g.value(onto, DCT.description) is not None
+    assert "https://w3id.org/hto/" in str(g.value(onto, DCT.bibliographicCitation))

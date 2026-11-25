@@ -3,6 +3,9 @@
     "id" : "https://w3id.org/hto/hto.owl",
     "meta" : {
       "basicPropertyValues" : [ {
+        "pred" : "http://purl.org/dc/elements/1.1/creator",
+        "val" : "Chang Sun"
+      }, {
         "pred" : "http://purl.org/dc/elements/1.1/description",
         "val" : "An ontology of human taste perception: the qualities people perceive when they taste, and the tasting events in which they report them."
       }, {
@@ -12,11 +15,47 @@
         "pred" : "http://purl.org/dc/elements/1.1/title",
         "val" : "Human Taste Ontology"
       }, {
+        "pred" : "http://purl.org/dc/terms/bibliographicCitation",
+        "val" : "Sun, C. (2026). Human Taste Ontology (HTO) and taste knowledge graphs, version 2.0.0. https://w3id.org/hto/"
+      }, {
+        "pred" : "http://purl.org/dc/terms/created",
+        "val" : "2026-09-17"
+      }, {
         "pred" : "http://purl.org/dc/terms/creator",
-        "val" : "Chang Sun"
+        "val" : "https://orcid.org/0000-0001-8325-8848"
+      }, {
+        "pred" : "http://purl.org/dc/terms/description",
+        "val" : "An ontology of human taste perception: the qualities people perceive when they taste, the tasting events in which they report them, the receptors and genotypes involved, and the claim classes that carry sourced statements about tastants and about what groups of people perceive."
+      }, {
+        "pred" : "http://purl.org/dc/terms/issued",
+        "val" : "2026-12-01"
+      }, {
+        "pred" : "http://purl.org/dc/terms/license",
+        "val" : "https://creativecommons.org/licenses/by/4.0/"
+      }, {
+        "pred" : "http://purl.org/dc/terms/modified",
+        "val" : "2026-12-01"
+      }, {
+        "pred" : "http://purl.org/dc/terms/publisher",
+        "val" : "https://orcid.org/0000-0001-8325-8848"
+      }, {
+        "pred" : "http://purl.org/dc/terms/source",
+        "val" : "https://github.com/sunchang0124/human_taste_ontology"
+      }, {
+        "pred" : "http://purl.org/dc/terms/title",
+        "val" : "Human Taste Ontology"
+      }, {
+        "pred" : "http://purl.org/vocab/vann/preferredNamespacePrefix",
+        "val" : "hto"
+      }, {
+        "pred" : "http://purl.org/vocab/vann/preferredNamespaceUri",
+        "val" : "https://w3id.org/hto/"
       }, {
         "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
         "val" : "Developed at BioHackathon 2026, Matsuyama, Japan. HTO term IRIs are permanent identifiers under https://w3id.org/hto/ and keep OBO-style local names (HTO_0000111)."
+      }, {
+        "pred" : "http://www.w3.org/2002/07/owl#versionInfo",
+        "val" : "2.0.0"
       } ],
       "version" : "https://w3id.org/hto/2026-12-01/hto.owl"
     },
@@ -3913,6 +3952,10 @@
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
+      "id" : "http://purl.org/dc/elements/1.1/creator",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
       "id" : "http://purl.org/dc/elements/1.1/description",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
@@ -3925,7 +3968,51 @@
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
+      "id" : "http://purl.org/dc/terms/bibliographicCitation",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/created",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
       "id" : "http://purl.org/dc/terms/creator",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/description",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/issued",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/license",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/modified",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/publisher",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/source",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/title",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/vocab/vann/preferredNamespacePrefix",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/vocab/vann/preferredNamespaceUri",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
@@ -3998,6 +4085,9 @@
           "val" : "HTO:0000000"
         } ]
       }
+    }, {
+      "id" : "https://orcid.org/0000-0001-8325-8848",
+      "lbl" : "Chang Sun"
     } ],
     "edges" : [ {
       "sub" : "http://purl.obolibrary.org/obo/CHEBI_15854",
