@@ -20,6 +20,8 @@ classDiagram
     class Interaction["HTO:0000410 taste interaction (rule class)"]
     class Observation["observation (instance of a rule)"]
     class TasteClaim["HTO:0000440 taste claim"]
+    class GroupResult["HTO:0000436 group result claim (threshold, intensity, status distribution)"]
+    class Study["HTO:0000017 tasting session (a published study)"]
     class ChEBI["ChEBI chemical entity (imported)"]
     class Food["FoodOn food (imported) or local IRI"]
     class TasterGroup["HTO:0000220 taster group"]
@@ -62,6 +64,12 @@ classDiagram
     TasterGroup --> Diplotype : group defined by diplotype
     TasterGroup ..> TasterStatus : group defined by status (annotation)
     Diplotype --> Haplotype : has haplotype
+    GroupResult --> TasterGroup : reported for group
+    GroupResult --> Study : reported in study
+    GroupResult --> ChEBI : claim compound / mixture agent
+    GroupResult --> Quality : claim quality
+    GroupResult --> Interaction : supports rule
+    GroupResult --> TasterStatus : claim taster status
     TasteClaim --> EvidenceType : has evidence type
     EvidenceType ..> ECO : skos mapping
     TasteClaim ..> Source : prov:wasDerivedFrom
@@ -81,3 +89,11 @@ source's action word and potency, an absence claim records that a compound was
 found not to elicit a quality, and `diplotype of gene` lets a query go from a
 gene to the diplotype groups defined on it. `queries/cq17.rq` walks that chain
 from TAS2R38 agonists to the PAV/AVI taster groups.
+
+The Perception-evidence KG (`kg/perception.ttl`, November 2026) adds the group
+result claim: a number a published study reports for a group of tasters, with
+its statistic, unit, dispersion and the place in the paper it was read from.
+A study group that a paper defines by a TAS2R38 diplotype points at that
+diplotype with `has diplotype`, which is how `queries/cq21.rq` gets from a
+TAS2R38 agonist in the Tastant KG to the ratings published for PAV/PAV,
+PAV/AVI and AVI/AVI groups.

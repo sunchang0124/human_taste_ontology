@@ -1,8 +1,10 @@
-# HTO Tastant KG
+# HTO knowledge graphs
 
-Two RDF files that instantiate the Human Taste Ontology's claim classes with
-published database content. Built 2026-11-02 by the scripts under
-`scripts/kg/`; rebuilt offline with `make kg`.
+RDF files that instantiate the Human Taste Ontology's claim classes. Sections
+1 to 7 describe the **Tastant KG**: two files of published database content,
+built 2026-11-02. Section 8 describes the **Perception-evidence KG**: one file
+of group results read from published human studies, built 2026-11-25. All are
+produced by the scripts under `scripts/kg/` and rebuilt offline with `make kg`.
 
 ## 1. What is here
 
@@ -10,7 +12,8 @@ published database content. Built 2026-11-02 by the scripts under
 |---|---|---|
 | `tastant-chemtastes.ttl` | ChemTastesDB v2.1 taste descriptors as `HTO:0000430 tastant taste claim` and `HTO:0000432 tastant taste absence claim`, one per compound and quality | 3,895 present, 770 absent |
 | `tastant-receptors.ttl` | Ligand–receptor rows of the IUPHAR/BPS Guide to PHARMACOLOGY and EC50/IC50 potency rows of ChEMBL as `HTO:0000434 receptor activation claim`, `HTO:0000435 receptor inhibition claim` or their parent `HTO:0000433 receptor ligand claim` | 286 activation, 616 inhibition, 29 direction unstated |
-| `void.ttl` | VoID description of both files: triples, entities, licence, sources | |
+| `perception.ttl` | Group results of published human taste studies (section 8) | see section 8 |
+| `void.ttl` | VoID description of the three files: triples, entities, licence, sources | |
 
 The files are separate because their licences differ (CC BY 4.0 versus
 ODbL / CC BY-SA 4.0); nothing derived from one source is written into the
@@ -138,7 +141,7 @@ taster groups. Five of its fourteen rows:
   list as a screen to check by hand.
 
 ```bash
-.venv/bin/python scripts/validate.py       # all twenty competency questions over ontology + data + KG
+.venv/bin/python scripts/validate.py       # all twenty-four competency questions over ontology + data + KG
 .venv/bin/python scripts/shacl_check.py    # shapes/claims.shacl.ttl over every instance graph
 ```
 
@@ -163,3 +166,80 @@ taster groups. Five of its fourteen rows:
   inequality says "(bound)".
 - ChemTastesDB gives no concentrations, so no claim carries one.
 - BitterDB is not used (CC BY-NC-ND).
+
+## 8. Perception-evidence KG
+
+`perception.ttl` (CC BY 4.0) records what published studies report for groups
+of human tasters. It contains extracted numbers and HTO's own curation, and no
+source text.
+
+**What a claim is.** One number printed in a paper is one `HTO:0000436 group
+result claim`, of one of three kinds:
+
+| Class | States | Example |
+|---|---|---|
+| `HTO:0000437 group threshold claim` | a summary of the thresholds measured in a group | mean sucrose detection threshold, 5.5 mM, SE 0.8, n = 60 |
+| `HTO:0000438 group intensity claim` | a summary of intensity ratings, alone or with a mixture agent | PROP 3.2 mM rated 74.75 on the LMS by the PAV/PAV group |
+| `HTO:0000439 taster status distribution claim` | how many of a group were assigned a PROP taster status | 57 of 160 mothers were non-tasters |
+
+Each claim carries the value as printed (`summary value`), its `summary
+statistic`, `value unit`, the `dispersion value` and `dispersion type` when the
+paper prints one, the group (`reported for group`, with `group size`), the
+study (`reported in study`), the `source locator` ("Table 2") and, where they
+apply, compound, quality, stimulus, method, threshold kind, mixture agent and
+the interaction rule the result bears on (`supports rule`). No value is
+converted, back-transformed, averaged or read off a figure.
+
+**Evidence.** Every claim has the evidence type `HTO:0000241 literature`
+(ECO:0000269): the table or passage was read. This is the difference from the
+Tastant KG, whose claims are `database record`. `prov:wasDerivedFrom` and
+`dcterms:source` give the PubMed IRI.
+
+**The check rule.** A value is typed once, into a curation sheet
+(`data/raw/published/pmid<id>.csv`), together with the cell exactly as the
+paper prints it. A sheet row becomes a claim only when its `checked` column
+holds a stamp:
+
+- `machine:<date>` is written by `make verify-published`
+  (`scripts/kg/check_published.py`), which fetches the paper's full text from
+  the PMC BioC service and stamps the row if the printed cell occurs in it. A
+  cell with one wrong digit is not found and is reported. The check confirms
+  that the cell is in the paper; that it belongs to the stated group and
+  stimulus rests on the curator's reading of the table.
+- `human:<initials>:<date>` is typed by a person who compared the row with
+  the paper, for papers the BioC service does not serve.
+
+Rows without a stamp are left out of the graph and listed, with file and line,
+in `docs/kg/perception-gaps.md`, next to the studies that were examined and
+not curated.
+
+**Groups.** A study group is a local node. It is linked to one of the
+ontology's three TAS2R38 diplotypes only when its printed label is exactly
+PAV/PAV, PAV/AVI or AVI/AVI (in either order). Pooled groups ("PAV/AVI or
+AVI/AVI"), rare diplotypes (AAI/AVI) and two-site haplotype pairs (AV/PA) get
+a local diplotype individual carrying the printed label.
+
+**Build.**
+
+| Step | Script | Network | Writes |
+|---|---|---|---|
+| 1 | curation by hand | PubMed, PMC | `data/raw/published/studies.tsv`, `pmid<id>.csv`, `src/kg/published_compounds.tsv` |
+| 2 | `make verify-published` | PMC BioC | stamps in the sheets |
+| 3 | `make kg` → `published2rdf.py` | no | `kg/perception.ttl`, `docs/kg/perception-gaps.md` |
+
+**Queries.** With these four, `scripts/validate.py` runs twenty-four competency questions.
+
+- `cq21.rq`: for compounds with a TAS2R38 activation claim in the Tastant KG,
+  the group results published for groups defined by a TAS2R38 diplotype. The
+  two graphs are joined on the compound node.
+- `cq22.rq`: for each interaction rule, the target's rating alone and in the
+  mixture, from the same study and group.
+- `cq23.rq`: PROP taster-status counts by study population and country.
+- `cq24.rq`: sucrose detection thresholds printed in a concentration unit.
+
+**Limits.** Counts are in `docs/qa/metrics.md`. Results from different studies
+are not comparable without reading their methods: scales, stimuli and
+procedures differ, and several values are step scores or transformed ratings,
+which the unit says. The samples are those the papers happened to tabulate,
+not a representative sample of populations. `docs/findings.md` §11 gives the
+detail.

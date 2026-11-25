@@ -93,8 +93,8 @@ requirements.txt`; rdflib 7 and pytest 7 or newer).
 bash scripts/setup.sh   # downloads the pinned ROBOT 1.9.10 jar
 make build               # templates -> reasoned hto.owl, hto.obo, hto.json
 make test                 # report (QC) + validate (competency questions) + pytest
-make validate             # build the instance data, run the twenty competency questions and the SHACL shapes
-make kg                   # rebuild the Tastant KG (kg/tastant-*.ttl) offline from the committed caches
+make validate             # build the instance data, run the twenty-four competency questions and the SHACL shapes
+make kg                   # rebuild the knowledge graphs (kg/tastant-*.ttl, kg/perception.ttl) offline from committed files
 ```
 
 `make build && make validate` and `make test` both currently succeed with zero
@@ -352,6 +352,21 @@ documented in `kg/README.md`, together with the showcase question
 receptor detects, and which TAS2R38 diplotype groups therefore perceive them
 differently. SHACL shapes for every claim class (`shapes/claims.shacl.ttl`)
 run in `make validate`.
+
+The **Perception-evidence KG**, `kg/perception.ttl` (CC BY 4.0), holds what
+published human studies report for groups of tasters: taste thresholds,
+intensity ratings (alone and in mixtures) and counts of PROP taster statuses,
+from 24 papers. Each value is a `group result claim` with the evidence type
+`HTO:0000241 literature`, recorded exactly as printed, with its statistic,
+unit, group, study and the table or passage it was read from. One rule
+decides what enters the graph: a row of a curation sheet
+(`data/raw/published/pmid<id>.csv`) becomes a claim only after a check
+against the paper is recorded on it. `make verify-published` fetches each
+open-access full text and stamps the rows whose printed cell it finds there;
+rows from papers it cannot fetch wait for a person's stamp and are listed in
+`docs/kg/perception-gaps.md` until then. `queries/cq21.rq` joins the two
+graphs: for the compounds a database records as activating TAS2R38, the
+results published for groups defined by a TAS2R38 diplotype.
 
 ## Changes since v1
 
