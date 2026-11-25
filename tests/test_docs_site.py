@@ -14,7 +14,7 @@ def test_widoco_index_names_every_hto_class():
     missing = []
     for c in g.subjects(RDF.type, OWL.Class):
         if str(c).startswith("https://w3id.org/hto/HTO_"):
-            if f'id="{c}"' not in html:
+            if f'id="{str(c).rsplit("/", 1)[1]}"' not in html:
                 missing.append(str(c))
             label = str(g.value(c, RDFS.label))
             assert label.replace("&", "&amp;") in html, label

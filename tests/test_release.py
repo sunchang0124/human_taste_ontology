@@ -70,7 +70,7 @@ def test_htaccess_sends_browsers_to_documentation_and_rdf_clients_to_files():
     text = HTACCESS.read_text()
     term = [l for l in text.splitlines() if "HTO_" in l and l.strip().startswith("RewriteRule")]
     assert len(term) == 2
-    assert "widoco/index-en.html#https://w3id.org/hto/$1" in term[0] and "NE" in term[0]
+    assert "widoco/index-en.html#$1 " in term[0] and "NE" in term[0]
     assert term[1].split()[2].endswith("hto.owl")
     before_first = text[:text.index(term[0])].rstrip().splitlines()[-1]
     assert "HTTP_ACCEPT" in before_first and "text/html" in before_first
