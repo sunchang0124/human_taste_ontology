@@ -1,4 +1,2966 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/hto/data/study/pmid17662150/result/4> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:17662150" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid17662150/group/av-av> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid17662150> ;
+    obo:HTO_0000616 3.72 ;
+    obo:HTO_0000617 "median" ;
+    obo:HTO_0000618 5.2 ;
+    obo:HTO_0000619 "IQR" ;
+    obo:HTO_0000620 "gVAS score (0-10)" ;
+    obo:HTO_0000622 "Table 4" ;
+    obo:HTO_0000623 "filter paper disk soaked in saturated PROP solution" ;
+    obo:HTO_0000624 "general visual analogue scale rating" ;
+    dcterms:source <https://identifiers.org/pubmed:17662150> ;
+    rdfs:comment "Two-site haplotypes (AV, AA, PA), not the three-site PAV/AVI notation; IQR printed as a single width." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:17662150> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid17662150/result/5> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:17662150" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid17662150/group/av-aa> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid17662150> ;
+    obo:HTO_0000616 5.37 ;
+    obo:HTO_0000617 "median" ;
+    obo:HTO_0000618 5.0 ;
+    obo:HTO_0000619 "IQR" ;
+    obo:HTO_0000620 "gVAS score (0-10)" ;
+    obo:HTO_0000622 "Table 4" ;
+    obo:HTO_0000623 "filter paper disk soaked in saturated PROP solution" ;
+    obo:HTO_0000624 "general visual analogue scale rating" ;
+    dcterms:source <https://identifiers.org/pubmed:17662150> ;
+    rdfs:comment "Two-site haplotypes (AV, AA, PA), not the three-site PAV/AVI notation; IQR printed as a single width." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:17662150> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid17662150/result/6> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:17662150" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid17662150/group/av-pa> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid17662150> ;
+    obo:HTO_0000616 7.48 ;
+    obo:HTO_0000617 "median" ;
+    obo:HTO_0000618 2.6 ;
+    obo:HTO_0000619 "IQR" ;
+    obo:HTO_0000620 "gVAS score (0-10)" ;
+    obo:HTO_0000622 "Table 4" ;
+    obo:HTO_0000623 "filter paper disk soaked in saturated PROP solution" ;
+    obo:HTO_0000624 "general visual analogue scale rating" ;
+    dcterms:source <https://identifiers.org/pubmed:17662150> ;
+    rdfs:comment "Two-site haplotypes (AV, AA, PA), not the three-site PAV/AVI notation; IQR printed as a single width." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:17662150> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid17662150/result/7> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:17662150" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid17662150/group/aa-pa> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid17662150> ;
+    obo:HTO_0000616 7.58 ;
+    obo:HTO_0000617 "median" ;
+    obo:HTO_0000618 2.85 ;
+    obo:HTO_0000619 "IQR" ;
+    obo:HTO_0000620 "gVAS score (0-10)" ;
+    obo:HTO_0000622 "Table 4" ;
+    obo:HTO_0000623 "filter paper disk soaked in saturated PROP solution" ;
+    obo:HTO_0000624 "general visual analogue scale rating" ;
+    dcterms:source <https://identifiers.org/pubmed:17662150> ;
+    rdfs:comment "Two-site haplotypes (AV, AA, PA), not the three-site PAV/AVI notation; IQR printed as a single width." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:17662150> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid17662150/result/8> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:17662150" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid17662150/group/pa-pa> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid17662150> ;
+    obo:HTO_0000616 8.07 ;
+    obo:HTO_0000617 "median" ;
+    obo:HTO_0000618 2.5 ;
+    obo:HTO_0000619 "IQR" ;
+    obo:HTO_0000620 "gVAS score (0-10)" ;
+    obo:HTO_0000622 "Table 4" ;
+    obo:HTO_0000623 "filter paper disk soaked in saturated PROP solution" ;
+    obo:HTO_0000624 "general visual analogue scale rating" ;
+    dcterms:source <https://identifiers.org/pubmed:17662150> ;
+    rdfs:comment "Two-site haplotypes (AV, AA, PA), not the three-site PAV/AVI notation; IQR printed as a single width." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:17662150> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid23401219/result/3> a obo:HTO_0000439 ;
+    rdfs:label "PROP taster" ;
+    obo:HTO_0000093 "PMID:23401219" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid23401219/group/all-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid23401219> ;
+    obo:HTO_0000616 85.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Results, first paragraph" ;
+    obo:HTO_0000624 "sip and spit of a 0.56 mmol/l PROP solution, forced choice" ;
+    obo:HTO_0000627 obo:HTO_0000011 ;
+    dcterms:source <https://identifiers.org/pubmed:23401219> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:23401219> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid23401219/result/4> a obo:HTO_0000439 ;
+    rdfs:label "PROP non-taster" ;
+    obo:HTO_0000093 "PMID:23401219" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid23401219/group/all-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid23401219> ;
+    obo:HTO_0000616 35.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Results, first paragraph" ;
+    obo:HTO_0000624 "sip and spit of a 0.56 mmol/l PROP solution, forced choice" ;
+    obo:HTO_0000627 obo:HTO_0000012 ;
+    dcterms:source <https://identifiers.org/pubmed:23401219> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:23401219> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid25634331/result/4> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:25634331" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid25634331/group/pav-pav> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid25634331> ;
+    obo:HTO_0000616 60.1 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000620 "gLMS (0-100)" ;
+    obo:HTO_0000622 "Abstract" ;
+    obo:HTO_0000623 "filter paper disk; printed as impregnated with 1.0 M PROP" ;
+    obo:HTO_0000624 "general Labeled Magnitude Scale rating" ;
+    dcterms:source <https://identifiers.org/pubmed:25634331> ;
+    rdfs:comment "The disk concentration (1.0 M) is recorded as printed." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:25634331> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid25634331/result/5> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:25634331" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid25634331/group/pav-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid25634331> ;
+    obo:HTO_0000616 46.5 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000620 "gLMS (0-100)" ;
+    obo:HTO_0000622 "Abstract" ;
+    obo:HTO_0000623 "filter paper disk; printed as impregnated with 1.0 M PROP" ;
+    obo:HTO_0000624 "general Labeled Magnitude Scale rating" ;
+    dcterms:source <https://identifiers.org/pubmed:25634331> ;
+    rdfs:comment "The disk concentration (1.0 M) is recorded as printed." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:25634331> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid25634331/result/6> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:25634331" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid25634331/group/avi-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid25634331> ;
+    obo:HTO_0000616 14.4 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000620 "gLMS (0-100)" ;
+    obo:HTO_0000622 "Abstract" ;
+    obo:HTO_0000623 "filter paper disk; printed as impregnated with 1.0 M PROP" ;
+    obo:HTO_0000624 "general Labeled Magnitude Scale rating" ;
+    dcterms:source <https://identifiers.org/pubmed:25634331> ;
+    rdfs:comment "The disk concentration (1.0 M) is recorded as printed." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:25634331> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid25634331/result/7> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:25634331" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid25634331/group/participants-with-pav-or-avi-haplotypes-and-a-prop-rating> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid25634331> ;
+    obo:HTO_0000616 37.3 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 30.0 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "gLMS (0-100)" ;
+    obo:HTO_0000622 "Abstract" ;
+    obo:HTO_0000623 "filter paper disk; printed as impregnated with 1.0 M PROP" ;
+    obo:HTO_0000624 "general Labeled Magnitude Scale rating" ;
+    dcterms:source <https://identifiers.org/pubmed:25634331> ;
+    rdfs:comment "The disk concentration (1.0 M) is recorded as printed." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:25634331> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid26562612/result/4> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:26562612" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_46261 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid26562612/group/pav-avi-or-avi-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid26562612> ;
+    obo:HTO_0000616 5.0 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 4.0 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "13-point Likert rating" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "solution; concentration printed in Methods as 180 mM" ;
+    obo:HTO_0000624 "13-point Likert scale, mean of two presentations" ;
+    dcterms:source <https://identifiers.org/pubmed:26562612> ;
+    rdfs:comment "n is the genotyped group in the column header; the number who took the taste test is not stated. The printed PTC concentration (180 mM) is recorded as printed and is probably a unit misprint." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:26562612> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid26562612/result/5> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:26562612" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_46261 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid26562612/group/pav-pav> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid26562612> ;
+    obo:HTO_0000616 8.0 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 3.0 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "13-point Likert rating" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000623 "solution; concentration printed in Methods as 180 mM" ;
+    obo:HTO_0000624 "13-point Likert scale, mean of two presentations" ;
+    dcterms:source <https://identifiers.org/pubmed:26562612> ;
+    rdfs:comment "n is the genotyped group in the column header; the number who took the taste test is not stated. The printed PTC concentration (180 mM) is recorded as printed and is probably a unit misprint." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:26562612> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid26633761/result/4> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:26633761" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid26633761/group/all-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid26633761> ;
+    obo:HTO_0000616 12.0 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000620 "mM" ;
+    obo:HTO_0000622 "Results" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "two-alternative forced-choice staircase" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:26633761> ;
+    rdfs:comment "Whether the average is arithmetic or geometric is not stated in the text." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:26633761> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid26633761/result/5> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:26633761" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid26633761/group/girls> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid26633761> ;
+    obo:HTO_0000616 10.5 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 8.6 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "mM" ;
+    obo:HTO_0000622 "Results" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "two-alternative forced-choice staircase" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:26633761> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:26633761> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid26633761/result/6> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:26633761" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid26633761/group/boys> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid26633761> ;
+    obo:HTO_0000616 13.9 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 16.6 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "mM" ;
+    obo:HTO_0000622 "Results" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "two-alternative forced-choice staircase" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:26633761> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:26633761> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid27120614/result/4> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:27120614" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid27120614/group/all-participants> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid27120614> ;
+    obo:HTO_0000616 5.5 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.8 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "mM" ;
+    obo:HTO_0000622 "Table 5" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending series, three-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:27120614> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:27120614> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid27120614/result/5> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:27120614" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid27120614/group/all-participants> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid27120614> ;
+    obo:HTO_0000616 11.7 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.2 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "mM" ;
+    obo:HTO_0000622 "Table 5" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending series, three-alternative forced choice" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:27120614> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:27120614> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid28465539/result/3> a obo:HTO_0000439 ;
+    rdfs:label "PROP non-taster" ;
+    obo:HTO_0000093 "PMID:28465539" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid28465539/group/normal-weight> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid28465539> ;
+    obo:HTO_0000616 23.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Methods, PROP taster status" ;
+    obo:HTO_0000624 "PROP-impregnated paper disk rated on the Labeled Magnitude Scale; non-taster below 13 mm, super-taster above 67 mm" ;
+    obo:HTO_0000627 obo:HTO_0000012 ;
+    dcterms:source <https://identifiers.org/pubmed:28465539> ;
+    rdfs:comment "The sample is stratified by weight status and was not drawn to estimate prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:28465539> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid28465539/result/4> a obo:HTO_0000439 ;
+    rdfs:label "PROP medium taster" ;
+    obo:HTO_0000093 "PMID:28465539" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid28465539/group/normal-weight> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid28465539> ;
+    obo:HTO_0000616 28.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Methods, PROP taster status" ;
+    obo:HTO_0000624 "PROP-impregnated paper disk rated on the Labeled Magnitude Scale; non-taster below 13 mm, super-taster above 67 mm" ;
+    obo:HTO_0000627 obo:HTO_0000013 ;
+    dcterms:source <https://identifiers.org/pubmed:28465539> ;
+    rdfs:comment "The sample is stratified by weight status and was not drawn to estimate prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:28465539> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid28465539/result/5> a obo:HTO_0000439 ;
+    rdfs:label "PROP super-taster" ;
+    obo:HTO_0000093 "PMID:28465539" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid28465539/group/normal-weight> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid28465539> ;
+    obo:HTO_0000616 9.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Methods, PROP taster status" ;
+    obo:HTO_0000624 "PROP-impregnated paper disk rated on the Labeled Magnitude Scale; non-taster below 13 mm, super-taster above 67 mm" ;
+    obo:HTO_0000627 obo:HTO_0000014 ;
+    dcterms:source <https://identifiers.org/pubmed:28465539> ;
+    rdfs:comment "The sample is stratified by weight status and was not drawn to estimate prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:28465539> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid28465539/result/6> a obo:HTO_0000439 ;
+    rdfs:label "PROP non-taster" ;
+    obo:HTO_0000093 "PMID:28465539" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid28465539/group/obesity> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid28465539> ;
+    obo:HTO_0000616 13.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Methods, PROP taster status" ;
+    obo:HTO_0000624 "PROP-impregnated paper disk rated on the Labeled Magnitude Scale; non-taster below 13 mm, super-taster above 67 mm" ;
+    obo:HTO_0000627 obo:HTO_0000012 ;
+    dcterms:source <https://identifiers.org/pubmed:28465539> ;
+    rdfs:comment "The sample is stratified by weight status and was not drawn to estimate prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:28465539> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid28465539/result/7> a obo:HTO_0000439 ;
+    rdfs:label "PROP medium taster" ;
+    obo:HTO_0000093 "PMID:28465539" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid28465539/group/obesity> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid28465539> ;
+    obo:HTO_0000616 25.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Methods, PROP taster status" ;
+    obo:HTO_0000624 "PROP-impregnated paper disk rated on the Labeled Magnitude Scale; non-taster below 13 mm, super-taster above 67 mm" ;
+    obo:HTO_0000627 obo:HTO_0000013 ;
+    dcterms:source <https://identifiers.org/pubmed:28465539> ;
+    rdfs:comment "The sample is stratified by weight status and was not drawn to estimate prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:28465539> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid28465539/result/8> a obo:HTO_0000439 ;
+    rdfs:label "PROP super-taster" ;
+    obo:HTO_0000093 "PMID:28465539" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid28465539/group/obesity> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid28465539> ;
+    obo:HTO_0000616 12.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Methods, PROP taster status" ;
+    obo:HTO_0000624 "PROP-impregnated paper disk rated on the Labeled Magnitude Scale; non-taster below 13 mm, super-taster above 67 mm" ;
+    obo:HTO_0000627 obo:HTO_0000014 ;
+    dcterms:source <https://identifiers.org/pubmed:28465539> ;
+    rdfs:comment "The sample is stratified by weight status and was not drawn to estimate prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:28465539> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/10> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_749018 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/women> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 5.43 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.74 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/11> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_26710 ;
+    obo:HTO_0000602 obo:HTO_0000113 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/women> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 4.93 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.26 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/12> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/women> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 4.82 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.10 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/13> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/women> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 5.32 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.99 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/14> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/all-participants> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 4.69 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.07 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/15> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_749018 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/all-participants> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 5.13 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.00 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/16> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_26710 ;
+    obo:HTO_0000602 obo:HTO_0000113 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/all-participants> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 4.83 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.22 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/17> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/all-participants> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 4.62 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.17 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/18> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/all-participants> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 5.22 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.17 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/19> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/men> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 3.77 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.28 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/20> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_749018 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/men> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 3.73 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.41 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/21> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_26710 ;
+    obo:HTO_0000602 obo:HTO_0000113 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/men> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 3.16 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.41 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/22> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/men> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 2.65 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.44 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/23> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/men> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 2.94 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.87 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/24> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/women> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 3.82 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.28 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/25> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_749018 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/women> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 4.47 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.15 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/26> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_26710 ;
+    obo:HTO_0000602 obo:HTO_0000113 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/women> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 3.21 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.48 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/27> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/women> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 2.93 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.46 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/28> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/women> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 3.13 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.95 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/29> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/all-participants> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 3.79 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.26 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/30> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_749018 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/all-participants> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 3.99 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.37 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/31> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_26710 ;
+    obo:HTO_0000602 obo:HTO_0000113 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/all-participants> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 3.18 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.43 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/32> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/all-participants> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 2.75 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.45 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/33> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/all-participants> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 3.01 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.89 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "recognition" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/4> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/men> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 4.62 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.10 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/5> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_749018 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/men> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 4.96 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.09 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/6> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_26710 ;
+    obo:HTO_0000602 obo:HTO_0000113 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/men> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 4.77 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.20 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/7> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/men> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 4.51 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.19 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/8> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/men> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 5.16 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.28 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid29436203/result/9> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:29436203" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid29436203/group/women> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid29436203> ;
+    obo:HTO_0000616 4.83 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.00 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "step score (0-6, 6 = lowest concentration)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "single drop of solution on the anterior tongue" ;
+    obo:HTO_0000624 "ascending concentration series until detected twice in a row" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    rdfs:comment "A higher score means a lower threshold. The Methods state that descriptive statistics are mean ± standard error of the mean." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid30992699/result/10> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:30992699" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid30992699/group/mexico-obese-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid30992699> ;
+    obo:HTO_0000616 7.4 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 3.7 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "not printed (the sucrose series is stated in g/L)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "ten sucrose solutions from 1.63 to 821.52 g/L, tasted in increasing order" ;
+    obo:HTO_0000624 "child names the first solution in which sucrose is detected; not forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:30992699> ;
+    rdfs:comment "The unit is not printed in the table. Arithmetic mean over a geometric concentration series." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:30992699> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid30992699/result/11> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:30992699" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid30992699/group/saudi-arabia-underweight-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid30992699> ;
+    obo:HTO_0000616 116.3 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 145.2 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "not printed (the sucrose series is stated in g/L)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "ten sucrose solutions from 1.63 to 821.52 g/L, tasted in increasing order" ;
+    obo:HTO_0000624 "child names the first solution in which sucrose is detected; not forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:30992699> ;
+    rdfs:comment "The unit is not printed in the table. Arithmetic mean over a geometric concentration series." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:30992699> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid30992699/result/12> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:30992699" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid30992699/group/saudi-arabia-normal-weight-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid30992699> ;
+    obo:HTO_0000616 33.5 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 40.5 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "not printed (the sucrose series is stated in g/L)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "ten sucrose solutions from 1.63 to 821.52 g/L, tasted in increasing order" ;
+    obo:HTO_0000624 "child names the first solution in which sucrose is detected; not forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:30992699> ;
+    rdfs:comment "The unit is not printed in the table. Arithmetic mean over a geometric concentration series." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:30992699> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid30992699/result/13> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:30992699" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid30992699/group/saudi-arabia-overweight-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid30992699> ;
+    obo:HTO_0000616 27.3 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 23.4 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "not printed (the sucrose series is stated in g/L)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "ten sucrose solutions from 1.63 to 821.52 g/L, tasted in increasing order" ;
+    obo:HTO_0000624 "child names the first solution in which sucrose is detected; not forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:30992699> ;
+    rdfs:comment "The unit is not printed in the table. Arithmetic mean over a geometric concentration series." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:30992699> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid30992699/result/14> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:30992699" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid30992699/group/saudi-arabia-obese-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid30992699> ;
+    obo:HTO_0000616 40.1 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 37.9 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "not printed (the sucrose series is stated in g/L)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "ten sucrose solutions from 1.63 to 821.52 g/L, tasted in increasing order" ;
+    obo:HTO_0000624 "child names the first solution in which sucrose is detected; not forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:30992699> ;
+    rdfs:comment "The unit is not printed in the table. Arithmetic mean over a geometric concentration series." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:30992699> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid30992699/result/4> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:30992699" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid30992699/group/italy-underweight-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid30992699> ;
+    obo:HTO_0000616 55.6 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 25.2 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "not printed (the sucrose series is stated in g/L)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "ten sucrose solutions from 1.63 to 821.52 g/L, tasted in increasing order" ;
+    obo:HTO_0000624 "child names the first solution in which sucrose is detected; not forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:30992699> ;
+    rdfs:comment "The unit is not printed in the table. Arithmetic mean over a geometric concentration series." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:30992699> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid30992699/result/5> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:30992699" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid30992699/group/italy-normal-weight-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid30992699> ;
+    obo:HTO_0000616 64.8 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 69.3 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "not printed (the sucrose series is stated in g/L)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "ten sucrose solutions from 1.63 to 821.52 g/L, tasted in increasing order" ;
+    obo:HTO_0000624 "child names the first solution in which sucrose is detected; not forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:30992699> ;
+    rdfs:comment "The unit is not printed in the table. Arithmetic mean over a geometric concentration series." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:30992699> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid30992699/result/6> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:30992699" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid30992699/group/italy-overweight-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid30992699> ;
+    obo:HTO_0000616 88.1 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 146.2 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "not printed (the sucrose series is stated in g/L)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "ten sucrose solutions from 1.63 to 821.52 g/L, tasted in increasing order" ;
+    obo:HTO_0000624 "child names the first solution in which sucrose is detected; not forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:30992699> ;
+    rdfs:comment "The unit is not printed in the table. Arithmetic mean over a geometric concentration series." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:30992699> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid30992699/result/7> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:30992699" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid30992699/group/italy-obese-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid30992699> ;
+    obo:HTO_0000616 23.8 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 18.6 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "not printed (the sucrose series is stated in g/L)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "ten sucrose solutions from 1.63 to 821.52 g/L, tasted in increasing order" ;
+    obo:HTO_0000624 "child names the first solution in which sucrose is detected; not forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:30992699> ;
+    rdfs:comment "The unit is not printed in the table. Arithmetic mean over a geometric concentration series." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:30992699> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid30992699/result/8> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:30992699" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid30992699/group/mexico-normal-weight-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid30992699> ;
+    obo:HTO_0000616 7.6 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 4.5 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "not printed (the sucrose series is stated in g/L)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "ten sucrose solutions from 1.63 to 821.52 g/L, tasted in increasing order" ;
+    obo:HTO_0000624 "child names the first solution in which sucrose is detected; not forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:30992699> ;
+    rdfs:comment "The unit is not printed in the table. Arithmetic mean over a geometric concentration series." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:30992699> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid30992699/result/9> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:30992699" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid30992699/group/mexico-overweight-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid30992699> ;
+    obo:HTO_0000616 7.2 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 4.8 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "not printed (the sucrose series is stated in g/L)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "ten sucrose solutions from 1.63 to 821.52 g/L, tasted in increasing order" ;
+    obo:HTO_0000624 "child names the first solution in which sucrose is detected; not forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:30992699> ;
+    rdfs:comment "The unit is not printed in the table. Arithmetic mean over a geometric concentration series." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:30992699> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid31480416/result/4> a obo:HTO_0000439 ;
+    rdfs:label "PROP taster" ;
+    obo:HTO_0000093 "PMID:31480416" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid31480416/group/all-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid31480416> ;
+    obo:HTO_0000616 140.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000624 "PROP taste strip (3-5 mg), verbal response" ;
+    obo:HTO_0000627 obo:HTO_0000011 ;
+    dcterms:source <https://identifiers.org/pubmed:31480416> ;
+    rdfs:comment "Tasters and mild tasters were pooled by the authors. printed holds the table's n row: all, tasters, non-tasters." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:31480416> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid31480416/result/5> a obo:HTO_0000439 ;
+    rdfs:label "PROP non-taster" ;
+    obo:HTO_0000093 "PMID:31480416" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid31480416/group/all-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid31480416> ;
+    obo:HTO_0000616 202.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000624 "PROP taste strip (3-5 mg), verbal response" ;
+    obo:HTO_0000627 obo:HTO_0000012 ;
+    dcterms:source <https://identifiers.org/pubmed:31480416> ;
+    rdfs:comment "printed holds the table's n row: all, tasters, non-tasters; the percentage printed beside 202 is a misprint and is not recorded." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:31480416> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/10> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_27732 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/vegans> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.107 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.16 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/11> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_27732 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/vegetarians> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.049 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.13 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/12> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_27732 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/omnivores> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.085 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.16 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/13> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/vegans> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.101 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.11 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/14> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/vegetarians> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.084 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.04 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/15> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_30769 ;
+    obo:HTO_0000602 obo:HTO_0000112 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/omnivores> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.101 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.02 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/16> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_75832 ;
+    obo:HTO_0000602 obo:HTO_0000123 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/vegans> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.025 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.01 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/17> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_75832 ;
+    obo:HTO_0000602 obo:HTO_0000123 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/vegetarians> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.022 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.01 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/18> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_75832 ;
+    obo:HTO_0000602 obo:HTO_0000123 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/omnivores> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.016 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.01 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/19> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/vegans> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.230 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.13 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/20> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/vegetarians> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.205 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.14 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/21> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/omnivores> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.237 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.22 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/4> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/vegans> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 1.205 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 2.08 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/5> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/vegetarians> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 1.63 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 2.15 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/6> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_17992 ;
+    obo:HTO_0000602 obo:HTO_0000111 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/omnivores> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 2.33 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 2.49 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/7> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_26710 ;
+    obo:HTO_0000602 obo:HTO_0000113 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/vegans> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.210 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.47 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/8> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_26710 ;
+    obo:HTO_0000602 obo:HTO_0000113 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/vegetarians> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.211 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.62 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid34828985/result/9> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:34828985" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_26710 ;
+    obo:HTO_0000602 obo:HTO_0000113 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid34828985/group/omnivores> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid34828985> ;
+    obo:HTO_0000616 0.182 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.44 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "g/L" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "ascending method of limits with two-alternative forced choice" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    rdfs:comment "Group sizes are from the Methods text. The iron stimulus is printed as iron(II) sulphate heptahydrate." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35645524/result/10> a obo:HTO_0000439 ;
+    rdfs:label "PROP non-taster" ;
+    obo:HTO_0000093 "PMID:35645524" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35645524/group/mothers-of-children-without-early-childhood-caries> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35645524> ;
+    obo:HTO_0000616 8.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000624 "filter paper with about 1.6 mg PROP rated on the Labeled Magnitude Scale; super-taster above 60, non-taster below 12" ;
+    obo:HTO_0000627 obo:HTO_0000012 ;
+    dcterms:source <https://identifiers.org/pubmed:35645524> ;
+    rdfs:comment "Case-control design with 80 mothers per group fixed by the child's caries status; the pooled row is not a prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35645524> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35645524/result/11> a obo:HTO_0000439 ;
+    rdfs:label "PROP medium taster" ;
+    obo:HTO_0000093 "PMID:35645524" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35645524/group/mothers-of-children-without-early-childhood-caries> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35645524> ;
+    obo:HTO_0000616 34.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000624 "filter paper with about 1.6 mg PROP rated on the Labeled Magnitude Scale; super-taster above 60, non-taster below 12" ;
+    obo:HTO_0000627 obo:HTO_0000013 ;
+    dcterms:source <https://identifiers.org/pubmed:35645524> ;
+    rdfs:comment "Case-control design with 80 mothers per group fixed by the child's caries status; the pooled row is not a prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35645524> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35645524/result/12> a obo:HTO_0000439 ;
+    rdfs:label "PROP super-taster" ;
+    obo:HTO_0000093 "PMID:35645524" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35645524/group/mothers-of-children-without-early-childhood-caries> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35645524> ;
+    obo:HTO_0000616 38.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000624 "filter paper with about 1.6 mg PROP rated on the Labeled Magnitude Scale; super-taster above 60, non-taster below 12" ;
+    obo:HTO_0000627 obo:HTO_0000014 ;
+    dcterms:source <https://identifiers.org/pubmed:35645524> ;
+    rdfs:comment "Case-control design with 80 mothers per group fixed by the child's caries status; the pooled row is not a prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35645524> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35645524/result/4> a obo:HTO_0000439 ;
+    rdfs:label "PROP non-taster" ;
+    obo:HTO_0000093 "PMID:35645524" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35645524/group/all-mothers> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35645524> ;
+    obo:HTO_0000616 57.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000624 "filter paper with about 1.6 mg PROP rated on the Labeled Magnitude Scale; super-taster above 60, non-taster below 12" ;
+    obo:HTO_0000627 obo:HTO_0000012 ;
+    dcterms:source <https://identifiers.org/pubmed:35645524> ;
+    rdfs:comment "Case-control design with 80 mothers per group fixed by the child's caries status; the pooled row is not a prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35645524> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35645524/result/5> a obo:HTO_0000439 ;
+    rdfs:label "PROP medium taster" ;
+    obo:HTO_0000093 "PMID:35645524" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35645524/group/all-mothers> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35645524> ;
+    obo:HTO_0000616 59.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000624 "filter paper with about 1.6 mg PROP rated on the Labeled Magnitude Scale; super-taster above 60, non-taster below 12" ;
+    obo:HTO_0000627 obo:HTO_0000013 ;
+    dcterms:source <https://identifiers.org/pubmed:35645524> ;
+    rdfs:comment "Case-control design with 80 mothers per group fixed by the child's caries status; the pooled row is not a prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35645524> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35645524/result/6> a obo:HTO_0000439 ;
+    rdfs:label "PROP super-taster" ;
+    obo:HTO_0000093 "PMID:35645524" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35645524/group/all-mothers> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35645524> ;
+    obo:HTO_0000616 44.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000624 "filter paper with about 1.6 mg PROP rated on the Labeled Magnitude Scale; super-taster above 60, non-taster below 12" ;
+    obo:HTO_0000627 obo:HTO_0000014 ;
+    dcterms:source <https://identifiers.org/pubmed:35645524> ;
+    rdfs:comment "Case-control design with 80 mothers per group fixed by the child's caries status; the pooled row is not a prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35645524> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35645524/result/7> a obo:HTO_0000439 ;
+    rdfs:label "PROP non-taster" ;
+    obo:HTO_0000093 "PMID:35645524" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35645524/group/mothers-of-children-with-early-childhood-caries> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35645524> ;
+    obo:HTO_0000616 49.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000624 "filter paper with about 1.6 mg PROP rated on the Labeled Magnitude Scale; super-taster above 60, non-taster below 12" ;
+    obo:HTO_0000627 obo:HTO_0000012 ;
+    dcterms:source <https://identifiers.org/pubmed:35645524> ;
+    rdfs:comment "Case-control design with 80 mothers per group fixed by the child's caries status; the pooled row is not a prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35645524> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35645524/result/8> a obo:HTO_0000439 ;
+    rdfs:label "PROP medium taster" ;
+    obo:HTO_0000093 "PMID:35645524" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35645524/group/mothers-of-children-with-early-childhood-caries> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35645524> ;
+    obo:HTO_0000616 25.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000624 "filter paper with about 1.6 mg PROP rated on the Labeled Magnitude Scale; super-taster above 60, non-taster below 12" ;
+    obo:HTO_0000627 obo:HTO_0000013 ;
+    dcterms:source <https://identifiers.org/pubmed:35645524> ;
+    rdfs:comment "Case-control design with 80 mothers per group fixed by the child's caries status; the pooled row is not a prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35645524> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35645524/result/9> a obo:HTO_0000439 ;
+    rdfs:label "PROP super-taster" ;
+    obo:HTO_0000093 "PMID:35645524" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35645524/group/mothers-of-children-with-early-childhood-caries> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35645524> ;
+    obo:HTO_0000616 6.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 1" ;
+    obo:HTO_0000624 "filter paper with about 1.6 mg PROP rated on the Labeled Magnitude Scale; super-taster above 60, non-taster below 12" ;
+    obo:HTO_0000627 obo:HTO_0000014 ;
+    dcterms:source <https://identifiers.org/pubmed:35645524> ;
+    rdfs:comment "Case-control design with 80 mothers per group fixed by the child's caries status; the pooled row is not a prevalence." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35645524> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35807758/result/4> a obo:HTO_0000439 ;
+    rdfs:label "PROP taster" ;
+    obo:HTO_0000093 "PMID:35807758" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35807758/group/all-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35807758> ;
+    obo:HTO_0000616 49.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "PROP filter paper strip (20 µg/strip), yes/no response" ;
+    obo:HTO_0000627 obo:HTO_0000011 ;
+    dcterms:source <https://identifiers.org/pubmed:35807758> ;
+    rdfs:comment "Group sizes are from the Results text (101 children, 46 girls and 55 boys)." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35807758> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35807758/result/5> a obo:HTO_0000439 ;
+    rdfs:label "PROP non-taster" ;
+    obo:HTO_0000093 "PMID:35807758" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35807758/group/all-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35807758> ;
+    obo:HTO_0000616 52.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "PROP filter paper strip (20 µg/strip), yes/no response" ;
+    obo:HTO_0000627 obo:HTO_0000012 ;
+    dcterms:source <https://identifiers.org/pubmed:35807758> ;
+    rdfs:comment "Group sizes are from the Results text (101 children, 46 girls and 55 boys)." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35807758> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35807758/result/6> a obo:HTO_0000439 ;
+    rdfs:label "PROP taster" ;
+    obo:HTO_0000093 "PMID:35807758" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35807758/group/girls> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35807758> ;
+    obo:HTO_0000616 19.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "PROP filter paper strip (20 µg/strip), yes/no response" ;
+    obo:HTO_0000627 obo:HTO_0000011 ;
+    dcterms:source <https://identifiers.org/pubmed:35807758> ;
+    rdfs:comment "Group sizes are from the Results text (101 children, 46 girls and 55 boys)." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35807758> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35807758/result/7> a obo:HTO_0000439 ;
+    rdfs:label "PROP non-taster" ;
+    obo:HTO_0000093 "PMID:35807758" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35807758/group/girls> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35807758> ;
+    obo:HTO_0000616 27.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "PROP filter paper strip (20 µg/strip), yes/no response" ;
+    obo:HTO_0000627 obo:HTO_0000012 ;
+    dcterms:source <https://identifiers.org/pubmed:35807758> ;
+    rdfs:comment "Group sizes are from the Results text (101 children, 46 girls and 55 boys)." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35807758> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35807758/result/8> a obo:HTO_0000439 ;
+    rdfs:label "PROP taster" ;
+    obo:HTO_0000093 "PMID:35807758" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35807758/group/boys> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35807758> ;
+    obo:HTO_0000616 30.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "PROP filter paper strip (20 µg/strip), yes/no response" ;
+    obo:HTO_0000627 obo:HTO_0000011 ;
+    dcterms:source <https://identifiers.org/pubmed:35807758> ;
+    rdfs:comment "Group sizes are from the Results text (101 children, 46 girls and 55 boys)." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35807758> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid35807758/result/9> a obo:HTO_0000439 ;
+    rdfs:label "PROP non-taster" ;
+    obo:HTO_0000093 "PMID:35807758" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid35807758/group/boys> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid35807758> ;
+    obo:HTO_0000616 25.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "PROP filter paper strip (20 µg/strip), yes/no response" ;
+    obo:HTO_0000627 obo:HTO_0000012 ;
+    dcterms:source <https://identifiers.org/pubmed:35807758> ;
+    rdfs:comment "Group sizes are from the Results text (101 children, 46 girls and 55 boys)." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35807758> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid36387604/result/10> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:36387604" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid36387604/group/children-not-overweight-or-obese> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid36387604> ;
+    obo:HTO_0000616 1.23 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.11 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "mM" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "two-alternative forced-choice staircase" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:36387604> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:36387604> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid36387604/result/11> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:36387604" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid36387604/group/children-overweight-or-obese> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid36387604> ;
+    obo:HTO_0000616 1.23 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.96 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "mM" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "two-alternative forced-choice staircase" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:36387604> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:36387604> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid36387604/result/4> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:36387604" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid36387604/group/all-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid36387604> ;
+    obo:HTO_0000616 1.22 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.04 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "mM" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "two-alternative forced-choice staircase" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:36387604> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:36387604> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid36387604/result/5> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:36387604" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid36387604/group/boys> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid36387604> ;
+    obo:HTO_0000616 1.52 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.39 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "mM" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "two-alternative forced-choice staircase" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:36387604> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:36387604> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid36387604/result/6> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:36387604" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid36387604/group/girls> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid36387604> ;
+    obo:HTO_0000616 1.06 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.74 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "mM" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "two-alternative forced-choice staircase" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:36387604> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:36387604> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid36387604/result/7> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:36387604" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid36387604/group/malay-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid36387604> ;
+    obo:HTO_0000616 1.29 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.27 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "mM" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "two-alternative forced-choice staircase" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:36387604> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:36387604> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid36387604/result/8> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:36387604" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid36387604/group/chinese-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid36387604> ;
+    obo:HTO_0000616 1.24 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.85 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "mM" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "two-alternative forced-choice staircase" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:36387604> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:36387604> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid36387604/result/9> a obo:HTO_0000437 ;
+    obo:HTO_0000093 "PMID:36387604" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_64220 ;
+    obo:HTO_0000602 obo:HTO_0000115 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid36387604/group/indian-children> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid36387604> ;
+    obo:HTO_0000616 1.16 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 0.98 ;
+    obo:HTO_0000619 "SD" ;
+    obo:HTO_0000620 "mM" ;
+    obo:HTO_0000622 "Table 3" ;
+    obo:HTO_0000623 "aqueous solution" ;
+    obo:HTO_0000624 "two-alternative forced-choice staircase" ;
+    obo:HTO_0000628 "detection" ;
+    dcterms:source <https://identifiers.org/pubmed:36387604> ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:36387604> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/10> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000606 3.2 ;
+    obo:HTO_0000607 obo:UO_0000063 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/pav-pav> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 74.75 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 4.99 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "LMS (0-100)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 10 mL" ;
+    obo:HTO_0000624 "Labeled Magnitude Scale rating (three-solution test)" ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Superscript letters printed after the cell mark post-hoc groupings and are not part of the value." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/11> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000606 3.2 ;
+    obo:HTO_0000607 obo:UO_0000063 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/pav-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 64.63 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 3.40 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "LMS (0-100)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 10 mL" ;
+    obo:HTO_0000624 "Labeled Magnitude Scale rating (three-solution test)" ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Superscript letters printed after the cell mark post-hoc groupings and are not part of the value." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/12> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000606 3.2 ;
+    obo:HTO_0000607 obo:UO_0000063 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/avi-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 35.44 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 4.87 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "LMS (0-100)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 10 mL" ;
+    obo:HTO_0000624 "Labeled Magnitude Scale rating (three-solution test)" ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Superscript letters printed after the cell mark post-hoc groupings and are not part of the value." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/13> a obo:HTO_0000439 ;
+    rdfs:label "PROP super-taster" ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/pav-pav> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 10.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "three-solution test: PROP ratings compared with NaCl ratings" ;
+    obo:HTO_0000627 obo:HTO_0000014 ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Cell printed as ST/MT/NT counts; this row is one of its three numbers." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/14> a obo:HTO_0000439 ;
+    rdfs:label "PROP medium taster" ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/pav-pav> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 10.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "three-solution test: PROP ratings compared with NaCl ratings" ;
+    obo:HTO_0000627 obo:HTO_0000013 ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Cell printed as ST/MT/NT counts; this row is one of its three numbers." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/15> a obo:HTO_0000439 ;
+    rdfs:label "PROP non-taster" ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/pav-pav> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 0.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "three-solution test: PROP ratings compared with NaCl ratings" ;
+    obo:HTO_0000627 obo:HTO_0000012 ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Cell printed as ST/MT/NT counts; this row is one of its three numbers." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/16> a obo:HTO_0000439 ;
+    rdfs:label "PROP super-taster" ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/pav-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 6.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "three-solution test: PROP ratings compared with NaCl ratings" ;
+    obo:HTO_0000627 obo:HTO_0000014 ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Cell printed as ST/MT/NT counts; this row is one of its three numbers." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/17> a obo:HTO_0000439 ;
+    rdfs:label "PROP medium taster" ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/pav-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 35.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "three-solution test: PROP ratings compared with NaCl ratings" ;
+    obo:HTO_0000627 obo:HTO_0000013 ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Cell printed as ST/MT/NT counts; this row is one of its three numbers." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/18> a obo:HTO_0000439 ;
+    rdfs:label "PROP non-taster" ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/pav-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 2.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "three-solution test: PROP ratings compared with NaCl ratings" ;
+    obo:HTO_0000627 obo:HTO_0000012 ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Cell printed as ST/MT/NT counts; this row is one of its three numbers." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/19> a obo:HTO_0000439 ;
+    rdfs:label "PROP super-taster" ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/avi-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 0.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "three-solution test: PROP ratings compared with NaCl ratings" ;
+    obo:HTO_0000627 obo:HTO_0000014 ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Cell printed as ST/MT/NT counts; this row is one of its three numbers." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/20> a obo:HTO_0000439 ;
+    rdfs:label "PROP medium taster" ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/avi-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 6.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "three-solution test: PROP ratings compared with NaCl ratings" ;
+    obo:HTO_0000627 obo:HTO_0000013 ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Cell printed as ST/MT/NT counts; this row is one of its three numbers." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/21> a obo:HTO_0000439 ;
+    rdfs:label "PROP non-taster" ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/avi-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 15.0 ;
+    obo:HTO_0000617 "count" ;
+    obo:HTO_0000620 "participants" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000624 "three-solution test: PROP ratings compared with NaCl ratings" ;
+    obo:HTO_0000627 obo:HTO_0000012 ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Cell printed as ST/MT/NT counts; this row is one of its three numbers." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/4> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000606 0.032 ;
+    obo:HTO_0000607 obo:UO_0000063 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/pav-pav> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 10.25 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.59 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "LMS (0-100)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 10 mL" ;
+    obo:HTO_0000624 "Labeled Magnitude Scale rating (three-solution test)" ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Superscript letters printed after the cell mark post-hoc groupings and are not part of the value." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/5> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000606 0.032 ;
+    obo:HTO_0000607 obo:UO_0000063 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/pav-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 3.64 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.08 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "LMS (0-100)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 10 mL" ;
+    obo:HTO_0000624 "Labeled Magnitude Scale rating (three-solution test)" ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Superscript letters printed after the cell mark post-hoc groupings and are not part of the value." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/6> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000606 0.032 ;
+    obo:HTO_0000607 obo:UO_0000063 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/avi-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 1.4 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 1.55 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "LMS (0-100)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 10 mL" ;
+    obo:HTO_0000624 "Labeled Magnitude Scale rating (three-solution test)" ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Superscript letters printed after the cell mark post-hoc groupings and are not part of the value." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/7> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000606 0.32 ;
+    obo:HTO_0000607 obo:UO_0000063 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/pav-pav> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 42.95 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 3.98 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "LMS (0-100)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 10 mL" ;
+    obo:HTO_0000624 "Labeled Magnitude Scale rating (three-solution test)" ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Superscript letters printed after the cell mark post-hoc groupings and are not part of the value." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/8> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000606 0.32 ;
+    obo:HTO_0000607 obo:UO_0000063 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/pav-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 36.16 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 2.65 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "LMS (0-100)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 10 mL" ;
+    obo:HTO_0000624 "Labeled Magnitude Scale rating (three-solution test)" ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Superscript letters printed after the cell mark post-hoc groupings and are not part of the value." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid38213886/result/9> a obo:HTO_0000438 ;
+    obo:HTO_0000093 "PMID:38213886" ;
+    obo:HTO_0000094 obo:HTO_0000241 ;
+    obo:HTO_0000601 obo:CHEBI_8502 ;
+    obo:HTO_0000602 obo:HTO_0000114 ;
+    obo:HTO_0000606 0.32 ;
+    obo:HTO_0000607 obo:UO_0000063 ;
+    obo:HTO_0000614 <https://w3id.org/hto/data/study/pmid38213886/group/avi-avi> ;
+    obo:HTO_0000615 <https://w3id.org/hto/data/study/pmid38213886> ;
+    obo:HTO_0000616 6.47 ;
+    obo:HTO_0000617 "mean" ;
+    obo:HTO_0000618 3.79 ;
+    obo:HTO_0000619 "SE" ;
+    obo:HTO_0000620 "LMS (0-100)" ;
+    obo:HTO_0000622 "Table 2" ;
+    obo:HTO_0000623 "aqueous solution, 10 mL" ;
+    obo:HTO_0000624 "Labeled Magnitude Scale rating (three-solution test)" ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    rdfs:comment "Superscript letters printed after the cell mark post-hoc groupings and are not part of the value." ;
+    prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> ;
+    prov:wasGeneratedBy <https://w3id.org/hto/data/activity/published2rdf> .
+
+<https://w3id.org/hto/data/study/pmid17662150/diplotype/aa-pa> a obo:HTO_0000015 ;
+    rdfs:label "AA/PA" .
+
+<https://w3id.org/hto/data/study/pmid17662150/diplotype/av-aa> a obo:HTO_0000015 ;
+    rdfs:label "AV/AA" .
+
+<https://w3id.org/hto/data/study/pmid17662150/diplotype/av-av> a obo:HTO_0000015 ;
+    rdfs:label "AV/AV" .
+
+<https://w3id.org/hto/data/study/pmid17662150/diplotype/av-pa> a obo:HTO_0000015 ;
+    rdfs:label "AV/PA" .
+
+<https://w3id.org/hto/data/study/pmid17662150/diplotype/pa-pa> a obo:HTO_0000015 ;
+    rdfs:label "PA/PA" .
+
+<https://w3id.org/hto/data/study/pmid17662150/group/aa-pa> a obo:HTO_0000222 ;
+    rdfs:label "AA/PA" ;
+    obo:HTO_0000065 <https://w3id.org/hto/data/study/pmid17662150/diplotype/aa-pa> ;
+    obo:HTO_0000621 140 .
+
+<https://w3id.org/hto/data/study/pmid17662150/group/av-aa> a obo:HTO_0000222 ;
+    rdfs:label "AV/AA" ;
+    obo:HTO_0000065 <https://w3id.org/hto/data/study/pmid17662150/diplotype/av-aa> ;
+    obo:HTO_0000621 202 .
+
+<https://w3id.org/hto/data/study/pmid17662150/group/av-av> a obo:HTO_0000222 ;
+    rdfs:label "AV/AV" ;
+    obo:HTO_0000065 <https://w3id.org/hto/data/study/pmid17662150/diplotype/av-av> ;
+    obo:HTO_0000621 1202 .
+
+<https://w3id.org/hto/data/study/pmid17662150/group/av-pa> a obo:HTO_0000222 ;
+    rdfs:label "AV/PA" ;
+    obo:HTO_0000065 <https://w3id.org/hto/data/study/pmid17662150/diplotype/av-pa> ;
+    obo:HTO_0000621 1893 .
+
+<https://w3id.org/hto/data/study/pmid17662150/group/pa-pa> a obo:HTO_0000222 ;
+    rdfs:label "PA/PA" ;
+    obo:HTO_0000065 <https://w3id.org/hto/data/study/pmid17662150/diplotype/pa-pa> ;
+    obo:HTO_0000621 727 .
+
+<https://w3id.org/hto/data/study/pmid25634331/group/avi-avi> a obo:HTO_0000222 ;
+    rdfs:label "AVI/AVI" ;
+    obo:HTO_0000065 obo:HTO_0000039 ;
+    obo:HTO_0000621 453 .
+
+<https://w3id.org/hto/data/study/pmid25634331/group/participants-with-pav-or-avi-haplotypes-and-a-prop-rating> a obo:HTO_0000220 ;
+    rdfs:label "participants with PAV or AVI haplotypes and a PROP rating" ;
+    obo:HTO_0000621 1258 .
+
+<https://w3id.org/hto/data/study/pmid25634331/group/pav-avi> a obo:HTO_0000222 ;
+    rdfs:label "PAV/AVI" ;
+    obo:HTO_0000065 obo:HTO_0000038 ;
+    obo:HTO_0000621 583 .
+
+<https://w3id.org/hto/data/study/pmid25634331/group/pav-pav> a obo:HTO_0000222 ;
+    rdfs:label "PAV/PAV" ;
+    obo:HTO_0000065 obo:HTO_0000037 ;
+    obo:HTO_0000621 222 .
+
+<https://w3id.org/hto/data/study/pmid26562612/diplotype/pav-avi-or-avi-avi> a obo:HTO_0000015 ;
+    rdfs:label "PAV/AVI or AVI/AVI" .
+
+<https://w3id.org/hto/data/study/pmid26562612/group/pav-avi-or-avi-avi> a obo:HTO_0000222 ;
+    rdfs:label "PAV/AVI or AVI/AVI" ;
+    obo:HTO_0000065 <https://w3id.org/hto/data/study/pmid26562612/diplotype/pav-avi-or-avi-avi> ;
+    obo:HTO_0000621 167 .
+
+<https://w3id.org/hto/data/study/pmid26562612/group/pav-pav> a obo:HTO_0000222 ;
+    rdfs:label "PAV/PAV" ;
+    obo:HTO_0000065 obo:HTO_0000037 ;
+    obo:HTO_0000621 40 .
+
+<https://w3id.org/hto/data/study/pmid26633761/group/all-children> a obo:HTO_0000220 ;
+    rdfs:label "all children" ;
+    obo:HTO_0000621 216 .
+
+<https://w3id.org/hto/data/study/pmid26633761/group/boys> a obo:HTO_0000220 ;
+    rdfs:label "boys" .
+
+<https://w3id.org/hto/data/study/pmid26633761/group/girls> a obo:HTO_0000220 ;
+    rdfs:label "girls" .
+
+<https://w3id.org/hto/data/study/pmid30992699/group/italy-normal-weight-children> a obo:HTO_0000220 ;
+    rdfs:label "Italy, normal weight children" ;
+    obo:HTO_0000621 168 .
+
+<https://w3id.org/hto/data/study/pmid30992699/group/italy-obese-children> a obo:HTO_0000220 ;
+    rdfs:label "Italy, obese children" ;
+    obo:HTO_0000621 15 .
+
+<https://w3id.org/hto/data/study/pmid30992699/group/italy-overweight-children> a obo:HTO_0000220 ;
+    rdfs:label "Italy, overweight children" ;
+    obo:HTO_0000621 31 .
+
+<https://w3id.org/hto/data/study/pmid30992699/group/italy-underweight-children> a obo:HTO_0000220 ;
+    rdfs:label "Italy, underweight children" ;
+    obo:HTO_0000621 6 .
+
+<https://w3id.org/hto/data/study/pmid30992699/group/mexico-normal-weight-children> a obo:HTO_0000220 ;
+    rdfs:label "Mexico, normal weight children" ;
+    obo:HTO_0000621 131 .
+
+<https://w3id.org/hto/data/study/pmid30992699/group/mexico-obese-children> a obo:HTO_0000220 ;
+    rdfs:label "Mexico, obese children" ;
+    obo:HTO_0000621 46 .
+
+<https://w3id.org/hto/data/study/pmid30992699/group/mexico-overweight-children> a obo:HTO_0000220 ;
+    rdfs:label "Mexico, overweight children" ;
+    obo:HTO_0000621 47 .
+
+<https://w3id.org/hto/data/study/pmid30992699/group/saudi-arabia-normal-weight-children> a obo:HTO_0000220 ;
+    rdfs:label "Saudi Arabia, normal weight children" ;
+    obo:HTO_0000621 113 .
+
+<https://w3id.org/hto/data/study/pmid30992699/group/saudi-arabia-obese-children> a obo:HTO_0000220 ;
+    rdfs:label "Saudi Arabia, obese children" ;
+    obo:HTO_0000621 73 .
+
+<https://w3id.org/hto/data/study/pmid30992699/group/saudi-arabia-overweight-children> a obo:HTO_0000220 ;
+    rdfs:label "Saudi Arabia, overweight children" ;
+    obo:HTO_0000621 31 .
+
+<https://w3id.org/hto/data/study/pmid30992699/group/saudi-arabia-underweight-children> a obo:HTO_0000220 ;
+    rdfs:label "Saudi Arabia, underweight children" ;
+    obo:HTO_0000621 8 .
+
+<https://w3id.org/hto/data/study/pmid36387604/group/all-children> a obo:HTO_0000220 ;
+    rdfs:label "all children" ;
+    obo:HTO_0000621 140 .
+
+<https://w3id.org/hto/data/study/pmid36387604/group/boys> a obo:HTO_0000220 ;
+    rdfs:label "boys" ;
+    obo:HTO_0000621 50 .
+
+<https://w3id.org/hto/data/study/pmid36387604/group/children-not-overweight-or-obese> a obo:HTO_0000220 ;
+    rdfs:label "children not overweight or obese" ;
+    obo:HTO_0000621 89 .
+
+<https://w3id.org/hto/data/study/pmid36387604/group/children-overweight-or-obese> a obo:HTO_0000220 ;
+    rdfs:label "children overweight or obese" ;
+    obo:HTO_0000621 51 .
+
+<https://w3id.org/hto/data/study/pmid36387604/group/chinese-children> a obo:HTO_0000220 ;
+    rdfs:label "Chinese children" ;
+    obo:HTO_0000621 44 .
+
+<https://w3id.org/hto/data/study/pmid36387604/group/girls> a obo:HTO_0000220 ;
+    rdfs:label "girls" ;
+    obo:HTO_0000621 90 .
+
+<https://w3id.org/hto/data/study/pmid36387604/group/indian-children> a obo:HTO_0000220 ;
+    rdfs:label "Indian children" ;
+    obo:HTO_0000621 44 .
+
+<https://w3id.org/hto/data/study/pmid36387604/group/malay-children> a obo:HTO_0000220 ;
+    rdfs:label "Malay children" ;
+    obo:HTO_0000621 52 .
+
+<https://w3id.org/hto/data/study/pmid23401219> a obo:HTO_0000017 ;
+    rdfs:label "Burd C 2013, Obesity (Silver Spring)" ;
+    dcterms:source <https://identifiers.org/pubmed:23401219> ;
+    dcterms:spatial "USA" ;
+    rdfs:comment "120 children aged 4-6, New York City" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:23401219> .
+
+<https://w3id.org/hto/data/study/pmid23401219/group/all-children> a obo:HTO_0000220 ;
+    rdfs:label "all children" ;
+    obo:HTO_0000621 120 .
+
+<https://w3id.org/hto/data/study/pmid26562612> a obo:HTO_0000017 ;
+    rdfs:label "Adappa ND 2016, Int Forum Allergy Rhinol" ;
+    dcterms:source <https://identifiers.org/pubmed:26562612> ;
+    dcterms:spatial "USA" ;
+    rdfs:comment "207 patients undergoing surgery for chronic rhinosinusitis, Philadelphia" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:26562612> .
+
+<https://w3id.org/hto/data/study/pmid27120614> a obo:HTO_0000017 ;
+    rdfs:label "Low JY 2016, Nutrients" ;
+    dcterms:source <https://identifiers.org/pubmed:27120614> ;
+    dcterms:spatial "Australia" ;
+    rdfs:comment "60 adults aged 18-52, Melbourne" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:27120614> .
+
+<https://w3id.org/hto/data/study/pmid27120614/group/all-participants> a obo:HTO_0000220 ;
+    rdfs:label "all participants" ;
+    obo:HTO_0000621 60 .
+
+<https://w3id.org/hto/data/study/pmid31480416> a obo:HTO_0000017 ;
+    rdfs:label "Stoner L 2019, Nutrients" ;
+    dcterms:source <https://identifiers.org/pubmed:31480416> ;
+    dcterms:spatial "New Zealand" ;
+    rdfs:comment "342 children aged 8-10" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:31480416> .
+
+<https://w3id.org/hto/data/study/pmid31480416/group/all-children> a obo:HTO_0000220 ;
+    rdfs:label "all children" ;
+    obo:HTO_0000621 342 .
+
+<https://w3id.org/hto/data/study/pmid35807758/group/all-children> a obo:HTO_0000220 ;
+    rdfs:label "all children" ;
+    obo:HTO_0000621 101 .
+
+<https://w3id.org/hto/data/study/pmid35807758/group/boys> a obo:HTO_0000220 ;
+    rdfs:label "boys" ;
+    obo:HTO_0000621 55 .
+
+<https://w3id.org/hto/data/study/pmid35807758/group/girls> a obo:HTO_0000220 ;
+    rdfs:label "girls" ;
+    obo:HTO_0000621 46 .
+
+<https://w3id.org/hto/data/study/pmid26633761> a obo:HTO_0000017 ;
+    rdfs:label "Joseph PV 2016, Nurs Res" ;
+    dcterms:source <https://identifiers.org/pubmed:26633761> ;
+    dcterms:spatial "USA" ;
+    rdfs:comment "216 children aged 7-14 who completed the threshold task, Philadelphia" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:26633761> .
+
+<https://w3id.org/hto/data/study/pmid28465539/group/normal-weight> a obo:HTO_0000220 ;
+    rdfs:label "normal weight" ;
+    obo:HTO_0000621 60 .
+
+<https://w3id.org/hto/data/study/pmid28465539/group/obesity> a obo:HTO_0000220 ;
+    rdfs:label "obesity" ;
+    obo:HTO_0000621 50 .
+
+<https://w3id.org/hto/data/study/pmid35645524/group/all-mothers> a obo:HTO_0000220 ;
+    rdfs:label "all mothers" ;
+    obo:HTO_0000621 160 .
+
+<https://w3id.org/hto/data/study/pmid35645524/group/mothers-of-children-with-early-childhood-caries> a obo:HTO_0000220 ;
+    rdfs:label "mothers of children with early childhood caries" ;
+    obo:HTO_0000621 80 .
+
+<https://w3id.org/hto/data/study/pmid35645524/group/mothers-of-children-without-early-childhood-caries> a obo:HTO_0000220 ;
+    rdfs:label "mothers of children without early childhood caries" ;
+    obo:HTO_0000621 80 .
+
+<https://w3id.org/hto/data/study/pmid25634331> a obo:HTO_0000017 ;
+    rdfs:label "Fischer ME 2014, J Nutrigenet Nutrigenomics" ;
+    dcterms:source <https://identifiers.org/pubmed:25634331> ;
+    dcterms:spatial "USA" ;
+    rdfs:comment "adults aged 45 and over in the Beaver Dam Offspring Study, Wisconsin" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:25634331> .
+
+<https://w3id.org/hto/data/study/pmid17662150> a obo:HTO_0000017 ;
+    rdfs:label "Timpson NJ 2007, BMC Genet" ;
+    dcterms:source <https://identifiers.org/pubmed:17662150> ;
+    dcterms:spatial "United Kingdom" ;
+    rdfs:comment "children aged 10 in the Avon Longitudinal Study of Parents and Children" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:17662150> .
+
+<https://w3id.org/hto/data/study/pmid28465539> a obo:HTO_0000017 ;
+    rdfs:label "Carta G 2017, Sci Rep" ;
+    dcterms:source <https://identifiers.org/pubmed:28465539> ;
+    dcterms:spatial "Italy" ;
+    rdfs:comment "110 adults, 60 with normal weight and 50 with obesity, Cagliari" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:28465539> .
+
+<https://w3id.org/hto/data/study/pmid34828985/group/omnivores> a obo:HTO_0000220 ;
+    rdfs:label "omnivores" ;
+    obo:HTO_0000621 35 .
+
+<https://w3id.org/hto/data/study/pmid34828985/group/vegans> a obo:HTO_0000220 ;
+    rdfs:label "vegans" ;
+    obo:HTO_0000621 22 .
+
+<https://w3id.org/hto/data/study/pmid34828985/group/vegetarians> a obo:HTO_0000220 ;
+    rdfs:label "vegetarians" ;
+    obo:HTO_0000621 23 .
+
+<https://w3id.org/hto/data/study/pmid35807758> a obo:HTO_0000017 ;
+    rdfs:label "Sobek G 2022, Nutrients" ;
+    dcterms:source <https://identifiers.org/pubmed:35807758> ;
+    dcterms:spatial "Poland" ;
+    rdfs:comment "101 children aged 11-15 from one school, Podkarpackie Province" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35807758> .
+
+<https://w3id.org/hto/data/study/pmid38213886/group/avi-avi> a obo:HTO_0000222 ;
+    rdfs:label "AVI/AVI" ;
+    obo:HTO_0000065 obo:HTO_0000039 ;
+    obo:HTO_0000621 21 .
+
+<https://w3id.org/hto/data/study/pmid38213886/group/pav-avi> a obo:HTO_0000222 ;
+    rdfs:label "PAV/AVI" ;
+    obo:HTO_0000065 obo:HTO_0000038 ;
+    obo:HTO_0000621 43 .
+
+<https://w3id.org/hto/data/study/pmid38213886/group/pav-pav> a obo:HTO_0000222 ;
+    rdfs:label "PAV/PAV" ;
+    obo:HTO_0000065 obo:HTO_0000037 ;
+    obo:HTO_0000621 20 .
+
+<https://w3id.org/hto/data/study/pmid36387604> a obo:HTO_0000017 ;
+    rdfs:label "Lim SY 2022, Curr Res Food Sci" ;
+    dcterms:source <https://identifiers.org/pubmed:36387604> ;
+    dcterms:spatial "Malaysia" ;
+    rdfs:comment "140 primary-school children aged 9-11, Kuala Lumpur and suburbs" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:36387604> .
+
+<https://w3id.org/hto/data/study/pmid35645524> a obo:HTO_0000017 ;
+    rdfs:label "Nellamakkada K 2022, Int J Clin Pediatr Dent" ;
+    dcterms:source <https://identifiers.org/pubmed:35645524> ;
+    dcterms:spatial "India" ;
+    rdfs:comment "160 mothers aged 22-44 of preschool children, Bengaluru" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:35645524> .
+
+<https://w3id.org/hto/data/study/pmid29436203/group/all-participants> a obo:HTO_0000220 ;
+    rdfs:label "all participants" ;
+    obo:HTO_0000621 297 .
+
+<https://w3id.org/hto/data/study/pmid29436203/group/men> a obo:HTO_0000220 ;
+    rdfs:label "men" ;
+    obo:HTO_0000621 190 .
+
+<https://w3id.org/hto/data/study/pmid29436203/group/women> a obo:HTO_0000220 ;
+    rdfs:label "women" ;
+    obo:HTO_0000621 107 .
+
+<https://w3id.org/hto/data/study/pmid30992699> a obo:HTO_0000017 ;
+    rdfs:label "Ashi H 2019, Food Nutr Res" ;
+    dcterms:source <https://identifiers.org/pubmed:30992699> ;
+    dcterms:spatial "Italy; Mexico; Saudi Arabia" ;
+    rdfs:comment "669 schoolchildren aged 13-15: 220 Italian, 224 Mexican, 225 Saudi Arabian" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:30992699> .
+
+<https://w3id.org/hto/data/study/pmid34828985> a obo:HTO_0000017 ;
+    rdfs:label "Jalil Mozhdehi F 2021, Foods" ;
+    dcterms:source <https://identifiers.org/pubmed:34828985> ;
+    dcterms:spatial "New Zealand" ;
+    rdfs:comment "80 women aged 18-45: 22 vegan, 23 vegetarian, 35 omnivore, Dunedin" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:34828985> .
+
+<https://w3id.org/hto/data/study/pmid38213886> a obo:HTO_0000017 ;
+    rdfs:label "Naciri LC 2023, Comput Struct Biotechnol J" ;
+    dcterms:source <https://identifiers.org/pubmed:38213886> ;
+    dcterms:spatial "Italy" ;
+    rdfs:comment "84 adults aged 18-40, University of Cagliari" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:38213886> .
+
+<https://w3id.org/hto/data/study/pmid29436203> a obo:HTO_0000017 ;
+    rdfs:label "Hwang CS 2018, Yonsei Med J" ;
+    dcterms:source <https://identifiers.org/pubmed:29436203> ;
+    dcterms:spatial "South Korea" ;
+    rdfs:comment "297 patients aged 9-89 with self-reported normal taste, Seoul" ;
+    prov:wasDerivedFrom <https://identifiers.org/pubmed:29436203> .
 
 <https://w3id.org/hto/data/activity/published2rdf> a prov:Activity ;
     prov:wasAssociatedWith <https://orcid.org/0000-0001-8325-8848> .

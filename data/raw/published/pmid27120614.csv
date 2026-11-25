@@ -1,0 +1,5 @@
+# Low 2016, Table 5, sucrose row: detection and recognition thresholds in 60 adults, Melbourne.
+# printed holds the sucrose row up to and including the cell.
+group_label,group_kind,n,result_type,threshold_kind,quality,compound,concentration,concentration_unit,stimulus_form,agent,agent_condition,rule,taster_status,method,statistic,value,dispersion,dispersion_type,unit,locator,printed,checked,note
+all participants,population,60,threshold,detection,sweetness,sucrose,,,aqueous solution,,,,,"ascending series, three-alternative forced choice",mean,5.5,0.8,SE,mM,Table 5,Sucrose 5.5 ± 0.8,machine:2026-11-25,
+all participants,population,60,threshold,recognition,sweetness,sucrose,,,aqueous solution,,,,,"ascending series, three-alternative forced choice",mean,11.7,1.2,SE,mM,Table 5,Sucrose 5.5 ± 0.8 0.4–21.0 11.7 ± 1.2,machine:2026-11-25,

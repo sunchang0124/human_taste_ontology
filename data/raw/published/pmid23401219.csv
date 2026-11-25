@@ -1,0 +1,4 @@
+# Burd 2013, Results text: PROP tasters and non-tasters among New York City children aged 4-6.
+group_label,group_kind,n,result_type,threshold_kind,quality,compound,concentration,concentration_unit,stimulus_form,agent,agent_condition,rule,taster_status,method,statistic,value,dispersion,dispersion_type,unit,locator,printed,checked,note
+all children,population,120,status distribution,,,,,,,,,,PROP taster,"sip and spit of a 0.56 mmol/l PROP solution, forced choice",count,85,,,participants,"Results, first paragraph",tasters (n=85),machine:2026-11-25,
+all children,population,120,status distribution,,,,,,,,,,PROP non-taster,"sip and spit of a 0.56 mmol/l PROP solution, forced choice",count,35,,,participants,"Results, first paragraph",non-tasters (n=35),machine:2026-11-25,

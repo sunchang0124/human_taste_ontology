@@ -1,0 +1,6 @@
+# Joseph 2016, Results text: sucrose detection threshold of children aged 7-14, Philadelphia.
+# Tables 2 and 4 of the paper are images and were not read.
+group_label,group_kind,n,result_type,threshold_kind,quality,compound,concentration,concentration_unit,stimulus_form,agent,agent_condition,rule,taster_status,method,statistic,value,dispersion,dispersion_type,unit,locator,printed,checked,note
+all children,population,216,threshold,detection,sweetness,sucrose,,,aqueous solution,,,,,two-alternative forced-choice staircase,mean,12.0,,,mM,Results,"on average, 12.0 mM",machine:2026-11-25,Whether the average is arithmetic or geometric is not stated in the text.
+girls,population,,threshold,detection,sweetness,sucrose,,,aqueous solution,,,,,two-alternative forced-choice staircase,mean,10.5,8.6,SD,mM,Results,"M = 10.5, SD = 8.6 mM",machine:2026-11-25,
+boys,population,,threshold,detection,sweetness,sucrose,,,aqueous solution,,,,,two-alternative forced-choice staircase,mean,13.9,16.6,SD,mM,Results,"M =13.9, SD = 16.6 mM",machine:2026-11-25,

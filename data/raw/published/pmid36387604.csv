@@ -1,0 +1,11 @@
+# Lim 2022, Table 3: umami (MSG) detection threshold of children aged 9-11, Kuala Lumpur.
+# printed holds the row label, n and the cell.
+group_label,group_kind,n,result_type,threshold_kind,quality,compound,concentration,concentration_unit,stimulus_form,agent,agent_condition,rule,taster_status,method,statistic,value,dispersion,dispersion_type,unit,locator,printed,checked,note
+all children,population,140,threshold,detection,umami,monosodium glutamate,,,aqueous solution,,,,,two-alternative forced-choice staircase,mean,1.22,1.04,SD,mM,Table 3,Overall 140 1.22 ± 1.04,machine:2026-11-25,
+boys,population,50,threshold,detection,umami,monosodium glutamate,,,aqueous solution,,,,,two-alternative forced-choice staircase,mean,1.52,1.39,SD,mM,Table 3,Boys 50 1.52 ± 1.39,machine:2026-11-25,
+girls,population,90,threshold,detection,umami,monosodium glutamate,,,aqueous solution,,,,,two-alternative forced-choice staircase,mean,1.06,0.74,SD,mM,Table 3,Girls 90 1.06 ± 0.74,machine:2026-11-25,
+Malay children,population,52,threshold,detection,umami,monosodium glutamate,,,aqueous solution,,,,,two-alternative forced-choice staircase,mean,1.29,1.27,SD,mM,Table 3,Malay 52 1.29 ± 1.27,machine:2026-11-25,
+Chinese children,population,44,threshold,detection,umami,monosodium glutamate,,,aqueous solution,,,,,two-alternative forced-choice staircase,mean,1.24,0.85,SD,mM,Table 3,Chinese 44 1.24 ± 0.85,machine:2026-11-25,
+Indian children,population,44,threshold,detection,umami,monosodium glutamate,,,aqueous solution,,,,,two-alternative forced-choice staircase,mean,1.16,0.98,SD,mM,Table 3,Indian 44 1.16 ± 0.98,machine:2026-11-25,
+children not overweight or obese,population,89,threshold,detection,umami,monosodium glutamate,,,aqueous solution,,,,,two-alternative forced-choice staircase,mean,1.23,1.11,SD,mM,Table 3,Non-overweight/obese (non OW/OB) 89 1.23 ± 1.11,machine:2026-11-25,
+children overweight or obese,population,51,threshold,detection,umami,monosodium glutamate,,,aqueous solution,,,,,two-alternative forced-choice staircase,mean,1.23,0.96,SD,mM,Table 3,Overweight/obese (OW/OB) 51 1.23 ± 0.96,machine:2026-11-25,

@@ -1,0 +1,5 @@
+# Stoner 2019, Table 1: PROP tasters and non-tasters among New Zealand children aged 8-10.
+# Counts only: the table prints the non-taster percentage as (144), a misprint.
+group_label,group_kind,n,result_type,threshold_kind,quality,compound,concentration,concentration_unit,stimulus_form,agent,agent_condition,rule,taster_status,method,statistic,value,dispersion,dispersion_type,unit,locator,printed,checked,note
+all children,population,342,status distribution,,,,,,,,,,PROP taster,"PROP taste strip (3-5 mg), verbal response",count,140,,,participants,Table 1,342 (100) 140 (41) 202 (144),machine:2026-11-25,"Tasters and mild tasters were pooled by the authors. printed holds the table's n row: all, tasters, non-tasters."
+all children,population,342,status distribution,,,,,,,,,,PROP non-taster,"PROP taste strip (3-5 mg), verbal response",count,202,,,participants,Table 1,342 (100) 140 (41) 202 (144),machine:2026-11-25,"printed holds the table's n row: all, tasters, non-tasters; the percentage printed beside 202 is a misprint and is not recorded."

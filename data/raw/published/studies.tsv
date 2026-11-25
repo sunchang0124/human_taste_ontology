@@ -12,17 +12,17 @@ pmid	pmcid	doi	first_author	year	journal	country	population	n_total	access	statu
 40707491	PMC12289946	10.1038/s41538-025-00507-7	Mao Y	2025	NPJ Sci Food				bioc	pending	
 25381313	PMC4270254	10.1093/chemse/bju053	Mennella JA	2015	Chem Senses				pmc-html	pending	
 38147162	PMC10808002	10.1093/chemse/bjad052	Tansaraviput S	2024	Chem Senses				pmc-html	pending	
-28465539	PMC5431007	10.1038/s41598-017-01562-1	Carta G	2017	Sci Rep				bioc	pending	
-31480416	PMC6770641	10.3390/nu11092037	Stoner L	2019	Nutrients				bioc	pending	
-23401219	PMC3661723	10.1002/oby.20059	Burd C	2013	Obesity (Silver Spring)				bioc	pending	
-35807758	PMC9268619	10.3390/nu14132578	Sobek G	2022	Nutrients				bioc	pending	
-35645524	PMC9108853	10.5005/jp-journals-10005-2139	Nellamakkada K	2022	Int J Clin Pediatr Dent				bioc	pending	
-29436203	PMC5823837	10.3349/ymj.2018.59.2.325	Hwang CS	2018	Yonsei Med J				bioc	pending	
-30992699	PMC6451031	10.29219/fnr.v63.1682	Ashi H	2019	Food Nutr Res				bioc	pending	
-36387604	PMC9663310	10.1016/j.crfs.2022.11.006	Lim SY	2022	Curr Res Food Sci				bioc	pending	
-34828985	PMC8619387	10.3390/foods10112704	Jalil Mozhdehi F	2021	Foods				bioc	pending	
-27120614	PMC4848709	10.3390/nu8040241	Low JY	2016	Nutrients				bioc	pending	
-26633761	PMC4679349	10.1097/NNR.0000000000000138	Joseph PV	2016	Nurs Res				bioc	pending	
+28465539	PMC5431007	10.1038/s41598-017-01562-1	Carta G	2017	Sci Rep	Italy	110 adults, 60 with normal weight and 50 with obesity, Cagliari	110	bioc	curated	
+31480416	PMC6770641	10.3390/nu11092037	Stoner L	2019	Nutrients	New Zealand	342 children aged 8-10	342	bioc	curated	
+23401219	PMC3661723	10.1002/oby.20059	Burd C	2013	Obesity (Silver Spring)	USA	120 children aged 4-6, New York City	120	bioc	curated	
+35807758	PMC9268619	10.3390/nu14132578	Sobek G	2022	Nutrients	Poland	101 children aged 11-15 from one school, Podkarpackie Province	101	bioc	curated	
+35645524	PMC9108853	10.5005/jp-journals-10005-2139	Nellamakkada K	2022	Int J Clin Pediatr Dent	India	160 mothers aged 22-44 of preschool children, Bengaluru	160	bioc	curated	
+29436203	PMC5823837	10.3349/ymj.2018.59.2.325	Hwang CS	2018	Yonsei Med J	South Korea	297 patients aged 9-89 with self-reported normal taste, Seoul	297	bioc	curated	
+30992699	PMC6451031	10.29219/fnr.v63.1682	Ashi H	2019	Food Nutr Res	Italy; Mexico; Saudi Arabia	669 schoolchildren aged 13-15: 220 Italian, 224 Mexican, 225 Saudi Arabian	669	bioc	curated	
+36387604	PMC9663310	10.1016/j.crfs.2022.11.006	Lim SY	2022	Curr Res Food Sci	Malaysia	140 primary-school children aged 9-11, Kuala Lumpur and suburbs	140	bioc	curated	
+34828985	PMC8619387	10.3390/foods10112704	Jalil Mozhdehi F	2021	Foods	New Zealand	80 women aged 18-45: 22 vegan, 23 vegetarian, 35 omnivore, Dunedin	80	bioc	curated	
+27120614	PMC4848709	10.3390/nu8040241	Low JY	2016	Nutrients	Australia	60 adults aged 18-52, Melbourne	60	bioc	curated	
+26633761	PMC4679349	10.1097/NNR.0000000000000138	Joseph PV	2016	Nurs Res	USA	216 children aged 7-14 who completed the threshold task, Philadelphia	216	bioc	curated	
 15723792	PMC1400547	10.1016/j.cub.2005.01.047	Bufe B	2005	Curr Biol				pmc-html	figure-only	Per-diplotype values are given in figures only; no table or text states them (scouting, 2026-11-10).
 37242298	PMC10222862	10.3390/nu15102415	Aoki K	2023	Nutrients				bioc	figure-only	Per-diplotype values are given in figures only; the v1 re-annotation of this paper held no numbers and is retired.
 12595690		10.1126/science.1080190	Kim UK	2003	Science				publisher	no-full-text	No open full text.
