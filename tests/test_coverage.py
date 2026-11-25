@@ -89,3 +89,26 @@ def test_counts_on_a_small_sheet(tmp_path):
     assert c["counts"] == {"exact": 1, "related": 0, "broader": 2, "none": 3, "out of scope": 1}
     assert c["in_scope"] == 6 and c["papers"] == 2
     assert c["misses"][0] == ("soapy", 2, 2)      # descriptor, rows, papers — case-folded
+
+
+def test_a_taste_word_filed_under_aftertaste_is_broader_not_exact(tmp_path):
+    """Review finding I2: 'sweet' listed as an aftertaste is a sweet aftertaste,
+    which HTO covers only through the parent term aftertaste."""
+    pid = _rows(PAPERS)[0]["pmid"]
+    p = tmp_path / "d.tsv"
+    head = "pmid\tdescriptor\tlocator\tmodality\thto_term\tmatch\tnote\n"
+    p.write_text(head + f"{pid}\tsweet\tt1\taftertaste\t\tnone\t\n{pid}\tAcid\tt1\taftertaste\t\tnone\t\n"
+                        f"{pid}\tAftertaste\tt1\taftertaste\t\tnone\t\n{pid}\tsweet\tt1\ttaste\t\tnone\t\n")
+    cov.assign(p, ROOT / "hto.owl")
+    got = [(r["hto_term"], r["match"]) for r in cov.read(p)]
+    assert got == [("HTO:0000152", "broader"), ("HTO:0000152", "broader"), ("HTO:0000152", "exact"), ("HTO:0000111", "exact")]
+    assert all(r["note"] for r in cov.read(p)[:2])
+    assert cov.problems(p, PAPERS, ROOT / "hto.owl") == []
+    p.write_text(head + f"{pid}\tsweet\tt1\taftertaste\tHTO:0000111\texact\t\n")
+    assert any("aftertaste" in x for x in cov.problems(p, PAPERS, ROOT / "hto.owl"))
+
+
+def test_no_aftertaste_row_of_the_sheet_is_scored_as_a_basic_taste():
+    for r in _rows(SHEET):
+        if r["modality"] == "aftertaste" and r["match"] in ("exact", "related"):
+            assert r["hto_term"] == "HTO:0000152", r

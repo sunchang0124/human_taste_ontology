@@ -52,6 +52,7 @@ def test_comparison_md_is_current_and_shows_all_nine_rows():
     table = [l for l in text.splitlines() if l.startswith("| ")]
     assert sum(1 for l in table if not l.startswith("| Resource") and not l.startswith("|---")) >= 9
     assert "| **HTO (this work)** |" in text and "CC BY-NC-ND 4.0" in text
+    assert (ROOT / "paper" / "figures" / "comparison.tex").read_text() == cm.latex()
 
 
 def test_cq21_answer_file_is_the_query_output():

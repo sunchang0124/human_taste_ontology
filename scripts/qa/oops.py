@@ -5,8 +5,9 @@ Network step, not part of `make test`. The raw response is kept under
 docs/qa/oops/ with the date it was fetched; `report()` turns a saved response
 into the table in docs/qa/oops.md, so the report can be rebuilt offline.
 
-The creator's name is removed from the copy that is posted: it has no bearing
-on any pitfall and is the only personal detail in the file."""
+The creator's name and ORCID, the citation and the repository address are
+removed from the copy that is posted (the same function FOOPS! uploads use):
+they have no bearing on any pitfall."""
 from __future__ import annotations
 import argparse, datetime, pathlib, re, sys, urllib.request
 import rdflib
@@ -19,7 +20,9 @@ RAW = ROOT / "docs" / "qa" / "oops"
 
 
 def request_body(owl_text: str) -> bytes:
-    owl_text = re.sub(r"\s*<dcterms:creator>[^<]*</dcterms:creator>", "", owl_text)
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    from foops import without_personal_details
+    owl_text = without_personal_details(owl_text)
     assert "]]>" not in owl_text
     return ("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<OOPSRequest>\n<OntologyUrl></OntologyUrl>\n"
             f"<OntologyContent><![CDATA[{owl_text}]]></OntologyContent>\n"
@@ -108,12 +111,15 @@ def main() -> int:
         today = datetime.date.today().isoformat()
         n = len(list(RAW.glob("*.json"))) + 1
         run = {"label": a.label, "date": today}
+        import urllib.error
         try:
             response = fetch(owl)
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            # The service is often down; the report must say so, not stay silent.
+            response = None; run["unavailable"] = f"the service did not answer ({e})."
+        if response is not None:      # a response that does not parse is a defect here, not an outage
             (RAW / f"{n:02d}-{a.label}.xml").write_text(response)
             run["pitfalls"] = pitfalls(response)
-        except Exception as e:  # the service is often down; the report must say so, not stay silent
-            run["unavailable"] = f"the service did not answer ({e})."
         (RAW / f"{n:02d}-{a.label}.json").write_text(json.dumps(run, indent=1))
     (ROOT / "docs" / "qa" / "oops.md").write_text(report(load_runs(), version_of(owl), load_explained()))
     print("wrote docs/qa/oops.md")

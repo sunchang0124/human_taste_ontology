@@ -36,19 +36,22 @@ cov-papers	30	docs/evaluation/coverage.md	^(\d+) papers, \d+ descriptor rows
 cov-rows	818	docs/evaluation/coverage.md	^\d+ papers, (\d+) descriptor rows
 cov-out	634	docs/evaluation/coverage.md	(\d+) rows are out of scope
 cov-in	184	docs/evaluation/coverage.md	leaving (\d+) in-scope rows
-cov-exact	141	docs/evaluation/coverage.md	^\| exact \| (\d+) \|
-cov-exact-share	76.6%	docs/evaluation/coverage.md	^\| exact \| \d+ \| ([\d.]+%)
-cov-related	16	docs/evaluation/coverage.md	^\| related \| (\d+) \|
-cov-related-share	8.7%	docs/evaluation/coverage.md	^\| related \| \d+ \| ([\d.]+%)
-cov-broader	19	docs/evaluation/coverage.md	^\| broader \| (\d+) \|
-cov-broader-share	10.3%	docs/evaluation/coverage.md	^\| broader \| \d+ \| ([\d.]+%)
+cov-exact	129	docs/evaluation/coverage.md	^\| exact \| (\d+) \|
+cov-exact-share	70.1%	docs/evaluation/coverage.md	^\| exact \| \d+ \| ([\d.]+%)
+cov-related	14	docs/evaluation/coverage.md	^\| related \| (\d+) \|
+cov-related-share	7.6%	docs/evaluation/coverage.md	^\| related \| \d+ \| ([\d.]+%)
+cov-broader	33	docs/evaluation/coverage.md	^\| broader \| (\d+) \|
+cov-broader-share	17.9%	docs/evaluation/coverage.md	^\| broader \| \d+ \| ([\d.]+%)
 cov-none	8	docs/evaluation/coverage.md	^\| none \| (\d+) \|
 cov-none-share	4.3%	docs/evaluation/coverage.md	^\| none \| \d+ \| ([\d.]+%)
-cov-label	50	docs/evaluation/coverage.md	(\d+) of the \d+ exact matches hold on HTO's labels
-cov-label-share	27.2%	docs/evaluation/coverage.md	labels alone \(([\d.]+%) of in-scope rows\)
+cov-label	49	docs/evaluation/coverage.md	(\d+) of the \d+ exact matches hold on HTO's labels
+cov-label-share	26.6%	docs/evaluation/coverage.md	labels alone \(([\d.]+%) of in-scope rows\)
 quality-classes	36	docs/evaluation/comparison.md	(\d+) classes under perceptual taste quality
 receptor-claims	931	docs/evaluation/comparison.md	(\d+) receptor claims in the tastant graph
 percept-assertions	70	docs/evaluation/comparison.md	(\d+) taste percept assertions
 claims-total	5765	docs/evaluation/comparison.md	\d+ of (\d+) claims carry
 competency-questions	24	glob:queries/cq*.rq	count
 cq21-rows	19	docs/evaluation/cq21.md	^(\d+) rows: group results
+compounds-tasted	4057	docs/qa/metrics.md	\|   with a taste or taste absence claim \| (\d+)
+compounds-acting	720	docs/qa/metrics.md	\|   with a receptor claim \| (\d+)
+compounds-both	78	docs/qa/metrics.md	\|   with both \| (\d+)

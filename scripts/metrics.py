@@ -46,7 +46,11 @@ def main(out: pathlib.Path) -> int:
         compounds = set(kg.objects(None, P("0000601")))
         chebi = sum(1 for c in compounds if str(c).startswith("http://purl.obolibrary.org/obo/CHEBI_"))
         pubchem = sum(1 for c in compounds if "pubchem.compound" in str(c))
-        kg_rows = [("compounds (distinct nodes)", len(compounds)), ("  resolved to ChEBI", chebi),
+        tasted = {c for t in ("0000430", "0000432") for s in kg.subjects(RDF.type, P(t)) for c in kg.objects(s, P("0000601"))}
+        acting = {c for s in kg.subjects(P("0000609"), None) for c in kg.objects(s, P("0000601"))}
+        kg_rows = [("compounds (distinct nodes)", len(compounds)),
+                   ("  with a taste or taste absence claim", len(tasted)), ("  with a receptor claim", len(acting)),
+                   ("  with both", len(tasted & acting)), ("  resolved to ChEBI", chebi),
                    ("  PubChem only", pubchem), ("  local or ChEMBL-only nodes", len(compounds) - chebi - pubchem),
                    ("tastant taste claims", len(set(kg.subjects(RDF.type, P("0000430"))))),
                    ("tastant taste absence claims", len(set(kg.subjects(RDF.type, P("0000432"))))),

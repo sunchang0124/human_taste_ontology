@@ -3,7 +3,7 @@
 \paragraph{Competency questions.} All \num{competency-questions} competency questions run in the test suite against the
 built ontology and graphs, each with an assertion about the shape of its result (required columns, non-empty where
 data exists, specific expected rows for the seed data). Three quality-control queries must return nothing: terms
-without a label or definition, orphan classes, and classes that are also individuals.
+without a label, orphan classes, and classes that are also individuals; definitions are enforced by the ROBOT report.
 
 \paragraph{The chain on real data.} Table~\ref{tab:cq21} is the output of cq21 (Listing~\ref{lst:cq21}), restricted to
 rows that report a mean; the full answer has \num{cq21-rows} rows. PROP and PTC enter through receptor activation claims
@@ -28,22 +28,24 @@ of the Java virtual machine.
 
 \paragraph{FAIR assessment.} We ran FOOPS!~\cite{foops}, which scores an ontology against tests grouped by the FAIR
 principles~\cite{fair}. The first run scored \num{foops-before}: the ontology header lacked a licence in the form the
-tool reads, version information, dates, a preferred namespace and a citation. After adding them the score is
-\num{foops-after} on the uploaded file. The remaining failures have three causes. Tests that need the ontology online
-(content negotiation, HTML documentation, registry entries) cannot pass on an uploaded file. The author tests fail
-because we removed the author's name from the uploaded copy. And the tool counts a term as described only if it has
-\texttt{rdfs:comment} or \texttt{skos:definition}, whereas HTO follows the OBO convention and gives every definition
-as \texttt{IAO:0000115}. We also intended to report the OOPS! pitfall scan~\cite{oops}; the service was unavailable
+tool reads, version information, dates and a preferred namespace. After adding them the score is
+\num{foops-after} on the uploaded file. The remaining failures have three causes. The author, publisher and citation
+tests fail because we removed those fields, which identify the author, from the uploaded copy; they are in the
+released file. A DOI, a logo and a status are not in the header. And the tool counts a term as described only if it
+has \texttt{rdfs:comment} or \texttt{skos:definition}, whereas HTO follows the OBO convention and gives every
+definition as \texttt{IAO:0000115}. The tests that need the ontology online are not part of this run. We also intended to report the OOPS! pitfall scan~\cite{oops}; the service was unavailable
 when this paper was prepared, and we report no result for it.
 
 \paragraph{Literature coverage.} To measure the lexicon against usage, we selected sensory papers by a rule fixed in
 advance: a PubMed query for descriptive sensory analysis of taste, 2021--2026, open access, newest first, and the
 first \num{cov-papers} papers whose full text has a table of attributes that names at least two basic tastes. From each
-paper every descriptor of its attribute table was entered as printed (\num{cov-rows} rows), and each string was
-confirmed by program to occur in the paper's text. \num{cov-out} rows are outside HTO's scope: aromas, retronasal
+paper the descriptors of its attribute table were entered as printed (\num{cov-rows} rows; one paper's group suffixes
+were removed and one scoresheet was reduced to its scored attributes), and each string was confirmed to occur in the
+paper's table text. The selection and extraction were run once and are recorded with the data; the scoring is
+re-run by the build. \num{cov-out} rows are outside HTO's scope: aromas, retronasal
 flavour notes, textures and appearance. Of the \num{cov-in} in-scope rows, \num{cov-exact} (\num{cov-exact-share}) equal an
 HTO label or exact synonym, \num{cov-related} (\num{cov-related-share}) equal a related synonym such as ``acid'' for
-sourness, \num{cov-broader} (\num{cov-broader-share}) are covered only by a broader term, and \num{cov-none}
+sourness, \num{cov-broader} (\num{cov-broader-share}) are covered only by a broader term (among them every taste word that a paper files under aftertaste), and \num{cov-none}
 (\num{cov-none-share}) have no term.
 
 These shares need a caveat that the study itself produced. HTO's labels are nouns (``bitterness''), and the papers

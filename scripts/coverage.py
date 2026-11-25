@@ -70,6 +70,24 @@ def match_exact(descriptor: str, lex: dict[str, str]) -> str | None:
     return lex.get(norm(descriptor))
 
 
+AFTERTASTE = "HTO:0000152"
+AFTERTASTE_NOTE = "a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only"
+
+
+def score(row: dict, lex: dict[str, str], rel: dict[str, str]) -> tuple[str, str] | None:
+    """(term, match) that the lexicon fixes for this row, or None when it fixes
+    nothing. A taste word filed under aftertaste ("sweet" as an aftertaste) is
+    a sweet aftertaste, not sweetness: HTO covers it only by the parent term."""
+    term = match_exact(row["descriptor"], lex); near = match_exact(row["descriptor"], rel)
+    if row["modality"] == "aftertaste" and (term or near) and term != AFTERTASTE:
+        return AFTERTASTE, "broader"
+    if term:
+        return term, "exact"
+    if near:
+        return near, "related"
+    return None
+
+
 def read(path: pathlib.Path) -> list[dict]:
     with open(path, newline="") as fh:
         return list(csv.DictReader(fh, delimiter="\t"))
@@ -89,11 +107,12 @@ def assign(path: pathlib.Path, owl: pathlib.Path) -> int:
     for r in rows:
         if r["match"] == "out of scope":
             continue
-        term = match_exact(r["descriptor"], lex); near = match_exact(r["descriptor"], rel)
-        new = ((term, "exact") if term else (near, "related") if near
-               else ("", "none") if r["match"] in ("exact", "related") else (r["hto_term"], r["match"]))
+        fixed = score(r, lex, rel)
+        new = fixed or (("", "none") if r["match"] in ("exact", "related") else (r["hto_term"], r["match"]))
         if (r["hto_term"], r["match"]) != new:
             r["hto_term"], r["match"] = new; changed += 1
+        if fixed == (AFTERTASTE, "broader") and AFTERTASTE_NOTE not in r["note"]:
+            r["note"] = AFTERTASTE_NOTE + ("; " + r["note"] if r["note"].strip() else "")
     write(path, rows)
     return changed
 
@@ -113,16 +132,17 @@ def problems(path: pathlib.Path, papers: pathlib.Path, owl: pathlib.Path) -> lis
         if key in seen:
             out.append(f"{where}: listed twice for paper {r['pmid']} and modality {r['modality']}")
         seen.add(key)
-        term = match_exact(r["descriptor"], lex)
-        if r["match"] == "exact" and term != r["hto_term"]:
-            out.append(f"{where}: marked exact for {r['hto_term']}, but the lexicon gives {term}")
-        if r["match"] in ("none", "broader", "related") and term:
-            out.append(f"{where}: has an exact match ({term}) but is marked {r['match']}")
-        near = match_exact(r["descriptor"], rel)
-        if r["match"] == "related" and near != r["hto_term"]:
-            out.append(f"{where}: marked related for {r['hto_term']}, but the related synonyms give {near}")
-        if r["match"] in ("none", "broader") and near and not term:
-            out.append(f"{where}: is a related synonym of {near} but is marked {r['match']}")
+        fixed = score(r, lex, rel) if r["match"] != "out of scope" else None   # scope is decided before matching
+        if r["match"] == "out of scope":
+            pass
+        elif fixed == (AFTERTASTE, "broader") and (r["hto_term"], r["match"]) != fixed:
+            out.append(f"{where}: a taste word filed under aftertaste is broader -> {AFTERTASTE}, not {r['match']} {r['hto_term']}")
+        elif fixed and fixed[1] == "exact" and (r["hto_term"], r["match"]) != fixed:
+            out.append(f"{where}: has an exact match ({fixed[0]}) but is marked {r['match']} {r['hto_term']}".rstrip())
+        elif fixed and fixed[1] == "related" and (r["hto_term"], r["match"]) != fixed:
+            out.append(f"{where}: is a related synonym of {fixed[0]} but is marked {r['match']} {r['hto_term']}".rstrip())
+        elif not fixed and r["match"] in ("exact", "related"):
+            out.append(f"{where}: marked {r['match']} for {r['hto_term']}, but the lexicon gives no match")
         if r["match"] == "broader" and r["hto_term"] not in known:
             out.append(f"{where}: broader term {r['hto_term']} is not an HTO taste quality")
         if r["match"] == "broader" and not r["note"].strip():

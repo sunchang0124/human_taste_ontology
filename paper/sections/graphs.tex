@@ -10,8 +10,8 @@ different licences, kept apart so that either can be withdrawn alone.
 \paragraph{Taste claims.} ChemTastesDB~\cite{chemtastesdb} version 2.1 assigns taste descriptors to its molecules.
 Each descriptor was mapped by hand to an HTO quality, and each compound--quality pair became one claim:
 \num{taste-claims} tastant taste claims and \num{absence-claims} absence claims (from descriptors such as ``tasteless''
-and ``non-bitter''). Compounds were resolved to identifiers through PubChem: of \num{compounds} distinct compound
-nodes, \num{compounds-chebi} carry a ChEBI identifier, \num{compounds-pubchem} a PubChem identifier only, and the rest a
+and ``non-bitter''). They concern \num{compounds-tasted} compounds. Compounds were resolved to identifiers through PubChem; of the
+\num{compounds} distinct compound nodes of the whole tastant graph, \num{compounds-chebi} carry a ChEBI identifier, \num{compounds-pubchem} a PubChem identifier only, and the rest a
 local or ChEMBL identifier. The database's structures carry no stereochemistry, so records were merged into one node
 only where PubChem's record is stereochemically defined; the conversion report lists every merged node whose
 records disagree on taste.
@@ -20,7 +20,8 @@ records disagree on taste.
 targets among the \num{receptor-genes} receptor genes HTO imports. Each interaction became a receptor activation,
 inhibition or ligand claim with the action, the potency value and its measure, the source record and, where given,
 the PubMed identifier: \num{activation-claims} activation claims, \num{inhibition-claims} inhibition claims and
-\num{ligand-claims} with unstated direction, from \num{pubmed-sources} distinct PubMed sources. Coverage is uneven and
+\num{ligand-claims} with unstated direction, for \num{compounds-acting} compounds (\num{compounds-both} of which also have a taste claim), from
+\num{pubmed-sources} distinct PubMed sources. Coverage is uneven and
 reflects what pharmacologists have assayed: TAS2R8 and TAS2R14 have \num{tas2r8-claims} and \num{tas2r14-claims} claims,
 TAS2R38 has \num{tas2r38-claims}.
 
@@ -28,7 +29,7 @@ TAS2R38 has \num{tas2r38-claims}.
 The perception graph answers ``what did people report''. It is curated from the literature, and its construction is
 the part of this work we expect to be most reusable.
 
-\paragraph{Corpus.} The design named four well-known papers as the core of this graph. None could be used: two print
+\paragraph{Corpus.} The design named four papers as the core of this graph. None could be used: two print
 their per-genotype values only in figures, and two have no open full text. A scouting pass over open-access full
 texts then identified \num{studies-curated} papers that state group-level numbers in a table or in running text: studies
 of PROP or PTC perception by \textit{TAS2R38} genotype, studies of mixtures, and studies of taster status and

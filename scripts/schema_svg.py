@@ -33,7 +33,7 @@ EDGES = [
     ("group result claim", "taster group", "reported for group"),
     ("group result claim", "published study report", "reported in study"),
     ("group result claim", "evidence type", "has evidence type"),
-    ("taster group", "TAS2R38 diplotype", "group defined by diplotype"),
+    ("taster group", "TAS2R38 diplotype", "has diplotype"),
 ]
 FILL = {"claim": "#fdf1d6", "term": "#e3eefb", "imported": "#eeeeee"}
 

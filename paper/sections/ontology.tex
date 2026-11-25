@@ -7,10 +7,12 @@ Classification uses the ELK reasoner~\cite{elk}. Imported terms are extracted fr
 their own IRIs: ChEBI~\cite{chebi} for chemical entities, FoodOn~\cite{foodon} for foods, PATO~\cite{pato} for the
 parent of all qualities, GO for perception processes, ECO~\cite{eco} for evidence, and OBI, IAO, UO, UBERON, CL, HP,
 OBA and SO for the rest; receptor genes are HGNC identifiers. Mappings to PATO, ChEBI, GO, OBA, NCIT and ECO are
-published as SSSOM sets~\cite{sssom}, not as equivalence axioms: HTO's \emph{bitterness} is a percept and PATO's
-\emph{bitter} a quality of a substance, and an equivalence would merge the two.
+published as SSSOM sets~\cite{sssom}, not as equivalence axioms, so that a user can accept or reject each one;
+\emph{bitterness} has an exact match in PATO's \emph{bitter}, the only basic taste PATO defines.
 
-\paragraph{Qualities.} The quality hierarchy has \num{quality-classes} classes under \emph{perceptual taste quality}.
+\paragraph{Qualities.} The quality hierarchy has \num{quality-classes} classes under \emph{perceptual taste quality}, a
+quality of a material entity that is realised when a person tastes it, placed under PATO's \emph{physical object
+quality}.
 \emph{Basic taste qualities} are sweetness, sourness, saltiness, bitterness and umami. \emph{Candidate taste
 qualities} (fattiness, kokumi, metallic, calcium, starchy and alkaline taste) are kept apart because their status as
 tastes is not settled. \emph{Chemesthetic qualities} (astringency, pungency, cooling, warming, tingling, numbing,

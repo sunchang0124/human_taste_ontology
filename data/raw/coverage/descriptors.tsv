@@ -298,10 +298,10 @@ pmid	descriptor	locator	modality	hto_term	match	note
 40422893	fatty	metabolites-15-00317-t001	mouthfeel		out of scope	"tactile mouthfeel; printed as ""fatty-mf""; the suffix is the paper's attribute group"
 40422893	astringent	metabolites-15-00317-t001	mouthfeel	HTO:0000141	exact	"printed as ""astringent-mf""; the suffix is the paper's attribute group"
 40422893	intensity	metabolites-15-00317-t001	aftertaste		out of scope	"overall intensity, not a quality; printed as ""intensity-at""; the suffix is the paper's attribute group"
-40422893	sweet	metabolites-15-00317-t001	aftertaste	HTO:0000111	exact	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""sweet-at""; the suffix is the paper's attribute group"
-40422893	salt	metabolites-15-00317-t001	aftertaste	HTO:0000113	related	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""salt-at""; the suffix is the paper's attribute group"
-40422893	bitter	metabolites-15-00317-t001	aftertaste	HTO:0000114	exact	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""bitter-at""; the suffix is the paper's attribute group"
-40422893	sour	metabolites-15-00317-t001	aftertaste	HTO:0000112	exact	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""sour-at""; the suffix is the paper's attribute group"
+40422893	sweet	metabolites-15-00317-t001	aftertaste	HTO:0000152	broader	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""sweet-at""; the suffix is the paper's attribute group"
+40422893	salt	metabolites-15-00317-t001	aftertaste	HTO:0000152	broader	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""salt-at""; the suffix is the paper's attribute group"
+40422893	bitter	metabolites-15-00317-t001	aftertaste	HTO:0000152	broader	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""bitter-at""; the suffix is the paper's attribute group"
+40422893	sour	metabolites-15-00317-t001	aftertaste	HTO:0000152	broader	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""sour-at""; the suffix is the paper's attribute group"
 40422893	length	metabolites-15-00317-t001	aftertaste	HTO:0000152	broader	"duration of aftertaste; HTO has aftertaste but no persistence term; printed as ""length-at""; the suffix is the paper's attribute group"
 40422893	mouthcoating	metabolites-15-00317-t001	mouthfeel		out of scope	"tactile mouthfeel; printed as ""mouthcoating-af""; the suffix is the paper's attribute group"
 40361592	Crust	foods-14-01509-t001	appearance		out of scope	appearance
@@ -367,12 +367,12 @@ pmid	descriptor	locator	modality	hto_term	match	note
 39456388	Thickness	foods-13-03326-t005	mouthfeel		out of scope	tactile mouthfeel
 39456388	Spiciness	foods-13-03326-t005	mouthfeel	HTO:0000142	related	
 39456388	Astringent	foods-13-03326-t005	mouthfeel	HTO:0000141	exact	
-39456388	Sweet	foods-13-03326-t005	aftertaste	HTO:0000111	exact	
-39456388	Sour	foods-13-03326-t005	aftertaste	HTO:0000112	exact	
-39456388	Bitter	foods-13-03326-t005	aftertaste	HTO:0000114	exact	
-39456388	Salty	foods-13-03326-t005	aftertaste	HTO:0000113	exact	
-39456388	Umami	foods-13-03326-t005	aftertaste	HTO:0000115	exact	
-39456388	Savory	foods-13-03326-t005	aftertaste	HTO:0000115	related	
+39456388	Sweet	foods-13-03326-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+39456388	Sour	foods-13-03326-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+39456388	Bitter	foods-13-03326-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+39456388	Salty	foods-13-03326-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+39456388	Umami	foods-13-03326-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+39456388	Savory	foods-13-03326-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
 39456388	Tingling	foods-13-03326-t005	mouthfeel	HTO:0000144	exact	
 39456388	Stinging	foods-13-03326-t005	mouthfeel		none	
 39456331	Fruity	foods-13-03269-t001	aroma		out of scope	aroma
@@ -732,9 +732,9 @@ pmid	descriptor	locator	modality	hto_term	match	note
 35682992	bitterness	ijms-23-06313-t005	flavour	HTO:0000114	exact	
 35682992	musty	ijms-23-06313-t005	flavour		out of scope	flavour note
 35682992	floral	ijms-23-06313-t005	flavour		out of scope	flavour note
-35682992	bitter	ijms-23-06313-t005	aftertaste	HTO:0000114	exact	
-35682992	sweet	ijms-23-06313-t005	aftertaste	HTO:0000111	exact	
-35682992	metallic	ijms-23-06313-t005	aftertaste	HTO:0000123	exact	
+35682992	bitter	ijms-23-06313-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+35682992	sweet	ijms-23-06313-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+35682992	metallic	ijms-23-06313-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
 35454661	Overall intensity	foods-11-01074-t0A1	aroma		out of scope	aroma
 35454661	Animal/barn	foods-11-01074-t0A1	aroma		out of scope	aroma
 35454661	Metallic	foods-11-01074-t0A1	aroma		out of scope	aroma
@@ -800,7 +800,7 @@ pmid	descriptor	locator	modality	hto_term	match	note
 36249348	Cartilaginous	Tab3	texture		out of scope	texture
 36249348	Hard	Tab3	texture		out of scope	texture
 36249348	Toothstick	Tab3	aftertaste		out of scope	tactile residue
-36249348	Bitter	Tab3	aftertaste	HTO:0000114	exact	
+36249348	Bitter	Tab3	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
 36249348	Mineral	Tab3	aftertaste		none	
 35011238	Fresh odor	molecules-27-00005-t002	aroma		out of scope	aroma
 35011238	Natural basil odor	molecules-27-00005-t002	aroma		out of scope	aroma

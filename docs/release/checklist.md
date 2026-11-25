@@ -51,6 +51,8 @@ File this early: a w3id.org maintainer has to merge it, which can take days.
 - [ ] `git tag -a v2.0.0 -m "HTO 2.0.0 (2026-12-01)" && git push origin v2.0.0`
 - [ ] On GitHub: Releases → Draft a new release → choose tag `v2.0.0` → Publish.
       Zenodo archives it automatically, using `.zenodo.json`.
+- [ ] Check the versioned address now works:
+      `curl -sIL https://w3id.org/hto/2026-12-01/hto.owl | grep -i location` (it needs the tag, so it fails before this step).
 - [ ] Copy the DOI Zenodo shows (use the "all versions" DOI) and give it to
       Claude: it goes into `CITATION.cff`, `README.md` and the paper.
 
@@ -67,6 +69,21 @@ File this early: a w3id.org maintainer has to merge it, which can take days.
 
 - [ ] 10 Dec: submit title and abstract on EasyChair (text in `paper/`).
 - [ ] 17 Dec: submit the PDF.
+
+## Decisions the review left for you
+
+- [ ] `mappings/hto-pato.sssom.tsv` maps HTO bitterness to PATO bitter as an **exact** match, and HTO's root quality
+      is a PATO quality of the tasted thing. The paper now says exactly that. If you want HTO to mean "the percept, not a
+      property of the substance", the mapping should become a close match and the root definition should change.
+- [ ] Pages will publish `docs/kg/chemtastesdb-licence-email.md`, which contains the ChemTastesDB maintainer's email
+      address, and `docs/superpowers/plans/2026-09-17-hto.md`, which still contains the ten wrong PubMed identifiers
+      (kept as history). Move or remove them before step 2 if you do not want them on the site.
+- [ ] `.zenodo.json` fixes version 2.0.0 and the date 2026-12-01; change both before any later release.
+- [ ] `SUSTAINABILITY.md` says the repository is public. It already is on GitHub (the `main` branch); the new work is not
+      there until step 1.
+- [ ] Redirects send RDF clients to raw GitHub files (served as plain text). GitHub Pages could serve
+      `docs/widoco/ontology.owl` with a proper RDF media type instead; worth changing before the w3id pull request if
+      you want a better FAIR score.
 
 ## Still open from earlier
 

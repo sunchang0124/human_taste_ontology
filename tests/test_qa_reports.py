@@ -40,7 +40,7 @@ def test_an_important_pitfall_needs_a_written_decision_and_a_minor_one_does_not(
 
 
 def test_oops_request_does_not_carry_the_creator_name():
-    body = oops.request_body("<a>\n  <dcterms:creator>Some Person</dcterms:creator>\n  <b/></a>").decode()
+    body = oops.request_body("<a>\n  <dc:creator>Some Person</dc:creator>\n  <b/></a>").decode()
     assert "Some Person" not in body and "<b/>" in body and "<OutputFormat>RDF/XML</OutputFormat>" in body
 
 
@@ -80,3 +80,20 @@ def test_reasoning_report_states_runs_machine_and_axioms():
     text = reasoning.report([1.0, 2.0, 4.0], VERSION, "test machine", "2026-11-25", 428)
     assert "| 2.00 | 1.00 | 4.00 |" in text and "3 runs" in text and "428 logical axioms" in text and "test machine" in text
     assert "(0 logical axioms)" not in (ROOT / "docs" / "qa" / "reasoning.md").read_text()
+
+
+def test_no_upload_to_either_service_carries_personal_details_of_the_real_ontology():
+    """Review finding C3: the OOPS! request stripped only an old form of the
+    creator annotation and sent the name and ORCID in the current header."""
+    owl = (ROOT / "hto.owl").read_text()
+    assert "orcid.org" in owl and "Chang" in owl          # the header does carry them
+    for body in (oops.request_body(owl).decode(), foops.without_personal_details(owl)):
+        for needle in ("Chang", "orcid.org", "Sun, C.", "sunchang0124"):
+            assert needle not in body, needle
+        assert "HTO_0000111" in body and "dcterms:license" in body
+
+
+def test_foops_report_groups_the_remaining_failures_by_cause():
+    text = (ROOT / "docs" / "qa" / "foops.md").read_text()
+    assert "removed from the uploaded copy" in text and "FIND1 asks" not in text
+    assert "content negotiation" not in text

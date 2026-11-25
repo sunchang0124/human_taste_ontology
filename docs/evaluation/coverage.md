@@ -15,16 +15,18 @@ The rule was fixed before any paper was read.
 3. A paper qualifies when one of its tables (caption and body together) contains one of the words *attribute, descriptor, lexicon, definition, reference* and at least two of *sweet, sour, bitter, salty, umami*. 38 papers qualify.
 4. The first 30 in date order are the sample (`data/raw/coverage/papers.tsv`). They were published between 2021 and 2026.
 
+Steps 1 to 4 and the extraction below were run once, on 2026-11-25; no script in the repository repeats them. What is re-run by the build is the scoring of the sheet against the lexicon.
+
 ## How the descriptors were entered
 
 - From each paper, every sensory descriptor of its attribute table (lexicon, attribute definitions or, failing that, the attribute names of a sensory results table) was entered as printed, with the table it comes from. A descriptor listed under two modalities of one paper (for example an aroma and a flavour) has one row per modality.
 - Every descriptor string was checked by program to occur in the paper's fetched table text.
-- One paper (PMID:40361592) prints a quality-grading scoresheet; only its four scored attributes were entered, not the words inside the grade descriptions. One paper (PMID:39063374) is a systematic review that compiles a lexicon from earlier studies and contributes 209 rows, most of them aroma and flavour notes.
+- One paper (PMID:40361592) prints a quality-grading scoresheet; only its four scored attributes were entered, not the words inside the grade descriptions. One paper (PMID:39063374) is a systematic review that compiles a lexicon from earlier studies and contributes 208 rows, most of them aroma and flavour notes.
 - One paper (PMID:40422893) prints each attribute with a group suffix ("sweet-fl", "astringent-af"); the suffix is removed in the `descriptor` column and kept in the note.
 
 ## What counts as in scope
 
-HTO covers taste qualities, chemesthetic qualities (astringency, pungency, cooling, tingling, warming, numbing, carbonation) and temporal taste qualities (aftertaste). A row is out of scope when it is an aroma, a retronasal flavour note, a texture or tactile mouthfeel attribute (body, viscosity, mouth-coating, fattiness as texture), an appearance attribute, an overall-intensity or hedonic attribute. The note of each out-of-scope row says which. A basic-taste or chemesthetic word that a paper files under "flavour" or "texture" is kept in scope. "Spicy" filed under flavour is out of scope, because it may mean a spice note; filed under taste or mouthfeel it is in scope.
+HTO covers taste qualities, chemesthetic qualities (astringency, pungency, cooling, tingling, warming, numbing, carbonation) and temporal taste qualities (aftertaste). A row is out of scope when it is an aroma, a retronasal flavour note, a texture or tactile mouthfeel attribute (body, viscosity, mouth-coating, fattiness as texture), an appearance attribute, an overall-intensity or hedonic attribute. The note of each out-of-scope row says which. A basic-taste or chemesthetic word that a paper files under "flavour" or "texture" is kept in scope. A taste word that a paper files under aftertaste ("sweet" as an aftertaste) is scored as covered by the broader term aftertaste, never as the basic taste. "Spicy" filed under flavour is out of scope, because it may mean a spice note; filed under taste or mouthfeel it is in scope.
 
 The descriptors were extracted with the help of a language model and the scope decisions were made by the curator's rules above; neither was checked by a second person.
 
@@ -36,28 +38,28 @@ Coverage of 184 in-scope rows:
 
 | Match | Rows | Share |
 |---|---|---|
-| exact | 141 | 76.6% |
-| related | 16 | 8.7% |
-| broader | 19 | 10.3% |
+| exact | 129 | 70.1% |
+| related | 14 | 7.6% |
+| broader | 33 | 17.9% |
 | none | 8 | 4.3% |
 
 `exact`: the whole descriptor equals an HTO label or exact synonym. `related`: it equals a related synonym, a near equivalent HTO does not treat as identical. `broader`: HTO has only a parent term. `none`: HTO has no term.
 
-**How to read the exact share.** 50 of the 141 exact matches hold on HTO's labels alone (27.2% of in-scope rows). HTO labels are nouns ("bitterness") and these papers mostly print adjectives ("bitter"). The adjective forms were added to HTO as synonyms after reading these papers, so the exact and related shares describe the lexicon after that revision; they are not an independent test of it. The study measures the lexicon against what these papers print and does not claim the lexicon is complete.
+**How to read the exact share.** 49 of the 129 exact matches hold on HTO's labels alone (26.6% of in-scope rows). HTO labels are nouns ("bitterness") and these papers mostly print adjectives ("bitter"). The adjective forms were added to HTO as synonyms after reading these papers, so the exact and related shares describe the lexicon after that revision; they are not an independent test of it. The study measures the lexicon against what these papers print and does not claim the lexicon is complete.
 
 ## Terms that were matched (exact or related)
 
 | HTO term | Label | Rows |
 |---|---|---|
-| `HTO:0000111` | sweetness | 29 |
-| `HTO:0000114` | bitterness | 29 |
-| `HTO:0000112` | sourness | 25 |
-| `HTO:0000113` | saltiness | 18 |
-| `HTO:0000115` | umami | 18 |
+| `HTO:0000111` | sweetness | 26 |
+| `HTO:0000114` | bitterness | 25 |
+| `HTO:0000112` | sourness | 23 |
 | `HTO:0000141` | astringency | 17 |
+| `HTO:0000113` | saltiness | 16 |
+| `HTO:0000115` | umami | 16 |
 | `HTO:0000142` | pungency | 8 |
 | `HTO:0000152` | aftertaste | 5 |
-| `HTO:0000123` | metallic taste | 4 |
+| `HTO:0000123` | metallic taste | 3 |
 | `HTO:0000144` | tingling sensation | 3 |
 | `HTO:0000164` | numbing sensation | 1 |
 
@@ -66,6 +68,10 @@ Coverage of 184 in-scope rows:
 | Descriptor | Paper | Broader HTO term | Why |
 |---|---|---|---|
 | Acidity/sourness | PMID:36230046 | `HTO:0000112` | composite of acidity and sourness |
+| bitter | PMID:35682992 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
+| Bitter | PMID:36249348 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
+| Bitter | PMID:39456388 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
+| bitter | PMID:40422893 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as "bitter-at"; the suffix is the paper's attribute group |
 | Bitter aftertaste | PMID:37509802 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
 | Bitter aftertaste | PMID:39063374 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
 | Dry | PMID:41965400 | `HTO:0000141` | a component of astringency |
@@ -75,14 +81,24 @@ Coverage of 184 in-scope rows:
 | length | PMID:40422893 | `HTO:0000152` | duration of aftertaste; HTO has aftertaste but no persistence term; printed as "length-at"; the suffix is the paper's attribute group |
 | Long | PMID:40870782 | `HTO:0000152` | duration of aftertaste; HTO has aftertaste but no persistence term |
 | Longevity | PMID:35053912 | `HTO:0000152` | duration of aftertaste; HTO has aftertaste but no persistence term |
+| metallic | PMID:35682992 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
 | Mouth-drying | PMID:37509802 | `HTO:0000141` | a component of astringency |
 | Overall sweet | PMID:35053912 | `HTO:0000111` | overall sweetness impression |
 | Presence and CO2 integration | PMID:36230046 | `HTO:0000145` | composite attribute about carbonation |
 | puckering | PMID:42073297 | `HTO:0000141` | a component of astringency |
 | roughness | PMID:42073297 | `HTO:0000141` | a component of astringency |
+| salt | PMID:40422893 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as "salt-at"; the suffix is the paper's attribute group |
+| Salty | PMID:39456388 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
+| Savory | PMID:39456388 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
 | Short | PMID:40870782 | `HTO:0000152` | duration of aftertaste; HTO has aftertaste but no persistence term |
+| Sour | PMID:39456388 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
+| sour | PMID:40422893 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as "sour-at"; the suffix is the paper's attribute group |
 | Sour aftertaste | PMID:37509802 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
+| sweet | PMID:35682992 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
+| Sweet | PMID:39456388 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
+| sweet | PMID:40422893 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as "sweet-at"; the suffix is the paper's attribute group |
 | Sweet aftertaste | PMID:37509802 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
+| Umami | PMID:39456388 | `HTO:0000152` | a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only |
 | Well-integrated alcohol/warm | PMID:36230046 | `HTO:0000163` | composite attribute about alcohol warmth |
 
 ## Descriptors with no HTO term

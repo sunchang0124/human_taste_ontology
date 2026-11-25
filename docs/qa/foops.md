@@ -33,7 +33,7 @@ Before the ontology header was completed: no dcterms licence, version info, date
 
 ## after metadata (2026-11-25, uploaded file, creator removed)
 
-After adding licence, version info, dates, preferred namespace and citation to the ontology header. The author and publisher tests fail only because those two annotations are removed from the uploaded copy. Tests that need the ontology online (content negotiation, HTML documentation, registry) cannot pass until the w3id redirect is merged. VOC4 counts a term as described only when it has rdfs:comment or skos:definition; HTO follows the OBO convention and gives every term its definition as IAO:0000115, which the build enforces, so the low VOC4 count is a difference of convention, not missing definitions. FIND1 asks for the prefix to be registered (prefix.cc or LOV), which follows publication.
+After adding licence, version info, dates and preferred namespace to the ontology header. The remaining failures have three causes. (a) Fields removed from the uploaded copy because they identify the author: author (OM1, OM5.1), publisher (OM5.2) and the citation (OM2); they are in the released file. (b) Fields the header does not provide: DOI, logo and status (OM3). (c) A difference of convention: VOC4 counts a term as described only when it has rdfs:comment or skos:definition, while HTO follows the OBO convention and gives every term its definition as IAO:0000115, which the build enforces. File mode does not include the tests that need the ontology online; those run only on a published IRI.
 
 | Test | Principle | Passed | Result | What FOOPS! says |
 |---|---|---|---|---|

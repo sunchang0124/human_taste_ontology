@@ -7,8 +7,10 @@ asks FOOPS! to fetch the published IRI and is the run to quote once the IRI
 resolves. Network step, not part of `make test`; raw responses are kept under
 docs/qa/foops/ so the report can be rebuilt offline.
 
-In file mode the creator's name and ORCID are removed from the uploaded copy;
-the author checks therefore fail in that mode and the report says so."""
+In file mode the creator's name and ORCID, the publisher, the citation (it
+names the author) and the source repository (it names the account) are removed
+from the uploaded copy; the tests for those fields therefore fail in that mode
+and the report says so."""
 from __future__ import annotations
 import argparse, datetime, json, pathlib, re, subprocess, sys
 
@@ -17,6 +19,7 @@ OUT = ROOT / "docs" / "qa" / "foops"
 API = "https://foops.linkeddata.es"
 PERSONAL = [r"\s*<dc:creator>[^<]*</dc:creator>", r"\s*<dcterms:creator [^>]*/>", r"\s*<dcterms:publisher [^>]*/>",
             r"\s*<dcterms:bibliographicCitation>[^<]*</dcterms:bibliographicCitation>",
+            r"\s*<dcterms:source [^>]*/>",
             r"\s*<rdf:Description rdf:about=\"https://orcid.org/[^\"]*\">.*?</rdf:Description>"]
 
 

@@ -63,3 +63,18 @@ def test_schema_svg_labels_are_ontology_labels():
     assert len(drawn) >= 8
     for d in drawn:
         assert d in labels, d
+
+
+def test_every_edge_of_the_schema_figure_is_used_in_the_graphs_or_the_ontology():
+    """Review finding I6: the figure drew 'group defined by diplotype', which no graph uses."""
+    import sys
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import schema_svg
+    g = rdflib.Graph(); g.parse(ROOT / "hto.owl")
+    by_label = {str(l): s for s, l in g.subject_objects(RDFS.label)}
+    kg = rdflib.Graph()
+    for f in sorted((ROOT / "kg").glob("*.ttl")):
+        kg.parse(f, format="turtle")
+    for _src, _dst, label in schema_svg.EDGES:
+        p = by_label[label]
+        assert (None, p, None) in kg or (None, OWL.onProperty, p) in g, label

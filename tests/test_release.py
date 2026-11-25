@@ -9,7 +9,7 @@ HTACCESS = ROOT / "docs" / "release" / "w3id" / ".htaccess"
 def test_citation_cff_is_valid_and_names_version_and_licences():
     text = (ROOT / "CITATION.cff").read_text()
     for needle in ("cff-version: 1.2.0", 'version: "2.0.0"', 'date-released: "2026-12-01"',
-                   "CC-BY-4.0", "MIT", "CC-BY-SA-4.0", "orcid: \"https://orcid.org/0000-0001-8325-8848\"",
+                   "CC-BY-4.0", "MIT ", "CC-BY-SA-4.0", "orcid: \"https://orcid.org/0000-0001-8325-8848\"",
                    f"repository-code: \"https://github.com/{REPO}\"", "url: \"https://w3id.org/hto/\""):
         assert needle in text, needle
     assert not re.search(r"^\t", text, re.M), "tabs are not valid YAML indentation"
@@ -82,3 +82,36 @@ def test_sustainability_names_maintainer_cadence_and_issue_policy():
     for needle in ("Maintainer", "Chang Sun", "Maastricht University", "Release cadence",
                    "Issue policy", "obsolete", "never deleted", "Zenodo", "w3id.org"):
         assert needle in text, needle
+
+
+def test_instance_iris_of_each_graph_redirect_to_the_file_that_holds_them():
+    """Review finding I5: only data/study/ reached a graph file."""
+    import re as _re
+    rules = [(_re.compile(p.replace("\\d", "[0-9]")), t) for p, t in _rules()]
+    def target(path):
+        for pattern, t in rules:
+            if pattern.search(path):
+                return t
+    samples = {}
+    for f in sorted((ROOT / "kg").glob("*.ttl")):
+        if f.name == "void.ttl":
+            continue
+        kinds = set(_re.findall(r"<https://w3id\.org/hto/(data/[a-z]+/[a-z0-9]+[^>\s]*)>", f.read_text()))
+        seen = {}
+        for k in sorted(kinds):
+            seen.setdefault("/".join(k.split("/")[:2]) + "/" + _re.match(r"[a-z]+", k.split("/")[2]).group(0), k)
+        samples[f.name] = list(seen.values())
+    assert sum(len(v) for v in samples.values()) >= 8
+    shared = set(samples["tastant-chemtastes.ttl"]) & set(samples["tastant-receptors.ttl"])
+    for name, paths in samples.items():
+        for path in paths:
+            if path in shared:
+                continue
+            assert target(path).endswith("kg/" + name), (path, target(path))
+    assert target("shapes/TasteClaimShape").endswith("shapes/claims.shacl.ttl")
+
+
+def test_citation_cff_states_one_licence_for_the_work():
+    """Review finding I4: a CFF licence list means 'any of these'."""
+    text = (ROOT / "CITATION.cff").read_text()
+    assert "\nlicense: CC-BY-4.0\n" in text and "\nlicense:\n" not in text

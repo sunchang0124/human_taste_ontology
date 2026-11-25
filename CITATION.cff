@@ -29,7 +29,6 @@ keywords:
 #   CC-BY-SA-4.0  kg/tastant-receptors.ttl (Guide to PHARMACOLOGY contents and
 #                 ChEMBL; the Guide to PHARMACOLOGY database is ODbL-1.0)
 #   MIT           scripts/ and tests/
-license:
-  - CC-BY-4.0
-  - CC-BY-SA-4.0
-  - MIT
+# One licence is given here because a list in CFF means "any of these".
+# The parts above keep their own licences; see LICENSE and kg/README.md.
+license: CC-BY-4.0

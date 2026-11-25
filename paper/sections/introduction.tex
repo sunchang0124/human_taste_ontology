@@ -15,23 +15,24 @@ simple as \emph{``PROP activates TAS2R38; what has been measured in people with 
 cannot be asked of any one resource.
 
 The ontologies that exist do not close the gap. Food ontologies describe what a food is, not what it tastes like to
-someone. Quality ontologies treat a taste, where they have one at all, as a property of the substance. None represents
+someone. Quality ontologies have at most a few taste terms and no way to say who perceived them. None represents
 a tasting: a person or a group, a stimulus, a method, and a reported percept (Sect.~\ref{sec:related}).
 
 This paper presents a resource that does. Its contributions are:
 \begin{enumerate}
 \item \textbf{The Human Taste Ontology (HTO)}: \num{classes} classes, \num{object-properties} object properties and
-\num{data-properties} data properties that model taste qualities as perceptions, the tasting event in which they are
+\num{data-properties} data properties that model taste qualities, the tasting event in which they are
 reported, taster status and \textit{TAS2R38} genotype, taste--taste interaction rules, and claim classes that carry
 a source and a typed evidence level. It reuses terms from 13 OBO ontologies and \num{receptor-genes} HGNC receptor genes.
-\item \textbf{A tastant knowledge graph} of \num{compounds} compounds with \num{taste-claims} taste claims,
-\num{absence-claims} claims of absence, and \num{receptor-claims} receptor claims, each traceable to its database record
+\item \textbf{A tastant knowledge graph} of \num{compounds} compounds: \num{taste-claims} taste claims and
+\num{absence-claims} claims of absence for \num{compounds-tasted} of them, and \num{receptor-claims} receptor claims for
+\num{compounds-acting}, each traceable to its database record
 and, where the database gives one, its publication.
 \item \textbf{A perception-evidence knowledge graph} of \num{machine-checked} group results from \num{studies-in-graph}
 published studies in \num{countries} countries, with a check that ties every value to the number printed in the paper.
 \item \textbf{An executable specification}: \num{competency-questions} competency questions as SPARQL tests, SHACL shapes
-for every claim class, and a build that fails when a term lacks a definition, a citation does not resolve, or a
-published value cannot be found in its source.
+for every claim class, a build that fails when a term lacks a definition, and release checks that fail when a
+citation does not resolve or a published value cannot be found in its source.
 \end{enumerate}
 
 The resource is small where smallness is honest. The perception graph contains only what could be checked, and

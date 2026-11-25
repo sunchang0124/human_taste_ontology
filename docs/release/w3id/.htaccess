@@ -25,8 +25,13 @@ RewriteRule ^data/dataset/perception$ https://raw.githubusercontent.com/sunchang
 RewriteRule ^data/dataset/tastant-chemtastes$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/tastant-chemtastes.ttl [R=303,L]
 RewriteRule ^data/dataset/tastant-receptors$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/tastant-receptors.ttl [R=303,L]
 RewriteRule ^data/void$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/void.ttl [R=303,L]
-RewriteRule ^data/study/.*$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/perception.ttl [R=303,L]
+RewriteRule ^data/(study|activity/published).*$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/perception.ttl [R=303,L]
+RewriteRule ^data/(claim|compound|agent|activity)/chemtastes.*$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/tastant-chemtastes.ttl [R=303,L]
+RewriteRule ^data/(claim|compound|agent|activity)/(chembl|gtopdb|receptors).*$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/tastant-receptors.ttl [R=303,L]
 RewriteRule ^data/.*$ https://github.com/sunchang0124/human_taste_ontology/blob/main/kg/README.md [R=303,L]
+
+# SHACL shapes.
+RewriteRule ^shapes/.*$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/shapes/claims.shacl.ttl [R=303,L]
 
 # SSSOM mapping sets.
 RewriteRule ^mappings/.*$ https://github.com/sunchang0124/human_taste_ontology/tree/main/mappings [R=303,L]
