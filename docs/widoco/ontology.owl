@@ -10,7 +10,8 @@
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:vann="http://purl.org/vocab/vann/"
-     xmlns:terms="http://purl.org/dc/terms/">
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="https://w3id.org/hto/hto.owl">
         <owl:versionIRI rdf:resource="https://w3id.org/hto/2026-12-01/hto.owl"/>
         <dc:creator>Chang Sun</dc:creator>
@@ -179,6 +180,20 @@
 
 
     <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
+    
+
+
+    <!-- http://www.geneontology.org/formats/oboInOwl#hasExactSynonym -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+    
+
+
+    <!-- http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
     
 
 
@@ -2757,6 +2772,8 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>The basic taste quality typically elicited by sucrose and other sugars, transduced by the TAS1R2 and TAS1R3 receptor pair.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>sweet</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>sweet taste</oboInOwl:hasExactSynonym>
         <rdfs:comment>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</rdfs:comment>
         <rdfs:label>sweetness</rdfs:label>
     </owl:Class>
@@ -2811,6 +2828,12 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>The basic taste quality typically elicited by citric acid and other acids, transduced by proton-sensitive channels of taste receptor cells.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>sour</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>sour taste</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>acid</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>acid taste</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>acidity</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>tart</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</rdfs:comment>
         <rdfs:label>sourness</rdfs:label>
     </owl:Class>
@@ -2854,6 +2877,9 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>The basic taste quality typically elicited by sodium chloride. The epithelial sodium channel is implicated in its transduction, and is well supported in rodents, but a substantial part of human salt taste is amiloride-insensitive and the channel&apos;s role in humans remains contested.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>salty</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>salty taste</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>salt</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</rdfs:comment>
         <rdfs:label>saltiness</rdfs:label>
     </owl:Class>
@@ -2891,6 +2917,8 @@
         <rdfs:subClassOf rdf:nodeID="genid21"/>
         <obo:IAO_0000115>The basic taste quality typically elicited by quinine and by many plant alkaloids and glycosides, transduced by the TAS2R receptor family.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>bitter</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>bitter taste</oboInOwl:hasExactSynonym>
         <rdfs:comment>Mapped to PATO:0002474 by skos:exactMatch in mappings/hto-pato.sssom.tsv.</rdfs:comment>
         <rdfs:label>bitterness</rdfs:label>
     </owl:Class>
@@ -2935,6 +2963,9 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>The basic taste quality typically elicited by L-glutamate and by certain ribonucleotides, transduced by the TAS1R1 and TAS1R3 receptor pair.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>umami taste</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>savory</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>savoury</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</rdfs:comment>
         <rdfs:label>umami</rdfs:label>
     </owl:Class>
@@ -2996,6 +3027,7 @@
         <rdfs:subClassOf rdf:nodeID="genid32"/>
         <obo:IAO_0000115>The candidate taste quality elicited by non-esterified fatty acids, proposed under the name oleogustus and distinct from the texture of fat.</obo:IAO_0000115>
         <obo:IAO_0000119>PMID:26142421</obo:IAO_0000119>
+        <oboInOwl:hasRelatedSynonym>fatty taste</oboInOwl:hasRelatedSynonym>
         <rdfs:label>fattiness</rdfs:label>
     </owl:Class>
     <owl:Restriction rdf:nodeID="genid32">
@@ -3043,6 +3075,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/hto/HTO_0000120"/>
         <obo:IAO_0000115>The candidate taste quality elicited by certain metal salts and reported as a side effect of some medications.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>metallic</oboInOwl:hasExactSynonym>
         <rdfs:label>metallic taste</rdfs:label>
     </owl:Class>
     
@@ -3251,6 +3284,8 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/hto/HTO_0000140"/>
         <obo:IAO_0000115>The chemesthetic quality of drying, roughening and puckering in the mouth, elicited by tannins and other polyphenols binding salivary proteins.</obo:IAO_0000115>
         <obo:IAO_0000119>PMID:27640622</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>astringent</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>astringent sensation</oboInOwl:hasExactSynonym>
         <rdfs:comment>CHEBI:74783 astringent exists but denotes a chemical role, not a perceptual quality.</rdfs:comment>
         <rdfs:label>astringency</rdfs:label>
     </owl:Class>
@@ -3272,6 +3307,10 @@
         <rdfs:subClassOf rdf:nodeID="genid51"/>
         <obo:IAO_0000115>The chemesthetic quality of burning or stinging, elicited by capsaicinoids, piperine and allyl isothiocyanate.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>pungent</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>hot</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>spiciness</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>spicy</oboInOwl:hasRelatedSynonym>
         <rdfs:label>pungency</rdfs:label>
     </owl:Class>
     <owl:Restriction rdf:nodeID="genid49">
@@ -3307,6 +3346,7 @@
         <rdfs:subClassOf rdf:nodeID="genid53"/>
         <obo:IAO_0000115>The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>cooling</oboInOwl:hasExactSynonym>
         <rdfs:label>cooling sensation</rdfs:label>
     </owl:Class>
     <owl:Restriction rdf:nodeID="genid53">
@@ -3330,6 +3370,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/hto/HTO_0000140"/>
         <obo:IAO_0000115>The chemesthetic quality of vibration or numbness, elicited by alkylamides such as sanshool.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>tingling</oboInOwl:hasExactSynonym>
         <rdfs:label>tingling sensation</rdfs:label>
     </owl:Class>
     
@@ -3390,6 +3431,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/hto/HTO_0000150"/>
         <obo:IAO_0000115>The temporal taste quality of a taste that persists after the stimulus has been swallowed or expectorated.</obo:IAO_0000115>
         <obo:IAO_0000119>SNOMEDCT:110365009</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>after taste</oboInOwl:hasExactSynonym>
         <rdfs:label>aftertaste</rdfs:label>
     </owl:Class>
     
@@ -3500,6 +3542,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>The chemesthetic quality of warmth in the absence of a temperature change, elicited at low intensity by capsaicinoids, gingerols and ethanol.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>warming</oboInOwl:hasExactSynonym>
         <rdfs:comment>Distinguished from pungency (HTO:0000142) by intensity and the absence of pain; panels record both.</rdfs:comment>
         <rdfs:label>warming sensation</rdfs:label>
     </owl:Class>
@@ -3531,6 +3574,8 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>The chemesthetic quality of reduced sensation in part of the mouth, elicited by sanshool and by local anaesthetics such as eugenol.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>numbing</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>numbness</oboInOwl:hasExactSynonym>
         <rdfs:comment>Distinguished from tingling (HTO:0000144), which is a vibratory paraesthesia rather than a loss of sensation.</rdfs:comment>
         <rdfs:label>numbing sensation</rdfs:label>
     </owl:Class>

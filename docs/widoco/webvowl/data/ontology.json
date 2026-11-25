@@ -14,7 +14,8 @@
       "dc" : "http://purl.org/dc/elements/1.1/",
       "xml" : "http://www.w3.org/XML/1998/namespace",
       "obo" : "http://purl.obolibrary.org/obo/",
-      "rdfs" : "http://www.w3.org/2000/01/rdf-schema#"
+      "rdfs" : "http://www.w3.org/2000/01/rdf-schema#",
+      "oboInOwl" : "http://www.geneontology.org/formats/oboInOwl#"
     },
     "title" : {
       "en" : "Human Taste Ontology",
@@ -45,13 +46,13 @@
       "creator" : [ {
         "identifier" : "creator",
         "language" : "undefined",
-        "value" : "https://orcid.org/0000-0001-8325-8848",
-        "type" : "iri"
+        "value" : "Chang Sun",
+        "type" : "label"
       }, {
         "identifier" : "creator",
         "language" : "undefined",
-        "value" : "Chang Sun",
-        "type" : "label"
+        "value" : "https://orcid.org/0000-0001-8325-8848",
+        "type" : "iri"
       } ],
       "created" : [ {
         "identifier" : "created",
@@ -65,23 +66,17 @@
         "value" : "hto",
         "type" : "label"
       } ],
-      "publisher" : [ {
-        "identifier" : "publisher",
-        "language" : "undefined",
-        "value" : "https://orcid.org/0000-0001-8325-8848",
-        "type" : "iri"
-      } ],
       "modified" : [ {
         "identifier" : "modified",
         "language" : "undefined",
         "value" : "2026-12-01",
         "type" : "label"
       } ],
-      "bibliographicCitation" : [ {
-        "identifier" : "bibliographicCitation",
+      "publisher" : [ {
+        "identifier" : "publisher",
         "language" : "undefined",
-        "value" : "Sun, C. (2026). Human Taste Ontology (HTO) and taste knowledge graphs, version 2.0.0. https://w3id.org/hto/",
-        "type" : "label"
+        "value" : "https://orcid.org/0000-0001-8325-8848",
+        "type" : "iri"
       } ],
       "source" : [ {
         "identifier" : "source",
@@ -89,22 +84,22 @@
         "value" : "https://github.com/sunchang0124/human_taste_ontology",
         "type" : "iri"
       } ],
-      "versionInfo" : [ {
-        "identifier" : "versionInfo",
-        "language" : "undefined",
-        "value" : "2.0.0",
-        "type" : "label"
-      } ],
       "preferredNamespaceUri" : [ {
         "identifier" : "preferredNamespaceUri",
         "language" : "undefined",
         "value" : "https://w3id.org/hto/",
         "type" : "label"
       } ],
-      "issued" : [ {
-        "identifier" : "issued",
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
         "language" : "undefined",
-        "value" : "2026-12-01",
+        "value" : "2.0.0",
+        "type" : "label"
+      } ],
+      "bibliographicCitation" : [ {
+        "identifier" : "bibliographicCitation",
+        "language" : "undefined",
+        "value" : "Sun, C. (2026). Human Taste Ontology (HTO) and taste knowledge graphs, version 2.0.0. https://w3id.org/hto/",
         "type" : "label"
       } ],
       "title" : [ {
@@ -116,6 +111,12 @@
         "identifier" : "title",
         "language" : "en",
         "value" : "Human Taste Ontology",
+        "type" : "label"
+      } ],
+      "issued" : [ {
+        "identifier" : "issued",
+        "language" : "undefined",
+        "value" : "2026-12-01",
         "type" : "label"
       } ]
     }
@@ -146,10 +147,10 @@
     "id" : "91",
     "type" : "owl:Class"
   }, {
-    "id" : "55",
+    "id" : "92",
     "type" : "owl:Class"
   }, {
-    "id" : "92",
+    "id" : "55",
     "type" : "owl:Class"
   }, {
     "id" : "60",
@@ -176,10 +177,10 @@
     "id" : "120",
     "type" : "owl:Class"
   }, {
-    "id" : "30",
+    "id" : "49",
     "type" : "owl:Class"
   }, {
-    "id" : "49",
+    "id" : "30",
     "type" : "owl:Class"
   }, {
     "id" : "121",
@@ -200,10 +201,10 @@
     "id" : "78",
     "type" : "owl:Class"
   }, {
-    "id" : "68",
+    "id" : "124",
     "type" : "owl:Class"
   }, {
-    "id" : "124",
+    "id" : "68",
     "type" : "owl:Class"
   }, {
     "id" : "143",
@@ -221,10 +222,10 @@
     "id" : "1",
     "type" : "owl:Class"
   }, {
-    "id" : "144",
+    "id" : "41",
     "type" : "owl:Class"
   }, {
-    "id" : "41",
+    "id" : "144",
     "type" : "owl:Class"
   }, {
     "id" : "40",
@@ -302,10 +303,10 @@
     "id" : "26",
     "type" : "owl:Class"
   }, {
-    "id" : "200",
+    "id" : "230",
     "type" : "owl:Class"
   }, {
-    "id" : "230",
+    "id" : "200",
     "type" : "owl:Class"
   }, {
     "id" : "232",
@@ -368,10 +369,10 @@
     "id" : "43",
     "type" : "owl:Class"
   }, {
-    "id" : "303",
+    "id" : "66",
     "type" : "owl:Class"
   }, {
-    "id" : "66",
+    "id" : "303",
     "type" : "owl:Class"
   }, {
     "id" : "306",
@@ -422,16 +423,16 @@
     "id" : "297",
     "type" : "owl:Class"
   }, {
-    "id" : "292",
-    "type" : "owl:Class"
-  }, {
     "id" : "331",
     "type" : "owl:Class"
   }, {
-    "id" : "333",
+    "id" : "292",
     "type" : "owl:Class"
   }, {
     "id" : "334",
+    "type" : "owl:Class"
+  }, {
+    "id" : "335",
     "type" : "owl:Class"
   }, {
     "id" : "163",
@@ -443,7 +444,7 @@
     "id" : "289",
     "type" : "owl:Class"
   }, {
-    "id" : "341",
+    "id" : "342",
     "type" : "owl:Class"
   }, {
     "id" : "329",
@@ -494,13 +495,10 @@
     "id" : "126",
     "type" : "owl:Class"
   }, {
-    "id" : "358",
-    "type" : "owl:Class"
-  }, {
     "id" : "286",
     "type" : "owl:Class"
   }, {
-    "id" : "23",
+    "id" : "358",
     "type" : "owl:Class"
   }, {
     "id" : "309",
@@ -509,10 +507,13 @@
     "id" : "360",
     "type" : "owl:Class"
   }, {
-    "id" : "362",
+    "id" : "23",
     "type" : "owl:Class"
   }, {
     "id" : "365",
+    "type" : "owl:Class"
+  }, {
+    "id" : "362",
     "type" : "owl:Class"
   }, {
     "id" : "223",
@@ -530,7 +531,7 @@
     "id" : "191",
     "type" : "owl:Class"
   }, {
-    "id" : "251",
+    "id" : "253",
     "type" : "owl:Class"
   }, {
     "id" : "344",
@@ -692,7 +693,7 @@
     "id" : "409",
     "type" : "owl:Thing"
   }, {
-    "id" : "253",
+    "id" : "250",
     "type" : "owl:Thing"
   }, {
     "id" : "410",
@@ -710,10 +711,10 @@
     "id" : "110",
     "type" : "owl:Class"
   }, {
-    "id" : "338",
+    "id" : "112",
     "type" : "owl:Class"
   }, {
-    "id" : "112",
+    "id" : "339",
     "type" : "owl:Class"
   }, {
     "id" : "198",
@@ -722,7 +723,7 @@
     "id" : "114",
     "type" : "owl:Class"
   }, {
-    "id" : "340",
+    "id" : "341",
     "type" : "owl:Class"
   }, {
     "id" : "217",
@@ -809,13 +810,13 @@
     "id" : "184",
     "type" : "owl:Class"
   }, {
-    "id" : "250",
+    "id" : "252",
     "type" : "owl:Class"
   }, {
     "id" : "445",
     "type" : "owl:Class"
   }, {
-    "id" : "343",
+    "id" : "333",
     "type" : "owl:Class"
   }, {
     "id" : "449",
@@ -842,7 +843,7 @@
     "id" : "380",
     "type" : "owl:Class"
   }, {
-    "id" : "249",
+    "id" : "251",
     "type" : "owl:Class"
   }, {
     "id" : "496",
@@ -887,7 +888,7 @@
     "id" : "33",
     "type" : "owl:Class"
   }, {
-    "id" : "336",
+    "id" : "337",
     "type" : "owl:Class"
   }, {
     "id" : "523",
@@ -1093,6 +1094,24 @@
     "id" : "91",
     "superClasses" : [ "50" ]
   }, {
+    "iri" : "http://purl.obolibrary.org/obo/UBERON_0001723",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "instances" : 0,
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "A muscular organ in the floor of the mouth.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "UBERON_0001723",
+      "undefined" : "tongue"
+    },
+    "attributes" : [ "external" ],
+    "id" : "92"
+  }, {
     "iri" : "https://w3id.org/hto/HTO_0000413",
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
@@ -1117,24 +1136,6 @@
     "attributes" : [ "external" ],
     "id" : "55",
     "superClasses" : [ "50" ]
-  }, {
-    "iri" : "http://purl.obolibrary.org/obo/UBERON_0001723",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "instances" : 0,
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "A muscular organ in the floor of the mouth.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "UBERON_0001723",
-      "undefined" : "tongue"
-    },
-    "attributes" : [ "external" ],
-    "id" : "92"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000414",
     "baseIri" : "https://w3id.org/hto",
@@ -1330,25 +1331,6 @@
     "id" : "120",
     "superClasses" : [ "43" ]
   }, {
-    "iri" : "https://identifiers.org/hgnc/1663",
-    "baseIri" : "https://identifiers.org/hgnc",
-    "instances" : 0,
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "Human gene CD36 molecule (CD36 blood group) (HGNC:1663; gene with protein product).",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "1663",
-      "undefined" : "CD36"
-    },
-    "attributes" : [ "external" ],
-    "id" : "30",
-    "superClasses" : [ "26" ]
-  }, {
     "iri" : "https://w3id.org/hto/HTO_0000424",
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
@@ -1373,6 +1355,25 @@
     "attributes" : [ "external" ],
     "id" : "49",
     "superClasses" : [ "50" ]
+  }, {
+    "iri" : "https://identifiers.org/hgnc/1663",
+    "baseIri" : "https://identifiers.org/hgnc",
+    "instances" : 0,
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "Human gene CD36 molecule (CD36 blood group) (HGNC:1663; gene with protein product).",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "1663",
+      "undefined" : "CD36"
+    },
+    "attributes" : [ "external" ],
+    "id" : "30",
+    "superClasses" : [ "26" ]
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000303",
     "baseIri" : "https://w3id.org/hto",
@@ -1526,31 +1527,6 @@
     "id" : "78",
     "superClasses" : [ "93" ]
   }, {
-    "iri" : "https://w3id.org/hto/HTO_0000422",
-    "baseIri" : "https://w3id.org/hto",
-    "instances" : 0,
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "An observation that the presence of sweetness lowers the perceived intensity of metallic taste.",
-        "type" : "label"
-      } ],
-      "IAO_0000119" : [ {
-        "identifier" : "IAO_0000119",
-        "language" : "undefined",
-        "value" : "HTO:0000000",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "HTO_0000422",
-      "undefined" : "sweetness suppresses metallic taste"
-    },
-    "attributes" : [ "external" ],
-    "id" : "68",
-    "superClasses" : [ "50" ]
-  }, {
     "iri" : "https://w3id.org/hto/HTO_0000301",
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
@@ -1575,6 +1551,31 @@
     "attributes" : [ "external" ],
     "id" : "124",
     "superClasses" : [ "43" ]
+  }, {
+    "iri" : "https://w3id.org/hto/HTO_0000422",
+    "baseIri" : "https://w3id.org/hto",
+    "instances" : 0,
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "An observation that the presence of sweetness lowers the perceived intensity of metallic taste.",
+        "type" : "label"
+      } ],
+      "IAO_0000119" : [ {
+        "identifier" : "IAO_0000119",
+        "language" : "undefined",
+        "value" : "HTO:0000000",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "HTO_0000422",
+      "undefined" : "sweetness suppresses metallic taste"
+    },
+    "attributes" : [ "external" ],
+    "id" : "68",
+    "superClasses" : [ "50" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/ECO_0000269",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -1694,24 +1695,6 @@
     "id" : "1",
     "superClasses" : [ "2" ]
   }, {
-    "iri" : "http://purl.obolibrary.org/obo/PATO_0001309",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "instances" : 0,
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "A process quality inhering in a bearer by virtue of the bearer's magnitude of the temporal extent between the starting and ending point.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "PATO_0001309",
-      "undefined" : "duration"
-    },
-    "attributes" : [ "external" ],
-    "id" : "144"
-  }, {
     "iri" : "https://w3id.org/hto/HTO_0000436",
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
@@ -1737,6 +1720,24 @@
     "attributes" : [ "external" ],
     "id" : "41",
     "superClasses" : [ "28" ]
+  }, {
+    "iri" : "http://purl.obolibrary.org/obo/PATO_0001309",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "instances" : 0,
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "A process quality inhering in a bearer by virtue of the bearer's magnitude of the temporal extent between the starting and ending point.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "PATO_0001309",
+      "undefined" : "duration"
+    },
+    "attributes" : [ "external" ],
+    "id" : "144"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000437",
     "baseIri" : "https://w3id.org/hto",
@@ -2244,6 +2245,25 @@
     "id" : "26",
     "superClasses" : [ "245" ]
   }, {
+    "iri" : "https://identifiers.org/hgnc/14919",
+    "baseIri" : "https://identifiers.org/hgnc",
+    "instances" : 0,
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "Human gene taste 2 receptor member 13 (HGNC:14919; gene with protein product).",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "14919",
+      "undefined" : "TAS2R13"
+    },
+    "attributes" : [ "external" ],
+    "id" : "230",
+    "superClasses" : [ "169" ]
+  }, {
     "iri" : "https://w3id.org/hto/HTO_0000506",
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
@@ -2265,32 +2285,13 @@
       "IRI-based" : "HTO_0000506",
       "undefined" : "chemesthetic sensor gene"
     },
-    "subClasses" : [ "249", "250", "251", "199" ],
+    "subClasses" : [ "251", "252", "253", "199" ],
     "comment" : {
       "undefined" : "CA4 is included: it converts CO2 on sour-sensing taste cells (PMID:19833970) and is not a trigeminal receptor."
     },
     "attributes" : [ "external" ],
     "id" : "200",
     "superClasses" : [ "245" ]
-  }, {
-    "iri" : "https://identifiers.org/hgnc/14919",
-    "baseIri" : "https://identifiers.org/hgnc",
-    "instances" : 0,
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "Human gene taste 2 receptor member 13 (HGNC:14919; gene with protein product).",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "14919",
-      "undefined" : "TAS2R13"
-    },
-    "attributes" : [ "external" ],
-    "id" : "230",
-    "superClasses" : [ "169" ]
   }, {
     "iri" : "https://identifiers.org/hgnc/14918",
     "baseIri" : "https://identifiers.org/hgnc",
@@ -2653,12 +2654,12 @@
       "IAO_0000119" : [ {
         "identifier" : "IAO_0000119",
         "language" : "undefined",
-        "value" : "ISO 5492:2008",
+        "value" : "HTO:0000000",
         "type" : "label"
       }, {
         "identifier" : "IAO_0000119",
         "language" : "undefined",
-        "value" : "HTO:0000000",
+        "value" : "ISO 5492:2008",
         "type" : "label"
       } ]
     },
@@ -2749,31 +2750,6 @@
     "id" : "43",
     "superClasses" : [ "5" ]
   }, {
-    "iri" : "https://w3id.org/hto/HTO_0000122",
-    "baseIri" : "https://w3id.org/hto",
-    "instances" : 0,
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "The candidate taste quality described as mouthfulness, continuity and thickness, elicited by certain gamma-glutamyl peptides acting on the calcium-sensing receptor.",
-        "type" : "label"
-      } ],
-      "IAO_0000119" : [ {
-        "identifier" : "IAO_0000119",
-        "language" : "undefined",
-        "value" : "PMID:39890873",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "HTO_0000122",
-      "undefined" : "kokumi"
-    },
-    "attributes" : [ "external" ],
-    "id" : "303",
-    "superClasses" : [ "101" ]
-  }, {
     "iri" : "https://w3id.org/hto/HTO_0000001",
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
@@ -2799,10 +2775,41 @@
     "id" : "66",
     "superClasses" : [ "58" ]
   }, {
+    "iri" : "https://w3id.org/hto/HTO_0000122",
+    "baseIri" : "https://w3id.org/hto",
+    "instances" : 0,
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "The candidate taste quality described as mouthfulness, continuity and thickness, elicited by certain gamma-glutamyl peptides acting on the calcium-sensing receptor.",
+        "type" : "label"
+      } ],
+      "IAO_0000119" : [ {
+        "identifier" : "IAO_0000119",
+        "language" : "undefined",
+        "value" : "PMID:39890873",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "HTO_0000122",
+      "undefined" : "kokumi"
+    },
+    "attributes" : [ "external" ],
+    "id" : "303",
+    "superClasses" : [ "101" ]
+  }, {
     "iri" : "https://w3id.org/hto/HTO_0000123",
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
     "annotations" : {
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "metallic",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
@@ -3118,6 +3125,12 @@
         "value" : "The candidate taste quality elicited by non-esterified fatty acids, proposed under the name oleogustus and distinct from the texture of fat.",
         "type" : "label"
       } ],
+      "hasRelatedSynonym" : [ {
+        "identifier" : "hasRelatedSynonym",
+        "language" : "undefined",
+        "value" : "fatty taste",
+        "type" : "label"
+      } ],
       "IAO_0000119" : [ {
         "identifier" : "IAO_0000119",
         "language" : "undefined",
@@ -3300,31 +3313,6 @@
     "id" : "297",
     "superClasses" : [ "108" ]
   }, {
-    "iri" : "https://w3id.org/hto/HTO_0000134",
-    "baseIri" : "https://w3id.org/hto",
-    "instances" : 0,
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "The bitterness elicited by plant alkaloids such as quinine and caffeine.",
-        "type" : "label"
-      } ],
-      "IAO_0000119" : [ {
-        "identifier" : "IAO_0000119",
-        "language" : "undefined",
-        "value" : "HTO:0000000",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "HTO_0000134",
-      "undefined" : "alkaloid bitterness"
-    },
-    "attributes" : [ "external" ],
-    "id" : "292",
-    "superClasses" : [ "108" ]
-  }, {
     "iri" : "https://w3id.org/hto/HTO_0000013",
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
@@ -3350,14 +3338,14 @@
     "id" : "331",
     "superClasses" : [ "329" ]
   }, {
-    "iri" : "https://w3id.org/hto/HTO_0000014",
+    "iri" : "https://w3id.org/hto/HTO_0000134",
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
-        "value" : "A taster status in which the person reports intense bitterness from a propylthiouracil test strip.",
+        "value" : "The bitterness elicited by plant alkaloids such as quinine and caffeine.",
         "type" : "label"
       } ],
       "IAO_0000119" : [ {
@@ -3368,12 +3356,12 @@
       } ]
     },
     "label" : {
-      "IRI-based" : "HTO_0000014",
-      "undefined" : "PROP super-taster"
+      "IRI-based" : "HTO_0000134",
+      "undefined" : "alkaloid bitterness"
     },
     "attributes" : [ "external" ],
-    "id" : "333",
-    "superClasses" : [ "329" ]
+    "id" : "292",
+    "superClasses" : [ "108" ]
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000135",
     "baseIri" : "https://w3id.org/hto",
@@ -3399,6 +3387,31 @@
     "attributes" : [ "external" ],
     "id" : "334",
     "superClasses" : [ "108" ]
+  }, {
+    "iri" : "https://w3id.org/hto/HTO_0000014",
+    "baseIri" : "https://w3id.org/hto",
+    "instances" : 0,
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "A taster status in which the person reports intense bitterness from a propylthiouracil test strip.",
+        "type" : "label"
+      } ],
+      "IAO_0000119" : [ {
+        "identifier" : "IAO_0000119",
+        "language" : "undefined",
+        "value" : "HTO:0000000",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "HTO_0000014",
+      "undefined" : "PROP super-taster"
+    },
+    "attributes" : [ "external" ],
+    "id" : "335",
+    "superClasses" : [ "329" ]
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000015",
     "baseIri" : "https://w3id.org/hto",
@@ -3510,7 +3523,7 @@
       "IRI-based" : "HTO_0000130",
       "undefined" : "bitterness subtype"
     },
-    "subClasses" : [ "297", "292", "334", "341", "300" ],
+    "subClasses" : [ "297", "292", "334", "342", "300" ],
     "attributes" : [ "external" ],
     "id" : "108",
     "superClasses" : [ "95" ]
@@ -3570,7 +3583,7 @@
       "undefined" : "The quality whose perception varies most sharply between people."
     },
     "attributes" : [ "external" ],
-    "id" : "341",
+    "id" : "342",
     "superClasses" : [ "108" ]
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000011",
@@ -3594,7 +3607,7 @@
       "IRI-based" : "HTO_0000011",
       "undefined" : "taster status"
     },
-    "subClasses" : [ "328", "331", "333" ],
+    "subClasses" : [ "328", "331", "335" ],
     "attributes" : [ "external" ],
     "id" : "329",
     "superClasses" : [ "344" ]
@@ -3911,6 +3924,12 @@
         "value" : "The chemesthetic quality of vibration or numbness, elicited by alkylamides such as sanshool.",
         "type" : "label"
       } ],
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "tingling",
+        "type" : "label"
+      } ],
       "IAO_0000119" : [ {
         "identifier" : "IAO_0000119",
         "language" : "undefined",
@@ -3924,31 +3943,6 @@
     },
     "attributes" : [ "external" ],
     "id" : "350",
-    "superClasses" : [ "126" ]
-  }, {
-    "iri" : "https://w3id.org/hto/HTO_0000145",
-    "baseIri" : "https://w3id.org/hto",
-    "instances" : 0,
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "The chemesthetic quality elicited by dissolved carbon dioxide, arising from two distinct routes: conversion of carbon dioxide by carbonic anhydrase 4 on sour-sensing taste cells, and a separate trigeminal contribution.",
-        "type" : "label"
-      } ],
-      "IAO_0000119" : [ {
-        "identifier" : "IAO_0000119",
-        "language" : "undefined",
-        "value" : "HTO:0000000",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "HTO_0000145",
-      "undefined" : "carbonation bite"
-    },
-    "attributes" : [ "external" ],
-    "id" : "352",
     "superClasses" : [ "126" ]
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000024",
@@ -3973,8 +3967,33 @@
       "undefined" : "xerostomia confounder"
     },
     "attributes" : [ "external" ],
-    "id" : "353",
+    "id" : "352",
     "superClasses" : [ "23" ]
+  }, {
+    "iri" : "https://w3id.org/hto/HTO_0000145",
+    "baseIri" : "https://w3id.org/hto",
+    "instances" : 0,
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "The chemesthetic quality elicited by dissolved carbon dioxide, arising from two distinct routes: conversion of carbon dioxide by carbonic anhydrase 4 on sour-sensing taste cells, and a separate trigeminal contribution.",
+        "type" : "label"
+      } ],
+      "IAO_0000119" : [ {
+        "identifier" : "IAO_0000119",
+        "language" : "undefined",
+        "value" : "HTO:0000000",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "HTO_0000145",
+      "undefined" : "carbonation bite"
+    },
+    "attributes" : [ "external" ],
+    "id" : "353",
+    "superClasses" : [ "126" ]
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000025",
     "baseIri" : "https://w3id.org/hto",
@@ -4086,46 +4105,13 @@
       "IRI-based" : "HTO_0000140",
       "undefined" : "chemesthetic quality"
     },
-    "subClasses" : [ "350", "352", "358", "359", "360", "361", "362" ],
+    "subClasses" : [ "350", "353", "358", "359", "360", "361", "362" ],
     "comment" : {
       "undefined" : "Not a taste sensu stricto. Included because panels record it and because astringency is central to citrus assessment."
     },
     "attributes" : [ "external" ],
     "id" : "126",
     "superClasses" : [ "7" ]
-  }, {
-    "iri" : "https://w3id.org/hto/HTO_0000141",
-    "baseIri" : "https://w3id.org/hto",
-    "instances" : 0,
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "The chemesthetic quality of drying, roughening and puckering in the mouth, elicited by tannins and other polyphenols binding salivary proteins.",
-        "type" : "label"
-      } ],
-      "IAO_0000119" : [ {
-        "identifier" : "IAO_0000119",
-        "language" : "undefined",
-        "value" : "PMID:27640622",
-        "type" : "label"
-      }, {
-        "identifier" : "IAO_0000119",
-        "language" : "undefined",
-        "value" : "HTO:0000000",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "HTO_0000141",
-      "undefined" : "astringency"
-    },
-    "comment" : {
-      "undefined" : "CHEBI:74783 astringent exists but denotes a chemical role, not a perceptual quality."
-    },
-    "attributes" : [ "external" ],
-    "id" : "358",
-    "superClasses" : [ "126" ]
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000020",
     "baseIri" : "https://w3id.org/hto",
@@ -4152,14 +4138,25 @@
     "id" : "286",
     "superClasses" : [ "33" ]
   }, {
-    "iri" : "https://w3id.org/hto/HTO_0000021",
+    "iri" : "https://w3id.org/hto/HTO_0000141",
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
     "annotations" : {
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "astringent sensation",
+        "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "astringent",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
-        "value" : "An information content entity recording a property of a taster that is known to alter taste perception and that should be accounted for when analysing their ratings.",
+        "value" : "The chemesthetic quality of drying, roughening and puckering in the mouth, elicited by tannins and other polyphenols binding salivary proteins.",
         "type" : "label"
       } ],
       "IAO_0000119" : [ {
@@ -4167,16 +4164,23 @@
         "language" : "undefined",
         "value" : "HTO:0000000",
         "type" : "label"
+      }, {
+        "identifier" : "IAO_0000119",
+        "language" : "undefined",
+        "value" : "PMID:27640622",
+        "type" : "label"
       } ]
     },
     "label" : {
-      "IRI-based" : "HTO_0000021",
-      "undefined" : "taste confounder"
+      "IRI-based" : "HTO_0000141",
+      "undefined" : "astringency"
     },
-    "subClasses" : [ "349", "353", "355", "365" ],
+    "comment" : {
+      "undefined" : "CHEBI:74783 astringent exists but denotes a chemical role, not a perceptual quality."
+    },
     "attributes" : [ "external" ],
-    "id" : "23",
-    "superClasses" : [ "5" ]
+    "id" : "358",
+    "superClasses" : [ "126" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/CHEBI_32139",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -4198,6 +4202,28 @@
         "value" : "The chemesthetic quality of burning or stinging, elicited by capsaicinoids, piperine and allyl isothiocyanate.",
         "type" : "label"
       } ],
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "pungent",
+        "type" : "label"
+      } ],
+      "hasRelatedSynonym" : [ {
+        "identifier" : "hasRelatedSynonym",
+        "language" : "undefined",
+        "value" : "hot",
+        "type" : "label"
+      }, {
+        "identifier" : "hasRelatedSynonym",
+        "language" : "undefined",
+        "value" : "spiciness",
+        "type" : "label"
+      }, {
+        "identifier" : "hasRelatedSynonym",
+        "language" : "undefined",
+        "value" : "spicy",
+        "type" : "label"
+      } ],
       "IAO_0000119" : [ {
         "identifier" : "IAO_0000119",
         "language" : "undefined",
@@ -4213,14 +4239,14 @@
     "id" : "360",
     "superClasses" : [ "126" ]
   }, {
-    "iri" : "https://w3id.org/hto/HTO_0000143",
+    "iri" : "https://w3id.org/hto/HTO_0000021",
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
-        "value" : "The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds.",
+        "value" : "An information content entity recording a property of a taster that is known to alter taste perception and that should be accounted for when analysing their ratings.",
         "type" : "label"
       } ],
       "IAO_0000119" : [ {
@@ -4231,12 +4257,13 @@
       } ]
     },
     "label" : {
-      "IRI-based" : "HTO_0000143",
-      "undefined" : "cooling sensation"
+      "IRI-based" : "HTO_0000021",
+      "undefined" : "taste confounder"
     },
+    "subClasses" : [ "349", "352", "355", "365" ],
     "attributes" : [ "external" ],
-    "id" : "362",
-    "superClasses" : [ "126" ]
+    "id" : "23",
+    "superClasses" : [ "5" ]
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000022",
     "baseIri" : "https://w3id.org/hto",
@@ -4262,6 +4289,37 @@
     "attributes" : [ "external" ],
     "id" : "365",
     "superClasses" : [ "23" ]
+  }, {
+    "iri" : "https://w3id.org/hto/HTO_0000143",
+    "baseIri" : "https://w3id.org/hto",
+    "instances" : 0,
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds.",
+        "type" : "label"
+      } ],
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "cooling",
+        "type" : "label"
+      } ],
+      "IAO_0000119" : [ {
+        "identifier" : "IAO_0000119",
+        "language" : "undefined",
+        "value" : "HTO:0000000",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "HTO_0000143",
+      "undefined" : "cooling sensation"
+    },
+    "attributes" : [ "external" ],
+    "id" : "362",
+    "superClasses" : [ "126" ]
   }, {
     "iri" : "https://identifiers.org/hgnc/18877",
     "baseIri" : "https://identifiers.org/hgnc",
@@ -4381,7 +4439,7 @@
       "undefined" : "CA4"
     },
     "attributes" : [ "external" ],
-    "id" : "251",
+    "id" : "253",
     "superClasses" : [ "200" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/OBA_VT0001986",
@@ -4461,6 +4519,12 @@
         "identifier" : "IAO_0000115",
         "language" : "undefined",
         "value" : "The temporal taste quality of a taste that persists after the stimulus has been swallowed or expectorated.",
+        "type" : "label"
+      } ],
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "after taste",
         "type" : "label"
       } ],
       "IAO_0000119" : [ {
@@ -5532,7 +5596,7 @@
   }, {
     "iri" : "http://www.w3.org/2002/07/owl#Thing",
     "baseIri" : "http://owl2vowl.de",
-    "id" : "253",
+    "id" : "250",
     "label" : {
       "undefined" : "Thing"
     }
@@ -5591,10 +5655,27 @@
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
     "annotations" : {
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "umami taste",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
         "value" : "The basic taste quality typically elicited by L-glutamate and by certain ribonucleotides, transduced by the TAS1R1 and TAS1R3 receptor pair.",
+        "type" : "label"
+      } ],
+      "hasRelatedSynonym" : [ {
+        "identifier" : "hasRelatedSynonym",
+        "language" : "undefined",
+        "value" : "savoury",
+        "type" : "label"
+      }, {
+        "identifier" : "hasRelatedSynonym",
+        "language" : "undefined",
+        "value" : "savory",
         "type" : "label"
       } ],
       "IAO_0000119" : [ {
@@ -5615,28 +5696,21 @@
     "id" : "110",
     "superClasses" : [ "96" ]
   }, {
-    "iri" : "http://purl.obolibrary.org/obo/GO_0050916",
-    "baseIri" : "http://purl.obolibrary.org/obo",
-    "instances" : 0,
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "The series of events required to receive a sweet taste stimulus, convert it to a molecular signal, and recognize and characterize the signal. This is a neurological process.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "GO_0050916",
-      "undefined" : "sensory perception of sweet taste"
-    },
-    "attributes" : [ "external" ],
-    "id" : "338"
-  }, {
     "iri" : "https://w3id.org/hto/HTO_0000111",
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
     "annotations" : {
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "sweet",
+        "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "sweet taste",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
@@ -5661,6 +5735,24 @@
     "id" : "112",
     "superClasses" : [ "96" ]
   }, {
+    "iri" : "http://purl.obolibrary.org/obo/GO_0050916",
+    "baseIri" : "http://purl.obolibrary.org/obo",
+    "instances" : 0,
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "The series of events required to receive a sweet taste stimulus, convert it to a molecular signal, and recognize and characterize the signal. This is a neurological process.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "GO_0050916",
+      "undefined" : "sensory perception of sweet taste"
+    },
+    "attributes" : [ "external" ],
+    "id" : "339"
+  }, {
     "iri" : "http://purl.obolibrary.org/obo/UO_0000000",
     "baseIri" : "http://purl.obolibrary.org/obo",
     "instances" : 0,
@@ -5683,10 +5775,42 @@
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
     "annotations" : {
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "sour",
+        "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "sour taste",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
         "value" : "The basic taste quality typically elicited by citric acid and other acids, transduced by proton-sensitive channels of taste receptor cells.",
+        "type" : "label"
+      } ],
+      "hasRelatedSynonym" : [ {
+        "identifier" : "hasRelatedSynonym",
+        "language" : "undefined",
+        "value" : "acid taste",
+        "type" : "label"
+      }, {
+        "identifier" : "hasRelatedSynonym",
+        "language" : "undefined",
+        "value" : "acidity",
+        "type" : "label"
+      }, {
+        "identifier" : "hasRelatedSynonym",
+        "language" : "undefined",
+        "value" : "acid",
+        "type" : "label"
+      }, {
+        "identifier" : "hasRelatedSynonym",
+        "language" : "undefined",
+        "value" : "tart",
         "type" : "label"
       } ],
       "IAO_0000119" : [ {
@@ -5723,7 +5847,7 @@
       "undefined" : "sensory perception of umami taste"
     },
     "attributes" : [ "external" ],
-    "id" : "340"
+    "id" : "341"
   }, {
     "iri" : "http://www.w3.org/2000/01/rdf-schema#Literal",
     "id" : "217",
@@ -5740,6 +5864,23 @@
         "identifier" : "IAO_0000115",
         "language" : "undefined",
         "value" : "The basic taste quality typically elicited by sodium chloride. The epithelial sodium channel is implicated in its transduction, and is well supported in rodents, but a substantial part of human salt taste is amiloride-insensitive and the channel's role in humans remains contested.",
+        "type" : "label"
+      } ],
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "salty taste",
+        "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "salty",
+        "type" : "label"
+      } ],
+      "hasRelatedSynonym" : [ {
+        "identifier" : "hasRelatedSynonym",
+        "language" : "undefined",
+        "value" : "salt",
         "type" : "label"
       } ],
       "IAO_0000119" : [ {
@@ -5764,6 +5905,17 @@
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
     "annotations" : {
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "bitter",
+        "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "bitter taste",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
@@ -5897,7 +6049,7 @@
         "undefined" : "obsolete suppression"
       }
     } ],
-    "attributes" : [ "deprecated", "external" ],
+    "attributes" : [ "external", "deprecated" ],
     "id" : "416"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/GO_0050914",
@@ -6208,6 +6360,12 @@
         "value" : "The chemesthetic quality of warmth in the absence of a temperature change, elicited at low intensity by capsaicinoids, gingerols and ethanol.",
         "type" : "label"
       } ],
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "warming",
+        "type" : "label"
+      } ],
       "IAO_0000119" : [ {
         "identifier" : "IAO_0000119",
         "language" : "undefined",
@@ -6230,6 +6388,17 @@
     "baseIri" : "https://w3id.org/hto",
     "instances" : 0,
     "annotations" : {
+      "hasExactSynonym" : [ {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "numbness",
+        "type" : "label"
+      }, {
+        "identifier" : "hasExactSynonym",
+        "language" : "undefined",
+        "value" : "numbing",
+        "type" : "label"
+      } ],
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
         "language" : "undefined",
@@ -6317,7 +6486,7 @@
       "undefined" : "TRPM8"
     },
     "attributes" : [ "external" ],
-    "id" : "250",
+    "id" : "252",
     "superClasses" : [ "200" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/UBERON_0000167",
@@ -6354,7 +6523,7 @@
       "undefined" : "L-glutamic acid"
     },
     "attributes" : [ "external" ],
-    "id" : "343"
+    "id" : "333"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/UO_0000063",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -6508,7 +6677,7 @@
       "undefined" : "TRPA1"
     },
     "attributes" : [ "external" ],
-    "id" : "249",
+    "id" : "251",
     "superClasses" : [ "200" ]
   }, {
     "iri" : "http://purl.obolibrary.org/obo/ECO_0000311",
@@ -6783,7 +6952,7 @@
       "undefined" : "sucrose"
     },
     "attributes" : [ "external" ],
-    "id" : "336"
+    "id" : "337"
   }, {
     "iri" : "http://purl.obolibrary.org/obo/ECO_0000006",
     "baseIri" : "http://purl.obolibrary.org/obo",
@@ -7191,7 +7360,7 @@
     "id" : "247",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "252",
+    "id" : "249",
     "type" : "owl:objectProperty"
   }, {
     "id" : "254",
@@ -7314,16 +7483,16 @@
     "id" : "332",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "335",
+    "id" : "336",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "337",
+    "id" : "338",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "339",
+    "id" : "340",
     "type" : "owl:someValuesFrom"
   }, {
-    "id" : "342",
+    "id" : "343",
     "type" : "owl:someValuesFrom"
   }, {
     "id" : "345",
@@ -8038,7 +8207,7 @@
       "undefined" : "claim food"
     },
     "domain" : "134",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "156"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000604",
@@ -8063,7 +8232,7 @@
       "undefined" : "claim taster group"
     },
     "domain" : "132",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "158"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000606",
@@ -8113,7 +8282,7 @@
       "undefined" : "has haplotype"
     },
     "domain" : "163",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "162"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000601",
@@ -8138,7 +8307,7 @@
       "undefined" : "claim compound"
     },
     "domain" : "165",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "164"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000602",
@@ -8163,7 +8332,7 @@
       "undefined" : "claim quality"
     },
     "domain" : "28",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "167"
   }, {
     "range" : "169",
@@ -8243,7 +8412,7 @@
       "undefined" : "concentration unit"
     },
     "domain" : "28",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "197"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000608",
@@ -8293,7 +8462,7 @@
       "undefined" : "claim receptor"
     },
     "domain" : "2",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "204"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000614",
@@ -8318,7 +8487,7 @@
       "undefined" : "reported for group"
     },
     "domain" : "41",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "206"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000615",
@@ -8343,7 +8512,7 @@
       "undefined" : "reported in study"
     },
     "domain" : "41",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "207"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000616",
@@ -8493,7 +8662,7 @@
       "undefined" : "diplotype of gene"
     },
     "domain" : "75",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "218"
   }, {
     "range" : "169",
@@ -8623,7 +8792,7 @@
       "undefined" : "mixture agent"
     },
     "domain" : "82",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "244"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000626",
@@ -8653,7 +8822,7 @@
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000627",
     "baseIri" : "https://w3id.org/hto",
-    "range" : "253",
+    "range" : "250",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -8673,8 +8842,8 @@
       "undefined" : "claim taster status"
     },
     "domain" : "86",
-    "attributes" : [ "object", "external" ],
-    "id" : "252"
+    "attributes" : [ "external", "object" ],
+    "id" : "249"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000628",
     "baseIri" : "https://w3id.org/hto",
@@ -8903,7 +9072,7 @@
       "undefined" : "supports rule"
     },
     "domain" : "82",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "280"
   }, {
     "range" : "33",
@@ -8912,7 +9081,7 @@
     "id" : "282"
   }, {
     "range" : "200",
-    "domain" : "249",
+    "domain" : "251",
     "attributes" : [ "object", "anonymous" ],
     "id" : "284"
   }, {
@@ -8922,7 +9091,7 @@
     "id" : "285"
   }, {
     "range" : "200",
-    "domain" : "250",
+    "domain" : "252",
     "attributes" : [ "object", "anonymous" ],
     "id" : "287"
   }, {
@@ -8932,7 +9101,7 @@
     "id" : "288"
   }, {
     "range" : "200",
-    "domain" : "251",
+    "domain" : "253",
     "attributes" : [ "object", "anonymous" ],
     "id" : "290"
   }, {
@@ -8958,7 +9127,7 @@
       "undefined" : "elicited by tastant"
     },
     "domain" : "292",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "291"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000085",
@@ -8983,7 +9152,7 @@
       "undefined" : "elicited by tastant"
     },
     "domain" : "297",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "296"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000085",
@@ -9008,7 +9177,7 @@
       "undefined" : "elicited by tastant"
     },
     "domain" : "300",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "299"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
@@ -9033,7 +9202,7 @@
       "undefined" : "detected by receptor"
     },
     "domain" : "305",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "304"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000085",
@@ -9058,7 +9227,7 @@
       "undefined" : "elicited by tastant"
     },
     "domain" : "295",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "308"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000613",
@@ -9083,7 +9252,7 @@
       "undefined" : "diplotype of gene"
     },
     "domain" : "163",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "313"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
@@ -9108,7 +9277,7 @@
       "undefined" : "detected by receptor"
     },
     "domain" : "303",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "315"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000061",
@@ -9133,7 +9302,7 @@
       "undefined" : "perceived via"
     },
     "domain" : "116",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "316"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000061",
@@ -9158,7 +9327,7 @@
       "undefined" : "perceived via"
     },
     "domain" : "114",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "318"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000085",
@@ -9183,7 +9352,7 @@
       "undefined" : "elicited by tastant"
     },
     "domain" : "116",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "320"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
@@ -9208,7 +9377,7 @@
       "undefined" : "detected by receptor"
     },
     "domain" : "116",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "321"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
@@ -9233,7 +9402,7 @@
       "undefined" : "detected by receptor"
     },
     "domain" : "114",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "323"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
@@ -9258,7 +9427,7 @@
       "undefined" : "detected by receptor"
     },
     "domain" : "112",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "324"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000085",
@@ -9283,7 +9452,7 @@
       "undefined" : "elicited by tastant"
     },
     "domain" : "114",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "326"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
@@ -9308,8 +9477,108 @@
       "undefined" : "detected by receptor"
     },
     "domain" : "112",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "330"
+  }, {
+    "iri" : "https://w3id.org/hto/HTO_0000085",
+    "baseIri" : "https://w3id.org/hto",
+    "range" : "333",
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "Relates a perceptual taste quality to a chemical entity whose presence elicits it.",
+        "type" : "label"
+      } ],
+      "IAO_0000119" : [ {
+        "identifier" : "IAO_0000119",
+        "language" : "undefined",
+        "value" : "HTO:0000000",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "HTO_0000085",
+      "undefined" : "elicited by tastant"
+    },
+    "domain" : "110",
+    "attributes" : [ "external", "object", "someValues" ],
+    "id" : "332"
+  }, {
+    "iri" : "https://w3id.org/hto/HTO_0000085",
+    "baseIri" : "https://w3id.org/hto",
+    "range" : "337",
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "Relates a perceptual taste quality to a chemical entity whose presence elicits it.",
+        "type" : "label"
+      } ],
+      "IAO_0000119" : [ {
+        "identifier" : "IAO_0000119",
+        "language" : "undefined",
+        "value" : "HTO:0000000",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "HTO_0000085",
+      "undefined" : "elicited by tastant"
+    },
+    "domain" : "112",
+    "attributes" : [ "external", "object", "someValues" ],
+    "id" : "336"
+  }, {
+    "iri" : "https://w3id.org/hto/HTO_0000061",
+    "baseIri" : "https://w3id.org/hto",
+    "range" : "339",
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "Relates a perceptual taste quality to the biological process by which it is perceived.",
+        "type" : "label"
+      } ],
+      "IAO_0000119" : [ {
+        "identifier" : "IAO_0000119",
+        "language" : "undefined",
+        "value" : "HTO:0000000",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "HTO_0000061",
+      "undefined" : "perceived via"
+    },
+    "domain" : "112",
+    "attributes" : [ "external", "object", "someValues" ],
+    "id" : "338"
+  }, {
+    "iri" : "https://w3id.org/hto/HTO_0000061",
+    "baseIri" : "https://w3id.org/hto",
+    "range" : "341",
+    "annotations" : {
+      "IAO_0000115" : [ {
+        "identifier" : "IAO_0000115",
+        "language" : "undefined",
+        "value" : "Relates a perceptual taste quality to the biological process by which it is perceived.",
+        "type" : "label"
+      } ],
+      "IAO_0000119" : [ {
+        "identifier" : "IAO_0000119",
+        "language" : "undefined",
+        "value" : "HTO:0000000",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "HTO_0000061",
+      "undefined" : "perceived via"
+    },
+    "domain" : "110",
+    "attributes" : [ "external", "object", "someValues" ],
+    "id" : "340"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
     "baseIri" : "https://w3id.org/hto",
@@ -9333,108 +9602,8 @@
       "undefined" : "detected by receptor"
     },
     "domain" : "110",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "332"
-  }, {
-    "iri" : "https://w3id.org/hto/HTO_0000085",
-    "baseIri" : "https://w3id.org/hto",
-    "range" : "336",
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "Relates a perceptual taste quality to a chemical entity whose presence elicits it.",
-        "type" : "label"
-      } ],
-      "IAO_0000119" : [ {
-        "identifier" : "IAO_0000119",
-        "language" : "undefined",
-        "value" : "HTO:0000000",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "HTO_0000085",
-      "undefined" : "elicited by tastant"
-    },
-    "domain" : "112",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "335"
-  }, {
-    "iri" : "https://w3id.org/hto/HTO_0000061",
-    "baseIri" : "https://w3id.org/hto",
-    "range" : "338",
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "Relates a perceptual taste quality to the biological process by which it is perceived.",
-        "type" : "label"
-      } ],
-      "IAO_0000119" : [ {
-        "identifier" : "IAO_0000119",
-        "language" : "undefined",
-        "value" : "HTO:0000000",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "HTO_0000061",
-      "undefined" : "perceived via"
-    },
-    "domain" : "112",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "337"
-  }, {
-    "iri" : "https://w3id.org/hto/HTO_0000061",
-    "baseIri" : "https://w3id.org/hto",
-    "range" : "340",
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "Relates a perceptual taste quality to the biological process by which it is perceived.",
-        "type" : "label"
-      } ],
-      "IAO_0000119" : [ {
-        "identifier" : "IAO_0000119",
-        "language" : "undefined",
-        "value" : "HTO:0000000",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "HTO_0000061",
-      "undefined" : "perceived via"
-    },
-    "domain" : "110",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "339"
-  }, {
-    "iri" : "https://w3id.org/hto/HTO_0000085",
-    "baseIri" : "https://w3id.org/hto",
-    "range" : "343",
-    "annotations" : {
-      "IAO_0000115" : [ {
-        "identifier" : "IAO_0000115",
-        "language" : "undefined",
-        "value" : "Relates a perceptual taste quality to a chemical entity whose presence elicits it.",
-        "type" : "label"
-      } ],
-      "IAO_0000119" : [ {
-        "identifier" : "IAO_0000119",
-        "language" : "undefined",
-        "value" : "HTO:0000000",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "HTO_0000085",
-      "undefined" : "elicited by tastant"
-    },
-    "domain" : "110",
-    "attributes" : [ "object", "external", "someValues" ],
-    "id" : "342"
+    "attributes" : [ "external", "object", "someValues" ],
+    "id" : "343"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
     "baseIri" : "https://w3id.org/hto",
@@ -9458,7 +9627,7 @@
       "undefined" : "detected by receptor"
     },
     "domain" : "110",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "345"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000088",
@@ -9483,12 +9652,12 @@
       "undefined" : "interaction target"
     },
     "domain" : "91",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "346"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000088",
     "baseIri" : "https://w3id.org/hto",
-    "range" : "341",
+    "range" : "342",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -9508,7 +9677,7 @@
       "undefined" : "interaction target"
     },
     "domain" : "55",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "347"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000087",
@@ -9533,12 +9702,12 @@
       "undefined" : "interaction agent"
     },
     "domain" : "91",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "348"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000087",
     "baseIri" : "https://w3id.org/hto",
-    "range" : "341",
+    "range" : "342",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -9558,7 +9727,7 @@
       "undefined" : "interaction agent"
     },
     "domain" : "90",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "351"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000088",
@@ -9583,7 +9752,7 @@
       "undefined" : "interaction target"
     },
     "domain" : "90",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "354"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000087",
@@ -9608,7 +9777,7 @@
       "undefined" : "interaction agent"
     },
     "domain" : "73",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "356"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000088",
@@ -9633,7 +9802,7 @@
       "undefined" : "interaction target"
     },
     "domain" : "73",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "357"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000087",
@@ -9658,7 +9827,7 @@
       "undefined" : "interaction agent"
     },
     "domain" : "87",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "363"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000088",
@@ -9683,7 +9852,7 @@
       "undefined" : "interaction target"
     },
     "domain" : "87",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "364"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000088",
@@ -9708,7 +9877,7 @@
       "undefined" : "interaction target"
     },
     "domain" : "88",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "366"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000087",
@@ -9733,7 +9902,7 @@
       "undefined" : "interaction agent"
     },
     "domain" : "88",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "367"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000088",
@@ -9758,7 +9927,7 @@
       "undefined" : "interaction target"
     },
     "domain" : "64",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "368"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000087",
@@ -9783,7 +9952,7 @@
       "undefined" : "interaction agent"
     },
     "domain" : "64",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "371"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000087",
@@ -9808,7 +9977,7 @@
       "undefined" : "interaction agent"
     },
     "domain" : "49",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "372"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000088",
@@ -9833,7 +10002,7 @@
       "undefined" : "interaction target"
     },
     "domain" : "119",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "373"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000088",
@@ -9858,7 +10027,7 @@
       "undefined" : "interaction target"
     },
     "domain" : "68",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "374"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000088",
@@ -9883,7 +10052,7 @@
       "undefined" : "interaction target"
     },
     "domain" : "49",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "375"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000087",
@@ -9908,7 +10077,7 @@
       "undefined" : "interaction agent"
     },
     "domain" : "119",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "376"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000085",
@@ -9932,8 +10101,8 @@
       "IRI-based" : "HTO_0000085",
       "undefined" : "elicited by tastant"
     },
-    "domain" : "341",
-    "attributes" : [ "object", "external", "someValues" ],
+    "domain" : "342",
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "377"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000085",
@@ -9957,8 +10126,8 @@
       "IRI-based" : "HTO_0000085",
       "undefined" : "elicited by tastant"
     },
-    "domain" : "341",
-    "attributes" : [ "object", "external", "someValues" ],
+    "domain" : "342",
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "379"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000087",
@@ -9983,7 +10152,7 @@
       "undefined" : "interaction agent"
     },
     "domain" : "68",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "381"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
@@ -10007,8 +10176,8 @@
       "IRI-based" : "HTO_0000062",
       "undefined" : "detected by receptor"
     },
-    "domain" : "341",
-    "attributes" : [ "object", "external", "someValues" ],
+    "domain" : "342",
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "382"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000088",
@@ -10033,7 +10202,7 @@
       "undefined" : "interaction target"
     },
     "domain" : "77",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "390"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000087",
@@ -10058,7 +10227,7 @@
       "undefined" : "interaction agent"
     },
     "domain" : "60",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "391"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000087",
@@ -10083,7 +10252,7 @@
       "undefined" : "interaction agent"
     },
     "domain" : "55",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "392"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000087",
@@ -10108,7 +10277,7 @@
       "undefined" : "interaction agent"
     },
     "domain" : "77",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "393"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000088",
@@ -10133,7 +10302,7 @@
       "undefined" : "interaction target"
     },
     "domain" : "60",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "394"
   }, {
     "range" : "93",
@@ -10173,7 +10342,7 @@
       "undefined" : "entry quality"
     },
     "domain" : "36",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "417"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000082",
@@ -10198,7 +10367,7 @@
       "undefined" : "entry level"
     },
     "domain" : "28",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "418"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000083",
@@ -10223,7 +10392,7 @@
       "undefined" : "entry phase"
     },
     "domain" : "36",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "419"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000084",
@@ -10248,7 +10417,7 @@
       "undefined" : "holds for group"
     },
     "domain" : "36",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "420"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000080",
@@ -10273,7 +10442,7 @@
       "undefined" : "has profile entry"
     },
     "domain" : "384",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "421"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000089",
@@ -10298,7 +10467,7 @@
       "undefined" : "obsolete interaction effect"
     },
     "domain" : "202",
-    "attributes" : [ "deprecated", "object", "external" ],
+    "attributes" : [ "external", "deprecated", "object" ],
     "id" : "423"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000085",
@@ -10323,7 +10492,7 @@
       "undefined" : "elicited by tastant"
     },
     "domain" : "7",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "424"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000086",
@@ -10348,7 +10517,7 @@
       "undefined" : "contains tastant"
     },
     "domain" : "165",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "425"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000087",
@@ -10373,7 +10542,7 @@
       "undefined" : "interaction agent"
     },
     "domain" : "93",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "426"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000088",
@@ -10398,7 +10567,7 @@
       "undefined" : "interaction target"
     },
     "domain" : "93",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "427"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000093",
@@ -10448,7 +10617,7 @@
       "undefined" : "has evidence type"
     },
     "domain" : "28",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "429"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000090",
@@ -10473,7 +10642,7 @@
       "undefined" : "demonstrated with"
     },
     "domain" : "93",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "430"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000091",
@@ -10498,7 +10667,7 @@
       "undefined" : "explained by interaction"
     },
     "domain" : "36",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "431"
   }, {
     "range" : "50",
@@ -10528,7 +10697,7 @@
       "undefined" : "group defined by diplotype"
     },
     "domain" : "104",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "433"
   }, {
     "range" : "50",
@@ -10563,7 +10732,7 @@
       "undefined" : "has taster"
     },
     "domain" : "66",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "443"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000051",
@@ -10588,7 +10757,7 @@
       "undefined" : "has stimulus"
     },
     "domain" : "66",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "444"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000056",
@@ -10613,7 +10782,7 @@
       "undefined" : "part of session"
     },
     "domain" : "66",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "446"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000057",
@@ -10638,7 +10807,7 @@
       "undefined" : "has taster status"
     },
     "domain" : "413",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "447"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000058",
@@ -10663,7 +10832,7 @@
       "undefined" : "has genotype assertion"
     },
     "domain" : "412",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "448"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000059",
@@ -10688,7 +10857,7 @@
       "undefined" : "stimulus derived from"
     },
     "domain" : "310",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "451"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000052",
@@ -10713,7 +10882,7 @@
       "undefined" : "asserts quality"
     },
     "domain" : "80",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "452"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000053",
@@ -10738,7 +10907,7 @@
       "undefined" : "has intensity rating"
     },
     "domain" : "80",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "453"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000054",
@@ -10763,7 +10932,7 @@
       "undefined" : "on scale"
     },
     "domain" : "283",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "454"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000055",
@@ -10788,7 +10957,7 @@
       "undefined" : "has hedonic rating"
     },
     "domain" : "66",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "455"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000060",
@@ -10813,7 +10982,7 @@
       "undefined" : "stimulus contains tastant"
     },
     "domain" : "310",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "456"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000061",
@@ -10838,7 +11007,7 @@
       "undefined" : "perceived via"
     },
     "domain" : "7",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "457"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
@@ -10863,7 +11032,7 @@
       "undefined" : "detected by receptor"
     },
     "domain" : "7",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "458"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000063",
@@ -10888,7 +11057,7 @@
       "undefined" : "has output assertion"
     },
     "domain" : "66",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "459"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000064",
@@ -10913,7 +11082,7 @@
       "undefined" : "typically associated with diplotype"
     },
     "domain" : "329",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "460"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000065",
@@ -10938,7 +11107,7 @@
       "undefined" : "has diplotype"
     },
     "domain" : "409",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "461"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000066",
@@ -10963,7 +11132,7 @@
       "undefined" : "threshold for quality"
     },
     "domain" : "32",
-    "attributes" : [ "object", "external" ],
+    "attributes" : [ "external", "object" ],
     "id" : "462"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000070",
@@ -11147,7 +11316,7 @@
     "id" : "472"
   }, {
     "range" : "23",
-    "domain" : "353",
+    "domain" : "352",
     "attributes" : [ "object", "anonymous" ],
     "id" : "473"
   }, {
@@ -11217,7 +11386,7 @@
     "id" : "488"
   }, {
     "range" : "126",
-    "domain" : "352",
+    "domain" : "353",
     "attributes" : [ "object", "anonymous" ],
     "id" : "489"
   }, {
@@ -11247,7 +11416,7 @@
     "id" : "494"
   }, {
     "range" : "329",
-    "domain" : "333",
+    "domain" : "335",
     "attributes" : [ "object", "anonymous" ],
     "id" : "495"
   }, {
@@ -11277,7 +11446,7 @@
     "id" : "502"
   }, {
     "range" : "108",
-    "domain" : "341",
+    "domain" : "342",
     "attributes" : [ "object", "anonymous" ],
     "id" : "503"
   }, {
@@ -11343,7 +11512,7 @@
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
     "baseIri" : "https://w3id.org/hto",
-    "range" : "249",
+    "range" : "251",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -11363,7 +11532,7 @@
       "undefined" : "detected by receptor"
     },
     "domain" : "360",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "525"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
@@ -11388,7 +11557,7 @@
       "undefined" : "detected by receptor"
     },
     "domain" : "360",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "526"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000085",
@@ -11413,7 +11582,7 @@
       "undefined" : "elicited by tastant"
     },
     "domain" : "359",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "527"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000085",
@@ -11438,7 +11607,7 @@
       "undefined" : "elicited by tastant"
     },
     "domain" : "359",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "528"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000085",
@@ -11463,7 +11632,7 @@
       "undefined" : "elicited by tastant"
     },
     "domain" : "361",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "529"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000085",
@@ -11488,7 +11657,7 @@
       "undefined" : "elicited by tastant"
     },
     "domain" : "361",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "530"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000061",
@@ -11513,7 +11682,7 @@
       "undefined" : "perceived via"
     },
     "domain" : "95",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "531"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
@@ -11538,12 +11707,12 @@
       "undefined" : "detected by receptor"
     },
     "domain" : "95",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "532"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
     "baseIri" : "https://w3id.org/hto",
-    "range" : "250",
+    "range" : "252",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -11563,12 +11732,12 @@
       "undefined" : "detected by receptor"
     },
     "domain" : "362",
-    "attributes" : [ "object", "external", "someValues" ],
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "533"
   }, {
     "iri" : "https://w3id.org/hto/HTO_0000062",
     "baseIri" : "https://w3id.org/hto",
-    "range" : "251",
+    "range" : "253",
     "annotations" : {
       "IAO_0000115" : [ {
         "identifier" : "IAO_0000115",
@@ -11587,8 +11756,8 @@
       "IRI-based" : "HTO_0000062",
       "undefined" : "detected by receptor"
     },
-    "domain" : "352",
-    "attributes" : [ "object", "external", "someValues" ],
+    "domain" : "353",
+    "attributes" : [ "external", "object", "someValues" ],
     "id" : "534"
   } ]
 }

@@ -1,0 +1,53 @@
+\section{Ontology Design}
+\label{sec:ontology}
+\paragraph{Method.} HTO is written as ROBOT templates~\cite{robot}: one tab-separated file per module (core, qualities,
+scales, receptors and their axioms, profiles and claims, interactions, properties), from which the build produces OWL,
+OBO and OBO Graphs JSON. Every term has a label, a definition and a definition source, and the build fails otherwise.
+Classification uses the ELK reasoner~\cite{elk}. Imported terms are extracted from their source ontologies and keep
+their own IRIs: ChEBI~\cite{chebi} for chemical entities, FoodOn~\cite{foodon} for foods, PATO~\cite{pato} for the
+parent of all qualities, GO for perception processes, ECO~\cite{eco} for evidence, and OBI, IAO, UO, UBERON, CL, HP,
+OBA and SO for the rest; receptor genes are HGNC identifiers. Mappings to PATO, ChEBI, GO, OBA, NCIT and ECO are
+published as SSSOM sets~\cite{sssom}, not as equivalence axioms: HTO's \emph{bitterness} is a percept and PATO's
+\emph{bitter} a quality of a substance, and an equivalence would merge the two.
+
+\paragraph{Qualities.} The quality hierarchy has \num{quality-classes} classes under \emph{perceptual taste quality}.
+\emph{Basic taste qualities} are sweetness, sourness, saltiness, bitterness and umami. \emph{Candidate taste
+qualities} (fattiness, kokumi, metallic, calcium, starchy and alkaline taste) are kept apart because their status as
+tastes is not settled. \emph{Chemesthetic qualities} (astringency, pungency, cooling, warming, tingling, numbing,
+carbonation bite) are sensed in the mouth but not by taste receptors. \emph{Temporal taste qualities} cover onset,
+aftertaste and adaptation, and bitterness has subtypes named after the compound family that elicits them. Each basic
+taste is linked by an existential restriction to the GO process by which it is perceived and, where one is
+established, to the receptor gene or gene family that detects it, so that \emph{thiourea bitterness}, the bitterness of PROP and PTC, is
+\emph{detected by receptor} \textit{TAS2R38}.
+
+\paragraph{Tasting events.} A \emph{tasting event} has a taster, a stimulus and one or more \emph{taste percept
+assertions}; each assertion names a quality and carries an intensity rating on a stated scale (the general Labelled
+Magnitude Scale, a visual analogue scale, a category scale) and, optionally, a hedonic rating. A taster has a taster
+status (PROP non-taster, medium taster, super-taster) and may have a \textit{TAS2R38} diplotype, built from named
+haplotypes that are defined by their variants. Confounders (tobacco use, a recent upper respiratory infection, xerostomia, medication associated with
+dysgeusia) are classes a taster can be typed with. This part answers requirement R1.
+
+\paragraph{Claims.} Statements that HTO takes from elsewhere are reified as claims (Fig.~\ref{fig:schema}). A
+\emph{taste claim} is an information content entity with a source statement and an evidence type. Its subclasses fix
+what is claimed: a \emph{tastant taste claim} (a compound elicits a quality) and its negative counterpart, a
+\emph{tastant taste absence claim}; a \emph{receptor activation claim} and a \emph{receptor inhibition claim}, with
+potency value and measure; and a \emph{group result claim}, which records what a published study reports for a group
+of people and has three subclasses, for thresholds, intensity ratings and taster-status distributions. A group result
+names its group, the \emph{published study report} it comes from, the statistic and its dispersion as printed, the
+unit, the stimulus form and concentration, the method, and the locator of the table or paragraph. A group may be
+defined by taster status or by diplotype. Reification costs one node per statement; it is what lets two sources
+disagree about a compound without contradiction, and it gives absence a place.
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{\input{figures/schema}}
+\caption{How the knowledge graphs use the ontology. Box and arrow labels are the labels of HTO classes and properties;
+the figure is generated from a list that a test checks against the ontology.}
+\label{fig:schema}
+\end{figure}
+
+\paragraph{Interaction rules.} That saltiness suppresses bitterness, or that sourness enhances saltiness, is the kind of
+statement the literature on binary taste--taste interactions makes~\cite{keast2003}. HTO models \num{rule-classes} such rules as classes under
+\emph{suppression interaction} and \emph{enhancement interaction}, each naming the agent quality and the target
+quality. A group intensity claim measured in a mixture can be linked to the rule it bears on, so a rule is
+accompanied by the published measurements that concern it.

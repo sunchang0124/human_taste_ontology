@@ -1,0 +1,54 @@
+key	value	source_file	pattern
+classes	113	docs/qa/metrics.md	\| +HTO classes \(active\) \| (\d+)
+object-properties	44	docs/qa/metrics.md	\| +object properties \| (\d+)
+data-properties	24	docs/qa/metrics.md	\| +data properties \| (\d+)
+individuals	31	docs/qa/metrics.md	\| +named individuals \| (\d+)
+rule-classes	12	docs/qa/metrics.md	\| +interaction rule classes \| (\d+)
+receptor-genes	39	docs/qa/metrics.md	\| +receptor genes imported \| (\d+)
+compounds	4699	docs/qa/metrics.md	\| +compounds \(distinct nodes\) \| (\d+)
+compounds-chebi	1303	docs/qa/metrics.md	\| +resolved to ChEBI \| (\d+)
+compounds-pubchem	1923	docs/qa/metrics.md	\| +PubChem only \| (\d+)
+taste-claims	3895	docs/qa/metrics.md	\| +tastant taste claims \| (\d+)
+absence-claims	770	docs/qa/metrics.md	\| +tastant taste absence claims \| (\d+)
+activation-claims	286	docs/qa/metrics.md	\| +receptor activation claims \| (\d+)
+inhibition-claims	616	docs/qa/metrics.md	\| +receptor inhibition claims \| (\d+)
+ligand-claims	29	docs/qa/metrics.md	\| +receptor ligand claims \(direction unstated\) \| (\d+)
+pubmed-sources	168	docs/qa/metrics.md	\| +distinct PubMed sources \| (\d+)
+studies-curated	24	docs/qa/metrics.md	\| +studies curated \| (\d+)
+studies-in-graph	17	docs/qa/metrics.md	\| +with at least one claim in the graph \| (\d+)
+sheet-rows	254	docs/qa/metrics.md	\| +sheet rows \| (\d+)
+threshold-claims	72	docs/qa/metrics.md	\| +group threshold claims \| (\d+)
+intensity-claims	63	docs/qa/metrics.md	\| +group intensity claims \| (\d+)
+mixture-claims	34	docs/qa/metrics.md	\| +of which rated in a mixture \| (\d+)
+status-claims	34	docs/qa/metrics.md	\| +taster status distribution claims \| (\d+)
+machine-checked	169	docs/qa/metrics.md	\| +claims checked by machine \| (\d+)
+awaiting-check	85	docs/qa/metrics.md	\| +rows awaiting a human check \| (\d+)
+study-groups	55	docs/qa/metrics.md	\| +study groups \| (\d+)
+countries	13	docs/qa/metrics.md	\| +countries \| (\d+)
+tas2r38-claims	15	docs/qa/metrics.md	\| +TAS2R38 \| (\d+)
+tas2r14-claims	214	docs/qa/metrics.md	\| +TAS2R14 \| (\d+)
+tas2r8-claims	378	docs/qa/metrics.md	\| +TAS2R8 \| (\d+)
+logical-axioms	428	docs/qa/reasoning.md	\((\d+) logical axioms\)
+reason-median	1.01	docs/qa/reasoning.md	^\| (\d+\.\d+) \| \d+\.\d+ \| \d+\.\d+ \|
+foops-before	37%	docs/qa/foops.md	\| first \| [\d-]+ \| [^|]+\| (\d+%)
+foops-after	80%	docs/qa/foops.md	\| after metadata \| [\d-]+ \| [^|]+\| (\d+%)
+cov-papers	30	docs/evaluation/coverage.md	^(\d+) papers, \d+ descriptor rows
+cov-rows	818	docs/evaluation/coverage.md	^\d+ papers, (\d+) descriptor rows
+cov-out	634	docs/evaluation/coverage.md	(\d+) rows are out of scope
+cov-in	184	docs/evaluation/coverage.md	leaving (\d+) in-scope rows
+cov-exact	141	docs/evaluation/coverage.md	^\| exact \| (\d+) \|
+cov-exact-share	76.6%	docs/evaluation/coverage.md	^\| exact \| \d+ \| ([\d.]+%)
+cov-related	16	docs/evaluation/coverage.md	^\| related \| (\d+) \|
+cov-related-share	8.7%	docs/evaluation/coverage.md	^\| related \| \d+ \| ([\d.]+%)
+cov-broader	19	docs/evaluation/coverage.md	^\| broader \| (\d+) \|
+cov-broader-share	10.3%	docs/evaluation/coverage.md	^\| broader \| \d+ \| ([\d.]+%)
+cov-none	8	docs/evaluation/coverage.md	^\| none \| (\d+) \|
+cov-none-share	4.3%	docs/evaluation/coverage.md	^\| none \| \d+ \| ([\d.]+%)
+cov-label	50	docs/evaluation/coverage.md	(\d+) of the \d+ exact matches hold on HTO's labels
+cov-label-share	27.2%	docs/evaluation/coverage.md	labels alone \(([\d.]+%) of in-scope rows\)
+quality-classes	36	docs/evaluation/comparison.md	(\d+) classes under perceptual taste quality
+receptor-claims	931	docs/evaluation/comparison.md	(\d+) receptor claims in the tastant graph
+percept-assertions	70	docs/evaluation/comparison.md	(\d+) taste percept assertions
+claims-total	5765	docs/evaluation/comparison.md	\d+ of (\d+) claims carry
+competency-questions	24	glob:queries/cq*.rq	count
+cq21-rows	19	docs/evaluation/cq21.md	^(\d+) rows: group results

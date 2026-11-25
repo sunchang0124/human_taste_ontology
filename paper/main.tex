@@ -1,0 +1,48 @@
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\renewcommand\UrlFont{\color{blue}\rmfamily}
+\input{numbers}
+\newcommand{\hto}[1]{\texttt{HTO:#1}}
+\lstset{basicstyle=\ttfamily\scriptsize, breaklines=true, frame=single, columns=fullflexible, xleftmargin=2pt, xrightmargin=2pt}
+
+\begin{document}
+
+\title{The Human Taste Ontology: Linking Tastants, Receptors, Genotypes and Reported Percepts}
+\titlerunning{The Human Taste Ontology}
+
+\author{Chang Sun\orcidID{0000-0001-8325-8848}}
+\authorrunning{C. Sun}
+\institute{Department of Advanced Computing Sciences, Maastricht University,\\ Maastricht, The Netherlands\\
+\email{chang.sun@maastrichtuniversity.nl}}
+
+\maketitle
+
+\input{sections/abstract}
+\input{sections/introduction}
+\input{sections/related}
+\input{sections/requirements}
+\input{sections/ontology}
+\input{sections/evidence}
+\input{sections/graphs}
+\input{sections/evaluation}
+\input{sections/availability}
+
+\section*{Use of Generative AI}
+Claude (Anthropic) was utilized to generate sections of this Work including: text of the paper; code (the build
+scripts, converters, checks and tests in the repository); data curation (first transcription of values from published
+tables into the curation sheets, extraction of descriptor lists for the coverage study, and the reading of related
+resources for Table~\ref{tab:comparison}); the schema figure; and literature search. Every citation was resolved against
+PubMed or Crossref by program, and every published value in the perception graph was checked against the fetched
+full text by program, as Sect.~\ref{sec:graphs} describes. The author reviewed the design and takes responsibility
+for the content.
+
+\bibliographystyle{splncs04}
+\bibliography{references}
+\end{document}

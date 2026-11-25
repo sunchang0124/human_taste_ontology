@@ -1925,6 +1925,12 @@
   "@id" : "http://purl.org/vocab/vann/preferredNamespaceUri",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
+  "@id" : "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
   "@id" : "http://www.w3.org/2001/XMLSchema#date",
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
 }, {
@@ -3704,6 +3710,11 @@
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "HTO:0000000"
   } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "sweet"
+  }, {
+    "@value" : "sweet taste"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "PATO has no term for this quality as of 2026-09-17; proposed to PATO."
   } ],
@@ -3730,6 +3741,20 @@
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "HTO:0000000"
   } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "sour"
+  }, {
+    "@value" : "sour taste"
+  } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym" : [ {
+    "@value" : "acid"
+  }, {
+    "@value" : "acid taste"
+  }, {
+    "@value" : "acidity"
+  }, {
+    "@value" : "tart"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "PATO has no term for this quality as of 2026-09-17; proposed to PATO."
   } ],
@@ -3753,6 +3778,14 @@
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "HTO:0000000"
+  } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "salty"
+  }, {
+    "@value" : "salty taste"
+  } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym" : [ {
+    "@value" : "salt"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "PATO has no term for this quality as of 2026-09-17; proposed to PATO."
@@ -3778,6 +3811,11 @@
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "HTO:0000000"
   } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "bitter"
+  }, {
+    "@value" : "bitter taste"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Mapped to PATO:0002474 by skos:exactMatch in mappings/hto-pato.sssom.tsv."
   } ],
@@ -3799,6 +3837,14 @@
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "HTO:0000000"
+  } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "umami taste"
+  } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym" : [ {
+    "@value" : "savory"
+  }, {
+    "@value" : "savoury"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "PATO has no term for this quality as of 2026-09-17; proposed to PATO."
@@ -3844,6 +3890,9 @@
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "PMID:26142421"
   } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym" : [ {
+    "@value" : "fatty taste"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "fattiness"
   } ],
@@ -3877,6 +3926,9 @@
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "HTO:0000000"
+  } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "metallic"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "metallic taste"
@@ -4069,6 +4121,11 @@
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "PMID:27640622"
   } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "astringent"
+  }, {
+    "@value" : "astringent sensation"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "CHEBI:74783 astringent exists but denotes a chemical role, not a perceptual quality."
   } ],
@@ -4086,6 +4143,16 @@
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "HTO:0000000"
+  } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "pungent"
+  } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym" : [ {
+    "@value" : "hot"
+  }, {
+    "@value" : "spiciness"
+  }, {
+    "@value" : "spicy"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "pungency"
@@ -4106,6 +4173,9 @@
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "HTO:0000000"
   } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "cooling"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "cooling sensation"
   } ],
@@ -4122,6 +4192,9 @@
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "HTO:0000000"
+  } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "tingling"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "tingling sensation"
@@ -4184,6 +4257,9 @@
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "SNOMEDCT:110365009"
+  } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "after taste"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "aftertaste"
@@ -4296,6 +4372,9 @@
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "HTO:0000000"
   } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "warming"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Distinguished from pungency (HTO:0000142) by intensity and the absence of pain; panels record both."
   } ],
@@ -4317,6 +4396,11 @@
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "HTO:0000000"
+  } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
+    "@value" : "numbing"
+  }, {
+    "@value" : "numbness"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Distinguished from tingling (HTO:0000144), which is a vibratory paraesthesia rather than a loss of sensation."

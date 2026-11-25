@@ -1,0 +1,23 @@
+\begin{abstract}
+What a person tastes depends on the compound, on the receptors it acts on, and on the person: carriers of different
+\textit{TAS2R38} variants report different bitterness for the same solution. The knowledge needed to follow that chain
+is spread over chemistry databases, receptor pharmacology and sensory papers, and no ontology models taste as something
+a person perceives and reports. We present the Human Taste Ontology (HTO), an OWL ontology with \num{classes} classes for
+taste, chemesthetic and temporal qualities, tasting events, rating scales, taster status and genotype, interaction
+rules and graded evidence, together with two knowledge graphs that use it. The tastant graph holds taste claims for
+\num{compounds} compounds and \num{receptor-claims} receptor claims, derived from ChemTastesDB, the Guide to PHARMACOLOGY and
+ChEMBL. The perception graph holds \num{machine-checked} group results (thresholds, intensity ratings and taster-status
+counts) from \num{studies-in-graph} published human studies; a value enters it only when the printed number is found in
+the paper's full text by program or confirmed by a person. Every claim in both graphs carries its source and an evidence
+type. \num{competency-questions} competency questions run as SPARQL tests, including one that follows the chain from a
+compound through \textit{TAS2R38} to the results published per genotype group. We report SHACL validation, a FAIR
+assessment, a sourced comparison with eight related resources, and a coverage study against the descriptors of
+\num{cov-papers} recent sensory papers. The resource is openly licensed and published under a permanent identifier.
+
+\keywords{Ontology \and Knowledge graph \and Taste perception \and Sensory science \and Taste receptors \and Evidence}
+\end{abstract}
+
+\noindent\textbf{Resource type}: Ontology and knowledge graphs\\
+\textbf{License}: CC BY 4.0 (ontology, perception graph, ChemTastesDB-derived graph); CC BY-SA 4.0 (receptor graph); MIT (code)\\
+\textbf{DOI}: \texttt{TODO-ZENODO-DOI}\\
+\textbf{URL}: \url{https://w3id.org/hto/} \quad Source: \url{https://github.com/sunchang0124/human_taste_ontology}

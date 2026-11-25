@@ -1,0 +1,50 @@
+\section{Related Resources}
+\label{sec:related}
+We compared HTO with eight resources that a reader might expect to cover the same ground: two ontologies with sensory
+descriptors, three general ontologies and thesauri, and three tastant databases. Table~\ref{tab:comparison} gives the
+result. Each cell for another resource was established by reading the ontology file, the downloadable data or the
+documentation on 25 November 2026; the repository lists the page or file behind every cell and what was searched for
+when the answer is ``no''. The HTO row is computed from the build.
+
+\begin{table}[t]
+\caption{Related resources. \emph{Qual.}: taste qualities as defined terms for what a person perceives. \emph{Event}:
+a tasting by a person or panel can be recorded. \emph{Rec.}: tastes or tastants are linked to receptors.
+\emph{Geno.}: taster genotype or status is linked to perception. \emph{Evid.}: each statement has its own source and a
+typed evidence level (partial: per-record references without typing). p = partial.}
+\label{tab:comparison}
+\centering
+\begin{tabular}{lcccccl}
+\toprule
+Resource & Qual. & Event & Rec. & Geno. & Evid. & Licence\\
+\midrule
+W3C wine ontology~\cite{owlguide} & p & no & no & no & no & not stated\\
+Organoleptic and Sensory Ont.~\cite{naravane2017} & p & no & no & no & no & not stated\\
+FoodOn~\cite{foodon} & no & no & no & no & no & CC BY 4.0\\
+PATO~\cite{pato} & p & no & no & no & no & CC BY 3.0\\
+NCI Thesaurus~\cite{ncit} & yes & no & no & no & no & CC BY 4.0\\
+ChemTastesDB~\cite{chemtastesdb} & p & no & no & no & p & CC BY 4.0\\
+BitterDB~\cite{bitterdb2024} & p & no & yes & p & p & CC BY-NC-ND 4.0\\
+FlavorDB2~\cite{flavordb2} & p & no & p & no & p & CC BY-NC-SA 3.0\\
+\midrule
+HTO (this work) & yes & yes & yes & yes & yes & CC BY 4.0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Ontologies.} The wine ontology of the OWL Guide~\cite{owlguide} describes a wine by sugar, flavour strength
+and body; these are properties asserted on the wine, with no observer and no basic tastes beyond sweet and dry. The
+Organoleptic and Sensory Ontology~\cite{naravane2017} names the five basic tastes, but it is a conceptual model
+described in a workshop abstract, and we found no published ontology file. FoodOn~\cite{foodon} has no class for a
+taste quality; taste words occur only in product names. PATO~\cite{pato}, the quality ontology of the OBO
+community~\cite{obofoundry}, has \emph{bitter} and no term for sweet, sour, salty or umami. The NCI
+Thesaurus~\cite{ncit} has concepts for all five basic tastes, as qualifiers without receptors, tasters or evidence.
+
+\paragraph{Databases.} ChemTastesDB~\cite{chemtastesdb} assigns each of its molecules a taste class and reference
+codes, without a typed evidence level and without receptors. BitterDB~\cite{bitterdb2019,bitterdb2024} is the richest
+source on receptors: its ligand--receptor table gives a reference for every row, and it lists the variant sites of
+human TAS2R genes. It covers bitterness only, has no haplotype or taster-status data, and its licence forbids
+derivatives, which is why HTO does not reuse it. FlavorDB2~\cite{flavordb2} lists taste receptors per modality but
+does not link molecules to them.
+
+No resource in the table records a tasting event, and none connects genotype to what was perceived. That is the part
+HTO adds; for foods, chemicals, genes, anatomy and evidence types it reuses what exists (Sect.~\ref{sec:ontology}).

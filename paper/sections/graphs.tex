@@ -1,0 +1,61 @@
+\section{The Two Knowledge Graphs}
+\label{sec:graphs}
+Both graphs are RDF files built by scripts from committed inputs, described with VoID~\cite{void}, and rebuilt
+offline by one command. Instance IRIs live under \url{https://w3id.org/hto/data/}.
+
+\subsection{Tastant graph}
+The tastant graph answers ``what does this compound taste of, and what does it act on''. It has two files with
+different licences, kept apart so that either can be withdrawn alone.
+
+\paragraph{Taste claims.} ChemTastesDB~\cite{chemtastesdb} version 2.1 assigns taste descriptors to its molecules.
+Each descriptor was mapped by hand to an HTO quality, and each compound--quality pair became one claim:
+\num{taste-claims} tastant taste claims and \num{absence-claims} absence claims (from descriptors such as ``tasteless''
+and ``non-bitter''). Compounds were resolved to identifiers through PubChem: of \num{compounds} distinct compound
+nodes, \num{compounds-chebi} carry a ChEBI identifier, \num{compounds-pubchem} a PubChem identifier only, and the rest a
+local or ChEMBL identifier. The database's structures carry no stereochemistry, so records were merged into one node
+only where PubChem's record is stereochemically defined; the conversion report lists every merged node whose
+records disagree on taste.
+
+\paragraph{Receptor claims.} The Guide to PHARMACOLOGY~\cite{gtopdb} and ChEMBL~\cite{chembl} were filtered to human
+targets among the \num{receptor-genes} receptor genes HTO imports. Each interaction became a receptor activation,
+inhibition or ligand claim with the action, the potency value and its measure, the source record and, where given,
+the PubMed identifier: \num{activation-claims} activation claims, \num{inhibition-claims} inhibition claims and
+\num{ligand-claims} with unstated direction, from \num{pubmed-sources} distinct PubMed sources. Coverage is uneven and
+reflects what pharmacologists have assayed: TAS2R8 and TAS2R14 have \num{tas2r8-claims} and \num{tas2r14-claims} claims,
+TAS2R38 has \num{tas2r38-claims}.
+
+\subsection{Perception-evidence graph}
+The perception graph answers ``what did people report''. It is curated from the literature, and its construction is
+the part of this work we expect to be most reusable.
+
+\paragraph{Corpus.} The design named four well-known papers as the core of this graph. None could be used: two print
+their per-genotype values only in figures, and two have no open full text. A scouting pass over open-access full
+texts then identified \num{studies-curated} papers that state group-level numbers in a table or in running text: studies
+of PROP or PTC perception by \textit{TAS2R38} genotype, studies of mixtures, and studies of taster status and
+thresholds in named populations. That few papers tabulate what they measured is itself a finding for anyone who plans
+to build evidence graphs from sensory literature.
+
+\paragraph{One row per printed number.} Each paper has a curation sheet in which one row is one printed number: the
+group, its size, the compound and quality, the kind of result, the statistic and dispersion \emph{as the paper names
+them}, the unit, the stimulus, the method, the locator, and a column \texttt{printed} that holds the cell exactly as it
+appears in the paper. The sheet reader rejects a row whose value is not one of the numbers in its \texttt{printed}
+cell, so a digit mistyped in the value column cannot pass while the transcription is right.
+
+\paragraph{The check rule.} A row enters the graph only with a stamp in its \texttt{checked} column. A
+\emph{machine} stamp is set by a checker that fetches the paper's full text from the PMC BioC service and finds the
+\texttt{printed} cell in it exactly once, after normalising Unicode, and without matching a fragment of a longer
+number; stamped rows are re-checked on every run. A \emph{human} stamp is typed by a named person who compared the
+row with the article. Unstamped rows are excluded and listed, by file and line, in a report that is part of the
+release. Of \num{sheet-rows} rows, \num{machine-checked} carry a machine stamp and are in the graph; \num{awaiting-check}
+rows from seven papers that the service does not serve await a human check. The graph thus holds \num{threshold-claims}
+group threshold claims, \num{intensity-claims} group intensity claims (\num{mixture-claims} of them rated in a mixture and
+linked to an interaction rule) and \num{status-claims} taster status distribution claims, for \num{study-groups} study
+groups from \num{studies-in-graph} studies in \num{countries} countries.
+
+\paragraph{What the check does and does not prove.} It proves that the cell is in the paper. It does not prove that
+the cell belongs to the group the row names, which is why \texttt{printed} holds the row label or the whole table row
+where a bare number would be ambiguous. It also cannot repair the source. Curation met a paper that swaps the labels
+of two rows between its tables (the affected cells are left out), a paper whose stated standard errors are
+impossible for the scale and group sizes it reports (the dispersion is recorded as \emph{unstated}, with the reason),
+and a paper that tabulates transformed ratings (the statistic says so). Recording the statistic and unit as printed,
+not as normalised, keeps such cases visible to the user of the data.

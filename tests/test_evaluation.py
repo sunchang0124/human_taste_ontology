@@ -52,3 +52,15 @@ def test_comparison_md_is_current_and_shows_all_nine_rows():
     table = [l for l in text.splitlines() if l.startswith("| ")]
     assert sum(1 for l in table if not l.startswith("| Resource") and not l.startswith("|---")) >= 9
     assert "| **HTO (this work)** |" in text and "CC BY-NC-ND 4.0" in text
+
+
+def test_cq21_answer_file_is_the_query_output():
+    sys.path.insert(0, str(ROOT / "scripts" / "evaluation"))
+    import cq21_table as ct
+    found = ct.rows()
+    assert len(found) > 0
+    assert (ROOT / "docs" / "evaluation" / "cq21.md").read_text() == ct.markdown(found)
+    assert (ROOT / "paper" / "figures" / "cq21.tex").read_text() == ct.latex(found)
+    tex = ct.latex(found)
+    assert tex.count("\\\\") == 1 + sum(1 for d in found if d["statistic"] == "mean")
+    assert all(d["pmid"].isdigit() for d in found)

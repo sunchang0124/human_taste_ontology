@@ -85,6 +85,12 @@
 # http://purl.org/vocab/vann/preferredNamespaceUri
 <http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
+# http://www.geneontology.org/formats/oboInOwl#hasExactSynonym
+<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym
+<http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
 # https://w3id.org/hto/HTO_0000000
 <https://w3id.org/hto/HTO_0000000> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <https://w3id.org/hto/HTO_0000000> <http://purl.obolibrary.org/obo/IAO_0000115> "Definition source denoting a term authored by the HTO editors for this release rather than taken from a cited publication." .
@@ -1572,6 +1578,8 @@ _:genid8 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/hto/HTO_00
 _:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/hto/HTO_0000111> <http://purl.obolibrary.org/obo/IAO_0000115> "The basic taste quality typically elicited by sucrose and other sugars, transduced by the TAS1R2 and TAS1R3 receptor pair." .
 <https://w3id.org/hto/HTO_0000111> <http://purl.obolibrary.org/obo/IAO_0000119> "HTO:0000000" .
+<https://w3id.org/hto/HTO_0000111> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "sweet" .
+<https://w3id.org/hto/HTO_0000111> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "sweet taste" .
 <https://w3id.org/hto/HTO_0000111> <http://www.w3.org/2000/01/rdf-schema#comment> "PATO has no term for this quality as of 2026-09-17; proposed to PATO." .
 <https://w3id.org/hto/HTO_0000111> <http://www.w3.org/2000/01/rdf-schema#label> "sweetness" .
 _:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
@@ -1609,6 +1617,12 @@ _:genid13 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/hto/HTO_0
 _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/hto/HTO_0000112> <http://purl.obolibrary.org/obo/IAO_0000115> "The basic taste quality typically elicited by citric acid and other acids, transduced by proton-sensitive channels of taste receptor cells." .
 <https://w3id.org/hto/HTO_0000112> <http://purl.obolibrary.org/obo/IAO_0000119> "HTO:0000000" .
+<https://w3id.org/hto/HTO_0000112> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "sour" .
+<https://w3id.org/hto/HTO_0000112> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "sour taste" .
+<https://w3id.org/hto/HTO_0000112> <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "acid" .
+<https://w3id.org/hto/HTO_0000112> <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "acid taste" .
+<https://w3id.org/hto/HTO_0000112> <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "acidity" .
+<https://w3id.org/hto/HTO_0000112> <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "tart" .
 <https://w3id.org/hto/HTO_0000112> <http://www.w3.org/2000/01/rdf-schema#comment> "PATO has no term for this quality as of 2026-09-17; proposed to PATO." .
 <https://w3id.org/hto/HTO_0000112> <http://www.w3.org/2000/01/rdf-schema#label> "sourness" .
 _:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
@@ -1640,6 +1654,9 @@ _:genid18 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/hto/HTO_0
 _:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/hto/HTO_0000113> <http://purl.obolibrary.org/obo/IAO_0000115> "The basic taste quality typically elicited by sodium chloride. The epithelial sodium channel is implicated in its transduction, and is well supported in rodents, but a substantial part of human salt taste is amiloride-insensitive and the channel's role in humans remains contested." .
 <https://w3id.org/hto/HTO_0000113> <http://purl.obolibrary.org/obo/IAO_0000119> "HTO:0000000" .
+<https://w3id.org/hto/HTO_0000113> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "salty" .
+<https://w3id.org/hto/HTO_0000113> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "salty taste" .
+<https://w3id.org/hto/HTO_0000113> <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "salt" .
 <https://w3id.org/hto/HTO_0000113> <http://www.w3.org/2000/01/rdf-schema#comment> "PATO has no term for this quality as of 2026-09-17; proposed to PATO." .
 <https://w3id.org/hto/HTO_0000113> <http://www.w3.org/2000/01/rdf-schema#label> "saltiness" .
 _:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
@@ -1667,6 +1684,8 @@ _:genid21 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/hto/HTO_0
 _:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/hto/HTO_0000114> <http://purl.obolibrary.org/obo/IAO_0000115> "The basic taste quality typically elicited by quinine and by many plant alkaloids and glycosides, transduced by the TAS2R receptor family." .
 <https://w3id.org/hto/HTO_0000114> <http://purl.obolibrary.org/obo/IAO_0000119> "HTO:0000000" .
+<https://w3id.org/hto/HTO_0000114> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "bitter" .
+<https://w3id.org/hto/HTO_0000114> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "bitter taste" .
 <https://w3id.org/hto/HTO_0000114> <http://www.w3.org/2000/01/rdf-schema#comment> "Mapped to PATO:0002474 by skos:exactMatch in mappings/hto-pato.sssom.tsv." .
 <https://w3id.org/hto/HTO_0000114> <http://www.w3.org/2000/01/rdf-schema#label> "bitterness" .
 _:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
@@ -1702,6 +1721,9 @@ _:genid29 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/hto/HTO_0
 _:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/hto/HTO_0000115> <http://purl.obolibrary.org/obo/IAO_0000115> "The basic taste quality typically elicited by L-glutamate and by certain ribonucleotides, transduced by the TAS1R1 and TAS1R3 receptor pair." .
 <https://w3id.org/hto/HTO_0000115> <http://purl.obolibrary.org/obo/IAO_0000119> "HTO:0000000" .
+<https://w3id.org/hto/HTO_0000115> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "umami taste" .
+<https://w3id.org/hto/HTO_0000115> <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "savory" .
+<https://w3id.org/hto/HTO_0000115> <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "savoury" .
 <https://w3id.org/hto/HTO_0000115> <http://www.w3.org/2000/01/rdf-schema#comment> "PATO has no term for this quality as of 2026-09-17; proposed to PATO." .
 <https://w3id.org/hto/HTO_0000115> <http://www.w3.org/2000/01/rdf-schema#label> "umami" .
 _:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
@@ -1744,6 +1766,7 @@ _:genid32 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/hto/HTO_0
 _:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/hto/HTO_0000121> <http://purl.obolibrary.org/obo/IAO_0000115> "The candidate taste quality elicited by non-esterified fatty acids, proposed under the name oleogustus and distinct from the texture of fat." .
 <https://w3id.org/hto/HTO_0000121> <http://purl.obolibrary.org/obo/IAO_0000119> "PMID:26142421" .
+<https://w3id.org/hto/HTO_0000121> <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "fatty taste" .
 <https://w3id.org/hto/HTO_0000121> <http://www.w3.org/2000/01/rdf-schema#label> "fattiness" .
 _:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
 _:genid33 <http://www.w3.org/2002/07/owl#annotatedSource> <https://w3id.org/hto/HTO_0000121> .
@@ -1774,6 +1797,7 @@ _:genid35 <http://www.w3.org/2000/01/rdf-schema#comment> "Gamma-glutamyl peptide
 <https://w3id.org/hto/HTO_0000123> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/hto/HTO_0000120> .
 <https://w3id.org/hto/HTO_0000123> <http://purl.obolibrary.org/obo/IAO_0000115> "The candidate taste quality elicited by certain metal salts and reported as a side effect of some medications." .
 <https://w3id.org/hto/HTO_0000123> <http://purl.obolibrary.org/obo/IAO_0000119> "HTO:0000000" .
+<https://w3id.org/hto/HTO_0000123> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "metallic" .
 <https://w3id.org/hto/HTO_0000123> <http://www.w3.org/2000/01/rdf-schema#label> "metallic taste" .
 # 
 # https://w3id.org/hto/HTO_0000124
@@ -1909,6 +1933,8 @@ _:genid47 <http://purl.obolibrary.org/obo/IAO_0000119> "HTO:0000000" .
 <https://w3id.org/hto/HTO_0000141> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/hto/HTO_0000140> .
 <https://w3id.org/hto/HTO_0000141> <http://purl.obolibrary.org/obo/IAO_0000115> "The chemesthetic quality of drying, roughening and puckering in the mouth, elicited by tannins and other polyphenols binding salivary proteins." .
 <https://w3id.org/hto/HTO_0000141> <http://purl.obolibrary.org/obo/IAO_0000119> "PMID:27640622" .
+<https://w3id.org/hto/HTO_0000141> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "astringent" .
+<https://w3id.org/hto/HTO_0000141> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "astringent sensation" .
 <https://w3id.org/hto/HTO_0000141> <http://www.w3.org/2000/01/rdf-schema#comment> "CHEBI:74783 astringent exists but denotes a chemical role, not a perceptual quality." .
 <https://w3id.org/hto/HTO_0000141> <http://www.w3.org/2000/01/rdf-schema#label> "astringency" .
 _:genid48 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
@@ -1930,6 +1956,10 @@ _:genid51 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/hto/HTO_0
 _:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/hto/HTO_0000142> <http://purl.obolibrary.org/obo/IAO_0000115> "The chemesthetic quality of burning or stinging, elicited by capsaicinoids, piperine and allyl isothiocyanate." .
 <https://w3id.org/hto/HTO_0000142> <http://purl.obolibrary.org/obo/IAO_0000119> "HTO:0000000" .
+<https://w3id.org/hto/HTO_0000142> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "pungent" .
+<https://w3id.org/hto/HTO_0000142> <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "hot" .
+<https://w3id.org/hto/HTO_0000142> <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "spiciness" .
+<https://w3id.org/hto/HTO_0000142> <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> "spicy" .
 <https://w3id.org/hto/HTO_0000142> <http://www.w3.org/2000/01/rdf-schema#label> "pungency" .
 _:genid50 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
 _:genid50 <http://www.w3.org/2002/07/owl#annotatedSource> <https://w3id.org/hto/HTO_0000142> .
@@ -1953,6 +1983,7 @@ _:genid53 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/hto/HTO_0
 _:genid53 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/hto/HTO_0000143> <http://purl.obolibrary.org/obo/IAO_0000115> "The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds." .
 <https://w3id.org/hto/HTO_0000143> <http://purl.obolibrary.org/obo/IAO_0000119> "HTO:0000000" .
+<https://w3id.org/hto/HTO_0000143> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "cooling" .
 <https://w3id.org/hto/HTO_0000143> <http://www.w3.org/2000/01/rdf-schema#label> "cooling sensation" .
 _:genid54 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
 _:genid54 <http://www.w3.org/2002/07/owl#annotatedSource> <https://w3id.org/hto/HTO_0000143> .
@@ -1966,6 +1997,7 @@ _:genid54 <http://www.w3.org/2000/01/rdf-schema#comment> "Menthol and cold activ
 <https://w3id.org/hto/HTO_0000144> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/hto/HTO_0000140> .
 <https://w3id.org/hto/HTO_0000144> <http://purl.obolibrary.org/obo/IAO_0000115> "The chemesthetic quality of vibration or numbness, elicited by alkylamides such as sanshool." .
 <https://w3id.org/hto/HTO_0000144> <http://purl.obolibrary.org/obo/IAO_0000119> "HTO:0000000" .
+<https://w3id.org/hto/HTO_0000144> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "tingling" .
 <https://w3id.org/hto/HTO_0000144> <http://www.w3.org/2000/01/rdf-schema#label> "tingling sensation" .
 # 
 # https://w3id.org/hto/HTO_0000145
@@ -2004,6 +2036,7 @@ _:genid56 <http://www.w3.org/2000/01/rdf-schema#comment> "Carbonic anhydrase 4 o
 <https://w3id.org/hto/HTO_0000152> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/hto/HTO_0000150> .
 <https://w3id.org/hto/HTO_0000152> <http://purl.obolibrary.org/obo/IAO_0000115> "The temporal taste quality of a taste that persists after the stimulus has been swallowed or expectorated." .
 <https://w3id.org/hto/HTO_0000152> <http://purl.obolibrary.org/obo/IAO_0000119> "SNOMEDCT:110365009" .
+<https://w3id.org/hto/HTO_0000152> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "after taste" .
 <https://w3id.org/hto/HTO_0000152> <http://www.w3.org/2000/01/rdf-schema#label> "aftertaste" .
 # 
 # https://w3id.org/hto/HTO_0000153
@@ -2073,6 +2106,7 @@ _:genid60 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/hto/HTO_0
 _:genid60 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/hto/HTO_0000163> <http://purl.obolibrary.org/obo/IAO_0000115> "The chemesthetic quality of warmth in the absence of a temperature change, elicited at low intensity by capsaicinoids, gingerols and ethanol." .
 <https://w3id.org/hto/HTO_0000163> <http://purl.obolibrary.org/obo/IAO_0000119> "HTO:0000000" .
+<https://w3id.org/hto/HTO_0000163> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "warming" .
 <https://w3id.org/hto/HTO_0000163> <http://www.w3.org/2000/01/rdf-schema#comment> "Distinguished from pungency (HTO:0000142) by intensity and the absence of pain; panels record both." .
 <https://w3id.org/hto/HTO_0000163> <http://www.w3.org/2000/01/rdf-schema#label> "warming sensation" .
 _:genid61 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .
@@ -2094,6 +2128,8 @@ _:genid63 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/hto/HTO_0
 _:genid63 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
 <https://w3id.org/hto/HTO_0000164> <http://purl.obolibrary.org/obo/IAO_0000115> "The chemesthetic quality of reduced sensation in part of the mouth, elicited by sanshool and by local anaesthetics such as eugenol." .
 <https://w3id.org/hto/HTO_0000164> <http://purl.obolibrary.org/obo/IAO_0000119> "HTO:0000000" .
+<https://w3id.org/hto/HTO_0000164> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "numbing" .
+<https://w3id.org/hto/HTO_0000164> <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "numbness" .
 <https://w3id.org/hto/HTO_0000164> <http://www.w3.org/2000/01/rdf-schema#comment> "Distinguished from tingling (HTO:0000144), which is a vibratory paraesthesia rather than a loss of sensation." .
 <https://w3id.org/hto/HTO_0000164> <http://www.w3.org/2000/01/rdf-schema#label> "numbing sensation" .
 _:genid64 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Axiom> .

@@ -61,7 +61,7 @@ def hto_row(kg_files=None, instance_files=None) -> dict[str, tuple[str, str]]:
         "qualities": (yn(qualities), f"{qualities} classes under perceptual taste quality"),
         "tasting event": (yn(events), f"{events} taste percept assertions in the synthetic example data; no real tasting data is released"),
         "receptors": (yn(receptor_claims), f"{receptor_claims} receptor claims in the tastant graph; {receptor_axioms} receptor axioms on qualities"),
-        "genotype": (yn(diplotype_groups + status_claims), f"{diplotype_groups} study groups linked to a named TAS2R38 diplotype; {status_claims} taster status distribution claims"),
+        "genotype": (yn(diplotype_groups + status_claims), f"{diplotype_groups} study groups linked to a TAS2R38 diplotype; {status_claims} taster status distribution claims"),
         "evidence": ("yes" if claims and typed == len(claims) else "partial" if typed else "no",
                      f"{typed} of {len(claims)} claims carry a source statement and an evidence type"),
         "licence": (LICENCES.get(str(licence), str(licence)), "ontology header; the graph files carry their sources' licences"),
