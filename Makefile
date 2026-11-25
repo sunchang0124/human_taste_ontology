@@ -4,7 +4,7 @@ ROBOT = $(JAVA) -jar bin/robot.jar
 PREFIX = --prefix "HTO: http://purl.obolibrary.org/obo/HTO_" --prefix "HGNC: https://identifiers.org/hgnc/"
 TEMPLATES = $(wildcard src/templates/*.tsv)
 
-.PHONY: all build reason report test clean imports interactions-doc verify-citations profiles metrics kg
+.PHONY: all build reason report test clean imports interactions-doc verify-citations verify-published profiles metrics kg
 
 all: build
 
@@ -97,6 +97,11 @@ interactions-doc:
 
 verify-citations:
 	$(PYTHON) scripts/verify_citations.py
+
+# Network. Confirms each printed cell of the curation sheets against the paper's
+# full text and stamps the rows it finds; not part of `test`.
+verify-published:
+	$(PYTHON) scripts/kg/check_published.py
 
 # Converts the *example* sheets only, and writes the committed gap report. To
 # convert your own sheet, call the script directly with your own paths (see the
