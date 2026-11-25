@@ -8755,7 +8755,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10901/664/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: chloramphenicol — agonist at TAS2R8 (human). Threshold=30 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: chloramphenicol — agonist at TAS2R8 (human). Threshold=30 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_17698 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14915> ;
@@ -8767,7 +8767,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/10901/680/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: chloramphenicol — agonist at TAS2R41 (human). Threshold=300 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: chloramphenicol — agonist at TAS2R41 (human). Threshold=300 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_17698 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18883> ;
@@ -8929,7 +8929,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12424/659/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — agonist at TAS2R1 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — agonist at TAS2R1 (human). Threshold=100 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_164890 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14909> ;
@@ -8955,7 +8955,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12424/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — agonist at TAS2R14 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — agonist at TAS2R14 (human). Threshold=100 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_164890 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -8967,7 +8967,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12424/675/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — agonist at TAS2R39 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — agonist at TAS2R39 (human). Threshold=100 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_164890 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18886> ;
@@ -8979,7 +8979,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12424/679/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — agonist at TAS2R46 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: L-Trp-Trp-Trp — agonist at TAS2R46 (human). Threshold=100 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_164890 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18877> ;
@@ -8991,7 +8991,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12425/662/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: 1,10-Phenanthroline — agonist at TAS2R5 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: 1,10-Phenanthroline — agonist at TAS2R5 (human). Threshold=100 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_44975 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14912> ;
@@ -9031,7 +9031,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12428/664/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: parthenolide — agonist at TAS2R8 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: parthenolide — agonist at TAS2R8 (human). Threshold=100 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_7939 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14915> ;
@@ -9127,7 +9127,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12433/667/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: denatonium — agonist at TAS2R13 (human). Threshold=30 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: denatonium — agonist at TAS2R13 (human). Threshold=30 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_95255 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14919> ;
@@ -9505,7 +9505,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12456/669/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: sinigrin — agonist at TAS2R16 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: sinigrin — agonist at TAS2R16 (human). Threshold=100 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:6911854> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14921> ;
@@ -9517,7 +9517,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12456/682/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: sinigrin — agonist at TAS2R38 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: sinigrin — agonist at TAS2R38 (human). Threshold=100 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:6911854> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/9584> ;
@@ -9585,7 +9585,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/12459/677/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: amarogentin — agonist at TAS2R50 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: amarogentin — agonist at TAS2R50 (human). Threshold=100 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_2622 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18882> ;
@@ -10125,7 +10125,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/13864/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: infractopicrin — agonist at TAS2R14 (human). Threshold= 1 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: infractopicrin — agonist at TAS2R14 (human). Threshold= 1 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 <https://identifiers.org/pubchem.compound:46228996> ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -10679,7 +10679,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2510/668/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: quinine — agonist at TAS2R14 (human). Threshold=10 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: quinine — agonist at TAS2R14 (human). Threshold=10 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15854 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14920> ;
@@ -10691,7 +10691,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/2510/676/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: quinine — agonist at TAS2R40 (human). Threshold=10 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: quinine — agonist at TAS2R40 (human). Threshold=10 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_15854 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/18885> ;
@@ -11393,7 +11393,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/5535/660/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: chloroquine — agonist at TAS2R3 (human). Threshold=10 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: chloroquine — agonist at TAS2R3 (human). Threshold=10 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_3638 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14910> ;
@@ -11959,7 +11959,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/6953/659/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: dextromethorphan — agonist at TAS2R1 (human). Threshold=10 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: dextromethorphan — agonist at TAS2R1 (human). Threshold=10 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_4470 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14909> ;
@@ -11999,7 +11999,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/7074/674/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: famotidine — agonist at TAS2R31 (human). Threshold=300 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: famotidine — agonist at TAS2R31 (human). Threshold=300 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_4975 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19113> ;
@@ -12115,7 +12115,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/7163/667/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: diphenidol — agonist at TAS2R13 (human). Threshold=30 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: diphenidol — agonist at TAS2R13 (human). Threshold=30 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_4638 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14919> ;
@@ -12127,7 +12127,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/7163/671/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: diphenidol — agonist at TAS2R20 (human). Threshold=100 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: diphenidol — agonist at TAS2R20 (human). Threshold=100 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_4638 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/19109> ;
@@ -12285,7 +12285,7 @@
     prov:wasGeneratedBy <https://w3id.org/hto/data/activity/receptors2rdf/gtopdb> .
 
 <https://w3id.org/hto/data/claim/gtopdb/86/666/1> a obo:HTO_0000434 ;
-    obo:HTO_0000093 "GtoPdb 2026.3.1: haloperidol — agonist at TAS2R10 (human). Threshold=30 &mu;M" ;
+    obo:HTO_0000093 "GtoPdb 2026.3.1: haloperidol — agonist at TAS2R10 (human). Threshold=30 μM" ;
     obo:HTO_0000094 obo:HTO_0000245 ;
     obo:HTO_0000601 obo:CHEBI_5613 ;
     obo:HTO_0000609 <https://identifiers.org/hgnc/14918> ;

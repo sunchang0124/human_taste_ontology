@@ -143,3 +143,13 @@ def test_cid_zero_ligand_gets_no_pubchem_xref(tmp_path):
     node = rdflib.URIRef("https://w3id.org/hto/data/compound/gtopdb/707")
     assert (node, RDFS.label, rdflib.Literal("Ca2+")) in g
     assert (node, rdflib.URIRef("http://www.geneontology.org/formats/oboInOwl#hasDbXref"), rdflib.Literal("PubChem:0")) not in g
+
+def test_assay_description_entities_are_decoded_in_the_source_statement(tmp_path):
+    r, g = convert(tmp_path, [row(**{"Assay Description": "Threshold=30 &mu;M"})]); assert r.returncode == 0, r.stderr
+    stmts = [str(o) for o in g.objects(None, T("0000093"))]
+    assert stmts and all("&mu;" not in s for s in stmts) and any("30 μM" in s for s in stmts)
+
+def test_ligand_action_definition_admits_inferred_words():
+    o = rdflib.Graph(); o.parse(ROOT / "hto.owl")
+    d = str(next(o.objects(T("0000610"), rdflib.URIRef("http://purl.obolibrary.org/obo/IAO_0000115"))))
+    assert "inferred" in d and "measure" in d

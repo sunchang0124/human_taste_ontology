@@ -1,48 +1,48 @@
-ID	LABEL	TYPE	SC %	group defined by status	group defined by diplotype	level rank	definition	definition source	deprecated
-ID	LABEL	TYPE	SC %	AI HTO:0000096	I HTO:0000097	AT HTO:0000092^^xsd:integer	A IAO:0000115	A IAO:0000119	AT owl:deprecated^^xsd:boolean
-HTO:0000200	taste intensity level	owl:Class	IAO:0000030				An ordinal degree at which a perceptual taste quality is reported to be present in a kind of food or drink.	HTO:0000000	
-HTO:0000210	tasting phase	owl:Class	IAO:0000030				A stage of a single tasting, from the first contact of the sample with the tongue to the sensation remaining after swallowing.	HTO:0000000	
-HTO:0000220	taster group	owl:Class	OBI:0000181				A group of human tasters sharing a characteristic relevant to how they perceive taste.	HTO:0000000	
-HTO:0000222	genotype-defined taster group	owl:Class	HTO:0000220				A taster group whose membership is defined by a genotype at a taste receptor locus.	HTO:0000000	
-HTO:0000223	phenotype-defined taster group	owl:Class	HTO:0000220				A taster group whose membership is defined by a measured taste phenotype rather than by genotype.	HTO:0000000	
-HTO:0000230	obsolete taste interaction effect	owl:Class					OBSOLETE. Replaced by the classes HTO:0000420 suppression interaction and HTO:0000421 enhancement interaction.	HTO:0000000	true
-HTO:0000240	evidence type	owl:Class	IAO:0000030				The kind of evidence on which a taste profile entry's claim rests.	HTO:0000000	
-HTO:0000400	taste profile entry	owl:Class	HTO:0000440				One line of the taste profile of a kind of food or drink: a single quality, at a single ordinal level, at a single phase of the tasting, holding for a single group of tasters, from a single source.	HTO:0000000	
-HTO:0000410	taste interaction observation	owl:Class	HTO:0000440				An observation, from a cited study using named chemical stimuli, that the presence of one perceptual taste quality altered the perceived intensity of another. Each rule (e.g. sweetness suppresses bitterness) is a subclass naming its agent and target; its instances are the individual observations. Labelled 'taste interaction' in v1.	HTO:0000000	
-HTO:0000201	absent	HTO:0000200				0	The intensity level at which a quality is reported not to be perceptible at all.	HTO:0000000	
-HTO:0000202	slight	HTO:0000200				1	The intensity level at which a quality is reported as just perceptible.	HTO:0000000	
-HTO:0000203	moderate	HTO:0000200				2	The intensity level at which a quality is reported as clearly present without dominating.	HTO:0000000	
-HTO:0000204	strong	HTO:0000200				3	The intensity level at which a quality is reported as dominating the taste.	HTO:0000000	
-HTO:0000205	intense	HTO:0000200				4	The intensity level at which a quality is reported as close to the strongest the taster can imagine.	HTO:0000000	
-HTO:0000211	attack	HTO:0000210					The phase of a tasting from first contact of the sample with the tongue to the first clear perception.	HTO:0000000	
-HTO:0000212	mid-palate	HTO:0000210					The phase of a tasting while the sample is held in the mouth, after the first perception and before swallowing or expectoration.	HTO:0000000	
-HTO:0000213	finish	HTO:0000210					The phase of a tasting after the sample leaves the mouth, in which remaining and newly emerging sensations are perceived.	HTO:0000000	
-HTO:0000214	overall	HTO:0000210					The whole of a tasting taken together, used when a report does not distinguish phases.	HTO:0000000	
-HTO:0000221	general population	HTO:0000220					The taster group comprising human tasters generally, used when a claim is not qualified by genotype or phenotype.	HTO:0000000	
-HTO:0000231	obsolete suppression	HTO:0000230					OBSOLETE. Use HTO:0000420.	HTO:0000000	true
-HTO:0000232	obsolete enhancement	HTO:0000230					OBSOLETE. Use HTO:0000421.	HTO:0000000	true
-HTO:0000241	literature	HTO:0000240					Evidence consisting of a published study identified by a persistent identifier.	HTO:0000000	
-HTO:0000242	panel data	HTO:0000240					Evidence consisting of ratings collected from a trained or untrained sensory panel.	HTO:0000000	
-HTO:0000243	expert assertion	HTO:0000240					Evidence consisting of the judgement of a person with domain expertise, unaccompanied by data.	HTO:0000000	
-HTO:0000244	personal tasting	HTO:0000240					Evidence consisting of one person's own tasting, recorded without a panel or a published source.	HTO:0000000	
-HTO:0000224	TAS2R38 PAV/PAV taster group	HTO:0000222			HTO:0000037		The genotype-defined taster group whose members carry the PAV haplotype of TAS2R38 on both chromosomes.	HTO:0000000	
-HTO:0000225	TAS2R38 PAV/AVI taster group	HTO:0000222			HTO:0000038		The genotype-defined taster group whose members carry one PAV and one AVI haplotype of TAS2R38.	HTO:0000000	
-HTO:0000226	TAS2R38 AVI/AVI taster group	HTO:0000222			HTO:0000039		The genotype-defined taster group whose members carry the AVI haplotype of TAS2R38 on both chromosomes.	HTO:0000000	
-HTO:0000227	PROP non-taster group	HTO:0000223		HTO:0000012			The phenotype-defined taster group whose members report no bitterness from a propylthiouracil filter-paper strip.	HTO:0000000	
-HTO:0000228	PROP medium-taster group	HTO:0000223		HTO:0000013			The phenotype-defined taster group whose members report moderate bitterness from a propylthiouracil filter-paper strip.	HTO:0000000	
-HTO:0000229	PROP super-taster group	HTO:0000223		HTO:0000014			The phenotype-defined taster group whose members report intense bitterness from a propylthiouracil filter-paper strip.	HTO:0000000	
-HTO:0000420	suppression interaction	owl:Class	HTO:0000410				A taste interaction in which the presence of the agent quality lowers the perceived intensity of the target quality.	HTO:0000000	
-HTO:0000421	enhancement interaction	owl:Class	HTO:0000410				A taste interaction in which the presence of the agent quality raises the perceived intensity of the target quality.	HTO:0000000	
-HTO:0000440	taste claim	owl:Class	IAO:0000030				An information content entity asserting something about taste — a food's profile, a compound's taste, or a food's composition — that carries its own evidence type and source.	HTO:0000000	
-HTO:0000430	tastant taste claim	owl:Class	HTO:0000440				A taste claim that a chemical entity elicits a perceptual taste quality, optionally at a stated concentration and for a stated taster group.	HTO:0000000	
-HTO:0000431	food composition claim	owl:Class	HTO:0000440				A taste claim that a kind of food or drink contains a chemical entity capable of eliciting a taste quality.	HTO:0000000	
-HTO:0000245	database record	HTO:0000240					Evidence consisting of a record in a curated third-party database, re-stated by HTO without re-reading the primary source the database cites.	HTO:0000000	
-HTO:0000432	tastant taste absence claim	owl:Class	HTO:0000440				A taste claim that a chemical entity does not elicit a perceptual taste quality under the conditions of the cited observation; the quality named by claim quality is the one found absent.	HTO:0000000	
-HTO:0000433	receptor ligand claim	owl:Class	HTO:0000440				A taste claim that a chemical entity binds to or modulates the product of a taste receptor or chemesthetic sensor gene, as observed in a cited assay.	HTO:0000000	
-HTO:0000434	receptor activation claim	owl:Class	HTO:0000433				A receptor ligand claim in which the chemical entity activates the receptor (agonist, activator).	HTO:0000000	
-HTO:0000435	receptor inhibition claim	owl:Class	HTO:0000433				A receptor ligand claim in which the chemical entity inhibits the receptor (antagonist, channel blocker, inhibitor).	HTO:0000000	
-HTO:0000436	group result claim	owl:Class	HTO:0000440				A taste claim that a published study reports a summary result — a threshold, an intensity rating or a count of taster statuses — for a group of human tasters, carrying the value as printed, its statistic and unit, and the place in the publication it was read from.	HTO:0000000	
-HTO:0000437	group threshold claim	owl:Class	HTO:0000436				A group result claim stating a summary of the taste thresholds measured for a chemical entity in a group of tasters.	HTO:0000000	
-HTO:0000438	group intensity claim	owl:Class	HTO:0000436				A group result claim stating a summary of the intensity ratings a group of tasters gave to a perceptual taste quality of a chemical stimulus, alone or in a mixture with a named agent.	HTO:0000000	
-HTO:0000439	taster status distribution claim	owl:Class	HTO:0000436				A group result claim stating how many, or what share, of a group of tasters were assigned a given taster status.	HTO:0000000	
-HTO:0000441	published study report	owl:Class	IAO:0000030				An information content entity that reports the methods and results of a study of human taste perception, identified by its publication; group result claims are read from it.	HTO:0000000	
+ID	LABEL	TYPE	SC %	group defined by status	group defined by diplotype	level rank	definition	definition source	deprecated	term replaced by
+ID	LABEL	TYPE	SC %	AI HTO:0000096	I HTO:0000097	AT HTO:0000092^^xsd:integer	A IAO:0000115	A IAO:0000119	AT owl:deprecated^^xsd:boolean	AI IAO:0100001
+HTO:0000200	taste intensity level	owl:Class	IAO:0000030				An ordinal degree at which a perceptual taste quality is reported to be present in a kind of food or drink.	HTO:0000000		
+HTO:0000210	tasting phase	owl:Class	IAO:0000030				A stage of a single tasting, from the first contact of the sample with the tongue to the sensation remaining after swallowing.	HTO:0000000		
+HTO:0000220	taster group	owl:Class	OBI:0000181				A group of human tasters sharing a characteristic relevant to how they perceive taste.	HTO:0000000		
+HTO:0000222	genotype-defined taster group	owl:Class	HTO:0000220				A taster group whose membership is defined by a genotype at a taste receptor locus.	HTO:0000000		
+HTO:0000223	phenotype-defined taster group	owl:Class	HTO:0000220				A taster group whose membership is defined by a measured taste phenotype rather than by genotype.	HTO:0000000		
+HTO:0000230	obsolete taste interaction effect	owl:Class					OBSOLETE. Replaced by the classes HTO:0000420 suppression interaction and HTO:0000421 enhancement interaction.	HTO:0000000	true	
+HTO:0000240	evidence type	owl:Class	IAO:0000030				The kind of evidence on which a taste profile entry's claim rests.	HTO:0000000		
+HTO:0000400	taste profile entry	owl:Class	HTO:0000440				One line of the taste profile of a kind of food or drink: a single quality, at a single ordinal level, at a single phase of the tasting, holding for a single group of tasters, from a single source.	HTO:0000000		
+HTO:0000410	taste interaction observation	owl:Class	HTO:0000440				An observation, from a cited study using named chemical stimuli, that the presence of one perceptual taste quality altered the perceived intensity of another. Each rule (e.g. sweetness suppresses bitterness) is a subclass naming its agent and target; its instances are the individual observations. Labelled 'taste interaction' in v1.	HTO:0000000		
+HTO:0000201	absent	HTO:0000200				0	The intensity level at which a quality is reported not to be perceptible at all.	HTO:0000000		
+HTO:0000202	slight	HTO:0000200				1	The intensity level at which a quality is reported as just perceptible.	HTO:0000000		
+HTO:0000203	moderate	HTO:0000200				2	The intensity level at which a quality is reported as clearly present without dominating.	HTO:0000000		
+HTO:0000204	strong	HTO:0000200				3	The intensity level at which a quality is reported as dominating the taste.	HTO:0000000		
+HTO:0000205	intense	HTO:0000200				4	The intensity level at which a quality is reported as close to the strongest the taster can imagine.	HTO:0000000		
+HTO:0000211	attack	HTO:0000210					The phase of a tasting from first contact of the sample with the tongue to the first clear perception.	HTO:0000000		
+HTO:0000212	mid-palate	HTO:0000210					The phase of a tasting while the sample is held in the mouth, after the first perception and before swallowing or expectoration.	HTO:0000000		
+HTO:0000213	finish	HTO:0000210					The phase of a tasting after the sample leaves the mouth, in which remaining and newly emerging sensations are perceived.	HTO:0000000		
+HTO:0000214	overall	HTO:0000210					The whole of a tasting taken together, used when a report does not distinguish phases.	HTO:0000000		
+HTO:0000221	general population	HTO:0000220					The taster group comprising human tasters generally, used when a claim is not qualified by genotype or phenotype.	HTO:0000000		
+HTO:0000231	obsolete suppression	HTO:0000230					OBSOLETE. Use HTO:0000420.	HTO:0000000	true	HTO:0000420
+HTO:0000232	obsolete enhancement	HTO:0000230					OBSOLETE. Use HTO:0000421.	HTO:0000000	true	HTO:0000421
+HTO:0000241	literature	HTO:0000240					Evidence consisting of a published study identified by a persistent identifier.	HTO:0000000		
+HTO:0000242	panel data	HTO:0000240					Evidence consisting of ratings collected from a trained or untrained sensory panel.	HTO:0000000		
+HTO:0000243	expert assertion	HTO:0000240					Evidence consisting of the judgement of a person with domain expertise, unaccompanied by data.	HTO:0000000		
+HTO:0000244	personal tasting	HTO:0000240					Evidence consisting of one person's own tasting, recorded without a panel or a published source.	HTO:0000000		
+HTO:0000224	TAS2R38 PAV/PAV taster group	HTO:0000222			HTO:0000037		The genotype-defined taster group whose members carry the PAV haplotype of TAS2R38 on both chromosomes.	HTO:0000000		
+HTO:0000225	TAS2R38 PAV/AVI taster group	HTO:0000222			HTO:0000038		The genotype-defined taster group whose members carry one PAV and one AVI haplotype of TAS2R38.	HTO:0000000		
+HTO:0000226	TAS2R38 AVI/AVI taster group	HTO:0000222			HTO:0000039		The genotype-defined taster group whose members carry the AVI haplotype of TAS2R38 on both chromosomes.	HTO:0000000		
+HTO:0000227	PROP non-taster group	HTO:0000223		HTO:0000012			The phenotype-defined taster group whose members report no bitterness from a propylthiouracil filter-paper strip.	HTO:0000000		
+HTO:0000228	PROP medium-taster group	HTO:0000223		HTO:0000013			The phenotype-defined taster group whose members report moderate bitterness from a propylthiouracil filter-paper strip.	HTO:0000000		
+HTO:0000229	PROP super-taster group	HTO:0000223		HTO:0000014			The phenotype-defined taster group whose members report intense bitterness from a propylthiouracil filter-paper strip.	HTO:0000000		
+HTO:0000420	suppression interaction	owl:Class	HTO:0000410				A taste interaction in which the presence of the agent quality lowers the perceived intensity of the target quality.	HTO:0000000		
+HTO:0000421	enhancement interaction	owl:Class	HTO:0000410				A taste interaction in which the presence of the agent quality raises the perceived intensity of the target quality.	HTO:0000000		
+HTO:0000440	taste claim	owl:Class	IAO:0000030				An information content entity asserting something about taste — a food's profile, a compound's taste, or a food's composition — that carries its own evidence type and source.	HTO:0000000		
+HTO:0000430	tastant taste claim	owl:Class	HTO:0000440				A taste claim that a chemical entity elicits a perceptual taste quality, optionally at a stated concentration and for a stated taster group.	HTO:0000000		
+HTO:0000431	food composition claim	owl:Class	HTO:0000440				A taste claim that a kind of food or drink contains a chemical entity capable of eliciting a taste quality.	HTO:0000000		
+HTO:0000245	database record	HTO:0000240					Evidence consisting of a record in a curated third-party database, re-stated by HTO without re-reading the primary source the database cites.	HTO:0000000		
+HTO:0000432	tastant taste absence claim	owl:Class	HTO:0000440				A taste claim that a chemical entity does not elicit a perceptual taste quality under the conditions of the cited observation; the quality named by claim quality is the one found absent.	HTO:0000000		
+HTO:0000433	receptor ligand claim	owl:Class	HTO:0000440				A taste claim that a chemical entity binds to or modulates the product of a taste receptor or chemesthetic sensor gene, as observed in a cited assay.	HTO:0000000		
+HTO:0000434	receptor activation claim	owl:Class	HTO:0000433				A receptor ligand claim in which the chemical entity activates the receptor (agonist, activator).	HTO:0000000		
+HTO:0000435	receptor inhibition claim	owl:Class	HTO:0000433				A receptor ligand claim in which the chemical entity inhibits the receptor (antagonist, channel blocker, inhibitor).	HTO:0000000		
+HTO:0000436	group result claim	owl:Class	HTO:0000440				A taste claim that a published study reports a summary result — a threshold, an intensity rating or a count of taster statuses — for a group of human tasters, carrying the value as printed, its statistic and unit, and the place in the publication it was read from.	HTO:0000000		
+HTO:0000437	group threshold claim	owl:Class	HTO:0000436				A group result claim stating a summary of the taste thresholds measured for a chemical entity in a group of tasters.	HTO:0000000		
+HTO:0000438	group intensity claim	owl:Class	HTO:0000436				A group result claim stating a summary of the intensity ratings a group of tasters gave to a perceptual taste quality of a chemical stimulus, alone or in a mixture with a named agent.	HTO:0000000		
+HTO:0000439	taster status distribution claim	owl:Class	HTO:0000436				A group result claim stating how many, or what share, of a group of tasters were assigned a given taster status.	HTO:0000000		
+HTO:0000441	published study report	owl:Class	IAO:0000030				An information content entity that reports the methods and results of a study of human taste perception, identified by its publication; group result claims are read from it.	HTO:0000000		

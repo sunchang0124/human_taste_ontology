@@ -103,7 +103,7 @@ def convert_gtopdb(interactions: pathlib.Path, ligands: pathlib.Path, ids: dict,
         val, kind = potency(r)
         if val is not None:
             g.add((claim, hto("0000611"), Literal(str(val), datatype=XSD.decimal))); g.add((claim, hto("0000612"), Literal(kind)))
-        stmt = f"GtoPdb {ver}: {plain_name(r['Ligand'])} — {action_word(r)} at {r['Target Gene Symbol']} (human). {r.get('Assay Description') or ''}".strip()
+        stmt = f"GtoPdb {ver}: {plain_name(r['Ligand'])} — {action_word(r)} at {r['Target Gene Symbol']} (human). {html.unescape(r.get('Assay Description') or '')}".strip()
         add_provenance(g, claim, stmt, DATABASE_RECORD, None)
         sources = [URIRef(f"{IDENTIFIERS}pubmed:{p}") for p in pmids(r.get("PubMed ID"))] or [URIRef(LIGAND_PAGE + r["Ligand ID"])]
         for s in sources:

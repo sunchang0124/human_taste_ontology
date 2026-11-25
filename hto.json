@@ -3260,7 +3260,7 @@
       "propertyType" : "DATA",
       "meta" : {
         "definition" : {
-          "val" : "The action word the source database assigns to the ligand at the receptor, for example agonist, antagonist, activator, channel blocker, allosteric modulator."
+          "val" : "The action word for the ligand at the receptor, for example agonist, antagonist, activator, channel blocker, allosteric modulator. It is the word the source database assigns, or, where the source gives only a measurement, a word inferred from the measure type and marked with it, for example 'agonist (EC50)'."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -3811,6 +3811,9 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0100001",
+          "val" : "http://purl.obolibrary.org/obo/HTO_0000420"
         } ],
         "deprecated" : true
       }
@@ -3825,6 +3828,9 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0100001",
+          "val" : "http://purl.obolibrary.org/obo/HTO_0000421"
         } ],
         "deprecated" : true
       }
@@ -3969,6 +3975,11 @@
       "propertyType" : "ANNOTATION"
     }, {
       "id" : "http://purl.obolibrary.org/obo/IAO_0000119",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/IAO_0100001",
+      "lbl" : "term replaced by",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {

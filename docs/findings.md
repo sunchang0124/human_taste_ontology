@@ -601,7 +601,7 @@ What the build taught, in the order it came up; the counts are those of
   this derived file. The KG ships under CC BY 4.0 as the Zenodo metadata
   states, in its own file so it can be withdrawn without touching the receptor
   claims, and a confirmation request to the maintainer is drafted in
-  `docs/kg/chemtastesdb-licence-email.md` (not yet sent).
+  `docs/kg/chemtastesdb-licence-email.md` (sent 2026-11-25, no reply yet).
 - **Compound resolution** (`src/kg/compound_ids.tsv`, committed so the build is
   offline). Of 4,075 ChemTastesDB records, 2,383 carried a PubChem CID. None
   of the 4,075 canonical SMILES carries stereochemistry, so for the 1,692

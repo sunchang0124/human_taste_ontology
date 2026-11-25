@@ -221,3 +221,13 @@ def test_interaction_rules_reach_the_release_as_classes():
     built = {s for s in g.subjects(RDFS.subClassOf, term("0000420"))} | \
             {s for s in g.subjects(RDFS.subClassOf, term("0000421"))}
     assert len(built) == len(interaction_rows())
+
+
+def test_obsolete_classes_with_one_successor_name_it():
+    g = rdflib.Graph(); g.parse(pathlib.Path(__file__).resolve().parent.parent / "hto.owl")
+    O = "http://purl.obolibrary.org/obo/"
+    replaced = rdflib.URIRef(O + "IAO_0100001")
+    for old, new in (("0000231", "0000420"), ("0000232", "0000421")):
+        assert (rdflib.URIRef(O + "HTO_" + old), replaced, rdflib.URIRef(O + "HTO_" + new)) in g
+    assert (replaced, RDF.type, OWL.AnnotationProperty) in g
+    assert (replaced, RDFS.label, None) in g

@@ -93,6 +93,14 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/IAO_0100001 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0100001">
+        <rdfs:label>term replaced by</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
     <!-- http://purl.org/dc/elements/1.1/description -->
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/description"/>
@@ -766,7 +774,7 @@
 
     <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/HTO_0000610">
         <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/HTO_0000433"/>
-        <obo:IAO_0000115>The action word the source database assigns to the ligand at the receptor, for example agonist, antagonist, activator, channel blocker, allosteric modulator.</obo:IAO_0000115>
+        <obo:IAO_0000115>The action word for the ligand at the receptor, for example agonist, antagonist, activator, channel blocker, allosteric modulator. It is the word the source database assigns, or, where the source gives only a measurement, a word inferred from the measure type and marked with it, for example &apos;agonist (EC50)&apos;.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>ligand action</rdfs:label>
     </owl:DatatypeProperty>
@@ -4146,6 +4154,7 @@
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/HTO_0000230"/>
         <obo:IAO_0000115>OBSOLETE. Use HTO:0000420.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/HTO_0000420"/>
         <rdfs:label>obsolete suppression</rdfs:label>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:NamedIndividual>
@@ -4158,6 +4167,7 @@
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/HTO_0000230"/>
         <obo:IAO_0000115>OBSOLETE. Use HTO:0000421.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <obo:IAO_0100001 rdf:resource="http://purl.obolibrary.org/obo/HTO_0000421"/>
         <rdfs:label>obsolete enhancement</rdfs:label>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:NamedIndividual>

@@ -9,3 +9,6 @@
   dc:license <https://creativecommons.org/licenses/by/4.0/> ;
   dcterms:creator "Chang Sun" ;
   rdfs:comment "Developed at BioHackathon 2026, Matsuyama, Japan. The HTO prefix is not yet registered with the OBO Foundry, so HTO PURLs do not resolve." .
+
+<http://purl.obolibrary.org/obo/IAO_0100001> a owl:AnnotationProperty ;
+  rdfs:label "term replaced by" .
