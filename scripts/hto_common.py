@@ -81,6 +81,8 @@ class _CommentStrippingReader:
         for number, line in enumerate(self._handle, start=1):
             if line.lstrip().startswith("#"):
                 continue
+            if not line.strip("\r\n"):       # csv skips empty lines, so they must not be counted as records
+                continue
             self._pending.append(number)
             yield line
 

@@ -185,7 +185,7 @@ result claim`, of one of three kinds:
 Each claim carries the value as printed (`summary value`), its `summary
 statistic`, `value unit`, the `dispersion value` and `dispersion type` when the
 paper prints one, the group (`reported for group`, with `group size`), the
-study (`reported in study`), the `source locator` ("Table 2") and, where they
+study (`reported in study`, a `HTO:0000441 published study report`), the `source locator` ("Table 2") and, where they
 apply, compound, quality, stimulus, method, threshold kind, mixture agent and
 the interaction rule the result bears on (`supports rule`). No value is
 converted, back-transformed, averaged or read off a figure.
@@ -203,7 +203,9 @@ holds a stamp:
 - `machine:<date>` is written by `make verify-published`
   (`scripts/kg/check_published.py`), which fetches the paper's full text from
   the PMC BioC service and stamps the row if the printed cell occurs in it. A
-  cell with one wrong digit is not found and is reported. The check confirms
+  cell with one wrong digit is not found and is reported, as is a cell found
+  more than once; the row's `value` and `dispersion` must themselves be numbers
+  of the printed cell. Stamped rows are re-checked on every run. The check confirms
   that the cell is in the paper; that it belongs to the stated group and
   stimulus rests on the curator's reading of the table.
 - `human:<initials>:<date>` is typed by a person who compared the row with

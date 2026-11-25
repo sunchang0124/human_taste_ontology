@@ -704,13 +704,13 @@ What the build taught, in the order it came up; the counts are those of
   graph only with a stamp. 169 claims checked by machine: the printed cell
   was found in the full text fetched from the PMC BioC service.
   0 claims checked by a person. 85 rows awaiting a human check: they
-  come from seven papers that BioC does not serve (five PMC pages outside the
-  open-access subset, two Oxford University Press articles) and are in the
-  sheets but not in the graph. The machine check proves that a cell is in the
+  come from seven papers that BioC does not serve and are in the sheets but
+  not in the graph. Five were transcribed from saved PMC pages; for two no
+  page could be saved (next point). The machine check proves that a cell is in the
   paper. It does not prove that the cell belongs to the group the row names;
   where possible the `printed` column therefore holds the row label or the
   whole table row, not the bare number.
-- **The two Oxford University Press sheets are second-hand.** For PMID:25381313
+- **Two sheets are second-hand.** For PMID:25381313
   and PMID:38147162 no raw page could be saved (PMC serves a challenge page,
   the XML services refuse, Europe PMC returns an error). Their sheets were
   transcribed from a summarising fetch of the publisher page, which
@@ -731,8 +731,11 @@ What the build taught, in the order it came up; the counts are those of
   - PMID:30992699 prints no unit in its table. The unit cell says so, and the
     rows are kept out of `cq24`, which compares concentrations.
   - PMID:29436203 reports step scores from 0 to 6 where 6 is the lowest
-    concentration. The unit says so, and its ± is a standard error (stated in
-    its Methods), not a standard deviation.
+    concentration, and the unit says so. Its Methods call the ± a standard
+    error of the mean, but the printed values (±1.00 to ±1.95) are impossible
+    as standard errors of a 0–6 score in groups of 107 to 297. The kind of
+    dispersion is therefore recorded as `unstated`, with the reason in each
+    row's note.
   - PMID:25634331 prints its PROP disk as "1.0 M" and PMID:26562612 its PTC
     solution as "180 mM". Both are recorded as printed, in the stimulus
     description, and flagged in the row's note.
@@ -755,3 +758,20 @@ What the build taught, in the order it came up; the counts are those of
   sub-Saharan PROP data with tabulated numbers was found in open full text.
   Which kind of check a claim passed is recorded in the sheets and counted in
   `docs/qa/metrics.md`, not yet in the graph itself.
+- **What the checks enforce, after review.** A row's `value` and `dispersion`
+  must be numbers that occur in its `printed` cell, so a digit mistyped in
+  either column fails before anything is fetched. The printed cell must occur
+  exactly once in the full text; a cell found twice is refused until the row
+  label is added. Machine-stamped rows are re-checked on every run of
+  `make verify-published`, and a machine stamp on a paper the checker cannot
+  fetch is an error. A claim's IRI is a hash of what the row measures (group,
+  stimulus, statistic, unit, locator), not of where the row sits in the
+  sheet, so adding rows does not rename existing claims.
+- **A study node is a published study report** (`HTO:0000441`, an information
+  content entity), not a tasting session: a paper covering a cohort of 4,178
+  children or three countries is not one session under one protocol.
+- **Counts of subjects per threshold category** (PMID:20980355) are kept as
+  threshold claims with the statistic `count` and the unit `participants`;
+  the concentration or the stimulus description says which category. A query
+  over threshold values must therefore read the statistic and unit, as it
+  must already for step scores. These 52 rows await a human check.

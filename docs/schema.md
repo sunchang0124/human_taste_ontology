@@ -21,7 +21,7 @@ classDiagram
     class Observation["observation (instance of a rule)"]
     class TasteClaim["HTO:0000440 taste claim"]
     class GroupResult["HTO:0000436 group result claim (threshold, intensity, status distribution)"]
-    class Study["HTO:0000017 tasting session (a published study)"]
+    class Study["HTO:0000441 published study report"]
     class ChEBI["ChEBI chemical entity (imported)"]
     class Food["FoodOn food (imported) or local IRI"]
     class TasterGroup["HTO:0000220 taster group"]

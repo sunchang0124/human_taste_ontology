@@ -16,9 +16,15 @@ Rows awaiting a check: 85.
 
 These rows are in a sheet but not in the graph. A row is stamped by `make verify-published` when its printed cell is found in the full text, or by a person who compared it with the paper.
 
+
+### `pmid15547448.csv` — PMID:15547448, Duffy VB 2004, Alcohol Clin Exp Res, doi:10.1097/01.alc.0000145789.55183.d4
+
 - `pmid15547448.csv:4` — Results, paragraph before Figure 1: AVI/AVI, mean `0.579 ± 0.10 mM`
 - `pmid15547448.csv:5` — Results, paragraph before Figure 1: PAV/AVI, mean `0.038 ± 0.001 mM`
 - `pmid15547448.csv:6` — Results, paragraph before Figure 1: PAV/PAV, mean `0.011 ± 0.003 mM`
+
+### `pmid20980355.csv` — PMID:20980355, Mennella JA 2011, Chem Senses, doi:10.1093/chemse/bjq106
+
 - `pmid20980355.csv:5` — Table 1: AVI/AVI, count `AVI/AVI 172 18 26 31 47 68`
 - `pmid20980355.csv:6` — Table 1: AVI/AVI, count `AVI/AVI 172 18 26 31 47 68`
 - `pmid20980355.csv:7` — Table 1: AVI/AVI, count `AVI/AVI 172 18 26 31 47 68`
@@ -71,12 +77,20 @@ These rows are in a sheet but not in the graph. A row is stamped by `make verify
 - `pmid20980355.csv:54` — Table 1: PAV/PAV, count `PAV/PAV 170 17 147 19 1 3`
 - `pmid20980355.csv:55` — Table 1: PAV/PAV, count `PAV/PAV 170 17 147 19 1 3`
 - `pmid20980355.csv:56` — Table 1: PAV/PAV, count `PAV/PAV 170 17 147 19 1 3`
+
+### `pmid22130969.csv` — PMID:22130969, Campbell MC 2012, Mol Biol Evol, doi:10.1093/molbev/msr293
+
 - `pmid22130969.csv:5` — Table 1: AVI/AVI, mean `Mean PTC score = 3.350`
 - `pmid22130969.csv:6` — Table 1: AAI/AVI, mean `Mean PTC score = 6.788`
 - `pmid22130969.csv:7` — Table 1: AAI/AAI, mean `Mean PTC score = 7.607`
 - `pmid22130969.csv:8` — Table 1: PAV/AVI, mean `Mean PTC score = 8.572`
 - `pmid22130969.csv:9` — Table 1: PAV/AAI, mean `Mean PTC score = 8.430`
 - `pmid22130969.csv:10` — Table 1: PAV/PAV, mean `Mean PTC Score = 9.580`
+
+### `pmid25381313.csv` — PMID:25381313, Mennella JA 2015, Chem Senses, doi:10.1093/chemse/bju053
+
+**Second-hand transcription: the sheet was typed from a summarising fetch of the publisher page, not from a saved copy of the article. Compare every cell with the article itself.**
+
 - `pmid25381313.csv:5` — Table 2: adult women, least-squares mean `10.2±0.91`
 - `pmid25381313.csv:6` — Table 2: adult women, least-squares mean `2.9±0.65`
 - `pmid25381313.csv:7` — Table 2: adult women, least-squares mean `11.2±0.94`
@@ -87,12 +101,23 @@ These rows are in a sheet but not in the graph. A row is stamped by `make verify
 - `pmid25381313.csv:12` — Table 2: adult women, least-squares mean `8.2±1.15`
 - `pmid25381313.csv:13` — Table 2: adult women, least-squares mean `22.7±1.34`
 - `pmid25381313.csv:14` — Table 2: adult women, least-squares mean `19.1±1.28`
+
+### `pmid29878085.csv` — PMID:29878085, Risso D 2018, Chem Senses, doi:10.1093/chemse/bjy037
+
 - `pmid29878085.csv:5` — Table 1: AVI/AVI, mean `0.94 (2.01)`
 - `pmid29878085.csv:6` — Table 1: PAV/AVI, mean `4.33 (1.15)`
+
+### `pmid34117880.csv` — PMID:34117880, Graham CA 2021, Chem Senses, doi:10.1093/chemse/bjab029
+
 - `pmid34117880.csv:4` — Results, paragraph citing Figure 1: PAV/PAV, median `31 [30]`
 - `pmid34117880.csv:5` — Results, paragraph citing Figure 1: AVI/AVI, median `2 [6]`
 - `pmid34117880.csv:6` — Results, paragraph citing Figure 1: AVI/AAV, median `4 [14]`
 - `pmid34117880.csv:7` — Results, paragraph citing Figure 1: AVI/PAV, median `9 [24]`
+
+### `pmid38147162.csv` — PMID:38147162, Tansaraviput S 2024, Chem Senses, doi:10.1093/chemse/bjad052
+
+**Second-hand transcription: the sheet was typed from a summarising fetch of the publisher page, not from a saved copy of the article. Compare every cell with the article itself.**
+
 - `pmid38147162.csv:6` — Table 3: all participants, mean of transformed ratings `1.13 ± 0.64`
 - `pmid38147162.csv:7` — Table 3: all participants, mean of transformed ratings `0.86 ± 0.69`
 - `pmid38147162.csv:8` — Table 3: all participants, mean of transformed ratings `0.77 ± 0.70`

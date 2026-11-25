@@ -5,7 +5,7 @@ One sheet per paper (data/raw/published/pmid<id>.csv), one row per printed
 number. A sheet is read whole and every problem is reported at once, each as
 <file>:<physical line>: <text>; a sheet with any problem yields no rows."""
 from __future__ import annotations
-import csv, pathlib, re, sys
+import csv, hashlib, pathlib, re, sys
 from dataclasses import dataclass
 from decimal import Decimal, InvalidOperation
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
@@ -41,10 +41,31 @@ class SheetError(Exception):
     pass
 
 
+# What a row measures: these columns identify a result, and so its claim IRI.
+# What was found (value, dispersion, printed), the check and the note are not part of it.
+KEY_COLUMNS = ("group_label", "result_type", "threshold_kind", "quality", "compound", "concentration",
+               "concentration_unit", "stimulus_form", "agent", "agent_condition", "taster_status", "method",
+               "statistic", "unit", "locator")
+
+
+def printed_numbers(printed: str) -> set[str]:
+    """The numbers in a printed cell, as written. A hyphen or minus sign is a sign
+    only at the start of the cell or after a space or bracket; elsewhere it is a
+    range separator (25.7-102.7)."""
+    text = printed.replace("\u2212", "-").replace("\u2013", "-")
+    out = set()
+    for m in re.finditer(r"(?<![\d.])\d+(?:\.\d+)?(?![\d])", text):
+        i = m.start()
+        signed = i > 0 and text[i - 1] == "-" and (i == 1 or text[i - 2] in " \t([")
+        out.add(("-" if signed else "") + m.group(0))
+    return out
+
+
 @dataclass(frozen=True)
 class Row:
     pmid: str
     line: int
+    key: str                # stable identity of the result, independent of the row's position
     group_label: str
     group_kind: str
     n: int | None
@@ -113,6 +134,7 @@ def read_sheet(path: pathlib.Path, compounds: dict[str, str]) -> list[Row]:
     qualities = load_qualities()
     problems: list[str] = []
     rows: list[Row] = []
+    seen: dict[str, int] = {}
     with open(path, newline="") as fh:
         fields, records = sheet_rows(fh)
         if tuple(fields) != COLUMNS:
@@ -120,6 +142,8 @@ def read_sheet(path: pathlib.Path, compounds: dict[str, str]) -> list[Row]:
         for line, raw in records:
             c = {k: (raw.get(k) or "").strip() for k in COLUMNS}
             bad: list[str] = []
+            if any("\n" in (v or "") or "\r" in (v or "") for v in raw.values() if isinstance(v, str)):
+                bad.append("a cell contains a line break")
 
             def choice(col: str, allowed, required: bool = True) -> None:
                 if c[col] and c[col] not in allowed:
@@ -201,10 +225,20 @@ def read_sheet(path: pathlib.Path, compounds: dict[str, str]) -> list[Row]:
             if c["checked"] and not STAMP.match(c["checked"]):
                 bad.append(f"bad checked stamp '{c['checked']}'")
 
+            numbers = printed_numbers(c["printed"])
+            for col in ("value", "dispersion"):
+                lexical = c[col].replace("\u2212", "-")
+                if lexical and _number(lexical) is not None and c["printed"] and lexical not in numbers:
+                    bad.append(f"{col} {c[col]} is not a number in the printed cell '{c['printed']}'")
+            key = hashlib.sha1("\x1f".join(c[k] for k in KEY_COLUMNS).encode("utf-8")).hexdigest()[:12]
+            if key in seen:
+                bad.append(f"same result as line {seen[key]} (group, stimulus, statistic and locator all equal)")
+            seen.setdefault(key, line)
+
             if bad:
                 problems += [f"{name}:{line}: {b}" for b in bad]
                 continue
-            rows.append(Row(pmid=pmid, line=line, n=n, value=value, dispersion=dispersion,
+            rows.append(Row(pmid=pmid, line=line, key=key, n=n, value=value, dispersion=dispersion,
                             concentration=concentration, quality=quality,
                             **{k: c[k] for k in COLUMNS
                                if k not in ("n", "value", "dispersion", "concentration", "quality")}))

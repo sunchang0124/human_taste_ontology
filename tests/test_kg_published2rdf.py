@@ -31,8 +31,14 @@ DIST = dict(result_type="status distribution", threshold_kind="", quality="", co
             group_label="all participants", group_kind="population", n="60", statistic="count", value="17",
             dispersion="", dispersion_type="", unit="participants", printed="17")
 STUDIES = ("pmid\tpmcid\tdoi\tfirst_author\tyear\tjournal\tcountry\tpopulation\tn_total\taccess\tstatus\tnote\n"
-           "15547448\tPMC1397913\t10.1/x\tDuffy VB\t2004\tAlcohol Clin Exp Res\tUSA\thealthy adults\t84\tpmc-html\tcurated\t\n"
+           "15547448\tPMC1397913\t10.1/x\tDuffy VB\t2004\tAlcohol Clin Exp Res\tUSA\thealthy adults\t84\tbioc\tcurated\t\n"
            "37242298\tPMC10222862\t10.2/y\tAoki K\t2023\tNutrients\t\t\t\tbioc\tfigure-only\tValues in figures only.\n")
+
+
+def res(tmp_path, i):
+    """IRI of the claim made from the i-th data row of the fixture sheet."""
+    rows = ps.read_sheet(tmp_path / "published" / "pmid15547448.csv", ps.load_compounds())
+    return URIRef(STUDY + "/result/" + rows[i].key)
 
 
 def setup(tmp_path, *rows):
@@ -56,7 +62,7 @@ def run(tmp_path, *rows):
 def test_threshold_row_becomes_a_group_threshold_claim(tmp_path):
     g, counts, _ = run(tmp_path, {})
     assert counts == (1, 0)
-    c = URIRef(STUDY + "/result/3"); grp = URIRef(STUDY + "/group/pav-pav"); s = URIRef(STUDY)
+    c = res(tmp_path, 0); grp = URIRef(STUDY + "/group/pav-pav"); s = URIRef(STUDY)
     expect = [
         (c, RDF.type, T("0000437")), (c, T("0000614"), grp), (c, T("0000615"), s),
         (c, T("0000616"), Literal(Decimal("0.579"))), (c, T("0000617"), Literal("mean")),
@@ -67,7 +73,7 @@ def test_threshold_row_becomes_a_group_threshold_claim(tmp_path):
         (c, T("0000628"), Literal("detection")), (c, RDFS.comment, Literal("as printed")),
         (c, T("0000094"), T("0000241")), (c, T("0000093"), Literal("PMID:15547448")),
         (c, PROV.wasDerivedFrom, PUBMED), (c, DCT.source, PUBMED),
-        (s, RDF.type, T("0000017")), (s, RDFS.label, Literal("Duffy VB 2004, Alcohol Clin Exp Res")),
+        (s, RDF.type, T("0000441")), (s, RDFS.label, Literal("Duffy VB 2004, Alcohol Clin Exp Res")),
         (s, DCT.source, PUBMED), (s, PROV.wasDerivedFrom, PUBMED),
         (s, RDFS.comment, Literal("healthy adults")), (s, DCT.spatial, Literal("USA")),
         (grp, RDF.type, T("0000222")), (grp, RDFS.label, Literal("PAV/PAV")),
@@ -82,9 +88,9 @@ def test_threshold_row_becomes_a_group_threshold_claim(tmp_path):
 def test_concentration_is_written_with_its_unit(tmp_path):
     g, _, _ = run(tmp_path, {"concentration": "0.32", "concentration_unit": "mM"},
                   {"group_label": "AVI/AVI", "concentration": "320", "concentration_unit": "µM"})
-    assert (URIRef(STUDY + "/result/3"), T("0000606"), Literal(Decimal("0.32"))) in g
-    assert (URIRef(STUDY + "/result/3"), T("0000607"), URIRef(OBO + "UO_0000063")) in g
-    assert (URIRef(STUDY + "/result/4"), T("0000607"), URIRef(OBO + "UO_0000064")) in g
+    assert (res(tmp_path, 0), T("0000606"), Literal(Decimal("0.32"))) in g
+    assert (res(tmp_path, 0), T("0000607"), URIRef(OBO + "UO_0000063")) in g
+    assert (res(tmp_path, 1), T("0000607"), URIRef(OBO + "UO_0000064")) in g
 
 
 def test_pooled_and_rare_diplotypes_get_local_individuals(tmp_path):
@@ -123,7 +129,7 @@ def test_conflicting_group_sizes_are_an_error(tmp_path):
 
 def test_mixture_row_carries_agent_condition_and_rule(tmp_path):
     g, _, _ = run(tmp_path, MIX)
-    c = URIRef(STUDY + "/result/3")
+    c = res(tmp_path, 0)
     assert (c, RDF.type, T("0000438")) in g
     assert (c, T("0000625"), URIRef(OBO + "CHEBI_17992")) in g
     assert (c, T("0000626"), Literal("10% w/v")) in g
@@ -139,7 +145,7 @@ def test_rule_target_must_match_the_row_quality(tmp_path):
     assert "unknown rule" in _error(tmp_path, {**MIX, "rule": "HTO:0000499"})
     # a rule about a kind of bitterness accepts a row that rates bitterness
     g, _, _ = run(tmp_path, {**MIX, "quality": "bitterness", "compound": "caffeine", "rule": "HTO:0000412"})
-    assert (URIRef(STUDY + "/result/3"), T("0000629"), T("0000412")) in g
+    assert (res(tmp_path, 0), T("0000629"), T("0000412")) in g
 
 
 def _error(tmp_path, *rows):
@@ -151,12 +157,12 @@ def _error(tmp_path, *rows):
 
 def test_distribution_row_carries_status_and_count(tmp_path):
     g, _, _ = run(tmp_path, DIST, {**DIST, "taster_status": "PROP taster", "value": "43", "printed": "43"})
-    c = URIRef(STUDY + "/result/3")
+    c = res(tmp_path, 0)
     assert (c, RDF.type, T("0000439")) in g and (c, T("0000627"), T("0000012")) in g
     # Turtle writes a whole xsd:decimal as 17.0; the value is what must survive
     assert g.value(c, T("0000616")).toPython() == Decimal("17") and (c, T("0000617"), Literal("count")) in g
     assert (URIRef(STUDY + "/group/all-participants"), T("0000621"), Literal(60)) in g
-    c2 = URIRef(STUDY + "/result/4")
+    c2 = res(tmp_path, 1)
     assert (c2, T("0000627"), T("0000011")) in g and (c2, RDFS.label, Literal("PROP taster")) in g
 
 
@@ -205,3 +211,50 @@ def test_every_shipped_claim_comes_from_a_stamped_row():
     g = rdflib.Graph(); g.parse(ROOT / "kg" / "perception.ttl", format="turtle")
     claims = {s for c in ("0000437", "0000438", "0000439") for s in g.subjects(RDF.type, T(c))}
     assert stamped > 0 and len(claims) == stamped
+
+
+# --- final-review fixes ---
+def test_claim_iri_does_not_change_when_rows_move(tmp_path):
+    g1, _, _ = run(tmp_path, {})
+    (c1,) = g1.subjects(RDF.type, T("0000437"))
+    g2, _, _ = run(tmp_path, {"group_label": "AVI/AVI", "n": ""}, {})
+    assert c1 in set(g2.subjects(RDF.type, T("0000437"))) and "/result/3" not in str(c1)
+
+
+def test_group_size_from_an_unstamped_row_stays_out(tmp_path):
+    g, _, _ = run(tmp_path, {"n": ""}, {"n": "99", "threshold_kind": "recognition", "checked": ""})
+    assert not list(g.objects(URIRef(STUDY + "/group/pav-pav"), T("0000621")))
+
+
+def test_one_group_label_with_two_kinds_is_an_error(tmp_path):
+    msg = _error(tmp_path, {}, {"group_kind": "population", "threshold_kind": "recognition"})
+    assert "pmid15547448.csv:4: group 'PAV/PAV' is 'population' here but 'diplotype' on line 3" in msg
+
+
+def test_machine_stamp_on_a_paper_the_checker_cannot_fetch_is_an_error(tmp_path):
+    raw, out, gaps = setup(tmp_path, {})
+    (raw / "studies.tsv").write_text(STUDIES.replace("\tbioc\tcurated", "\tpmc-html\tcurated"))
+    with pytest.raises(ps.SheetError) as e:
+        p2r.convert(raw, out, gaps)
+    assert "pmid15547448.csv:3: machine stamp on a study whose access is 'pmc-html'" in str(e.value)
+    (raw / "pmid15547448.csv").write_text((raw / "pmid15547448.csv").read_text().replace("machine:2026-11-12", "human:CS:2026-11-12"))
+    assert p2r.convert(raw, out, gaps) == (1, 0)
+
+
+def test_gap_report_repeats_the_study_note_for_rows_awaiting_a_check(tmp_path):
+    raw, out, gaps = setup(tmp_path, {"checked": ""})
+    (raw / "studies.tsv").write_text(STUDIES.replace("\tbioc\tcurated\t\n", "\tpublisher\tcurated\tSecond-hand transcription; compare every row.\n"))
+    p2r.convert(raw, out, gaps)
+    assert "Second-hand transcription; compare every row." in gaps.read_text()
+
+
+def test_study_node_is_a_published_study_report_not_a_tasting_session(tmp_path):
+    g, _, _ = run(tmp_path, {})
+    assert set(g.objects(URIRef(STUDY), RDF.type)) == {T("0000441")}
+
+
+def test_hwang_dispersion_is_not_called_a_standard_error():
+    """The paper calls its ± an SEM, but ±1.10 on a 0-6 score with n = 190 cannot be one."""
+    rows = ps.read_sheet(ps.RAW / "pmid29436203.csv", ps.load_compounds())
+    assert len(rows) == 30 and {r.dispersion_type for r in rows} == {"unstated"}
+    assert all("impossible" in r.note for r in rows)

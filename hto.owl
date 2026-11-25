@@ -10,7 +10,7 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:dcterms="http://purl.org/dc/terms/">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/hto.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/hto/2026-11-20/hto.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/hto/2026-11-25/hto.owl"/>
         <dc:description>An ontology of human taste perception: the qualities people perceive when they taste, and the tasting events in which they report them.</dc:description>
         <dc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <dc:title>Human Taste Ontology</dc:title>
@@ -600,8 +600,8 @@
 
     <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/HTO_0000615">
         <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/HTO_0000436"/>
-        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/HTO_0000017"/>
-        <obo:IAO_0000115>Relates a group result claim to the study in which the summarised measurements were made.</obo:IAO_0000115>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/HTO_0000441"/>
+        <obo:IAO_0000115>Relates a group result claim to the published study report from which it was read.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>reported in study</rdfs:label>
     </owl:ObjectProperty>
@@ -3099,6 +3099,17 @@
         <obo:IAO_0000115>An information content entity asserting something about taste — a food&apos;s profile, a compound&apos;s taste, or a food&apos;s composition — that carries its own evidence type and source.</obo:IAO_0000115>
         <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
         <rdfs:label>taste claim</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/HTO_0000441 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/HTO_0000441">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <obo:IAO_0000115>An information content entity that reports the methods and results of a study of human taste perception, identified by its publication; group result claims are read from it.</obo:IAO_0000115>
+        <obo:IAO_0000119>HTO:0000000</obo:IAO_0000119>
+        <rdfs:label>published study report</rdfs:label>
     </owl:Class>
     
 

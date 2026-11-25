@@ -45,3 +45,4 @@ HTO:0000436	group result claim	owl:Class	HTO:0000440				A taste claim that a pub
 HTO:0000437	group threshold claim	owl:Class	HTO:0000436				A group result claim stating a summary of the taste thresholds measured for a chemical entity in a group of tasters.	HTO:0000000	
 HTO:0000438	group intensity claim	owl:Class	HTO:0000436				A group result claim stating a summary of the intensity ratings a group of tasters gave to a perceptual taste quality of a chemical stimulus, alone or in a mixture with a named agent.	HTO:0000000	
 HTO:0000439	taster status distribution claim	owl:Class	HTO:0000436				A group result claim stating how many, or what share, of a group of tasters were assigned a given taster status.	HTO:0000000	
+HTO:0000441	published study report	owl:Class	IAO:0000030				An information content entity that reports the methods and results of a study of human taste perception, identified by its publication; group result claims are read from it.	HTO:0000000	

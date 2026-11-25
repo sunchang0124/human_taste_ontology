@@ -57,7 +57,7 @@ HTO:0000611	potency value	owl:DataProperty	HTO:0000433		A negative log molar pot
 HTO:0000612	potency type	owl:DataProperty	HTO:0000433		The measure the potency value expresses, for example pEC50, pIC50, pKi; suffixed (bound) when the source reports an inequality.	HTO:0000000	
 HTO:0000613	diplotype of gene	owl:ObjectProperty	HTO:0000027	SO:0000704	Relates a taste receptor diplotype to the gene whose two haplotypes it records.	HTO:0000000	
 HTO:0000614	reported for group	owl:ObjectProperty	HTO:0000436	HTO:0000220	Relates a group result claim to the group of tasters the result summarises.	HTO:0000000	
-HTO:0000615	reported in study	owl:ObjectProperty	HTO:0000436	HTO:0000017	Relates a group result claim to the study in which the summarised measurements were made.	HTO:0000000	
+HTO:0000615	reported in study	owl:ObjectProperty	HTO:0000436	HTO:0000441	Relates a group result claim to the published study report from which it was read.	HTO:0000000	
 HTO:0000616	summary value	owl:DataProperty	HTO:0000436	xsd:decimal	The number a group result claim states, exactly as printed in the source, without conversion or back-transformation.	HTO:0000000	
 HTO:0000617	summary statistic	owl:DataProperty	HTO:0000436	xsd:string	The kind of summary the summary value is, for example mean, median, geometric mean, least-squares mean, count or percentage.	HTO:0000000	
 HTO:0000618	dispersion value	owl:DataProperty	HTO:0000436	xsd:decimal	The measure of spread printed beside a summary value, for example a standard deviation; an interquartile range or range printed as two bounds is kept in the source locator's printed cell rather than here.	HTO:0000000	

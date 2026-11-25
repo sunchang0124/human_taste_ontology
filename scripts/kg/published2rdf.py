@@ -72,7 +72,16 @@ def convert(raw: pathlib.Path, out: pathlib.Path, gaps: pathlib.Path) -> tuple[i
     for name, rows in sheets.items():
         sizes: dict[str, tuple[int, int]] = {}
         slugs: dict[str, str] = {}
+        kinds: dict[str, tuple[str, int]] = {}
+        access = studies[rows[0].pmid]["access"] if rows else ""
         for r in rows:
+            if r.checked.startswith("machine:") and access != "bioc":
+                problems.append(f"{name}:{r.line}: machine stamp on a study whose access is '{access}'; "
+                                f"only a person can check this paper")
+            first_kind = kinds.setdefault(r.group_label, (r.group_kind, r.line))
+            if first_kind[0] != r.group_kind:
+                problems.append(f"{name}:{r.line}: group '{r.group_label}' is '{r.group_kind}' here "
+                                f"but '{first_kind[0]}' on line {first_kind[1]}")
             s = slug(r.group_label)
             if slugs.setdefault(s, r.group_label) != r.group_label:
                 problems.append(f"{name}:{r.line}: group '{r.group_label}' and group '{slugs[s]}' "
@@ -103,7 +112,7 @@ def convert(raw: pathlib.Path, out: pathlib.Path, gaps: pathlib.Path) -> tuple[i
             meta = studies[r.pmid]
             study = EX[f"study/pmid{r.pmid}"]
             pubmed = source_iri(f"PMID:{r.pmid}")
-            g.add((study, RDF.type, hto("0000017")))
+            g.add((study, RDF.type, hto("0000441")))
             g.add((study, RDFS.label, Literal(f"{meta['first_author']} {meta['year']}, {meta['journal']}")))
             g.add((study, DCTERMS.source, pubmed)); g.add((study, PROV.wasDerivedFrom, pubmed))
             if meta.get("population", "").strip():
@@ -125,7 +134,7 @@ def convert(raw: pathlib.Path, out: pathlib.Path, gaps: pathlib.Path) -> tuple[i
                     g.add((d, RDF.type, hto("0000015"))); g.add((d, RDFS.label, Literal(r.group_label)))
                     g.add((group, hto("0000065"), d))
 
-            claim = EX[f"study/pmid{r.pmid}/result/{r.line}"]
+            claim = EX[f"study/pmid{r.pmid}/result/{r.key}"]
             g.add((claim, RDF.type, hto(CLAIM_CLASS[r.result_type])))
             g.add((claim, hto("0000614"), group)); g.add((claim, hto("0000615"), study))
             g.add((claim, hto("0000616"), Literal(r.value, datatype=XSD.decimal)))
@@ -159,11 +168,11 @@ def convert(raw: pathlib.Path, out: pathlib.Path, gaps: pathlib.Path) -> tuple[i
             g.add((claim, PROV.wasGeneratedBy, activity))
             written += 1; by_type[r.result_type] += 1
 
-    # Group sizes: one per group, from any row that states it, stamped groups only.
+    # Group sizes: one per group, from any stamped row that states it.
     for name, rows in sheets.items():
         for r in rows:
             group = EX[f"study/pmid{r.pmid}/group/{slug(r.group_label)}"]
-            if r.n is not None and (group, RDF.type, None) in g:
+            if r.checked and r.n is not None:
                 g.add((group, hto("0000621"), Literal(r.n, datatype=XSD.integer)))
 
     out.parent.mkdir(parents=True, exist_ok=True); g.serialize(destination=out, format="turtle")
@@ -179,8 +188,17 @@ def convert(raw: pathlib.Path, out: pathlib.Path, gaps: pathlib.Path) -> tuple[i
     lines += ["", "## Rows awaiting a stamp", "",
               "These rows are in a sheet but not in the graph. A row is stamped by `make verify-published` "
               "when its printed cell is found in the full text, or by a person who compared it with the paper.", ""]
-    lines += [f"- `{name}:{r.line}` — {r.locator}: {r.group_label}, {r.statistic} `{r.printed}`"
-              for name, r in held] or ["None."]
+    last = None
+    for name, r in held:
+        if name != last:
+            meta = studies[r.pmid]; last = name
+            lines += ["", f"### `{name}` — PMID:{r.pmid}, {meta['first_author']} {meta['year']}, {meta['journal']}"
+                      + (f", doi:{meta['doi']}" if meta.get("doi") else ""), ""]
+            if meta.get("note", "").strip():
+                lines += [f"**{meta['note'].strip()}**", ""]
+        lines.append(f"- `{name}:{r.line}` — {r.locator}: {r.group_label}, {r.statistic} `{r.printed}`")
+    if not held:
+        lines.append("None.")
     gaps.parent.mkdir(parents=True, exist_ok=True); gaps.write_text("\n".join(lines) + "\n")
     return written, len(held)
 

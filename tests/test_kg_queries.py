@@ -116,3 +116,11 @@ def test_metrics_report_perception_rows():
     for needle in ("Perception KG", "studies curated", "group threshold claims", "group intensity claims",
                    "taster status distribution claims", "rows awaiting a human check", "claims checked by machine"):
         assert needle in text, needle
+
+
+def test_cq21_rows_say_what_was_measured():
+    rows = _rows("cq21")
+    naciri = [r for r in rows if "Naciri" in str(r.studyLabel) and str(r.diplotype) == "TAS2R38 PAV/PAV"]
+    assert len(naciri) == 3 and {str(r.concentration) for r in naciri} == {"0.032", "0.32", "3.2"}
+    assert all(str(r.kind) == "group intensity claim" and r.stimulus and r.concentrationUnit for r in naciri)
+    assert len(rows) == len({(r.result) for r in rows})

@@ -14,7 +14,7 @@ O, D = OWL.ObjectProperty, OWL.DatatypeProperty
 # id: (label, kind, domain, range or None)
 PROPS = {
     "0000614": ("reported for group", O, "0000436", T("0000220")),
-    "0000615": ("reported in study", O, "0000436", T("0000017")),
+    "0000615": ("reported in study", O, "0000436", T("0000441")),
     "0000616": ("summary value", D, "0000436", XSD.decimal),
     "0000617": ("summary statistic", D, "0000436", XSD.string),
     "0000618": ("dispersion value", D, "0000436", XSD.decimal),
@@ -32,7 +32,7 @@ PROPS = {
 }
 CLASSES = {"0000436": "group result claim", "0000437": "group threshold claim",
            "0000438": "group intensity claim", "0000439": "taster status distribution claim",
-           "0000306": "category intensity scale"}
+           "0000306": "category intensity scale", "0000441": "published study report"}
 
 def test_group_result_classes_sit_under_taste_claim(g):
     for l in ("0000437", "0000438", "0000439"):
@@ -56,3 +56,7 @@ def test_every_new_term_has_label_definition_and_source(g):
         assert (T(l), RDFS.label, rdflib.Literal(label)) in g, l
         assert list(g.objects(T(l), rdflib.URIRef(OBO + "IAO_0000115"))), l
         assert list(g.objects(T(l), rdflib.URIRef(OBO + "IAO_0000119"))), l
+
+
+def test_published_study_report_is_an_information_entity_not_an_assay(g):
+    assert set(g.objects(T("0000441"), RDFS.subClassOf)) == {rdflib.URIRef(OBO + "IAO_0000030")}

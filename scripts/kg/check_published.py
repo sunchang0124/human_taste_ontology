@@ -17,20 +17,31 @@ BIOC = "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json
 CACHE = ROOT / "tmp" / "published"
 
 
+_SUPER = {ord(c): "^" + str(i % 10) for i, c in enumerate("\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2078\u2079"
+                                                          "\u2080\u2081\u2082\u2083\u2084\u2085\u2086\u2087\u2088\u2089")}
+
+
 def normalise(text: str) -> str:
+    text = text.translate(_SUPER)            # a superscript digit must not fold into the number before it
     text = unicodedata.normalize("NFKC", text)
-    text = text.replace("−", "-").replace("–", "-")
+    text = text.replace("\u2212", "-").replace("\u2013", "-")
     return re.sub(r"\s+", " ", text).strip()
 
 
-def occurs(printed: str, text: str) -> bool:
-    """True when the normalised printed cell occurs in the normalised text and
-    is not a fragment of a longer number (57 is not found in 0.579 or 157)."""
+def occurrences(printed: str, text: str) -> int:
+    """How often the normalised printed cell occurs in the normalised text, not
+    counting places where it is a fragment of a longer number (57 in 0.579 or
+    157) or has lost its sign (0.3 in -0.3)."""
     needle = normalise(printed)
     if not needle:
-        return False
-    pattern = r"(?<![\d])(?<!\d[.,])" + re.escape(needle) + r"(?![\d])(?![.,]\d)"
-    return re.search(pattern, normalise(text)) is not None
+        return 0
+    before = r"(?<![\d-])(?<!\d[.,])" if needle[0].isdigit() else ""
+    after = r"(?![\d])(?![.,]\d)" if needle[-1].isdigit() else ""
+    return len(re.findall(before + re.escape(needle) + after, normalise(text)))
+
+
+def occurs(printed: str, text: str) -> bool:
+    return occurrences(printed, text) >= 1
 
 
 def source_text(pmcid: str, cache: pathlib.Path = CACHE) -> str:
@@ -54,28 +65,56 @@ def source_text(pmcid: str, cache: pathlib.Path = CACHE) -> str:
     return "\n".join(p.get("text", "") for c in collections for d in c["documents"] for p in d["passages"])
 
 
+def _field_spans(line: str) -> list[tuple[int, int]]:
+    """Start and end of each CSV field of one physical line, quotes included."""
+    spans, start, quoted, i = [], 0, False, 0
+    while i < len(line):
+        ch = line[i]
+        if ch == '"':
+            if quoted and line[i + 1:i + 2] == '"':
+                i += 1
+            else:
+                quoted = not quoted
+        elif ch == "," and not quoted:
+            spans.append((start, i)); start = i + 1
+        i += 1
+    spans.append((start, len(line)))
+    return spans
+
+
 def _stamp_line(line: str, stamp: str) -> str:
-    ending = "\r\n" if line.endswith("\r\n") else "\n" if line.endswith("\n") else ""
-    cells = next(csv.reader([line]))
-    cells[COLUMNS.index("checked")] = stamp
-    buf = io.StringIO(); csv.writer(buf, lineterminator="").writerow(cells)
-    return buf.getvalue() + ending
+    """Write the stamp into the `checked` field and leave every other byte of the line as it is."""
+    body = line.rstrip("\r\n"); ending = line[len(body):]
+    spans = _field_spans(body)
+    a, b = spans[COLUMNS.index("checked")]
+    return body[:a] + stamp + body[b:] + ending
 
 
 def check_sheet(path: pathlib.Path, text: str, today: str) -> tuple[int, list[str]]:
     rows = read_sheet(path, load_compounds())
-    lines = path.read_text().splitlines(keepends=True)
+    with open(path, newline="") as fh:
+        lines = re.findall(r"[^\r\n]*(?:\r\n|\n|\r)|[^\r\n]+$", fh.read())
     stamped, failures = 0, []
     for row in rows:
-        if row.checked:
+        if row.checked.startswith("human:"):
             continue
-        if occurs(row.printed, text):
+        found = occurrences(row.printed, text)
+        where = f"{path.name}:{row.line}: "
+        if row.checked:                      # a machine stamp is re-checked on every run
+            if found != 1:
+                failures.append(f"{where}stamped {row.checked} but printed cell '{row.printed}' "
+                                + ("not found" if found == 0 else f"occurs {found} times") + " in the source text")
+        elif found == 1:
             lines[row.line - 1] = _stamp_line(lines[row.line - 1], f"machine:{today}")
             stamped += 1
+        elif found == 0:
+            failures.append(f"{where}printed cell '{row.printed}' not found in the source text")
         else:
-            failures.append(f"{path.name}:{row.line}: printed cell '{row.printed}' not found in the source text")
+            failures.append(f"{where}printed cell '{row.printed}' occurs {found} times in the source text; "
+                            f"add the row label so that it is found once")
     if stamped:
-        path.write_text("".join(lines))
+        with open(path, "w", newline="") as fh:
+            fh.write("".join(lines))
     return stamped, failures
 
 

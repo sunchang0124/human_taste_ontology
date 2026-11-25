@@ -28,7 +28,7 @@ def checked(path):
 
 
 def test_printed_cell_found_is_stamped_in_place(tmp_path):
-    p = sheet(tmp_path, {}, {"group_label": "AVI/AVI", "value": "9.9", "printed": "9.9 ± 9.9"})
+    p = sheet(tmp_path, {}, {"group_label": "AVI/AVI", "value": "9.9", "dispersion": "9.9", "printed": "9.9 ± 9.9"})
     before = p.read_text().splitlines()
     stamped, failures = cp.check_sheet(p, "Table 2 PAV/PAV 0.579 ± 0.10 mM", TODAY)
     after = p.read_text().splitlines()
@@ -49,7 +49,7 @@ def test_printed_cell_not_in_source_is_not_stamped(tmp_path):
 
 
 def test_whitespace_and_minus_variants_match(tmp_path):
-    p = sheet(tmp_path, {}, {"value": "-0.3", "printed": "-0.3", "dispersion": "", "dispersion_type": ""})
+    p = sheet(tmp_path, {}, {"group_label": "AVI/AVI", "value": "-0.3", "printed": "-0.3", "dispersion": "", "dispersion_type": ""})
     stamped, failures = cp.check_sheet(p, "x 0.579 ± 0.10 y −0.3 z", TODAY)
     assert (stamped, failures) == (2, [])
 
@@ -90,3 +90,35 @@ def test_sheet_without_a_study_row_is_a_failure(tmp_path):
     p = sheet(tmp_path, {})
     stamped, failures, _ = cp.check_all([p], {}, TODAY, fetch=lambda pmcid: "")
     assert stamped == 0 and failures == ["pmid15547448.csv: no row in studies.tsv for PMID 15547448"]
+
+
+# --- final-review fixes ---
+def test_printed_cell_occurring_twice_is_not_stamped(tmp_path):
+    p = sheet(tmp_path, {})
+    stamped, failures = cp.check_sheet(p, "A 0.579 ± 0.10 and B 0.579 ± 0.10", TODAY)
+    assert stamped == 0 and failures == ["pmid15547448.csv:3: printed cell '0.579 ± 0.10' occurs 2 times in the source text; "
+                                         "add the row label so that it is found once"]
+
+
+def test_lost_sign_and_superscript_do_not_match(tmp_path):
+    assert not cp.occurs("0.3", "a value of \u22120.3 here") and not cp.occurs("0.3", "a value of -0.3 here")
+    assert cp.occurs("-0.3", "a value of \u22120.3 here")
+    assert not cp.occurs("102", "about 10\u00b2 cells") and not cp.occurs("0.5791", "0.579\u00b9 was")
+
+
+def test_machine_stamped_row_is_rechecked_and_reported_when_the_cell_is_gone(tmp_path):
+    p = sheet(tmp_path, {"checked": "machine:2026-11-01"}); before = p.read_bytes()
+    stamped, failures = cp.check_sheet(p, "nothing relevant", TODAY)
+    assert stamped == 0 and p.read_bytes() == before
+    assert failures == ["pmid15547448.csv:3: stamped machine:2026-11-01 but printed cell '0.579 ± 0.10' not found in the source text"]
+    assert cp.check_sheet(p, "0.579 ± 0.10", TODAY) == (0, [])
+
+
+def test_crlf_sheet_keeps_its_line_endings_and_quoting(tmp_path):
+    p = sheet(tmp_path, {"note": "a, quoted note"}, {"group_label": "AVI/AVI", "value": "9.9", "printed": "9.9 ± 9.9", "dispersion": "9.9"})
+    p.write_bytes(p.read_bytes().replace(b"\n", b"\r\n")); before = p.read_bytes().split(b"\r\n")
+    assert cp.check_sheet(p, "0.579 ± 0.10", TODAY)[0] == 1
+    after = p.read_bytes().split(b"\r\n")
+    assert len(after) == len(before) and b"\n" not in b"".join(after)
+    assert [a == b for a, b in zip(after, before)] == [True, True, False, True, True]
+    assert after[2] == before[2].replace(b",,\"a, quoted note\"", b",machine:2026-11-12,\"a, quoted note\"")

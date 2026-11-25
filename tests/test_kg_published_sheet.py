@@ -112,3 +112,43 @@ def test_shipped_registry_and_map_are_well_formed():
     compounds = ps.load_compounds()
     for p in ps.sheet_paths():
         ps.read_sheet(p, compounds)
+
+
+# --- final-review fixes ---
+def test_value_and_dispersion_must_be_numbers_of_the_printed_cell(tmp_path):
+    """A digit mistyped in `value` must fail even when `printed` is right."""
+    msg = errors(tmp_path, {"value": "0.597"}, {"dispersion": "0.01", "group_label": "PAV/AVI"}, {"value": "0.57", "group_label": "AVI/AVI"})
+    assert ":3: value 0.597 is not a number in the printed cell '0.579 ± 0.10'" in msg
+    assert ":4: dispersion 0.01 is not a number in the printed cell '0.579 ± 0.10'" in msg
+    assert ":5: value 0.57 is not a number in the printed cell" in msg       # a fragment of 0.579 is not it
+    ok = ps.read_sheet(sheet(tmp_path, {"value": "26", "dispersion": "", "dispersion_type": "", "printed": "AVI/AVI 172 18 26 31 47 68"},
+                             {"value": "6.32", "dispersion": "", "dispersion_type": "", "printed": "Sweetness 1.53a 6.32d 4.53c", "group_label": "b"},
+                             {"value": "-0.3", "dispersion": "", "dispersion_type": "", "printed": "\u22120.3", "group_label": "c"}), COMPOUNDS)
+    assert len(ok) == 3
+
+
+def test_line_numbers_survive_blank_lines(tmp_path):
+    p = sheet(tmp_path, {}, {"unit": ""})
+    lines = p.read_text().split("\n"); lines.insert(3, "")          # a blank line between the two rows
+    p.write_text("\n".join(lines))
+    with pytest.raises(ps.SheetError) as e:
+        ps.read_sheet(p, COMPOUNDS)
+    assert "pmid15547448.csv:5: value without unit" in str(e.value)
+
+
+def test_a_cell_with_a_line_break_is_an_error(tmp_path):
+    assert ":3: a cell contains a line break" in errors(tmp_path, {"note": "first\nsecond"})
+
+
+def test_row_key_is_stable_and_ignores_position(tmp_path):
+    a = ps.read_sheet(sheet(tmp_path, {}), COMPOUNDS)[0]
+    b = ps.read_sheet(sheet(tmp_path, {"group_label": "AVI/AVI"}, {}), COMPOUNDS)[1]
+    assert a.line != b.line and a.key == b.key and len(a.key) == 12
+    c = ps.read_sheet(sheet(tmp_path, {"threshold_kind": "recognition"}), COMPOUNDS)[0]
+    assert c.key != a.key
+    d = ps.read_sheet(sheet(tmp_path, {"value": "0.10", "note": "x", "checked": "human:CS:2026-11-12"}), COMPOUNDS)[0]
+    assert d.key == a.key                       # what is measured, not what was found
+
+
+def test_two_rows_for_the_same_result_are_an_error(tmp_path):
+    assert ":4: same result as line 3 (group, stimulus, statistic and locator all equal)" in errors(tmp_path, {}, {"value": "0.10"})
