@@ -181,3 +181,10 @@ def test_output_is_byte_stable(tmp_path):
     p2r.convert(raw, out, gaps); a = (out.read_bytes(), gaps.read_bytes())
     p2r.convert(raw, out, gaps)
     assert (out.read_bytes(), gaps.read_bytes()) == a
+
+
+def test_reversed_haplotype_order_names_the_same_diplotype(tmp_path):
+    """AVI/PAV is PAV/AVI: the order in which a paper prints the two haplotypes carries no meaning."""
+    g, _, _ = run(tmp_path, {"group_label": "AVI/PAV", "n": ""})
+    (grp,) = [s for s in g.subjects(RDFS.label, Literal("AVI/PAV")) if "/group/" in str(s)]
+    assert set(g.objects(grp, T("0000065"))) == {T("0000038")}

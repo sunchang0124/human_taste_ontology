@@ -1,13 +1,13 @@
 pmid	pmcid	doi	first_author	year	journal	country	population	n_total	access	status	note
-38213886	PMC10782009	10.1016/j.csbj.2023.01.029	Naciri LC	2023	Comput Struct Biotechnol J				bioc	pending	
-17662150	PMC1964760	10.1186/1471-2156-8-51	Timpson NJ	2007	BMC Genet				bioc	pending	
-22130969	PMC3341826	10.1093/molbev/msr293	Campbell MC	2012	Mol Biol Evol				pmc-html	pending	
-20980355	PMC3020389	10.1093/chemse/bjq106	Mennella JA	2011	Chem Senses				pmc-html	pending	
-29878085	PMC6108389	10.1093/chemse/bjy037	Risso D	2018	Chem Senses				pmc-html	pending	
-26562612	PMC4830631	10.1002/alr.21666	Adappa ND	2016	Int Forum Allergy Rhinol				bioc	pending	
-15547448	PMC1397913	10.1097/01.alc.0000145789.55183.d4	Duffy VB	2004	Alcohol Clin Exp Res				pmc-html	pending	
-25634331	PMC4322864	10.1159/000371552	Fischer ME	2014	J Nutrigenet Nutrigenomics				bioc	pending	
-34117880	PMC8306723	10.1093/chemse/bjab029	Graham CA	2021	Chem Senses				pmc-html	pending	
+38213886	PMC10782009	10.1016/j.csbj.2023.01.029	Naciri LC	2023	Comput Struct Biotechnol J	Italy	84 adults aged 18-40, University of Cagliari	84	bioc	curated	
+17662150	PMC1964760	10.1186/1471-2156-8-51	Timpson NJ	2007	BMC Genet	United Kingdom	children aged 10 in the Avon Longitudinal Study of Parents and Children	4178	bioc	curated	
+22130969	PMC3341826	10.1093/molbev/msr293	Campbell MC	2012	Mol Biol Evol	Cameroon; Kenya	463 people from populations in Cameroon and Kenya	463	pmc-html	curated	
+20980355	PMC3020389	10.1093/chemse/bjq106	Mennella JA	2011	Chem Senses	USA	980 children, adolescents and adults aged 3-55, Philadelphia	980	pmc-html	curated	
+29878085	PMC6108389	10.1093/chemse/bjy037	Risso D	2018	Chem Senses	USA	169 adults; the table covers the 30 who found Antidesma bunius juice bitter	169	pmc-html	curated	
+26562612	PMC4830631	10.1002/alr.21666	Adappa ND	2016	Int Forum Allergy Rhinol	USA	207 patients undergoing surgery for chronic rhinosinusitis, Philadelphia	207	bioc	curated	
+15547448	PMC1397913	10.1097/01.alc.0000145789.55183.d4	Duffy VB	2004	Alcohol Clin Exp Res	USA	84 healthy adults, Connecticut; threshold measured in the first 48	84	pmc-html	curated	
+25634331	PMC4322864	10.1159/000371552	Fischer ME	2014	J Nutrigenet Nutrigenomics	USA	adults aged 45 and over in the Beaver Dam Offspring Study, Wisconsin	1258	bioc	curated	
+34117880	PMC8306723	10.1093/chemse/bjab029	Graham CA	2021	Chem Senses	United Kingdom	88 healthy adults	88	pmc-html	curated	
 33050242	PMC7600934	10.3390/foods9101425	Junge JY	2020	Foods				bioc	pending	
 40707491	PMC12289946	10.1038/s41538-025-00507-7	Mao Y	2025	NPJ Sci Food				bioc	pending	
 25381313	PMC4270254	10.1093/chemse/bju053	Mennella JA	2015	Chem Senses				pmc-html	pending	

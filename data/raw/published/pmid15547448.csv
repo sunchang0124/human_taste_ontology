@@ -1,0 +1,6 @@
+# Duffy 2004, Results text: mean PROP detection threshold by TAS2R38 genotype (threshold test available for the first 48 of 84 subjects).
+# Not served by the BioC API: these rows need a human stamp.
+group_label,group_kind,n,result_type,threshold_kind,quality,compound,concentration,concentration_unit,stimulus_form,agent,agent_condition,rule,taster_status,method,statistic,value,dispersion,dispersion_type,unit,locator,printed,checked,note
+AVI/AVI,diplotype,18,threshold,detection,bitterness,6-propyl-2-thiouracil,,,aqueous solution,,,,,"modified up-down procedure, two-alternative forced choice against water",mean,0.579,0.10,SE,mM,"Results, paragraph before Figure 1",0.579 ± 0.10 mM,,Group size is printed for AVI/AVI only.
+PAV/AVI,diplotype,,threshold,detection,bitterness,6-propyl-2-thiouracil,,,aqueous solution,,,,,"modified up-down procedure, two-alternative forced choice against water",mean,0.038,0.001,SE,mM,"Results, paragraph before Figure 1",0.038 ± 0.001 mM,,Group size is printed for AVI/AVI only.
+PAV/PAV,diplotype,,threshold,detection,bitterness,6-propyl-2-thiouracil,,,aqueous solution,,,,,"modified up-down procedure, two-alternative forced choice against water",mean,0.011,0.003,SE,mM,"Results, paragraph before Figure 1",0.011 ± 0.003 mM,,Group size is printed for AVI/AVI only.

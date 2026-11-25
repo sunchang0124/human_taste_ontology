@@ -1,0 +1,7 @@
+# Fischer 2014, Abstract (the same means are in Results): PROP intensity by TAS2R38 diplotype, Beaver Dam Offspring Study.
+# No dispersion is printed per diplotype.
+group_label,group_kind,n,result_type,threshold_kind,quality,compound,concentration,concentration_unit,stimulus_form,agent,agent_condition,rule,taster_status,method,statistic,value,dispersion,dispersion_type,unit,locator,printed,checked,note
+PAV/PAV,diplotype,222,intensity,,bitterness,6-propyl-2-thiouracil,,,filter paper disk; printed as impregnated with 1.0 M PROP,,,,,general Labeled Magnitude Scale rating,mean,60.1,,,gLMS (0-100),Abstract,PAV/PAV:60.1,,The disk concentration (1.0 M) is recorded as printed.
+PAV/AVI,diplotype,583,intensity,,bitterness,6-propyl-2-thiouracil,,,filter paper disk; printed as impregnated with 1.0 M PROP,,,,,general Labeled Magnitude Scale rating,mean,46.5,,,gLMS (0-100),Abstract,PAV/AVI:46.5,,The disk concentration (1.0 M) is recorded as printed.
+AVI/AVI,diplotype,453,intensity,,bitterness,6-propyl-2-thiouracil,,,filter paper disk; printed as impregnated with 1.0 M PROP,,,,,general Labeled Magnitude Scale rating,mean,14.4,,,gLMS (0-100),Abstract,AVI/AVI:14.4,,The disk concentration (1.0 M) is recorded as printed.
+participants with PAV or AVI haplotypes and a PROP rating,population,1258,intensity,,bitterness,6-propyl-2-thiouracil,,,filter paper disk; printed as impregnated with 1.0 M PROP,,,,,general Labeled Magnitude Scale rating,mean,37.3,30.0,SD,gLMS (0-100),Abstract,37.3 (Standard Deviation=30.0),,The disk concentration (1.0 M) is recorded as printed.

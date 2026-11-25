@@ -1,0 +1,6 @@
+# Risso 2018, Table 1: PTC intensity by TAS2R38 diplotype among the 30 participants who found Antidesma bunius juice bitter.
+# The two single-subject rows (AVI/AAI, AVI/AAV) are left out: one person is not a group.
+# Not served by the BioC API: these rows need a human stamp.
+group_label,group_kind,n,result_type,threshold_kind,quality,compound,concentration,concentration_unit,stimulus_form,agent,agent_condition,rule,taster_status,method,statistic,value,dispersion,dispersion_type,unit,locator,printed,checked,note
+AVI/AVI,diplotype,16,intensity,,bitterness,phenylthiocarbamide,256,µM,aqueous solution,,,,,Labeled Magnitude Scale rating,mean,0.94,2.01,SD,LMS (0-100),Table 1,0.94 (2.01),,"Selected subsample: only participants who perceived Antidesma juice as bitter, most of whom do not taste PTC; not representative of the diplotype. Concentration printed as 256 µmol/L."
+PAV/AVI,diplotype,12,intensity,,bitterness,phenylthiocarbamide,256,µM,aqueous solution,,,,,Labeled Magnitude Scale rating,mean,4.33,1.15,SD,LMS (0-100),Table 1,4.33 (1.15),,"Selected subsample: only participants who perceived Antidesma juice as bitter, most of whom do not taste PTC; not representative of the diplotype. Concentration printed as 256 µmol/L."

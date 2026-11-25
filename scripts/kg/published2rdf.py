@@ -115,7 +115,9 @@ def convert(raw: pathlib.Path, out: pathlib.Path, gaps: pathlib.Path) -> tuple[i
             g.add((group, RDF.type, hto(GROUP_CLASS[r.group_kind])))
             g.add((group, RDFS.label, Literal(r.group_label)))
             if r.group_kind == "diplotype":
-                known = NAMED_DIPLOTYPES.get(r.group_label.removeprefix("TAS2R38 ").strip())
+                printed = r.group_label.removeprefix("TAS2R38 ").strip()
+                # haplotype order carries no meaning: AVI/PAV is PAV/AVI
+                known = NAMED_DIPLOTYPES.get(printed) or NAMED_DIPLOTYPES.get("/".join(reversed(printed.split("/"))))
                 if known:
                     g.add((group, hto("0000065"), hto(known)))
                 else:
