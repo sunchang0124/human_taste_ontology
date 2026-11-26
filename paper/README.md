@@ -1,6 +1,6 @@
 # Paper: ESWC 2027 Resources track
 
-Draft of 2026-11-25. Build with `make -C paper` (needs `tectonic`); the PDF is `paper/main.pdf`.
+Draft of 2026-11-26 (clarity pass with the academic-humanizer skill; no number, result or citation changed). Build with `make -C paper` (needs `tectonic`); the PDF is `paper/main.pdf`.
 
 ## How numbers work
 
@@ -24,6 +24,6 @@ pattern that finds it there. `check_numbers.py` verifies every row, writes `numb
       PTC/PROP), Hayes 2008 (more than TAS2R38), Keast 2003 (taste–taste interactions). All DOIs resolve to the titles
       shown in the reference list.
 - [ ] The OOPS! scan is reported as not run. If `make qa-external` succeeds before the deadline, replace that sentence.
-- [ ] Page budget: 11 pages of 15 used. Candidates for the spare pages: a worked tasting-event example, a second
+- [ ] Page budget: 12 pages of 15 used. Candidates for the spare pages: a worked tasting-event example, a second
       results table (cq22 or cq23), a paragraph on the SSSOM mappings.
 - [ ] Abstract and title go to EasyChair by 10 Dec, the PDF by 17 Dec (23:59 AoE).

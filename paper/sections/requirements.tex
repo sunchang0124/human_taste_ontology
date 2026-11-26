@@ -1,8 +1,8 @@
 \section{Requirements and Competency Questions}
 \label{sec:requirements}
-HTO began at a hackathon with a practical aim: to record a tasting of citrus fruit in a form that could be queried
-together with what is known about the compounds in the fruit. Three requirements followed from it and from the
-literature above.
+HTO began at a hackathon with a practical aim: to record a tasting of citrus fruit in a form that can be queried
+together with what is known about the compounds in the fruit. This aim and the resources reviewed above led to three
+requirements.
 
 \begin{description}
 \item[R1 Perception, not composition.] A taste quality is something a taster experiences. The model must be able to
@@ -15,8 +15,8 @@ tasting note differ in weight. Each statement must carry its source and a typed 
 absence (``tasteless'', ``does not activate'') must be expressible.
 \end{description}
 
-The requirements are fixed as \num{competency-questions} competency questions, each a SPARQL query with a test of the
-shape of its result. They fall into four groups:
+We turned the requirements into \num{competency-questions} competency questions. Each is a SPARQL query with a test
+of the shape of its result. The questions fall into four groups:
 \begin{itemize}
 \item \emph{Tasting events and profiles} (cq01--cq03, cq06, cq07, cq09--cq11): which qualities were reported for a food and
 by whom; mean bitterness by taster status; which tasters carry a confounder such as a cold; the profile of a food by
@@ -30,8 +30,9 @@ quality that receptor detects; what was published per \textit{TAS2R38} diplotype
 taster status is distributed in studied populations; which sucrose detection thresholds have been reported.
 \end{itemize}
 
-Listing~\ref{lst:cq21} shows the core of cq21, which answers the question of the introduction. It joins the two
-graphs through the compound: the receptor claim comes from a pharmacology database, the group result from a paper.
+Listing~\ref{lst:cq21} shows the core of cq21, which answers the question posed in the introduction. The query joins
+the two graphs through the compound: the receptor claim comes from a pharmacology database, and the group result
+comes from a paper.
 
 \begin{lstlisting}[caption={The core of competency question cq21 (prefixes, labels and optional columns omitted).}, label={lst:cq21}]
 SELECT ?compound ?diplotype ?kind ?statistic ?value ?unit ?study WHERE {

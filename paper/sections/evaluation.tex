@@ -1,15 +1,16 @@
 \section{Evaluation}
 \label{sec:evaluation}
 \paragraph{Competency questions.} All \num{competency-questions} competency questions run in the test suite against the
-built ontology and graphs, each with an assertion about the shape of its result (required columns, non-empty where
-data exists, specific expected rows for the seed data). Three quality-control queries must return nothing: terms
-without a label, orphan classes, and classes that are also individuals; definitions are enforced by the ROBOT report.
+built ontology and graphs. Each has an assertion about the shape of its result (required columns, non-empty where
+data exists, specific expected rows for the seed data), and all pass. Three quality-control queries must return
+nothing: terms without a label, orphan classes, and classes that are also individuals. Definitions are enforced by
+the ROBOT report.
 
 \paragraph{The chain on real data.} Table~\ref{tab:cq21} is the output of cq21 (Listing~\ref{lst:cq21}), restricted to
-rows that report a mean; the full answer has \num{cq21-rows} rows. PROP and PTC enter through receptor activation claims
-taken from the pharmacology databases; the values in the table come from three papers. Within each study the ordering by diplotype
-is the one the genetics predicts, while the scales, stimuli and group definitions differ between studies, which is
-why the graph records them as printed and does not pool them.
+rows that report a mean; the full answer has \num{cq21-rows} rows. PROP and PTC enter through receptor activation
+claims taken from the pharmacology databases, and the values in the table come from three papers. Within each study,
+the ordering by diplotype is the one the genetics predicts. The scales, stimuli and group definitions differ between
+studies, so the graph records the values as printed and does not pool them.
 
 \begin{table}[t]
 \caption{Answer to cq21, rows reporting a mean: published intensity ratings per \textit{TAS2R38} diplotype group for
@@ -19,43 +20,47 @@ compounds recorded as TAS2R38 agonists. Generated from the query output.}
 \resizebox{\textwidth}{!}{\input{figures/cq21}}
 \end{table}
 
-\paragraph{Validation.} SHACL shapes~\cite{shacl} constrain every claim class: a claim needs a source statement and an
-evidence type; a potency value needs its measure and the reverse; a group result needs its group, study, statistic,
-value, unit and locator; a dispersion value needs its type. All instance graphs conform. The ROBOT
+\paragraph{Validation.} SHACL shapes~\cite{shacl} constrain every claim class. A claim needs a source statement and
+an evidence type. A potency value needs its measure, and the reverse. A group result needs its group, study,
+statistic, value, unit and locator, and a dispersion value needs its type. All instance graphs conform. The ROBOT
 report~\cite{robot} finds no violation, and the ontology is consistent with no unsatisfiable class. Classification
 with ELK takes a median of \num{reason-median}~s for \num{logical-axioms} logical axioms on a laptop, including the start
 of the Java virtual machine.
 
 \paragraph{FAIR assessment.} We ran FOOPS!~\cite{foops}, which scores an ontology against tests grouped by the FAIR
-principles~\cite{fair}. The first run scored \num{foops-before}: the ontology header lacked a licence in the form the
-tool reads, version information, dates and a preferred namespace. After adding them the score is
-\num{foops-after} on the uploaded file. The remaining failures have three causes. The author, publisher and citation
-tests fail because we removed those fields, which identify the author, from the uploaded copy; they are in the
-released file. A DOI, a logo and a status are not in the header. And the tool counts a term as described only if it
-has \texttt{rdfs:comment} or \texttt{skos:definition}, whereas HTO follows the OBO convention and gives every
-definition as \texttt{IAO:0000115}. The tests that need the ontology online are not part of this run. We also intended to report the OOPS! pitfall scan~\cite{oops}; the service was unavailable
-when this paper was prepared, and we report no result for it.
+principles~\cite{fair}. The first run scored \num{foops-before}, because the ontology header lacked a licence in the
+form the tool reads, version information, dates and a preferred namespace. After we added them, the score on the
+uploaded file is \num{foops-after}. The remaining failures have three causes. First, the author, publisher and
+citation tests fail because we removed those fields, which identify the author, from the uploaded copy; they are
+present in the released file. Second, the header has no DOI, logo or status. Third, the tool counts a term as
+described only if it has \texttt{rdfs:comment} or \texttt{skos:definition}, whereas HTO follows the OBO convention
+and gives every definition as \texttt{IAO:0000115}. The tests that need the ontology online are not part of this run.
+We also intended to report the OOPS! pitfall scan~\cite{oops}, but the service was unavailable when this paper was
+prepared, and we report no result for it.
 
-\paragraph{Literature coverage.} To measure the lexicon against usage, we selected sensory papers by a rule fixed in
-advance: a PubMed query for descriptive sensory analysis of taste, 2021--2026, open access, newest first, and the
-first \num{cov-papers} papers whose full text has a table of attributes that names at least two basic tastes. From each
-paper the descriptors of its attribute table were entered as printed (\num{cov-rows} rows; one paper's group suffixes
-were removed and one scoresheet was reduced to its scored attributes), and each string was confirmed to occur in the
-paper's table text. The selection and extraction were run once and are recorded with the data; the scoring is
-re-run by the build. \num{cov-out} rows are outside HTO's scope: aromas, retronasal
-flavour notes, textures and appearance. Of the \num{cov-in} in-scope rows, \num{cov-exact} (\num{cov-exact-share}) equal an
-HTO label or exact synonym, \num{cov-related} (\num{cov-related-share}) equal a related synonym such as ``acid'' for
-sourness, \num{cov-broader} (\num{cov-broader-share}) are covered only by a broader term (among them every taste word that a paper files under aftertaste), and \num{cov-none}
-(\num{cov-none-share}) have no term.
+\paragraph{Literature coverage.} To compare the lexicon with the terms that sensory scientists use, we selected
+papers by a rule fixed in advance. We ran a PubMed query for descriptive sensory analysis of taste (2021--2026, open
+access, newest first) and took the first \num{cov-papers} papers whose full text has a table of attributes that names
+at least two basic tastes. From each paper, the descriptors of its attribute table were entered as printed
+(\num{cov-rows} rows; one paper's group suffixes were removed and one scoresheet was reduced to its scored
+attributes). Each string was confirmed to occur in the paper's table text. The selection and extraction were run once
+and are recorded with the data, and the scoring is re-run by the build.
 
-These shares need a caveat that the study itself produced. HTO's labels are nouns (``bitterness''), and the papers
-mostly print adjectives (``bitter''): on labels alone only \num{cov-label} rows (\num{cov-label-share}) match. We added the
-adjective forms as synonyms after reading these papers, so the figures above describe the revised lexicon and are not
-an independent test of it. The lasting results are the gaps: quality-specific aftertastes (``sweet aftertaste''),
-the persistence of aftertaste (``long'', ``short''), and components of astringency (``drying'', ``puckering'') have
-only a broader term, and descriptors such as ``mineral'', ``sharp'' and ``stinging'' have none. The descriptors were
-extracted with a language model and scoped by written rules; neither step was checked by a second person.
+Of all rows, \num{cov-out} are outside HTO's scope: aromas, retronasal flavour notes, textures and appearance. Of the
+\num{cov-in} in-scope rows, \num{cov-exact} (\num{cov-exact-share}) equal an HTO label or exact synonym, and
+\num{cov-related} (\num{cov-related-share}) equal a related synonym such as ``acid'' for sourness. A further
+\num{cov-broader} (\num{cov-broader-share}) are covered only by a broader term; these include every taste word that a
+paper files under aftertaste. The remaining \num{cov-none} (\num{cov-none-share}) have no term.
+
+These shares come with a caveat. HTO's labels are nouns (``bitterness''), and the papers mostly print adjectives
+(``bitter''), so on labels alone only \num{cov-label} rows (\num{cov-label-share}) match. We added the adjective forms
+as synonyms after reading these papers. The shares above therefore describe the revised lexicon and are not an
+independent test of it. The study also identifies gaps in the lexicon. Quality-specific aftertastes (``sweet
+aftertaste''), the persistence of aftertaste (``long'', ``short'') and components of astringency (``drying'',
+``puckering'') have only a broader term, and descriptors such as ``mineral'', ``sharp'' and ``stinging'' have none.
+The descriptors were extracted with a language model and scoped by written rules, and neither step was checked by a
+second person.
 
 \paragraph{What has not been done.} No domain expert outside the project has reviewed the lexicon or a sample of the
 claims. The tasting-event model has been exercised only on synthetic data (\num{percept-assertions} percept assertions).
-Both are the first items of future work.
+Both are our first items of future work.

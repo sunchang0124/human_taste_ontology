@@ -1,18 +1,19 @@
 \begin{abstract}
-What a person tastes depends on the compound, on the receptors it acts on, and on the person: carriers of different
-\textit{TAS2R38} variants report different bitterness for the same solution. The knowledge needed to follow that chain
-is spread over chemistry databases, receptor pharmacology and sensory papers, and no ontology models taste as something
-a person perceives and reports. We present the Human Taste Ontology (HTO), an OWL ontology with \num{classes} classes for
-taste, chemesthetic and temporal qualities, tasting events, rating scales, taster status and genotype, interaction
-rules and graded evidence, together with two knowledge graphs that use it. The tastant graph holds taste claims for
-\num{compounds-tasted} compounds and \num{receptor-claims} receptor claims, derived from ChemTastesDB, the Guide to PHARMACOLOGY and
-ChEMBL. The perception graph holds \num{machine-checked} group results (thresholds, intensity ratings and taster-status
-counts) from \num{studies-in-graph} published human studies; a value enters it only when the printed number is found in
-the paper's full text by program or confirmed by a person. Every claim in both graphs carries its source and an evidence
-type. \num{competency-questions} competency questions run as SPARQL tests, including one that follows the chain from a
-compound through \textit{TAS2R38} to the results published per genotype group. We report SHACL validation, a FAIR
-assessment, a sourced comparison with eight related resources, and a coverage study against the descriptors of
-\num{cov-papers} recent sensory papers. The resource is openly licensed and published under a permanent identifier.
+What a person tastes depends on the compound, on the receptors it acts on, and on the person. Carriers of different
+\textit{TAS2R38} variants, for example, report different bitterness for the same solution. The data needed to follow
+this chain are spread over chemistry databases, receptor pharmacology resources and sensory papers, and none of the
+related ontologies we examined records a tasting by a person. We present the Human Taste Ontology (HTO), an OWL
+ontology of \num{classes} classes, and two knowledge graphs that use it. The ontology models taste, chemesthetic and
+temporal qualities, tasting events, rating scales, taster status and genotype, interaction rules and typed evidence.
+The tastant graph holds taste claims for \num{compounds-tasted} compounds and \num{receptor-claims} receptor claims,
+derived from ChemTastesDB, the Guide to PHARMACOLOGY and ChEMBL. The perception graph holds \num{machine-checked}
+group results (thresholds, intensity ratings and taster-status counts) from \num{studies-in-graph} published human
+studies. A value enters this graph only when a program finds the printed number in the paper's full text or a person
+confirms it. Every claim in both graphs carries its source and an evidence type. We evaluate the resource with
+\num{competency-questions} competency questions run as SPARQL tests, SHACL validation, a FAIR assessment, a sourced
+comparison with eight related resources, and a coverage study against the descriptors of \num{cov-papers} recent
+sensory papers. One competency question follows the chain from a compound through \textit{TAS2R38} to the results
+published per genotype group. The resource is openly licensed and published under a permanent identifier.
 
 \keywords{Ontology \and Knowledge graph \and Taste perception \and Sensory science \and Taste receptors \and Evidence}
 \end{abstract}

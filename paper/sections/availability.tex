@@ -1,20 +1,20 @@
 \section{Availability, Sustainability and Limitations}
 \label{sec:availability}
 \paragraph{Availability.} HTO terms have permanent identifiers of the form
-\url{https://w3id.org/hto/HTO_0000111}, with OBO-style local names under a w3id.org namespace; the ontology is not an
-OBO Foundry ontology, so OBO PURLs would not resolve. A browser that follows a term IRI reaches the term's entry in
-the HTML documentation, generated with WIDOCO~\cite{widoco}; other clients receive the ontology file. The ontology is
+\url{https://w3id.org/hto/HTO_0000111}. The local names follow the OBO style, but the namespace is at w3id.org:
+HTO is not an OBO Foundry ontology, so OBO PURLs would not resolve. A browser that follows a term IRI reaches the
+term's entry in the HTML documentation, generated with WIDOCO~\cite{widoco}. Other clients receive the ontology file. The ontology is
 released as OWL, OBO and OBO Graphs JSON, the graphs as Turtle with a VoID description, the mappings as SSSOM, and the
 competency questions and SHACL shapes alongside. Release 2.0.0 carries the version IRI
 \url{https://w3id.org/hto/2026-12-01/hto.owl} and is archived at Zenodo under the DOI given above. The ontology
-and the perception graph are CC BY 4.0, as is the graph derived from ChemTastesDB; the receptor graph is CC BY-SA 4.0,
-following its sources; the code is MIT. The licence text shipped with ChemTastesDB is ambiguous about derivatives; we
-publish under the CC BY 4.0 stated on its Zenodo record, have asked the maintainers to confirm, and keep the derived
-file separate so that it can be withdrawn.
+and the perception graph are CC BY 4.0, as is the graph derived from ChemTastesDB. The receptor graph is CC BY-SA 4.0,
+following its sources, and the code is MIT. The licence text shipped with ChemTastesDB is ambiguous about
+derivatives. We publish under the CC BY 4.0 stated on its Zenodo record, have asked the maintainers to confirm, and
+keep the derived file separate so that it can be withdrawn.
 
 \paragraph{Reuse.} The whole release is rebuilt from the repository with one command, which also runs the ROBOT
-report, the competency questions, the SHACL validation and the test suite. A second group can extend the perception
-graph by adding a curation sheet; the checker and the converter need no change. The resource has not yet been used
+report, the competency questions, the SHACL validation and the test suite. Another group can extend the perception
+graph by adding a curation sheet, without changing the checker or the converter. The resource has not yet been used
 outside the project.
 
 \paragraph{Sustainability.} The repository contains a maintenance plan: a named maintainer, at least one release per
@@ -22,18 +22,19 @@ year that also refreshes the tastant graph against its source databases, a polic
 never deleted or reused, and an issue policy under which a claim shown to misstate its source is corrected or
 withdrawn in the next release. Identifiers are independent of the hosting, and each release is archived.
 
-\paragraph{Limitations.} The tastant graph is database-record evidence: it is as good as its sources, and its
+\paragraph{Limitations.} The tastant graph is database-record evidence. It is as reliable as its sources, and its
 receptor coverage follows what has been assayed, not what matters most for taste. The perception graph is small and
-selected: it contains the papers that print their numbers and that an open full-text service serves, which is not a
-sample of the literature, and its values are not harmonised across methods and units. Only \textit{TAS2R38} is
-modelled at the level of haplotypes. Compounds join the two graphs only where both name the compound by the same
-identifier. And taste is not flavour: aroma, texture and appearance, which make up most of what sensory panels
-describe (Sect.~\ref{sec:evaluation}), are out of scope.
+selected. It contains only papers that print their numbers and that an open full-text service serves, so it is not a
+representative sample of the literature, and its values are not harmonised across methods and units. Only
+\textit{TAS2R38} is modelled at the level of haplotypes. Compounds join the two graphs only where both name the
+compound by the same identifier. Finally, HTO covers taste and not flavour: aroma, texture and appearance, which make
+up most of what sensory panels describe (Sect.~\ref{sec:evaluation}), are out of scope.
 
 \section{Conclusion}
-HTO makes one chain queryable that was not: from a compound to the receptor it acts on, to the genotype that changes
-that receptor, to what groups of people with that genotype were reported to perceive. It does so with an ontology that
-treats taste as perception, two graphs in which every statement names its source and its kind of evidence, and
-checks that refuse numbers and citations they cannot find in their sources. The next steps are a human check of the
-values that await one, review by sensory scientists, real tasting data, and the extension of the genotype model
+We presented the Human Taste Ontology and two knowledge graphs that use it. Together they make one chain queryable
+in a single resource: from a compound to the receptor it acts on, to the genotype that changes that receptor, to what
+groups of people with that genotype were reported to perceive. The ontology records who perceived a taste and how it
+was measured. Every statement in the two graphs names its source and its type of evidence, and the release checks
+reject numbers and citations that cannot be found in their sources. In future work we will complete the human check
+of the values that await one, seek review by sensory scientists, add real tasting data, and extend the genotype model
 beyond \textit{TAS2R38}.
