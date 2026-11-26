@@ -75,8 +75,7 @@ File this early: a w3id.org maintainer has to merge it, which can take days.
 - [ ] `mappings/hto-pato.sssom.tsv` maps HTO bitterness to PATO bitter as an **exact** match, and HTO's root quality
       is a PATO quality of the tasted thing. The paper now says exactly that. If you want HTO to mean "the percept, not a
       property of the substance", the mapping should become a close match and the root definition should change.
-- [ ] Pages will publish `docs/kg/chemtastesdb-licence-email.md`, which contains the ChemTastesDB maintainer's email
-      address, and `docs/superpowers/plans/2026-09-17-hto.md`, which still contains the ten wrong PubMed identifiers
+- [ ] Pages will publish `docs/superpowers/plans/2026-09-17-hto.md`, which still contains the ten wrong PubMed identifiers
       (kept as history). Move or remove them before step 2 if you do not want them on the site.
 - [ ] `.zenodo.json` fixes version 2.0.0 and the date 2026-12-01; change both before any later release.
 - [ ] `SUSTAINABILITY.md` says the repository is public. It already is on GitHub (the `main` branch); the new work is not

@@ -33,8 +33,7 @@ same section then lists "NonCommercial" and "NoDerivatives" terms, which
 belong to CC BY-NC-ND. This file is published under CC BY 4.0 as the Zenodo
 metadata states, with the readme's preferred citation above, and it is kept
 separable so it can be withdrawn without touching the receptor file. A
-confirmation request to the maintainer is drafted in
-`docs/kg/chemtastesdb-licence-email.md`.
+confirmation request was sent to the maintainer on 2026-11-25.
 
 ## 3. Evidence model
 
