@@ -308,7 +308,7 @@ leaves every TBox-only row passing with exactly the same count. Only the
 | `cq14.rq` | Which profile claims rest on `personal tasting` alone, so a reader can separate them from published or panel evidence without opening the CSV? | ABox | PASS — 5 rows |
 | `cq15.rq` | For each quality with a receptor axiom, which gene or gene family detects it, and which PMID is annotated on that axiom? (v2) | TBox only | PASS — 14 rows |
 | `cq16.rq` | Which foods carry a profile level for a quality detected by TAS2R38, for which taster group, defined by which diplotype and haplotypes? The chain question in seed-data form. (v2) | ABox | PASS — 3 rows |
-| `qc_punning.rq` | QC: no IRI in the release is both a class and a named individual. (v2) | TBox only | PASS — 0 rows (expected none) |
+| `qc_punning.rq` | QC: punning is limited to the individuals generated from the active quality lexicon. | TBox only | PASS — 0 rows (expected none) |
 | `qc_label_def.rq` | QC: every TasteO term carries an `rdfs:label`. **Labels only** — despite the file name, it does not check definitions; those are enforced by `robot report`'s `missing_definition` rule. | TBox only | PASS — 0 rows (expected none) |
 | `qc_orphan.rq` | QC: every TasteO class has at least one *asserted* parent, with three allow-listed roots (`TASTEO:0000002` taster role, `TASTEO:0000003` taste stimulus, `TASTEO:0000018` palate cleansing process). | TBox only | PASS — 0 rows (expected none) |
 
@@ -581,9 +581,9 @@ Recorded while planning and executing
 - **Instance graphs reference ontology classes as objects.** `explained by
   interaction`, `entry quality`, `claim compound` and `demonstrated with` all
   point from an individual at a class IRI. This is the usual OBO instance-data
-  convention and is deliberate: the zero-punning guarantee is a property of
-  `tasteo.owl`, the OWL 2 DL release, not of the merged RDF graphs, which are
-  queried with SPARQL and not reasoned over.
+  convention. The evidence graphs are queried with SPARQL. The OWL 2 DL
+  release and the tasting graph use explicit descriptor declarations for the
+  quality IRIs that appear as individuals in reports.
 
 ## 10. KG1 build notes (November 2026)
 
