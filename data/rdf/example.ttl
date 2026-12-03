@@ -1,791 +1,791 @@
 @prefix hto: <http://purl.obolibrary.org/obo/> .
-@prefix ns1: <https://w3id.org/hto/> .
+@prefix ns1: <https://w3id.org/tasteo/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://w3id.org/hto/data/event/example/P01/A> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P01> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/A> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P01/A> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P01/A/aftertaste>,
-        <https://w3id.org/hto/data/assertion/example/P01/A/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P01/A/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P01/A/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P01/A/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P01/A> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P01> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/A> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P01/A> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P01/A/aftertaste>,
+        <https://w3id.org/tasteo/data/assertion/example/P01/A/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P01/A/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P01/A/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P01/A/sweetness> ;
     ns1:HTO_0000073 1 ;
     ns1:HTO_0000076 5.0 .
 
-<https://w3id.org/hto/data/event/example/P01/B> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P01> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/B> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P01/B> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P01/B/aftertaste>,
-        <https://w3id.org/hto/data/assertion/example/P01/B/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P01/B/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P01/B/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P01/B/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P01/B> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P01> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/B> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P01/B> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P01/B/aftertaste>,
+        <https://w3id.org/tasteo/data/assertion/example/P01/B/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P01/B/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P01/B/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P01/B/sweetness> ;
     ns1:HTO_0000073 2 ;
     ns1:HTO_0000076 5.0 .
 
-<https://w3id.org/hto/data/event/example/P01/C> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P01> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/C> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P01/C> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P01/C/aftertaste>,
-        <https://w3id.org/hto/data/assertion/example/P01/C/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P01/C/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P01/C/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P01/C/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P01/C> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P01> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/C> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P01/C> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P01/C/aftertaste>,
+        <https://w3id.org/tasteo/data/assertion/example/P01/C/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P01/C/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P01/C/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P01/C/sweetness> ;
     ns1:HTO_0000073 3 ;
     ns1:HTO_0000076 90.0 .
 
-<https://w3id.org/hto/data/event/example/P02/A> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P02> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/A> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P02/A> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P02/A/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P02/A/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P02/A/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P02/A/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P02/A> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P02> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/A> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P02/A> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P02/A/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P02/A/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P02/A/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P02/A/sweetness> ;
     ns1:HTO_0000073 1 ;
     ns1:HTO_0000076 5.0 .
 
-<https://w3id.org/hto/data/event/example/P02/B> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P02> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/B> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P02/B> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P02/B/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P02/B/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P02/B/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P02/B/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P02/B> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P02> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/B> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P02/B> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P02/B/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P02/B/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P02/B/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P02/B/sweetness> ;
     ns1:HTO_0000073 2 ;
     ns1:HTO_0000076 5.0 .
 
-<https://w3id.org/hto/data/event/example/P02/C> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P02> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/C> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P02/C> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P02/C/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P02/C/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P02/C/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P02/C/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P02/C> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P02> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/C> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P02/C> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P02/C/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P02/C/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P02/C/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P02/C/sweetness> ;
     ns1:HTO_0000073 3 ;
     ns1:HTO_0000076 90.0 .
 
-<https://w3id.org/hto/data/event/example/P03/A> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P03> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/A> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P03/A> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P03/A/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P03/A/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P03/A/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P03/A/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P03/A> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P03> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/A> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P03/A> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P03/A/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P03/A/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P03/A/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P03/A/sweetness> ;
     ns1:HTO_0000073 1 ;
     ns1:HTO_0000076 5.0 .
 
-<https://w3id.org/hto/data/event/example/P03/B> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P03> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/B> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P03/B> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P03/B/aftertaste>,
-        <https://w3id.org/hto/data/assertion/example/P03/B/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P03/B/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P03/B/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P03/B/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P03/B> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P03> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/B> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P03/B> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P03/B/aftertaste>,
+        <https://w3id.org/tasteo/data/assertion/example/P03/B/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P03/B/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P03/B/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P03/B/sweetness> ;
     ns1:HTO_0000073 2 ;
     ns1:HTO_0000076 5.0 .
 
-<https://w3id.org/hto/data/event/example/P03/C> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P03> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/C> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P03/C> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P03/C/aftertaste>,
-        <https://w3id.org/hto/data/assertion/example/P03/C/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P03/C/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P03/C/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P03/C/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P03/C> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P03> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/C> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P03/C> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P03/C/aftertaste>,
+        <https://w3id.org/tasteo/data/assertion/example/P03/C/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P03/C/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P03/C/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P03/C/sweetness> ;
     ns1:HTO_0000073 3 ;
     ns1:HTO_0000076 90.0 .
 
-<https://w3id.org/hto/data/event/example/P04/A> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P04> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/A> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P04/A> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P04/A/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P04/A/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P04/A/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P04/A/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P04/A> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P04> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/A> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P04/A> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P04/A/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P04/A/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P04/A/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P04/A/sweetness> ;
     ns1:HTO_0000073 1 ;
     ns1:HTO_0000076 5.0 .
 
-<https://w3id.org/hto/data/event/example/P04/B> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P04> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/B> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P04/B> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P04/B/aftertaste>,
-        <https://w3id.org/hto/data/assertion/example/P04/B/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P04/B/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P04/B/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P04/B/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P04/B> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P04> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/B> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P04/B> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P04/B/aftertaste>,
+        <https://w3id.org/tasteo/data/assertion/example/P04/B/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P04/B/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P04/B/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P04/B/sweetness> ;
     ns1:HTO_0000073 2 ;
     ns1:HTO_0000076 5.0 .
 
-<https://w3id.org/hto/data/event/example/P04/C> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P04> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/C> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P04/C> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P04/C/aftertaste>,
-        <https://w3id.org/hto/data/assertion/example/P04/C/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P04/C/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P04/C/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P04/C/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P04/C> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P04> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/C> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P04/C> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P04/C/aftertaste>,
+        <https://w3id.org/tasteo/data/assertion/example/P04/C/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P04/C/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P04/C/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P04/C/sweetness> ;
     ns1:HTO_0000073 3 ;
     ns1:HTO_0000076 90.0 .
 
-<https://w3id.org/hto/data/event/example/P05/A> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P05> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/A> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P05/A> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P05/A/aftertaste>,
-        <https://w3id.org/hto/data/assertion/example/P05/A/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P05/A/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P05/A/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P05/A/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P05/A> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P05> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/A> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P05/A> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P05/A/aftertaste>,
+        <https://w3id.org/tasteo/data/assertion/example/P05/A/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P05/A/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P05/A/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P05/A/sweetness> ;
     ns1:HTO_0000073 1 ;
     ns1:HTO_0000076 5.0 .
 
-<https://w3id.org/hto/data/event/example/P05/B> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P05> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/B> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P05/B> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P05/B/aftertaste>,
-        <https://w3id.org/hto/data/assertion/example/P05/B/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P05/B/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P05/B/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P05/B/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P05/B> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P05> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/B> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P05/B> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P05/B/aftertaste>,
+        <https://w3id.org/tasteo/data/assertion/example/P05/B/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P05/B/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P05/B/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P05/B/sweetness> ;
     ns1:HTO_0000073 2 ;
     ns1:HTO_0000076 5.0 .
 
-<https://w3id.org/hto/data/event/example/P05/C> a ns1:HTO_0000001 ;
-    ns1:HTO_0000050 <https://w3id.org/hto/data/participant/example/P05> ;
-    ns1:HTO_0000051 <https://w3id.org/hto/data/sample/example/C> ;
-    ns1:HTO_0000055 <https://w3id.org/hto/data/liking/example/P05/C> ;
-    ns1:HTO_0000056 <https://w3id.org/hto/data/session/example> ;
-    ns1:HTO_0000063 <https://w3id.org/hto/data/assertion/example/P05/C/aftertaste>,
-        <https://w3id.org/hto/data/assertion/example/P05/C/astringency>,
-        <https://w3id.org/hto/data/assertion/example/P05/C/bitterness>,
-        <https://w3id.org/hto/data/assertion/example/P05/C/sourness>,
-        <https://w3id.org/hto/data/assertion/example/P05/C/sweetness> ;
+<https://w3id.org/tasteo/data/event/example/P05/C> a ns1:HTO_0000001 ;
+    ns1:HTO_0000050 <https://w3id.org/tasteo/data/participant/example/P05> ;
+    ns1:HTO_0000051 <https://w3id.org/tasteo/data/sample/example/C> ;
+    ns1:HTO_0000055 <https://w3id.org/tasteo/data/liking/example/P05/C> ;
+    ns1:HTO_0000056 <https://w3id.org/tasteo/data/session/example> ;
+    ns1:HTO_0000063 <https://w3id.org/tasteo/data/assertion/example/P05/C/aftertaste>,
+        <https://w3id.org/tasteo/data/assertion/example/P05/C/astringency>,
+        <https://w3id.org/tasteo/data/assertion/example/P05/C/bitterness>,
+        <https://w3id.org/tasteo/data/assertion/example/P05/C/sourness>,
+        <https://w3id.org/tasteo/data/assertion/example/P05/C/sweetness> ;
     ns1:HTO_0000073 3 ;
     ns1:HTO_0000076 90.0 .
 
-<https://w3id.org/hto/data/assertion/example/P01/A/aftertaste> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/A/aftertaste> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000152 .
 
-<https://w3id.org/hto/data/assertion/example/P01/A/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/A/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P01/A/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P01/A/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P01/A/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/A/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P01/A/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P01/A/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P01/A/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/A/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P01/A/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P01/A/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P01/A/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/A/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P01/A/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P01/A/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P01/B/aftertaste> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/B/aftertaste> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000152 .
 
-<https://w3id.org/hto/data/assertion/example/P01/B/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/B/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P01/B/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P01/B/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P01/B/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/B/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P01/B/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P01/B/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P01/B/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/B/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P01/B/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P01/B/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P01/B/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/B/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P01/B/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P01/B/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P01/C/aftertaste> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/C/aftertaste> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000152 .
 
-<https://w3id.org/hto/data/assertion/example/P01/C/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/C/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P01/C/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P01/C/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P01/C/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/C/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P01/C/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P01/C/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P01/C/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/C/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P01/C/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P01/C/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P01/C/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P01/C/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P01/C/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P01/C/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P02/A/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P02/A/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P02/A/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P02/A/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P02/A/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P02/A/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P02/A/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P02/A/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P02/A/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P02/A/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P02/A/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P02/A/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P02/A/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P02/A/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P02/A/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P02/A/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P02/B/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P02/B/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P02/B/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P02/B/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P02/B/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P02/B/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P02/B/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P02/B/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P02/B/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P02/B/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P02/B/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P02/B/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P02/B/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P02/B/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P02/B/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P02/B/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P02/C/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P02/C/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P02/C/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P02/C/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P02/C/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P02/C/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P02/C/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P02/C/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P02/C/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P02/C/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P02/C/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P02/C/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P02/C/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P02/C/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P02/C/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P02/C/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P03/A/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/A/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P03/A/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P03/A/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P03/A/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/A/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P03/A/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P03/A/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P03/A/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/A/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P03/A/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P03/A/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P03/A/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/A/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P03/A/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P03/A/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P03/B/aftertaste> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/B/aftertaste> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000152 .
 
-<https://w3id.org/hto/data/assertion/example/P03/B/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/B/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P03/B/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P03/B/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P03/B/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/B/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P03/B/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P03/B/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P03/B/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/B/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P03/B/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P03/B/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P03/B/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/B/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P03/B/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P03/B/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P03/C/aftertaste> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/C/aftertaste> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000152 .
 
-<https://w3id.org/hto/data/assertion/example/P03/C/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/C/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P03/C/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P03/C/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P03/C/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/C/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P03/C/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P03/C/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P03/C/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/C/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P03/C/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P03/C/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P03/C/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P03/C/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P03/C/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P03/C/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P04/A/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/A/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P04/A/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P04/A/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P04/A/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/A/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P04/A/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P04/A/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P04/A/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/A/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P04/A/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P04/A/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P04/A/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/A/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P04/A/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P04/A/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P04/B/aftertaste> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/B/aftertaste> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000152 .
 
-<https://w3id.org/hto/data/assertion/example/P04/B/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/B/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P04/B/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P04/B/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P04/B/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/B/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P04/B/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P04/B/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P04/B/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/B/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P04/B/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P04/B/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P04/B/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/B/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P04/B/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P04/B/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P04/C/aftertaste> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/C/aftertaste> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000152 .
 
-<https://w3id.org/hto/data/assertion/example/P04/C/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/C/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P04/C/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P04/C/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P04/C/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/C/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P04/C/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P04/C/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P04/C/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/C/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P04/C/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P04/C/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P04/C/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P04/C/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P04/C/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P04/C/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P05/A/aftertaste> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/A/aftertaste> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000152 .
 
-<https://w3id.org/hto/data/assertion/example/P05/A/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/A/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P05/A/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P05/A/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P05/A/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/A/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P05/A/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P05/A/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P05/A/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/A/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P05/A/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P05/A/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P05/A/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/A/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P05/A/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P05/A/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P05/B/aftertaste> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/B/aftertaste> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000152 .
 
-<https://w3id.org/hto/data/assertion/example/P05/B/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/B/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P05/B/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P05/B/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P05/B/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/B/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P05/B/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P05/B/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P05/B/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/B/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P05/B/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P05/B/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P05/B/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/B/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P05/B/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P05/B/sweetness> .
 
-<https://w3id.org/hto/data/assertion/example/P05/C/aftertaste> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/C/aftertaste> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000152 .
 
-<https://w3id.org/hto/data/assertion/example/P05/C/astringency> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/C/astringency> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000141 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P05/C/astringency> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P05/C/astringency> .
 
-<https://w3id.org/hto/data/assertion/example/P05/C/bitterness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/C/bitterness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000114 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P05/C/bitterness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P05/C/bitterness> .
 
-<https://w3id.org/hto/data/assertion/example/P05/C/sourness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/C/sourness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000112 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P05/C/sourness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P05/C/sourness> .
 
-<https://w3id.org/hto/data/assertion/example/P05/C/sweetness> a ns1:HTO_0000005 ;
+<https://w3id.org/tasteo/data/assertion/example/P05/C/sweetness> a ns1:HTO_0000005 ;
     ns1:HTO_0000052 ns1:HTO_0000111 ;
-    ns1:HTO_0000053 <https://w3id.org/hto/data/rating/example/P05/C/sweetness> .
+    ns1:HTO_0000053 <https://w3id.org/tasteo/data/rating/example/P05/C/sweetness> .
 
-<https://w3id.org/hto/data/liking/example/P01/A> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P01/A> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 6.0 .
 
-<https://w3id.org/hto/data/liking/example/P01/B> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P01/B> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 4.0 .
 
-<https://w3id.org/hto/data/liking/example/P01/C> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P01/C> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 3.0 .
 
-<https://w3id.org/hto/data/liking/example/P02/A> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P02/A> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 8.0 .
 
-<https://w3id.org/hto/data/liking/example/P02/B> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P02/B> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 7.0 .
 
-<https://w3id.org/hto/data/liking/example/P02/C> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P02/C> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 7.0 .
 
-<https://w3id.org/hto/data/liking/example/P03/A> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P03/A> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 6.0 .
 
-<https://w3id.org/hto/data/liking/example/P03/B> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P03/B> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 5.0 .
 
-<https://w3id.org/hto/data/liking/example/P03/C> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P03/C> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 4.0 .
 
-<https://w3id.org/hto/data/liking/example/P04/A> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P04/A> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 7.0 .
 
-<https://w3id.org/hto/data/liking/example/P04/B> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P04/B> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 5.0 .
 
-<https://w3id.org/hto/data/liking/example/P04/C> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P04/C> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 5.0 .
 
-<https://w3id.org/hto/data/liking/example/P05/A> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P05/A> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 6.0 .
 
-<https://w3id.org/hto/data/liking/example/P05/B> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P05/B> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 3.0 .
 
-<https://w3id.org/hto/data/liking/example/P05/C> a ns1:HTO_0000007 ;
+<https://w3id.org/tasteo/data/liking/example/P05/C> a ns1:HTO_0000007 ;
     ns1:HTO_0000054 ns1:HTO_0000302 ;
     ns1:HTO_0000070 2.0 .
 
-<https://w3id.org/hto/data/rating/example/P01/A/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P01/A/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 20.0 .
 
-<https://w3id.org/hto/data/rating/example/P01/A/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P01/A/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 38.0 .
 
-<https://w3id.org/hto/data/rating/example/P01/A/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P01/A/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 55.0 .
 
-<https://w3id.org/hto/data/rating/example/P01/A/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P01/A/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 42.0 .
 
-<https://w3id.org/hto/data/rating/example/P01/B/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P01/B/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 35.0 .
 
-<https://w3id.org/hto/data/rating/example/P01/B/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P01/B/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 61.0 .
 
-<https://w3id.org/hto/data/rating/example/P01/B/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P01/B/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 62.0 .
 
-<https://w3id.org/hto/data/rating/example/P01/B/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P01/B/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 30.0 .
 
-<https://w3id.org/hto/data/rating/example/P01/C/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P01/C/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 41.0 .
 
-<https://w3id.org/hto/data/rating/example/P01/C/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P01/C/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 74.0 .
 
-<https://w3id.org/hto/data/rating/example/P01/C/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P01/C/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 58.0 .
 
-<https://w3id.org/hto/data/rating/example/P01/C/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P01/C/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 28.0 .
 
-<https://w3id.org/hto/data/rating/example/P02/A/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P02/A/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 8.0 .
 
-<https://w3id.org/hto/data/rating/example/P02/A/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P02/A/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 9.0 .
 
-<https://w3id.org/hto/data/rating/example/P02/A/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P02/A/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 40.0 .
 
-<https://w3id.org/hto/data/rating/example/P02/A/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P02/A/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 55.0 .
 
-<https://w3id.org/hto/data/rating/example/P02/B/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P02/B/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 12.0 .
 
-<https://w3id.org/hto/data/rating/example/P02/B/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P02/B/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 14.0 .
 
-<https://w3id.org/hto/data/rating/example/P02/B/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P02/B/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 45.0 .
 
-<https://w3id.org/hto/data/rating/example/P02/B/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P02/B/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 48.0 .
 
-<https://w3id.org/hto/data/rating/example/P02/C/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P02/C/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 15.0 .
 
-<https://w3id.org/hto/data/rating/example/P02/C/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P02/C/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 18.0 .
 
-<https://w3id.org/hto/data/rating/example/P02/C/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P02/C/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 44.0 .
 
-<https://w3id.org/hto/data/rating/example/P02/C/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P02/C/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 45.0 .
 
-<https://w3id.org/hto/data/rating/example/P03/A/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P03/A/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 18.0 .
 
-<https://w3id.org/hto/data/rating/example/P03/A/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P03/A/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 25.0 .
 
-<https://w3id.org/hto/data/rating/example/P03/A/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P03/A/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 52.0 .
 
-<https://w3id.org/hto/data/rating/example/P03/A/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P03/A/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 38.0 .
 
-<https://w3id.org/hto/data/rating/example/P03/B/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P03/B/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 28.0 .
 
-<https://w3id.org/hto/data/rating/example/P03/B/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P03/B/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 44.0 .
 
-<https://w3id.org/hto/data/rating/example/P03/B/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P03/B/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 58.0 .
 
-<https://w3id.org/hto/data/rating/example/P03/B/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P03/B/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 33.0 .
 
-<https://w3id.org/hto/data/rating/example/P03/C/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P03/C/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 30.0 .
 
-<https://w3id.org/hto/data/rating/example/P03/C/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P03/C/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 52.0 .
 
-<https://w3id.org/hto/data/rating/example/P03/C/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P03/C/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 55.0 .
 
-<https://w3id.org/hto/data/rating/example/P03/C/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P03/C/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 31.0 .
 
-<https://w3id.org/hto/data/rating/example/P04/A/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P04/A/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 14.0 .
 
-<https://w3id.org/hto/data/rating/example/P04/A/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P04/A/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 22.0 .
 
-<https://w3id.org/hto/data/rating/example/P04/A/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P04/A/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 48.0 .
 
-<https://w3id.org/hto/data/rating/example/P04/A/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P04/A/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 40.0 .
 
-<https://w3id.org/hto/data/rating/example/P04/B/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P04/B/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 25.0 .
 
-<https://w3id.org/hto/data/rating/example/P04/B/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P04/B/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 40.0 .
 
-<https://w3id.org/hto/data/rating/example/P04/B/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P04/B/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 50.0 .
 
-<https://w3id.org/hto/data/rating/example/P04/B/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P04/B/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 35.0 .
 
-<https://w3id.org/hto/data/rating/example/P04/C/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P04/C/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 27.0 .
 
-<https://w3id.org/hto/data/rating/example/P04/C/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P04/C/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 47.0 .
 
-<https://w3id.org/hto/data/rating/example/P04/C/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P04/C/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 49.0 .
 
-<https://w3id.org/hto/data/rating/example/P04/C/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P04/C/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 34.0 .
 
-<https://w3id.org/hto/data/rating/example/P05/A/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P05/A/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 22.0 .
 
-<https://w3id.org/hto/data/rating/example/P05/A/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P05/A/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 35.0 .
 
-<https://w3id.org/hto/data/rating/example/P05/A/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P05/A/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 53.0 .
 
-<https://w3id.org/hto/data/rating/example/P05/A/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P05/A/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 44.0 .
 
-<https://w3id.org/hto/data/rating/example/P05/B/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P05/B/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 38.0 .
 
-<https://w3id.org/hto/data/rating/example/P05/B/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P05/B/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 66.0 .
 
-<https://w3id.org/hto/data/rating/example/P05/B/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P05/B/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 60.0 .
 
-<https://w3id.org/hto/data/rating/example/P05/B/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P05/B/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 29.0 .
 
-<https://w3id.org/hto/data/rating/example/P05/C/astringency> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P05/C/astringency> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 44.0 .
 
-<https://w3id.org/hto/data/rating/example/P05/C/bitterness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P05/C/bitterness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 79.0 .
 
-<https://w3id.org/hto/data/rating/example/P05/C/sourness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P05/C/sourness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 57.0 .
 
-<https://w3id.org/hto/data/rating/example/P05/C/sweetness> a ns1:HTO_0000006 ;
+<https://w3id.org/tasteo/data/rating/example/P05/C/sweetness> a ns1:HTO_0000006 ;
     ns1:HTO_0000054 ns1:HTO_0000300 ;
     ns1:HTO_0000070 27.0 .
 
-<https://w3id.org/hto/data/participant/example/P01> ns1:HTO_0000057 ns1:HTO_0000014 .
+<https://w3id.org/tasteo/data/participant/example/P01> ns1:HTO_0000057 ns1:HTO_0000014 .
 
-<https://w3id.org/hto/data/participant/example/P02> ns1:HTO_0000057 ns1:HTO_0000012 .
+<https://w3id.org/tasteo/data/participant/example/P02> ns1:HTO_0000057 ns1:HTO_0000012 .
 
-<https://w3id.org/hto/data/participant/example/P03> a ns1:HTO_0000022 ;
+<https://w3id.org/tasteo/data/participant/example/P03> a ns1:HTO_0000022 ;
     ns1:HTO_0000057 ns1:HTO_0000013 .
 
-<https://w3id.org/hto/data/participant/example/P04> a ns1:HTO_0000023 ;
+<https://w3id.org/tasteo/data/participant/example/P04> a ns1:HTO_0000023 ;
     ns1:HTO_0000057 ns1:HTO_0000013 .
 
-<https://w3id.org/hto/data/participant/example/P05> ns1:HTO_0000057 ns1:HTO_0000014 .
+<https://w3id.org/tasteo/data/participant/example/P05> ns1:HTO_0000057 ns1:HTO_0000014 .
 
-<https://w3id.org/hto/data/sample/example/A> a ns1:HTO_0000003 ;
+<https://w3id.org/tasteo/data/sample/example/A> a ns1:HTO_0000003 ;
     rdfs:label "mandarin orange (mikan) juice, pressed on site" ;
     ns1:HTO_0000059 hto:FOODON_00003555 .
 
-<https://w3id.org/hto/data/sample/example/B> a ns1:HTO_0000003 ;
+<https://w3id.org/tasteo/data/sample/example/B> a ns1:HTO_0000003 ;
     rdfs:label "grapefruit juice" ;
     ns1:HTO_0000059 hto:FOODON_00003554 .
 
-<https://w3id.org/hto/data/sample/example/C> a ns1:HTO_0000003 ;
+<https://w3id.org/tasteo/data/sample/example/C> a ns1:HTO_0000003 ;
     rdfs:label "orange juice" ;
     ns1:HTO_0000059 hto:FOODON_03301103 .
 
-<https://w3id.org/hto/data/session/example> a ns1:HTO_0000017 .
+<https://w3id.org/tasteo/data/session/example> a ns1:HTO_0000017 .
 

@@ -4,7 +4,7 @@ import rdflib
 from rdflib.namespace import OWL, RDF, RDFS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "https://w3id.org/hto/HTO_"
+HTO = "https://w3id.org/tasteo/HTO_"
 HGNC = "https://identifiers.org/hgnc/"
 DEF_SOURCE = rdflib.URIRef("http://purl.obolibrary.org/obo/IAO_0000119")
 

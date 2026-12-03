@@ -1,7 +1,7 @@
 import pathlib, subprocess, sys, openpyxl, rdflib
 from rdflib.namespace import RDF, RDFS
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "https://w3id.org/hto/HTO_"; OBO = "http://purl.obolibrary.org/obo/"
+HTO = "https://w3id.org/tasteo/HTO_"; OBO = "http://purl.obolibrary.org/obo/"
 PROV = rdflib.Namespace("http://www.w3.org/ns/prov#"); DCT = rdflib.Namespace("http://purl.org/dc/terms/")
 def T(l): return rdflib.URIRef(HTO + l)
 
@@ -36,13 +36,13 @@ def test_one_claim_per_compound_quality_with_absence_class(tmp_path):
     r, g = build(tmp_path); assert r.returncode == 0, r.stderr
     present = set(g.subjects(RDF.type, T("0000430"))); absent = set(g.subjects(RDF.type, T("0000432")))
     assert len(present) == 6 and len(absent) == 2          # sweet; bitter+sweet; sweet+bitter; sweet | non-sweet, tasteless
-    c = rdflib.URIRef("https://w3id.org/hto/data/claim/chemtastes/0006/0000110/absent")
+    c = rdflib.URIRef("https://w3id.org/tasteo/data/claim/chemtastes/0006/0000110/absent")
     assert (c, T("0000602"), T("0000110")) in g
 
 def test_compound_nodes_follow_the_policy(tmp_path):
     _, g = build(tmp_path)
     chebi = rdflib.URIRef(OBO + "CHEBI_28230"); pubchem = rdflib.URIRef("https://identifiers.org/pubchem.compound:320930")
-    local = rdflib.URIRef("https://w3id.org/hto/data/compound/chemtastes/3218")
+    local = rdflib.URIRef("https://w3id.org/tasteo/data/compound/chemtastes/3218")
     for node in (chebi, pubchem, local):
         assert (None, T("0000601"), node) in g, node
         assert (node, RDFS.label, None) in g and (node, T("0000608"), None) in g
@@ -52,14 +52,14 @@ def test_compound_nodes_follow_the_policy(tmp_path):
 
 def test_claims_carry_database_record_evidence_and_sources(tmp_path):
     _, g = build(tmp_path)
-    c = rdflib.URIRef("https://w3id.org/hto/data/claim/chemtastes/0001/0000111/present")
+    c = rdflib.URIRef("https://w3id.org/tasteo/data/claim/chemtastes/0001/0000111/present")
     assert (c, T("0000094"), T("0000245")) in g
     assert (c, PROV.wasDerivedFrom, rdflib.URIRef("https://doi.org/10.5281/zenodo.15051366")) in g
     # the record's references are cited, not claimed as derivation: a record with
     # "Sweet(8); Non-sweet" cites papers that support only one of its two claims
     assert (c, DCT.references, rdflib.URIRef("https://doi.org/10.1126/science.959816")) in g
     assert (c, PROV.wasDerivedFrom, rdflib.URIRef("https://doi.org/10.1126/science.959816")) not in g
-    assert (c, PROV.wasAttributedTo, rdflib.URIRef("https://w3id.org/hto/data/agent/chemtastesdb")) in g
+    assert (c, PROV.wasAttributedTo, rdflib.URIRef("https://w3id.org/tasteo/data/agent/chemtastesdb")) in g
     assert (c, PROV.wasGeneratedBy, None) in g
     stmt = str(next(g.objects(c, T("0000093"))))
     assert "0001" in stmt and "Sweet" in stmt and "Arnoldi1995" in stmt
@@ -96,7 +96,7 @@ def test_doi_with_angle_brackets_is_percent_encoded(tmp_path):
     refs = REFS + "Wiley2001\tx (2001)\t10.1002/1521-3838(200105)20:1<3::aid-qsar3>3.0.co;2-h\tt\t2001\tauto\n"
     rows = ROWS + [("0011", "Odd", 3, "3", "CCC", "Sweet", "Sweetness", "Wiley2001")]
     r, g = build(tmp_path, rows, IDS + "chemtastes:0011\tOdd\t3\tdb\t\t\t\t\n", refs); assert r.returncode == 0, r.stderr
-    c = rdflib.URIRef("https://w3id.org/hto/data/claim/chemtastes/0011/0000111/present")
+    c = rdflib.URIRef("https://w3id.org/tasteo/data/claim/chemtastes/0011/0000111/present")
     assert (c, DCT.references, rdflib.URIRef("https://doi.org/10.1002/1521-3838(200105)20:1%3C3::aid-qsar3%3E3.0.co;2-h")) in g
 
 
@@ -105,7 +105,7 @@ def test_ambiguous_record_gets_a_local_node_linked_to_the_flat_pubchem_record(tm
     ids = ids.replace("key\tname\tcid\tcid_status\tchebi\tchembl\tgtopdb\tinchikey\n", "key\tname\tcid\tcid_status\tchebi\tchembl\tgtopdb\tinchikey\tflat_cid\n")
     rows = ROWS + [("0012", "Isomer", "*", "*", "OC1CCCCC1O", "Sweet", "Sweetness", "Acton1976")]
     r, g = build(tmp_path, rows, ids); assert r.returncode == 0, r.stderr
-    node = rdflib.URIRef("https://w3id.org/hto/data/compound/chemtastes/0012")
+    node = rdflib.URIRef("https://w3id.org/tasteo/data/compound/chemtastes/0012")
     assert (None, T("0000601"), node) in g
     assert (node, rdflib.URIRef("http://www.geneontology.org/formats/oboInOwl#hasDbXref"), rdflib.Literal("PubChem:14558756")) in g
     assert any("stereo" in str(o) for o in g.objects(node, RDFS.comment))

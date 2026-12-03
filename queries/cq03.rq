@@ -1,8 +1,8 @@
-PREFIX hto:  <https://w3id.org/hto/HTO_>
+PREFIX hto:  <https://w3id.org/tasteo/HTO_>
 PREFIX obo:  <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX ex:   <https://w3id.org/hto/data/>
+PREFIX ex:   <https://w3id.org/tasteo/data/>
 
 SELECT ?sample (MIN(?value) AS ?lowest) (MAX(?value) AS ?highest)
        ((MAX(?value) - MIN(?value)) AS ?spread)

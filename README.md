@@ -457,7 +457,7 @@ results published for groups defined by a TAS2R38 diplotype.
   ChEMBL); see `kg/README.md` for attribution.
 - See `LICENSE` for the full text of both.
 - **HTO term IRIs resolve only once the w3id redirect is merged.** Terms are
-  `https://w3id.org/hto/HTO_*` (OBO-style local names, w3id.org base). They moved
+  `https://w3id.org/tasteo/HTO_*` (OBO-style local names, w3id.org base). They moved
   there from `purl.obolibrary.org/obo/` on 2026-11-25 because HTO is not an OBO
   Foundry ontology, so the OBO PURLs could never resolve. The redirect rules are
   in `docs/release/w3id/`; until the pull request to w3id.org is merged the IRIs

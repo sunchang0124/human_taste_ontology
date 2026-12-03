@@ -1,6 +1,6 @@
 {
   "graphs" : [ {
-    "id" : "https://w3id.org/hto/hto.owl",
+    "id" : "https://w3id.org/tasteo/hto.owl",
     "meta" : {
       "basicPropertyValues" : [ {
         "pred" : "http://purl.org/dc/elements/1.1/creator",
@@ -16,7 +16,7 @@
         "val" : "Human Taste Ontology"
       }, {
         "pred" : "http://purl.org/dc/terms/bibliographicCitation",
-        "val" : "Sun, C. (2026). Human Taste Ontology (HTO) and taste knowledge graphs, version 2.0.0. https://w3id.org/hto/"
+        "val" : "Sun, C. (2026). Human Taste Ontology (HTO) and taste knowledge graphs, version 2.0.0. https://w3id.org/tasteo/"
       }, {
         "pred" : "http://purl.org/dc/terms/created",
         "val" : "2026-09-17"
@@ -49,15 +49,15 @@
         "val" : "hto"
       }, {
         "pred" : "http://purl.org/vocab/vann/preferredNamespaceUri",
-        "val" : "https://w3id.org/hto/"
+        "val" : "https://w3id.org/tasteo/"
       }, {
         "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
-        "val" : "Developed at BioHackathon 2026, Matsuyama, Japan. HTO term IRIs are permanent identifiers under https://w3id.org/hto/ and keep OBO-style local names (HTO_0000111)."
+        "val" : "Developed at BioHackathon 2026, Matsuyama, Japan. HTO term IRIs are permanent identifiers under https://w3id.org/tasteo/ and keep OBO-style local names (HTO_0000111)."
       }, {
         "pred" : "http://www.w3.org/2002/07/owl#versionInfo",
         "val" : "2.0.0"
       } ],
-      "version" : "https://w3id.org/hto/2026-12-01/hto.owl"
+      "version" : "https://w3id.org/tasteo/2026-12-01/hto.owl"
     },
     "nodes" : [ {
       "id" : "http://purl.obolibrary.org/obo/CHEBI_15854",
@@ -1034,7 +1034,7 @@
         }
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000001",
+      "id" : "https://w3id.org/tasteo/HTO_0000001",
       "lbl" : "tasting event",
       "type" : "CLASS",
       "meta" : {
@@ -1047,7 +1047,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000002",
+      "id" : "https://w3id.org/tasteo/HTO_0000002",
       "lbl" : "taster role",
       "type" : "CLASS",
       "meta" : {
@@ -1060,7 +1060,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000003",
+      "id" : "https://w3id.org/tasteo/HTO_0000003",
       "lbl" : "taste stimulus",
       "type" : "CLASS",
       "meta" : {
@@ -1073,7 +1073,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000004",
+      "id" : "https://w3id.org/tasteo/HTO_0000004",
       "lbl" : "reference tastant",
       "type" : "CLASS",
       "meta" : {
@@ -1086,7 +1086,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000005",
+      "id" : "https://w3id.org/tasteo/HTO_0000005",
       "lbl" : "taste percept assertion",
       "type" : "CLASS",
       "meta" : {
@@ -1099,7 +1099,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000006",
+      "id" : "https://w3id.org/tasteo/HTO_0000006",
       "lbl" : "intensity rating",
       "type" : "CLASS",
       "meta" : {
@@ -1112,7 +1112,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000007",
+      "id" : "https://w3id.org/tasteo/HTO_0000007",
       "lbl" : "hedonic rating",
       "type" : "CLASS",
       "meta" : {
@@ -1125,7 +1125,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000008",
+      "id" : "https://w3id.org/tasteo/HTO_0000008",
       "lbl" : "rating scale",
       "type" : "CLASS",
       "meta" : {
@@ -1138,7 +1138,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000009",
+      "id" : "https://w3id.org/tasteo/HTO_0000009",
       "lbl" : "detection threshold datum",
       "type" : "CLASS",
       "meta" : {
@@ -1151,7 +1151,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000010",
+      "id" : "https://w3id.org/tasteo/HTO_0000010",
       "lbl" : "recognition threshold datum",
       "type" : "CLASS",
       "meta" : {
@@ -1164,7 +1164,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000011",
+      "id" : "https://w3id.org/tasteo/HTO_0000011",
       "lbl" : "taster status",
       "type" : "CLASS",
       "meta" : {
@@ -1177,7 +1177,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000012",
+      "id" : "https://w3id.org/tasteo/HTO_0000012",
       "lbl" : "PROP non-taster",
       "type" : "CLASS",
       "meta" : {
@@ -1190,7 +1190,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000013",
+      "id" : "https://w3id.org/tasteo/HTO_0000013",
       "lbl" : "PROP medium taster",
       "type" : "CLASS",
       "meta" : {
@@ -1203,7 +1203,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000014",
+      "id" : "https://w3id.org/tasteo/HTO_0000014",
       "lbl" : "PROP super-taster",
       "type" : "CLASS",
       "meta" : {
@@ -1216,7 +1216,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000015",
+      "id" : "https://w3id.org/tasteo/HTO_0000015",
       "lbl" : "TAS2R38 diplotype",
       "type" : "CLASS",
       "meta" : {
@@ -1229,7 +1229,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000016",
+      "id" : "https://w3id.org/tasteo/HTO_0000016",
       "lbl" : "taste genotype assertion",
       "type" : "CLASS",
       "meta" : {
@@ -1242,7 +1242,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000017",
+      "id" : "https://w3id.org/tasteo/HTO_0000017",
       "lbl" : "tasting session",
       "type" : "CLASS",
       "meta" : {
@@ -1255,7 +1255,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000018",
+      "id" : "https://w3id.org/tasteo/HTO_0000018",
       "lbl" : "palate cleansing process",
       "type" : "CLASS",
       "meta" : {
@@ -1268,7 +1268,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000019",
+      "id" : "https://w3id.org/tasteo/HTO_0000019",
       "lbl" : "blinding condition",
       "type" : "CLASS",
       "meta" : {
@@ -1281,7 +1281,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000020",
+      "id" : "https://w3id.org/tasteo/HTO_0000020",
       "lbl" : "time-intensity profile datum",
       "type" : "CLASS",
       "meta" : {
@@ -1294,7 +1294,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000021",
+      "id" : "https://w3id.org/tasteo/HTO_0000021",
       "lbl" : "taste confounder",
       "type" : "CLASS",
       "meta" : {
@@ -1307,7 +1307,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000022",
+      "id" : "https://w3id.org/tasteo/HTO_0000022",
       "lbl" : "tobacco use confounder",
       "type" : "CLASS",
       "meta" : {
@@ -1320,7 +1320,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000023",
+      "id" : "https://w3id.org/tasteo/HTO_0000023",
       "lbl" : "recent upper respiratory infection confounder",
       "type" : "CLASS",
       "meta" : {
@@ -1333,7 +1333,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000024",
+      "id" : "https://w3id.org/tasteo/HTO_0000024",
       "lbl" : "xerostomia confounder",
       "type" : "CLASS",
       "meta" : {
@@ -1346,7 +1346,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000025",
+      "id" : "https://w3id.org/tasteo/HTO_0000025",
       "lbl" : "dysgeusia-associated medication confounder",
       "type" : "CLASS",
       "meta" : {
@@ -1359,7 +1359,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000026",
+      "id" : "https://w3id.org/tasteo/HTO_0000026",
       "lbl" : "rating",
       "type" : "CLASS",
       "meta" : {
@@ -1372,7 +1372,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000027",
+      "id" : "https://w3id.org/tasteo/HTO_0000027",
       "lbl" : "taste receptor diplotype",
       "type" : "CLASS",
       "meta" : {
@@ -1385,7 +1385,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000028",
+      "id" : "https://w3id.org/tasteo/HTO_0000028",
       "lbl" : "TAS2R38 haplotype",
       "type" : "CLASS",
       "meta" : {
@@ -1398,7 +1398,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000100",
+      "id" : "https://w3id.org/tasteo/HTO_0000100",
       "lbl" : "perceptual taste quality",
       "type" : "CLASS",
       "meta" : {
@@ -1411,7 +1411,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000110",
+      "id" : "https://w3id.org/tasteo/HTO_0000110",
       "lbl" : "basic taste quality",
       "type" : "CLASS",
       "meta" : {
@@ -1424,7 +1424,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000111",
+      "id" : "https://w3id.org/tasteo/HTO_0000111",
       "lbl" : "sweetness",
       "type" : "CLASS",
       "meta" : {
@@ -1445,7 +1445,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000112",
+      "id" : "https://w3id.org/tasteo/HTO_0000112",
       "lbl" : "sourness",
       "type" : "CLASS",
       "meta" : {
@@ -1478,7 +1478,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000113",
+      "id" : "https://w3id.org/tasteo/HTO_0000113",
       "lbl" : "saltiness",
       "type" : "CLASS",
       "meta" : {
@@ -1502,7 +1502,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000114",
+      "id" : "https://w3id.org/tasteo/HTO_0000114",
       "lbl" : "bitterness",
       "type" : "CLASS",
       "meta" : {
@@ -1523,7 +1523,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000115",
+      "id" : "https://w3id.org/tasteo/HTO_0000115",
       "lbl" : "umami",
       "type" : "CLASS",
       "meta" : {
@@ -1547,7 +1547,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000120",
+      "id" : "https://w3id.org/tasteo/HTO_0000120",
       "lbl" : "candidate taste quality",
       "type" : "CLASS",
       "meta" : {
@@ -1561,7 +1561,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000121",
+      "id" : "https://w3id.org/tasteo/HTO_0000121",
       "lbl" : "fattiness",
       "type" : "CLASS",
       "meta" : {
@@ -1578,7 +1578,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000122",
+      "id" : "https://w3id.org/tasteo/HTO_0000122",
       "lbl" : "kokumi",
       "type" : "CLASS",
       "meta" : {
@@ -1591,7 +1591,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000123",
+      "id" : "https://w3id.org/tasteo/HTO_0000123",
       "lbl" : "metallic taste",
       "type" : "CLASS",
       "meta" : {
@@ -1608,7 +1608,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000124",
+      "id" : "https://w3id.org/tasteo/HTO_0000124",
       "lbl" : "calcium taste",
       "type" : "CLASS",
       "meta" : {
@@ -1621,7 +1621,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000125",
+      "id" : "https://w3id.org/tasteo/HTO_0000125",
       "lbl" : "starchy taste",
       "type" : "CLASS",
       "meta" : {
@@ -1634,7 +1634,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000126",
+      "id" : "https://w3id.org/tasteo/HTO_0000126",
       "lbl" : "alkaline taste",
       "type" : "CLASS",
       "meta" : {
@@ -1648,7 +1648,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000130",
+      "id" : "https://w3id.org/tasteo/HTO_0000130",
       "lbl" : "bitterness subtype",
       "type" : "CLASS",
       "meta" : {
@@ -1661,7 +1661,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000131",
+      "id" : "https://w3id.org/tasteo/HTO_0000131",
       "lbl" : "thiourea bitterness",
       "type" : "CLASS",
       "meta" : {
@@ -1675,7 +1675,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000132",
+      "id" : "https://w3id.org/tasteo/HTO_0000132",
       "lbl" : "limonoid bitterness",
       "type" : "CLASS",
       "meta" : {
@@ -1689,7 +1689,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000133",
+      "id" : "https://w3id.org/tasteo/HTO_0000133",
       "lbl" : "flavanone bitterness",
       "type" : "CLASS",
       "meta" : {
@@ -1702,7 +1702,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000134",
+      "id" : "https://w3id.org/tasteo/HTO_0000134",
       "lbl" : "alkaloid bitterness",
       "type" : "CLASS",
       "meta" : {
@@ -1715,7 +1715,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000135",
+      "id" : "https://w3id.org/tasteo/HTO_0000135",
       "lbl" : "amino acid bitterness",
       "type" : "CLASS",
       "meta" : {
@@ -1728,7 +1728,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000140",
+      "id" : "https://w3id.org/tasteo/HTO_0000140",
       "lbl" : "chemesthetic quality",
       "type" : "CLASS",
       "meta" : {
@@ -1742,7 +1742,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000141",
+      "id" : "https://w3id.org/tasteo/HTO_0000141",
       "lbl" : "astringency",
       "type" : "CLASS",
       "meta" : {
@@ -1763,7 +1763,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000142",
+      "id" : "https://w3id.org/tasteo/HTO_0000142",
       "lbl" : "pungency",
       "type" : "CLASS",
       "meta" : {
@@ -1789,7 +1789,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000143",
+      "id" : "https://w3id.org/tasteo/HTO_0000143",
       "lbl" : "cooling sensation",
       "type" : "CLASS",
       "meta" : {
@@ -1806,7 +1806,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000144",
+      "id" : "https://w3id.org/tasteo/HTO_0000144",
       "lbl" : "tingling sensation",
       "type" : "CLASS",
       "meta" : {
@@ -1823,7 +1823,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000145",
+      "id" : "https://w3id.org/tasteo/HTO_0000145",
       "lbl" : "carbonation bite",
       "type" : "CLASS",
       "meta" : {
@@ -1836,7 +1836,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000150",
+      "id" : "https://w3id.org/tasteo/HTO_0000150",
       "lbl" : "temporal taste quality",
       "type" : "CLASS",
       "meta" : {
@@ -1849,7 +1849,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000151",
+      "id" : "https://w3id.org/tasteo/HTO_0000151",
       "lbl" : "taste onset latency",
       "type" : "CLASS",
       "meta" : {
@@ -1862,7 +1862,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000152",
+      "id" : "https://w3id.org/tasteo/HTO_0000152",
       "lbl" : "aftertaste",
       "type" : "CLASS",
       "meta" : {
@@ -1879,7 +1879,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000153",
+      "id" : "https://w3id.org/tasteo/HTO_0000153",
       "lbl" : "lingering bitterness",
       "type" : "CLASS",
       "meta" : {
@@ -1893,7 +1893,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000154",
+      "id" : "https://w3id.org/tasteo/HTO_0000154",
       "lbl" : "delayed bitterness",
       "type" : "CLASS",
       "meta" : {
@@ -1907,7 +1907,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000155",
+      "id" : "https://w3id.org/tasteo/HTO_0000155",
       "lbl" : "taste adaptation",
       "type" : "CLASS",
       "meta" : {
@@ -1920,7 +1920,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000160",
+      "id" : "https://w3id.org/tasteo/HTO_0000160",
       "lbl" : "hedonic taste quality",
       "type" : "CLASS",
       "meta" : {
@@ -1933,7 +1933,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000161",
+      "id" : "https://w3id.org/tasteo/HTO_0000161",
       "lbl" : "palatability",
       "type" : "CLASS",
       "meta" : {
@@ -1946,7 +1946,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000162",
+      "id" : "https://w3id.org/tasteo/HTO_0000162",
       "lbl" : "taste aversion",
       "type" : "CLASS",
       "meta" : {
@@ -1959,7 +1959,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000163",
+      "id" : "https://w3id.org/tasteo/HTO_0000163",
       "lbl" : "warming sensation",
       "type" : "CLASS",
       "meta" : {
@@ -1977,7 +1977,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000164",
+      "id" : "https://w3id.org/tasteo/HTO_0000164",
       "lbl" : "numbing sensation",
       "type" : "CLASS",
       "meta" : {
@@ -1998,7 +1998,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000200",
+      "id" : "https://w3id.org/tasteo/HTO_0000200",
       "lbl" : "taste intensity level",
       "type" : "CLASS",
       "meta" : {
@@ -2011,7 +2011,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000210",
+      "id" : "https://w3id.org/tasteo/HTO_0000210",
       "lbl" : "tasting phase",
       "type" : "CLASS",
       "meta" : {
@@ -2024,7 +2024,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000220",
+      "id" : "https://w3id.org/tasteo/HTO_0000220",
       "lbl" : "taster group",
       "type" : "CLASS",
       "meta" : {
@@ -2037,7 +2037,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000222",
+      "id" : "https://w3id.org/tasteo/HTO_0000222",
       "lbl" : "genotype-defined taster group",
       "type" : "CLASS",
       "meta" : {
@@ -2050,7 +2050,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000223",
+      "id" : "https://w3id.org/tasteo/HTO_0000223",
       "lbl" : "phenotype-defined taster group",
       "type" : "CLASS",
       "meta" : {
@@ -2063,7 +2063,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000230",
+      "id" : "https://w3id.org/tasteo/HTO_0000230",
       "lbl" : "obsolete taste interaction effect",
       "type" : "CLASS",
       "meta" : {
@@ -2077,7 +2077,7 @@
         "deprecated" : true
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000240",
+      "id" : "https://w3id.org/tasteo/HTO_0000240",
       "lbl" : "evidence type",
       "type" : "CLASS",
       "meta" : {
@@ -2090,7 +2090,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000300",
+      "id" : "https://w3id.org/tasteo/HTO_0000300",
       "lbl" : "general Labelled Magnitude Scale",
       "type" : "CLASS",
       "meta" : {
@@ -2103,7 +2103,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000301",
+      "id" : "https://w3id.org/tasteo/HTO_0000301",
       "lbl" : "Labelled Magnitude Scale",
       "type" : "CLASS",
       "meta" : {
@@ -2116,7 +2116,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000302",
+      "id" : "https://w3id.org/tasteo/HTO_0000302",
       "lbl" : "nine-point hedonic scale",
       "type" : "CLASS",
       "meta" : {
@@ -2129,7 +2129,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000303",
+      "id" : "https://w3id.org/tasteo/HTO_0000303",
       "lbl" : "visual analogue scale",
       "type" : "CLASS",
       "meta" : {
@@ -2142,7 +2142,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000304",
+      "id" : "https://w3id.org/tasteo/HTO_0000304",
       "lbl" : "just-about-right scale",
       "type" : "CLASS",
       "meta" : {
@@ -2155,7 +2155,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000305",
+      "id" : "https://w3id.org/tasteo/HTO_0000305",
       "lbl" : "PROP filter paper strip protocol",
       "type" : "CLASS",
       "meta" : {
@@ -2168,7 +2168,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000306",
+      "id" : "https://w3id.org/tasteo/HTO_0000306",
       "lbl" : "category intensity scale",
       "type" : "CLASS",
       "meta" : {
@@ -2181,7 +2181,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000400",
+      "id" : "https://w3id.org/tasteo/HTO_0000400",
       "lbl" : "taste profile entry",
       "type" : "CLASS",
       "meta" : {
@@ -2194,7 +2194,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000410",
+      "id" : "https://w3id.org/tasteo/HTO_0000410",
       "lbl" : "taste interaction observation",
       "type" : "CLASS",
       "meta" : {
@@ -2207,7 +2207,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000411",
+      "id" : "https://w3id.org/tasteo/HTO_0000411",
       "lbl" : "sweetness suppresses bitterness",
       "type" : "CLASS",
       "meta" : {
@@ -2220,7 +2220,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000412",
+      "id" : "https://w3id.org/tasteo/HTO_0000412",
       "lbl" : "sweetness suppresses alkaloid bitterness",
       "type" : "CLASS",
       "meta" : {
@@ -2233,7 +2233,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000413",
+      "id" : "https://w3id.org/tasteo/HTO_0000413",
       "lbl" : "sweetness suppresses thiourea bitterness",
       "type" : "CLASS",
       "meta" : {
@@ -2246,7 +2246,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000414",
+      "id" : "https://w3id.org/tasteo/HTO_0000414",
       "lbl" : "saltiness suppresses bitterness",
       "type" : "CLASS",
       "meta" : {
@@ -2259,7 +2259,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000415",
+      "id" : "https://w3id.org/tasteo/HTO_0000415",
       "lbl" : "sweetness suppresses sourness",
       "type" : "CLASS",
       "meta" : {
@@ -2272,7 +2272,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000416",
+      "id" : "https://w3id.org/tasteo/HTO_0000416",
       "lbl" : "sourness suppresses sweetness",
       "type" : "CLASS",
       "meta" : {
@@ -2285,7 +2285,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000417",
+      "id" : "https://w3id.org/tasteo/HTO_0000417",
       "lbl" : "bitterness suppresses sweetness",
       "type" : "CLASS",
       "meta" : {
@@ -2298,7 +2298,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000418",
+      "id" : "https://w3id.org/tasteo/HTO_0000418",
       "lbl" : "thiourea bitterness suppresses sweetness",
       "type" : "CLASS",
       "meta" : {
@@ -2311,7 +2311,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000419",
+      "id" : "https://w3id.org/tasteo/HTO_0000419",
       "lbl" : "sourness enhances saltiness",
       "type" : "CLASS",
       "meta" : {
@@ -2324,7 +2324,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000420",
+      "id" : "https://w3id.org/tasteo/HTO_0000420",
       "lbl" : "suppression interaction",
       "type" : "CLASS",
       "meta" : {
@@ -2337,7 +2337,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000421",
+      "id" : "https://w3id.org/tasteo/HTO_0000421",
       "lbl" : "enhancement interaction",
       "type" : "CLASS",
       "meta" : {
@@ -2350,7 +2350,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000422",
+      "id" : "https://w3id.org/tasteo/HTO_0000422",
       "lbl" : "sweetness suppresses metallic taste",
       "type" : "CLASS",
       "meta" : {
@@ -2363,7 +2363,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000423",
+      "id" : "https://w3id.org/tasteo/HTO_0000423",
       "lbl" : "sourness suppresses metallic taste",
       "type" : "CLASS",
       "meta" : {
@@ -2376,7 +2376,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000424",
+      "id" : "https://w3id.org/tasteo/HTO_0000424",
       "lbl" : "saltiness suppresses metallic taste",
       "type" : "CLASS",
       "meta" : {
@@ -2389,7 +2389,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000430",
+      "id" : "https://w3id.org/tasteo/HTO_0000430",
       "lbl" : "tastant taste claim",
       "type" : "CLASS",
       "meta" : {
@@ -2402,7 +2402,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000431",
+      "id" : "https://w3id.org/tasteo/HTO_0000431",
       "lbl" : "food composition claim",
       "type" : "CLASS",
       "meta" : {
@@ -2415,7 +2415,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000432",
+      "id" : "https://w3id.org/tasteo/HTO_0000432",
       "lbl" : "tastant taste absence claim",
       "type" : "CLASS",
       "meta" : {
@@ -2428,7 +2428,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000433",
+      "id" : "https://w3id.org/tasteo/HTO_0000433",
       "lbl" : "receptor ligand claim",
       "type" : "CLASS",
       "meta" : {
@@ -2441,7 +2441,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000434",
+      "id" : "https://w3id.org/tasteo/HTO_0000434",
       "lbl" : "receptor activation claim",
       "type" : "CLASS",
       "meta" : {
@@ -2454,7 +2454,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000435",
+      "id" : "https://w3id.org/tasteo/HTO_0000435",
       "lbl" : "receptor inhibition claim",
       "type" : "CLASS",
       "meta" : {
@@ -2467,7 +2467,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000436",
+      "id" : "https://w3id.org/tasteo/HTO_0000436",
       "lbl" : "group result claim",
       "type" : "CLASS",
       "meta" : {
@@ -2480,7 +2480,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000437",
+      "id" : "https://w3id.org/tasteo/HTO_0000437",
       "lbl" : "group threshold claim",
       "type" : "CLASS",
       "meta" : {
@@ -2493,7 +2493,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000438",
+      "id" : "https://w3id.org/tasteo/HTO_0000438",
       "lbl" : "group intensity claim",
       "type" : "CLASS",
       "meta" : {
@@ -2506,7 +2506,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000439",
+      "id" : "https://w3id.org/tasteo/HTO_0000439",
       "lbl" : "taster status distribution claim",
       "type" : "CLASS",
       "meta" : {
@@ -2519,7 +2519,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000440",
+      "id" : "https://w3id.org/tasteo/HTO_0000440",
       "lbl" : "taste claim",
       "type" : "CLASS",
       "meta" : {
@@ -2532,7 +2532,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000441",
+      "id" : "https://w3id.org/tasteo/HTO_0000441",
       "lbl" : "published study report",
       "type" : "CLASS",
       "meta" : {
@@ -2545,7 +2545,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000500",
+      "id" : "https://w3id.org/tasteo/HTO_0000500",
       "lbl" : "taste receptor gene",
       "type" : "CLASS",
       "meta" : {
@@ -2559,7 +2559,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000501",
+      "id" : "https://w3id.org/tasteo/HTO_0000501",
       "lbl" : "bitter taste receptor gene",
       "type" : "CLASS",
       "meta" : {
@@ -2573,7 +2573,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000502",
+      "id" : "https://w3id.org/tasteo/HTO_0000502",
       "lbl" : "sweet and umami taste receptor gene",
       "type" : "CLASS",
       "meta" : {
@@ -2586,7 +2586,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000503",
+      "id" : "https://w3id.org/tasteo/HTO_0000503",
       "lbl" : "sour taste receptor gene",
       "type" : "CLASS",
       "meta" : {
@@ -2599,7 +2599,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000504",
+      "id" : "https://w3id.org/tasteo/HTO_0000504",
       "lbl" : "salt taste receptor gene",
       "type" : "CLASS",
       "meta" : {
@@ -2613,7 +2613,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000505",
+      "id" : "https://w3id.org/tasteo/HTO_0000505",
       "lbl" : "candidate taste receptor gene",
       "type" : "CLASS",
       "meta" : {
@@ -2626,7 +2626,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000506",
+      "id" : "https://w3id.org/tasteo/HTO_0000506",
       "lbl" : "chemesthetic sensor gene",
       "type" : "CLASS",
       "meta" : {
@@ -2640,7 +2640,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000050",
+      "id" : "https://w3id.org/tasteo/HTO_0000050",
       "lbl" : "has taster",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2654,7 +2654,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000051",
+      "id" : "https://w3id.org/tasteo/HTO_0000051",
       "lbl" : "has stimulus",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2668,7 +2668,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000052",
+      "id" : "https://w3id.org/tasteo/HTO_0000052",
       "lbl" : "asserts quality",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2682,7 +2682,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000053",
+      "id" : "https://w3id.org/tasteo/HTO_0000053",
       "lbl" : "has intensity rating",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2696,7 +2696,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000054",
+      "id" : "https://w3id.org/tasteo/HTO_0000054",
       "lbl" : "on scale",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2710,7 +2710,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000055",
+      "id" : "https://w3id.org/tasteo/HTO_0000055",
       "lbl" : "has hedonic rating",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2724,7 +2724,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000056",
+      "id" : "https://w3id.org/tasteo/HTO_0000056",
       "lbl" : "part of session",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2738,7 +2738,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000057",
+      "id" : "https://w3id.org/tasteo/HTO_0000057",
       "lbl" : "has taster status",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2752,7 +2752,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000058",
+      "id" : "https://w3id.org/tasteo/HTO_0000058",
       "lbl" : "has genotype assertion",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2766,7 +2766,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000059",
+      "id" : "https://w3id.org/tasteo/HTO_0000059",
       "lbl" : "stimulus derived from",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2780,7 +2780,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000060",
+      "id" : "https://w3id.org/tasteo/HTO_0000060",
       "lbl" : "stimulus contains tastant",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2794,7 +2794,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000061",
+      "id" : "https://w3id.org/tasteo/HTO_0000061",
       "lbl" : "perceived via",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2808,7 +2808,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000062",
+      "id" : "https://w3id.org/tasteo/HTO_0000062",
       "lbl" : "detected by receptor",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2822,7 +2822,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000063",
+      "id" : "https://w3id.org/tasteo/HTO_0000063",
       "lbl" : "has output assertion",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2836,7 +2836,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000064",
+      "id" : "https://w3id.org/tasteo/HTO_0000064",
       "lbl" : "typically associated with diplotype",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2850,7 +2850,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000065",
+      "id" : "https://w3id.org/tasteo/HTO_0000065",
       "lbl" : "has diplotype",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2864,7 +2864,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000066",
+      "id" : "https://w3id.org/tasteo/HTO_0000066",
       "lbl" : "threshold for quality",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2878,7 +2878,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000080",
+      "id" : "https://w3id.org/tasteo/HTO_0000080",
       "lbl" : "has profile entry",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2892,7 +2892,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000081",
+      "id" : "https://w3id.org/tasteo/HTO_0000081",
       "lbl" : "entry quality",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2906,7 +2906,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000082",
+      "id" : "https://w3id.org/tasteo/HTO_0000082",
       "lbl" : "entry level",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2920,7 +2920,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000083",
+      "id" : "https://w3id.org/tasteo/HTO_0000083",
       "lbl" : "entry phase",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2934,7 +2934,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000084",
+      "id" : "https://w3id.org/tasteo/HTO_0000084",
       "lbl" : "holds for group",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2948,7 +2948,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000085",
+      "id" : "https://w3id.org/tasteo/HTO_0000085",
       "lbl" : "elicited by tastant",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2962,7 +2962,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000086",
+      "id" : "https://w3id.org/tasteo/HTO_0000086",
       "lbl" : "contains tastant",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2976,7 +2976,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000087",
+      "id" : "https://w3id.org/tasteo/HTO_0000087",
       "lbl" : "interaction agent",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -2990,7 +2990,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000088",
+      "id" : "https://w3id.org/tasteo/HTO_0000088",
       "lbl" : "interaction target",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3004,7 +3004,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000089",
+      "id" : "https://w3id.org/tasteo/HTO_0000089",
       "lbl" : "obsolete interaction effect",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3019,7 +3019,7 @@
         "deprecated" : true
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000090",
+      "id" : "https://w3id.org/tasteo/HTO_0000090",
       "lbl" : "demonstrated with",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3033,7 +3033,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000091",
+      "id" : "https://w3id.org/tasteo/HTO_0000091",
       "lbl" : "explained by interaction",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3047,7 +3047,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000094",
+      "id" : "https://w3id.org/tasteo/HTO_0000094",
       "lbl" : "has evidence type",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3061,7 +3061,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000097",
+      "id" : "https://w3id.org/tasteo/HTO_0000097",
       "lbl" : "group defined by diplotype",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3075,7 +3075,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000600",
+      "id" : "https://w3id.org/tasteo/HTO_0000600",
       "lbl" : "has haplotype",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3089,7 +3089,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000601",
+      "id" : "https://w3id.org/tasteo/HTO_0000601",
       "lbl" : "claim compound",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3103,7 +3103,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000602",
+      "id" : "https://w3id.org/tasteo/HTO_0000602",
       "lbl" : "claim quality",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3117,7 +3117,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000603",
+      "id" : "https://w3id.org/tasteo/HTO_0000603",
       "lbl" : "claim food",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3131,7 +3131,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000604",
+      "id" : "https://w3id.org/tasteo/HTO_0000604",
       "lbl" : "claim taster group",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3145,7 +3145,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000607",
+      "id" : "https://w3id.org/tasteo/HTO_0000607",
       "lbl" : "concentration unit",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3159,7 +3159,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000609",
+      "id" : "https://w3id.org/tasteo/HTO_0000609",
       "lbl" : "claim receptor",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3173,7 +3173,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000613",
+      "id" : "https://w3id.org/tasteo/HTO_0000613",
       "lbl" : "diplotype of gene",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3187,7 +3187,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000614",
+      "id" : "https://w3id.org/tasteo/HTO_0000614",
       "lbl" : "reported for group",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3201,7 +3201,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000615",
+      "id" : "https://w3id.org/tasteo/HTO_0000615",
       "lbl" : "reported in study",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3215,7 +3215,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000625",
+      "id" : "https://w3id.org/tasteo/HTO_0000625",
       "lbl" : "mixture agent",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3229,7 +3229,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000627",
+      "id" : "https://w3id.org/tasteo/HTO_0000627",
       "lbl" : "claim taster status",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3243,7 +3243,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000629",
+      "id" : "https://w3id.org/tasteo/HTO_0000629",
       "lbl" : "supports rule",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
@@ -3257,7 +3257,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000070",
+      "id" : "https://w3id.org/tasteo/HTO_0000070",
       "lbl" : "rating value",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3271,7 +3271,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000071",
+      "id" : "https://w3id.org/tasteo/HTO_0000071",
       "lbl" : "scale minimum",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3285,7 +3285,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000072",
+      "id" : "https://w3id.org/tasteo/HTO_0000072",
       "lbl" : "scale maximum",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3299,7 +3299,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000073",
+      "id" : "https://w3id.org/tasteo/HTO_0000073",
       "lbl" : "sample order",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3313,7 +3313,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000074",
+      "id" : "https://w3id.org/tasteo/HTO_0000074",
       "lbl" : "is blinded",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3327,7 +3327,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000075",
+      "id" : "https://w3id.org/tasteo/HTO_0000075",
       "lbl" : "collection date",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3341,7 +3341,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000076",
+      "id" : "https://w3id.org/tasteo/HTO_0000076",
       "lbl" : "minutes since preparation",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3355,7 +3355,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000093",
+      "id" : "https://w3id.org/tasteo/HTO_0000093",
       "lbl" : "source statement",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3369,7 +3369,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000606",
+      "id" : "https://w3id.org/tasteo/HTO_0000606",
       "lbl" : "concentration value",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3383,7 +3383,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000608",
+      "id" : "https://w3id.org/tasteo/HTO_0000608",
       "lbl" : "canonical SMILES",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3397,7 +3397,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000610",
+      "id" : "https://w3id.org/tasteo/HTO_0000610",
       "lbl" : "ligand action",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3411,7 +3411,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000611",
+      "id" : "https://w3id.org/tasteo/HTO_0000611",
       "lbl" : "potency value",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3425,7 +3425,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000612",
+      "id" : "https://w3id.org/tasteo/HTO_0000612",
       "lbl" : "potency type",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3439,7 +3439,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000616",
+      "id" : "https://w3id.org/tasteo/HTO_0000616",
       "lbl" : "summary value",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3453,7 +3453,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000617",
+      "id" : "https://w3id.org/tasteo/HTO_0000617",
       "lbl" : "summary statistic",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3467,7 +3467,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000618",
+      "id" : "https://w3id.org/tasteo/HTO_0000618",
       "lbl" : "dispersion value",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3481,7 +3481,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000619",
+      "id" : "https://w3id.org/tasteo/HTO_0000619",
       "lbl" : "dispersion type",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3495,7 +3495,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000620",
+      "id" : "https://w3id.org/tasteo/HTO_0000620",
       "lbl" : "value unit",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3509,7 +3509,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000621",
+      "id" : "https://w3id.org/tasteo/HTO_0000621",
       "lbl" : "group size",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3523,7 +3523,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000622",
+      "id" : "https://w3id.org/tasteo/HTO_0000622",
       "lbl" : "source locator",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3537,7 +3537,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000623",
+      "id" : "https://w3id.org/tasteo/HTO_0000623",
       "lbl" : "stimulus form",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3551,7 +3551,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000624",
+      "id" : "https://w3id.org/tasteo/HTO_0000624",
       "lbl" : "measurement method",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3565,7 +3565,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000626",
+      "id" : "https://w3id.org/tasteo/HTO_0000626",
       "lbl" : "mixture condition",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3579,7 +3579,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000628",
+      "id" : "https://w3id.org/tasteo/HTO_0000628",
       "lbl" : "threshold kind",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
@@ -3593,7 +3593,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000031",
+      "id" : "https://w3id.org/tasteo/HTO_0000031",
       "lbl" : "PAV",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3604,12 +3604,12 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "PMID:12595690"
         }, {
-          "pred" : "https://w3id.org/hto/HTO_0000605",
+          "pred" : "https://w3id.org/tasteo/HTO_0000605",
           "val" : "rs713598;rs1726866;rs10246939"
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000032",
+      "id" : "https://w3id.org/tasteo/HTO_0000032",
       "lbl" : "AVI",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3620,12 +3620,12 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "PMID:12595690"
         }, {
-          "pred" : "https://w3id.org/hto/HTO_0000605",
+          "pred" : "https://w3id.org/tasteo/HTO_0000605",
           "val" : "rs713598;rs1726866;rs10246939"
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000033",
+      "id" : "https://w3id.org/tasteo/HTO_0000033",
       "lbl" : "AAV",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3636,12 +3636,12 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "PMID:12595690"
         }, {
-          "pred" : "https://w3id.org/hto/HTO_0000605",
+          "pred" : "https://w3id.org/tasteo/HTO_0000605",
           "val" : "rs713598;rs1726866;rs10246939"
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000034",
+      "id" : "https://w3id.org/tasteo/HTO_0000034",
       "lbl" : "PVI",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3652,12 +3652,12 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "PMID:12595690"
         }, {
-          "pred" : "https://w3id.org/hto/HTO_0000605",
+          "pred" : "https://w3id.org/tasteo/HTO_0000605",
           "val" : "rs713598;rs1726866;rs10246939"
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000035",
+      "id" : "https://w3id.org/tasteo/HTO_0000035",
       "lbl" : "AAI",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3668,12 +3668,12 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "PMID:12595690"
         }, {
-          "pred" : "https://w3id.org/hto/HTO_0000605",
+          "pred" : "https://w3id.org/tasteo/HTO_0000605",
           "val" : "rs713598;rs1726866;rs10246939"
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000037",
+      "id" : "https://w3id.org/tasteo/HTO_0000037",
       "lbl" : "TAS2R38 PAV/PAV",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3686,7 +3686,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000038",
+      "id" : "https://w3id.org/tasteo/HTO_0000038",
       "lbl" : "TAS2R38 PAV/AVI",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3699,7 +3699,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000039",
+      "id" : "https://w3id.org/tasteo/HTO_0000039",
       "lbl" : "TAS2R38 AVI/AVI",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3712,7 +3712,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000201",
+      "id" : "https://w3id.org/tasteo/HTO_0000201",
       "lbl" : "absent",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3723,12 +3723,12 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
         }, {
-          "pred" : "https://w3id.org/hto/HTO_0000092",
+          "pred" : "https://w3id.org/tasteo/HTO_0000092",
           "val" : "0"
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000202",
+      "id" : "https://w3id.org/tasteo/HTO_0000202",
       "lbl" : "slight",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3739,12 +3739,12 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
         }, {
-          "pred" : "https://w3id.org/hto/HTO_0000092",
+          "pred" : "https://w3id.org/tasteo/HTO_0000092",
           "val" : "1"
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000203",
+      "id" : "https://w3id.org/tasteo/HTO_0000203",
       "lbl" : "moderate",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3755,12 +3755,12 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
         }, {
-          "pred" : "https://w3id.org/hto/HTO_0000092",
+          "pred" : "https://w3id.org/tasteo/HTO_0000092",
           "val" : "2"
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000204",
+      "id" : "https://w3id.org/tasteo/HTO_0000204",
       "lbl" : "strong",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3771,12 +3771,12 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
         }, {
-          "pred" : "https://w3id.org/hto/HTO_0000092",
+          "pred" : "https://w3id.org/tasteo/HTO_0000092",
           "val" : "3"
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000205",
+      "id" : "https://w3id.org/tasteo/HTO_0000205",
       "lbl" : "intense",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3787,12 +3787,12 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
         }, {
-          "pred" : "https://w3id.org/hto/HTO_0000092",
+          "pred" : "https://w3id.org/tasteo/HTO_0000092",
           "val" : "4"
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000211",
+      "id" : "https://w3id.org/tasteo/HTO_0000211",
       "lbl" : "attack",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3805,7 +3805,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000212",
+      "id" : "https://w3id.org/tasteo/HTO_0000212",
       "lbl" : "mid-palate",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3818,7 +3818,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000213",
+      "id" : "https://w3id.org/tasteo/HTO_0000213",
       "lbl" : "finish",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3831,7 +3831,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000214",
+      "id" : "https://w3id.org/tasteo/HTO_0000214",
       "lbl" : "overall",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3844,7 +3844,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000221",
+      "id" : "https://w3id.org/tasteo/HTO_0000221",
       "lbl" : "general population",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3857,7 +3857,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000224",
+      "id" : "https://w3id.org/tasteo/HTO_0000224",
       "lbl" : "TAS2R38 PAV/PAV taster group",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3870,7 +3870,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000225",
+      "id" : "https://w3id.org/tasteo/HTO_0000225",
       "lbl" : "TAS2R38 PAV/AVI taster group",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3883,7 +3883,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000226",
+      "id" : "https://w3id.org/tasteo/HTO_0000226",
       "lbl" : "TAS2R38 AVI/AVI taster group",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3896,7 +3896,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000227",
+      "id" : "https://w3id.org/tasteo/HTO_0000227",
       "lbl" : "PROP non-taster group",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3907,12 +3907,12 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
         }, {
-          "pred" : "https://w3id.org/hto/HTO_0000096",
-          "val" : "https://w3id.org/hto/HTO_0000012"
+          "pred" : "https://w3id.org/tasteo/HTO_0000096",
+          "val" : "https://w3id.org/tasteo/HTO_0000012"
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000228",
+      "id" : "https://w3id.org/tasteo/HTO_0000228",
       "lbl" : "PROP medium-taster group",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3923,12 +3923,12 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
         }, {
-          "pred" : "https://w3id.org/hto/HTO_0000096",
-          "val" : "https://w3id.org/hto/HTO_0000013"
+          "pred" : "https://w3id.org/tasteo/HTO_0000096",
+          "val" : "https://w3id.org/tasteo/HTO_0000013"
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000229",
+      "id" : "https://w3id.org/tasteo/HTO_0000229",
       "lbl" : "PROP super-taster group",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3939,12 +3939,12 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "HTO:0000000"
         }, {
-          "pred" : "https://w3id.org/hto/HTO_0000096",
-          "val" : "https://w3id.org/hto/HTO_0000014"
+          "pred" : "https://w3id.org/tasteo/HTO_0000096",
+          "val" : "https://w3id.org/tasteo/HTO_0000014"
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000231",
+      "id" : "https://w3id.org/tasteo/HTO_0000231",
       "lbl" : "obsolete suppression",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3956,12 +3956,12 @@
           "val" : "HTO:0000000"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0100001",
-          "val" : "https://w3id.org/hto/HTO_0000420"
+          "val" : "https://w3id.org/tasteo/HTO_0000420"
         } ],
         "deprecated" : true
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000232",
+      "id" : "https://w3id.org/tasteo/HTO_0000232",
       "lbl" : "obsolete enhancement",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3973,12 +3973,12 @@
           "val" : "HTO:0000000"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0100001",
-          "val" : "https://w3id.org/hto/HTO_0000421"
+          "val" : "https://w3id.org/tasteo/HTO_0000421"
         } ],
         "deprecated" : true
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000241",
+      "id" : "https://w3id.org/tasteo/HTO_0000241",
       "lbl" : "literature",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -3991,7 +3991,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000242",
+      "id" : "https://w3id.org/tasteo/HTO_0000242",
       "lbl" : "panel data",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -4004,7 +4004,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000243",
+      "id" : "https://w3id.org/tasteo/HTO_0000243",
       "lbl" : "expert assertion",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -4017,7 +4017,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000244",
+      "id" : "https://w3id.org/tasteo/HTO_0000244",
       "lbl" : "personal tasting",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -4030,7 +4030,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000245",
+      "id" : "https://w3id.org/tasteo/HTO_0000245",
       "lbl" : "database record",
       "type" : "INDIVIDUAL",
       "meta" : {
@@ -4128,7 +4128,7 @@
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000000",
+      "id" : "https://w3id.org/tasteo/HTO_0000000",
       "lbl" : "HTO editors",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION",
@@ -4142,7 +4142,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000092",
+      "id" : "https://w3id.org/tasteo/HTO_0000092",
       "lbl" : "level rank",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION",
@@ -4156,7 +4156,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000095",
+      "id" : "https://w3id.org/tasteo/HTO_0000095",
       "lbl" : "interaction condition",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION",
@@ -4170,7 +4170,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000096",
+      "id" : "https://w3id.org/tasteo/HTO_0000096",
       "lbl" : "group defined by status",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION",
@@ -4184,7 +4184,7 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/hto/HTO_0000605",
+      "id" : "https://w3id.org/tasteo/HTO_0000605",
       "lbl" : "defined by variant",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION",
@@ -4492,222 +4492,222 @@
     }, {
       "sub" : "https://identifiers.org/hgnc/10599",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000504"
+      "obj" : "https://w3id.org/tasteo/HTO_0000504"
     }, {
       "sub" : "https://identifiers.org/hgnc/10600",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000504"
+      "obj" : "https://w3id.org/tasteo/HTO_0000504"
     }, {
       "sub" : "https://identifiers.org/hgnc/10602",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000504"
+      "obj" : "https://w3id.org/tasteo/HTO_0000504"
     }, {
       "sub" : "https://identifiers.org/hgnc/12716",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000506"
+      "obj" : "https://w3id.org/tasteo/HTO_0000506"
     }, {
       "sub" : "https://identifiers.org/hgnc/1375",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000506"
+      "obj" : "https://w3id.org/tasteo/HTO_0000506"
     }, {
       "sub" : "https://identifiers.org/hgnc/14448",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000502"
+      "obj" : "https://w3id.org/tasteo/HTO_0000502"
     }, {
       "sub" : "https://identifiers.org/hgnc/14905",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000502"
+      "obj" : "https://w3id.org/tasteo/HTO_0000502"
     }, {
       "sub" : "https://identifiers.org/hgnc/14909",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/14910",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/14911",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/14912",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/14913",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/14915",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/14917",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/14918",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/14919",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/14920",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/14921",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/1514",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000505"
+      "obj" : "https://w3id.org/tasteo/HTO_0000505"
     }, {
       "sub" : "https://identifiers.org/hgnc/15661",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000502"
+      "obj" : "https://w3id.org/tasteo/HTO_0000502"
     }, {
       "sub" : "https://identifiers.org/hgnc/1663",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000505"
+      "obj" : "https://w3id.org/tasteo/HTO_0000505"
     }, {
       "sub" : "https://identifiers.org/hgnc/17961",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000506"
+      "obj" : "https://w3id.org/tasteo/HTO_0000506"
     }, {
       "sub" : "https://identifiers.org/hgnc/18875",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/18876",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/18877",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/18882",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/18883",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/18885",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/18886",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/18888",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/19061",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000505"
+      "obj" : "https://w3id.org/tasteo/HTO_0000505"
     }, {
       "sub" : "https://identifiers.org/hgnc/19108",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/19109",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/19112",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/19113",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/19656",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000503"
+      "obj" : "https://w3id.org/tasteo/HTO_0000503"
     }, {
       "sub" : "https://identifiers.org/hgnc/20639",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
       "sub" : "https://identifiers.org/hgnc/497",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000506"
+      "obj" : "https://w3id.org/tasteo/HTO_0000506"
     }, {
       "sub" : "https://identifiers.org/hgnc/9584",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000501"
+      "obj" : "https://w3id.org/tasteo/HTO_0000501"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000001",
+      "sub" : "https://w3id.org/tasteo/HTO_0000001",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/OBI_0000070"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000002",
+      "sub" : "https://w3id.org/tasteo/HTO_0000002",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000003",
+      "sub" : "https://w3id.org/tasteo/HTO_0000003",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000004",
+      "sub" : "https://w3id.org/tasteo/HTO_0000004",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000003"
+      "obj" : "https://w3id.org/tasteo/HTO_0000003"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000005",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
-    }, {
-      "sub" : "https://w3id.org/hto/HTO_0000006",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000026"
-    }, {
-      "sub" : "https://w3id.org/hto/HTO_0000007",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000026"
-    }, {
-      "sub" : "https://w3id.org/hto/HTO_0000008",
+      "sub" : "https://w3id.org/tasteo/HTO_0000005",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000009",
+      "sub" : "https://w3id.org/tasteo/HTO_0000006",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/tasteo/HTO_0000026"
+    }, {
+      "sub" : "https://w3id.org/tasteo/HTO_0000007",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/tasteo/HTO_0000026"
+    }, {
+      "sub" : "https://w3id.org/tasteo/HTO_0000008",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
+    }, {
+      "sub" : "https://w3id.org/tasteo/HTO_0000009",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000032"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000010",
+      "sub" : "https://w3id.org/tasteo/HTO_0000010",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000032"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000011",
+      "sub" : "https://w3id.org/tasteo/HTO_0000011",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/OBA_VT0001986"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000012",
+      "sub" : "https://w3id.org/tasteo/HTO_0000012",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000011"
+      "obj" : "https://w3id.org/tasteo/HTO_0000011"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000013",
+      "sub" : "https://w3id.org/tasteo/HTO_0000013",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000011"
+      "obj" : "https://w3id.org/tasteo/HTO_0000011"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000014",
+      "sub" : "https://w3id.org/tasteo/HTO_0000014",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000011"
+      "obj" : "https://w3id.org/tasteo/HTO_0000011"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000015",
+      "sub" : "https://w3id.org/tasteo/HTO_0000015",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000027"
+      "obj" : "https://w3id.org/tasteo/HTO_0000027"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000015",
-      "pred" : "https://w3id.org/hto/HTO_0000613",
+      "sub" : "https://w3id.org/tasteo/HTO_0000015",
+      "pred" : "https://w3id.org/tasteo/HTO_0000613",
       "obj" : "https://identifiers.org/hgnc/9584",
       "meta" : {
         "basicPropertyValues" : [ {
@@ -4719,76 +4719,76 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000016",
+      "sub" : "https://w3id.org/tasteo/HTO_0000016",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000017",
+      "sub" : "https://w3id.org/tasteo/HTO_0000017",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/OBI_0000070"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000018",
+      "sub" : "https://w3id.org/tasteo/HTO_0000018",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000019",
+      "sub" : "https://w3id.org/tasteo/HTO_0000019",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000020",
+      "sub" : "https://w3id.org/tasteo/HTO_0000020",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000032"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000021",
+      "sub" : "https://w3id.org/tasteo/HTO_0000021",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000022",
+      "sub" : "https://w3id.org/tasteo/HTO_0000022",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000021"
+      "obj" : "https://w3id.org/tasteo/HTO_0000021"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000023",
+      "sub" : "https://w3id.org/tasteo/HTO_0000023",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000021"
+      "obj" : "https://w3id.org/tasteo/HTO_0000021"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000024",
+      "sub" : "https://w3id.org/tasteo/HTO_0000024",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000021"
+      "obj" : "https://w3id.org/tasteo/HTO_0000021"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000025",
+      "sub" : "https://w3id.org/tasteo/HTO_0000025",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000021"
+      "obj" : "https://w3id.org/tasteo/HTO_0000021"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000026",
+      "sub" : "https://w3id.org/tasteo/HTO_0000026",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000032"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000027",
+      "sub" : "https://w3id.org/tasteo/HTO_0000027",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000028",
+      "sub" : "https://w3id.org/tasteo/HTO_0000028",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000100",
+      "sub" : "https://w3id.org/tasteo/HTO_0000100",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/PATO_0001241"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000110",
+      "sub" : "https://w3id.org/tasteo/HTO_0000110",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000100"
+      "obj" : "https://w3id.org/tasteo/HTO_0000100"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000111",
+      "sub" : "https://w3id.org/tasteo/HTO_0000111",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000110"
+      "obj" : "https://w3id.org/tasteo/HTO_0000110"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000111",
-      "pred" : "https://w3id.org/hto/HTO_0000061",
+      "sub" : "https://w3id.org/tasteo/HTO_0000111",
+      "pred" : "https://w3id.org/tasteo/HTO_0000061",
       "obj" : "http://purl.obolibrary.org/obo/GO_0050916"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000111",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
+      "sub" : "https://w3id.org/tasteo/HTO_0000111",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
       "obj" : "https://identifiers.org/hgnc/14905",
       "meta" : {
         "basicPropertyValues" : [ {
@@ -4800,8 +4800,8 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000111",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
+      "sub" : "https://w3id.org/tasteo/HTO_0000111",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
       "obj" : "https://identifiers.org/hgnc/15661",
       "meta" : {
         "basicPropertyValues" : [ {
@@ -4813,20 +4813,20 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000111",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000111",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_17992"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000112",
+      "sub" : "https://w3id.org/tasteo/HTO_0000112",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000110"
+      "obj" : "https://w3id.org/tasteo/HTO_0000110"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000112",
-      "pred" : "https://w3id.org/hto/HTO_0000061",
+      "sub" : "https://w3id.org/tasteo/HTO_0000112",
+      "pred" : "https://w3id.org/tasteo/HTO_0000061",
       "obj" : "http://purl.obolibrary.org/obo/GO_0050915"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000112",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
+      "sub" : "https://w3id.org/tasteo/HTO_0000112",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
       "obj" : "https://identifiers.org/hgnc/19656",
       "meta" : {
         "basicPropertyValues" : [ {
@@ -4838,21 +4838,21 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000112",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000112",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_30769"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000113",
+      "sub" : "https://w3id.org/tasteo/HTO_0000113",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000110"
+      "obj" : "https://w3id.org/tasteo/HTO_0000110"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000113",
-      "pred" : "https://w3id.org/hto/HTO_0000061",
+      "sub" : "https://w3id.org/tasteo/HTO_0000113",
+      "pred" : "https://w3id.org/tasteo/HTO_0000061",
       "obj" : "http://purl.obolibrary.org/obo/GO_0050914"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000113",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
-      "obj" : "https://w3id.org/hto/HTO_0000504",
+      "sub" : "https://w3id.org/tasteo/HTO_0000113",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
+      "obj" : "https://w3id.org/tasteo/HTO_0000504",
       "meta" : {
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -4863,21 +4863,21 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000113",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000113",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_26710"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000114",
+      "sub" : "https://w3id.org/tasteo/HTO_0000114",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000110"
+      "obj" : "https://w3id.org/tasteo/HTO_0000110"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000114",
-      "pred" : "https://w3id.org/hto/HTO_0000061",
+      "sub" : "https://w3id.org/tasteo/HTO_0000114",
+      "pred" : "https://w3id.org/tasteo/HTO_0000061",
       "obj" : "http://purl.obolibrary.org/obo/GO_0050913"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000114",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
-      "obj" : "https://w3id.org/hto/HTO_0000501",
+      "sub" : "https://w3id.org/tasteo/HTO_0000114",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
+      "obj" : "https://w3id.org/tasteo/HTO_0000501",
       "meta" : {
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -4888,16 +4888,16 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000115",
+      "sub" : "https://w3id.org/tasteo/HTO_0000115",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000110"
+      "obj" : "https://w3id.org/tasteo/HTO_0000110"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000115",
-      "pred" : "https://w3id.org/hto/HTO_0000061",
+      "sub" : "https://w3id.org/tasteo/HTO_0000115",
+      "pred" : "https://w3id.org/tasteo/HTO_0000061",
       "obj" : "http://purl.obolibrary.org/obo/GO_0050917"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000115",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
+      "sub" : "https://w3id.org/tasteo/HTO_0000115",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
       "obj" : "https://identifiers.org/hgnc/14448",
       "meta" : {
         "basicPropertyValues" : [ {
@@ -4909,8 +4909,8 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000115",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
+      "sub" : "https://w3id.org/tasteo/HTO_0000115",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
       "obj" : "https://identifiers.org/hgnc/15661",
       "meta" : {
         "basicPropertyValues" : [ {
@@ -4922,20 +4922,20 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000115",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000115",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_16015"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000120",
+      "sub" : "https://w3id.org/tasteo/HTO_0000120",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000100"
+      "obj" : "https://w3id.org/tasteo/HTO_0000100"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000121",
+      "sub" : "https://w3id.org/tasteo/HTO_0000121",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000120"
+      "obj" : "https://w3id.org/tasteo/HTO_0000120"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000121",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
+      "sub" : "https://w3id.org/tasteo/HTO_0000121",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
       "obj" : "https://identifiers.org/hgnc/1663",
       "meta" : {
         "basicPropertyValues" : [ {
@@ -4947,12 +4947,12 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000122",
+      "sub" : "https://w3id.org/tasteo/HTO_0000122",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000120"
+      "obj" : "https://w3id.org/tasteo/HTO_0000120"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000122",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
+      "sub" : "https://w3id.org/tasteo/HTO_0000122",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
       "obj" : "https://identifiers.org/hgnc/1514",
       "meta" : {
         "basicPropertyValues" : [ {
@@ -4964,36 +4964,36 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000123",
+      "sub" : "https://w3id.org/tasteo/HTO_0000123",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000120"
+      "obj" : "https://w3id.org/tasteo/HTO_0000120"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000124",
+      "sub" : "https://w3id.org/tasteo/HTO_0000124",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000120"
+      "obj" : "https://w3id.org/tasteo/HTO_0000120"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000125",
+      "sub" : "https://w3id.org/tasteo/HTO_0000125",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000120"
+      "obj" : "https://w3id.org/tasteo/HTO_0000120"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000126",
+      "sub" : "https://w3id.org/tasteo/HTO_0000126",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000120"
+      "obj" : "https://w3id.org/tasteo/HTO_0000120"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000126",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000126",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_32139"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000130",
+      "sub" : "https://w3id.org/tasteo/HTO_0000130",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000114"
+      "obj" : "https://w3id.org/tasteo/HTO_0000114"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000131",
+      "sub" : "https://w3id.org/tasteo/HTO_0000131",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000130"
+      "obj" : "https://w3id.org/tasteo/HTO_0000130"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000131",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
+      "sub" : "https://w3id.org/tasteo/HTO_0000131",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
       "obj" : "https://identifiers.org/hgnc/9584",
       "meta" : {
         "basicPropertyValues" : [ {
@@ -5005,56 +5005,56 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000131",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000131",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_46261"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000131",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000131",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_8502"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000132",
+      "sub" : "https://w3id.org/tasteo/HTO_0000132",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000130"
+      "obj" : "https://w3id.org/tasteo/HTO_0000130"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000132",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000132",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_16226"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000133",
+      "sub" : "https://w3id.org/tasteo/HTO_0000133",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000130"
+      "obj" : "https://w3id.org/tasteo/HTO_0000130"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000133",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000133",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_28819"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000134",
+      "sub" : "https://w3id.org/tasteo/HTO_0000134",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000130"
+      "obj" : "https://w3id.org/tasteo/HTO_0000130"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000134",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000134",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_27732"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000135",
+      "sub" : "https://w3id.org/tasteo/HTO_0000135",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000130"
+      "obj" : "https://w3id.org/tasteo/HTO_0000130"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000140",
+      "sub" : "https://w3id.org/tasteo/HTO_0000140",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000100"
+      "obj" : "https://w3id.org/tasteo/HTO_0000100"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000141",
+      "sub" : "https://w3id.org/tasteo/HTO_0000141",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000140"
+      "obj" : "https://w3id.org/tasteo/HTO_0000140"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000142",
+      "sub" : "https://w3id.org/tasteo/HTO_0000142",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000140"
+      "obj" : "https://w3id.org/tasteo/HTO_0000140"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000142",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
+      "sub" : "https://w3id.org/tasteo/HTO_0000142",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
       "obj" : "https://identifiers.org/hgnc/12716",
       "meta" : {
         "basicPropertyValues" : [ {
@@ -5066,8 +5066,8 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000142",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
+      "sub" : "https://w3id.org/tasteo/HTO_0000142",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
       "obj" : "https://identifiers.org/hgnc/497",
       "meta" : {
         "basicPropertyValues" : [ {
@@ -5079,12 +5079,12 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000143",
+      "sub" : "https://w3id.org/tasteo/HTO_0000143",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000140"
+      "obj" : "https://w3id.org/tasteo/HTO_0000140"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000143",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
+      "sub" : "https://w3id.org/tasteo/HTO_0000143",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
       "obj" : "https://identifiers.org/hgnc/17961",
       "meta" : {
         "basicPropertyValues" : [ {
@@ -5096,16 +5096,16 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000144",
+      "sub" : "https://w3id.org/tasteo/HTO_0000144",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000140"
+      "obj" : "https://w3id.org/tasteo/HTO_0000140"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000145",
+      "sub" : "https://w3id.org/tasteo/HTO_0000145",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000140"
+      "obj" : "https://w3id.org/tasteo/HTO_0000140"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000145",
-      "pred" : "https://w3id.org/hto/HTO_0000062",
+      "sub" : "https://w3id.org/tasteo/HTO_0000145",
+      "pred" : "https://w3id.org/tasteo/HTO_0000062",
       "obj" : "https://identifiers.org/hgnc/1375",
       "meta" : {
         "basicPropertyValues" : [ {
@@ -5117,668 +5117,668 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000150",
+      "sub" : "https://w3id.org/tasteo/HTO_0000150",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000100"
+      "obj" : "https://w3id.org/tasteo/HTO_0000100"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000151",
+      "sub" : "https://w3id.org/tasteo/HTO_0000151",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000150"
+      "obj" : "https://w3id.org/tasteo/HTO_0000150"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000152",
+      "sub" : "https://w3id.org/tasteo/HTO_0000152",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000150"
+      "obj" : "https://w3id.org/tasteo/HTO_0000150"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000153",
+      "sub" : "https://w3id.org/tasteo/HTO_0000153",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000152"
+      "obj" : "https://w3id.org/tasteo/HTO_0000152"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000154",
+      "sub" : "https://w3id.org/tasteo/HTO_0000154",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000152"
+      "obj" : "https://w3id.org/tasteo/HTO_0000152"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000155",
+      "sub" : "https://w3id.org/tasteo/HTO_0000155",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000150"
+      "obj" : "https://w3id.org/tasteo/HTO_0000150"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000160",
+      "sub" : "https://w3id.org/tasteo/HTO_0000160",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000100"
+      "obj" : "https://w3id.org/tasteo/HTO_0000100"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000161",
+      "sub" : "https://w3id.org/tasteo/HTO_0000161",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000160"
+      "obj" : "https://w3id.org/tasteo/HTO_0000160"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000162",
+      "sub" : "https://w3id.org/tasteo/HTO_0000162",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000160"
+      "obj" : "https://w3id.org/tasteo/HTO_0000160"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000163",
+      "sub" : "https://w3id.org/tasteo/HTO_0000163",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000140"
+      "obj" : "https://w3id.org/tasteo/HTO_0000140"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000163",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000163",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_16236"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000163",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000163",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_3374"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000164",
+      "sub" : "https://w3id.org/tasteo/HTO_0000164",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000140"
+      "obj" : "https://w3id.org/tasteo/HTO_0000140"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000164",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000164",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_172306"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000164",
-      "pred" : "https://w3id.org/hto/HTO_0000085",
+      "sub" : "https://w3id.org/tasteo/HTO_0000164",
+      "pred" : "https://w3id.org/tasteo/HTO_0000085",
       "obj" : "http://purl.obolibrary.org/obo/CHEBI_4917"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000200",
+      "sub" : "https://w3id.org/tasteo/HTO_0000200",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000210",
+      "sub" : "https://w3id.org/tasteo/HTO_0000210",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000220",
+      "sub" : "https://w3id.org/tasteo/HTO_0000220",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/OBI_0000181"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000222",
+      "sub" : "https://w3id.org/tasteo/HTO_0000222",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000220"
+      "obj" : "https://w3id.org/tasteo/HTO_0000220"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000223",
+      "sub" : "https://w3id.org/tasteo/HTO_0000223",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000220"
+      "obj" : "https://w3id.org/tasteo/HTO_0000220"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000230",
+      "sub" : "https://w3id.org/tasteo/HTO_0000230",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000240",
+      "sub" : "https://w3id.org/tasteo/HTO_0000240",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000300",
+      "sub" : "https://w3id.org/tasteo/HTO_0000300",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000008"
+      "obj" : "https://w3id.org/tasteo/HTO_0000008"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000301",
+      "sub" : "https://w3id.org/tasteo/HTO_0000301",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000008"
+      "obj" : "https://w3id.org/tasteo/HTO_0000008"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000302",
+      "sub" : "https://w3id.org/tasteo/HTO_0000302",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000008"
+      "obj" : "https://w3id.org/tasteo/HTO_0000008"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000303",
+      "sub" : "https://w3id.org/tasteo/HTO_0000303",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000008"
+      "obj" : "https://w3id.org/tasteo/HTO_0000008"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000304",
+      "sub" : "https://w3id.org/tasteo/HTO_0000304",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000008"
+      "obj" : "https://w3id.org/tasteo/HTO_0000008"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000305",
+      "sub" : "https://w3id.org/tasteo/HTO_0000305",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/OBI_0000070"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000306",
+      "sub" : "https://w3id.org/tasteo/HTO_0000306",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000008"
+      "obj" : "https://w3id.org/tasteo/HTO_0000008"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000400",
+      "sub" : "https://w3id.org/tasteo/HTO_0000400",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000440"
+      "obj" : "https://w3id.org/tasteo/HTO_0000440"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000410",
+      "sub" : "https://w3id.org/tasteo/HTO_0000410",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000440"
+      "obj" : "https://w3id.org/tasteo/HTO_0000440"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000411",
+      "sub" : "https://w3id.org/tasteo/HTO_0000411",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000420"
+      "obj" : "https://w3id.org/tasteo/HTO_0000420"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000411",
-      "pred" : "https://w3id.org/hto/HTO_0000087",
-      "obj" : "https://w3id.org/hto/HTO_0000111"
+      "sub" : "https://w3id.org/tasteo/HTO_0000411",
+      "pred" : "https://w3id.org/tasteo/HTO_0000087",
+      "obj" : "https://w3id.org/tasteo/HTO_0000111"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000411",
-      "pred" : "https://w3id.org/hto/HTO_0000088",
-      "obj" : "https://w3id.org/hto/HTO_0000114"
+      "sub" : "https://w3id.org/tasteo/HTO_0000411",
+      "pred" : "https://w3id.org/tasteo/HTO_0000088",
+      "obj" : "https://w3id.org/tasteo/HTO_0000114"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000412",
+      "sub" : "https://w3id.org/tasteo/HTO_0000412",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000420"
+      "obj" : "https://w3id.org/tasteo/HTO_0000420"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000412",
-      "pred" : "https://w3id.org/hto/HTO_0000087",
-      "obj" : "https://w3id.org/hto/HTO_0000111"
+      "sub" : "https://w3id.org/tasteo/HTO_0000412",
+      "pred" : "https://w3id.org/tasteo/HTO_0000087",
+      "obj" : "https://w3id.org/tasteo/HTO_0000111"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000412",
-      "pred" : "https://w3id.org/hto/HTO_0000088",
-      "obj" : "https://w3id.org/hto/HTO_0000134"
+      "sub" : "https://w3id.org/tasteo/HTO_0000412",
+      "pred" : "https://w3id.org/tasteo/HTO_0000088",
+      "obj" : "https://w3id.org/tasteo/HTO_0000134"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000413",
+      "sub" : "https://w3id.org/tasteo/HTO_0000413",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000420"
+      "obj" : "https://w3id.org/tasteo/HTO_0000420"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000413",
-      "pred" : "https://w3id.org/hto/HTO_0000087",
-      "obj" : "https://w3id.org/hto/HTO_0000111"
+      "sub" : "https://w3id.org/tasteo/HTO_0000413",
+      "pred" : "https://w3id.org/tasteo/HTO_0000087",
+      "obj" : "https://w3id.org/tasteo/HTO_0000111"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000413",
-      "pred" : "https://w3id.org/hto/HTO_0000088",
-      "obj" : "https://w3id.org/hto/HTO_0000131"
+      "sub" : "https://w3id.org/tasteo/HTO_0000413",
+      "pred" : "https://w3id.org/tasteo/HTO_0000088",
+      "obj" : "https://w3id.org/tasteo/HTO_0000131"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000414",
+      "sub" : "https://w3id.org/tasteo/HTO_0000414",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000420"
+      "obj" : "https://w3id.org/tasteo/HTO_0000420"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000414",
-      "pred" : "https://w3id.org/hto/HTO_0000087",
-      "obj" : "https://w3id.org/hto/HTO_0000113"
+      "sub" : "https://w3id.org/tasteo/HTO_0000414",
+      "pred" : "https://w3id.org/tasteo/HTO_0000087",
+      "obj" : "https://w3id.org/tasteo/HTO_0000113"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000414",
-      "pred" : "https://w3id.org/hto/HTO_0000088",
-      "obj" : "https://w3id.org/hto/HTO_0000114"
+      "sub" : "https://w3id.org/tasteo/HTO_0000414",
+      "pred" : "https://w3id.org/tasteo/HTO_0000088",
+      "obj" : "https://w3id.org/tasteo/HTO_0000114"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000415",
+      "sub" : "https://w3id.org/tasteo/HTO_0000415",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000420"
+      "obj" : "https://w3id.org/tasteo/HTO_0000420"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000415",
-      "pred" : "https://w3id.org/hto/HTO_0000087",
-      "obj" : "https://w3id.org/hto/HTO_0000111"
+      "sub" : "https://w3id.org/tasteo/HTO_0000415",
+      "pred" : "https://w3id.org/tasteo/HTO_0000087",
+      "obj" : "https://w3id.org/tasteo/HTO_0000111"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000415",
-      "pred" : "https://w3id.org/hto/HTO_0000088",
-      "obj" : "https://w3id.org/hto/HTO_0000112"
+      "sub" : "https://w3id.org/tasteo/HTO_0000415",
+      "pred" : "https://w3id.org/tasteo/HTO_0000088",
+      "obj" : "https://w3id.org/tasteo/HTO_0000112"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000416",
+      "sub" : "https://w3id.org/tasteo/HTO_0000416",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000420"
+      "obj" : "https://w3id.org/tasteo/HTO_0000420"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000416",
-      "pred" : "https://w3id.org/hto/HTO_0000087",
-      "obj" : "https://w3id.org/hto/HTO_0000112"
+      "sub" : "https://w3id.org/tasteo/HTO_0000416",
+      "pred" : "https://w3id.org/tasteo/HTO_0000087",
+      "obj" : "https://w3id.org/tasteo/HTO_0000112"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000416",
-      "pred" : "https://w3id.org/hto/HTO_0000088",
-      "obj" : "https://w3id.org/hto/HTO_0000111"
+      "sub" : "https://w3id.org/tasteo/HTO_0000416",
+      "pred" : "https://w3id.org/tasteo/HTO_0000088",
+      "obj" : "https://w3id.org/tasteo/HTO_0000111"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000417",
+      "sub" : "https://w3id.org/tasteo/HTO_0000417",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000420"
+      "obj" : "https://w3id.org/tasteo/HTO_0000420"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000417",
-      "pred" : "https://w3id.org/hto/HTO_0000087",
-      "obj" : "https://w3id.org/hto/HTO_0000114"
+      "sub" : "https://w3id.org/tasteo/HTO_0000417",
+      "pred" : "https://w3id.org/tasteo/HTO_0000087",
+      "obj" : "https://w3id.org/tasteo/HTO_0000114"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000417",
-      "pred" : "https://w3id.org/hto/HTO_0000088",
-      "obj" : "https://w3id.org/hto/HTO_0000111"
+      "sub" : "https://w3id.org/tasteo/HTO_0000417",
+      "pred" : "https://w3id.org/tasteo/HTO_0000088",
+      "obj" : "https://w3id.org/tasteo/HTO_0000111"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000418",
+      "sub" : "https://w3id.org/tasteo/HTO_0000418",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000420"
+      "obj" : "https://w3id.org/tasteo/HTO_0000420"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000418",
-      "pred" : "https://w3id.org/hto/HTO_0000087",
-      "obj" : "https://w3id.org/hto/HTO_0000131"
+      "sub" : "https://w3id.org/tasteo/HTO_0000418",
+      "pred" : "https://w3id.org/tasteo/HTO_0000087",
+      "obj" : "https://w3id.org/tasteo/HTO_0000131"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000418",
-      "pred" : "https://w3id.org/hto/HTO_0000088",
-      "obj" : "https://w3id.org/hto/HTO_0000111"
+      "sub" : "https://w3id.org/tasteo/HTO_0000418",
+      "pred" : "https://w3id.org/tasteo/HTO_0000088",
+      "obj" : "https://w3id.org/tasteo/HTO_0000111"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000419",
+      "sub" : "https://w3id.org/tasteo/HTO_0000419",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000421"
+      "obj" : "https://w3id.org/tasteo/HTO_0000421"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000419",
-      "pred" : "https://w3id.org/hto/HTO_0000087",
-      "obj" : "https://w3id.org/hto/HTO_0000112"
+      "sub" : "https://w3id.org/tasteo/HTO_0000419",
+      "pred" : "https://w3id.org/tasteo/HTO_0000087",
+      "obj" : "https://w3id.org/tasteo/HTO_0000112"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000419",
-      "pred" : "https://w3id.org/hto/HTO_0000088",
-      "obj" : "https://w3id.org/hto/HTO_0000113"
+      "sub" : "https://w3id.org/tasteo/HTO_0000419",
+      "pred" : "https://w3id.org/tasteo/HTO_0000088",
+      "obj" : "https://w3id.org/tasteo/HTO_0000113"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000420",
+      "sub" : "https://w3id.org/tasteo/HTO_0000420",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000410"
+      "obj" : "https://w3id.org/tasteo/HTO_0000410"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000421",
+      "sub" : "https://w3id.org/tasteo/HTO_0000421",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000410"
+      "obj" : "https://w3id.org/tasteo/HTO_0000410"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000422",
+      "sub" : "https://w3id.org/tasteo/HTO_0000422",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000420"
+      "obj" : "https://w3id.org/tasteo/HTO_0000420"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000422",
-      "pred" : "https://w3id.org/hto/HTO_0000087",
-      "obj" : "https://w3id.org/hto/HTO_0000111"
+      "sub" : "https://w3id.org/tasteo/HTO_0000422",
+      "pred" : "https://w3id.org/tasteo/HTO_0000087",
+      "obj" : "https://w3id.org/tasteo/HTO_0000111"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000422",
-      "pred" : "https://w3id.org/hto/HTO_0000088",
-      "obj" : "https://w3id.org/hto/HTO_0000123"
+      "sub" : "https://w3id.org/tasteo/HTO_0000422",
+      "pred" : "https://w3id.org/tasteo/HTO_0000088",
+      "obj" : "https://w3id.org/tasteo/HTO_0000123"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000423",
+      "sub" : "https://w3id.org/tasteo/HTO_0000423",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000420"
+      "obj" : "https://w3id.org/tasteo/HTO_0000420"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000423",
-      "pred" : "https://w3id.org/hto/HTO_0000087",
-      "obj" : "https://w3id.org/hto/HTO_0000112"
+      "sub" : "https://w3id.org/tasteo/HTO_0000423",
+      "pred" : "https://w3id.org/tasteo/HTO_0000087",
+      "obj" : "https://w3id.org/tasteo/HTO_0000112"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000423",
-      "pred" : "https://w3id.org/hto/HTO_0000088",
-      "obj" : "https://w3id.org/hto/HTO_0000123"
+      "sub" : "https://w3id.org/tasteo/HTO_0000423",
+      "pred" : "https://w3id.org/tasteo/HTO_0000088",
+      "obj" : "https://w3id.org/tasteo/HTO_0000123"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000424",
+      "sub" : "https://w3id.org/tasteo/HTO_0000424",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000420"
+      "obj" : "https://w3id.org/tasteo/HTO_0000420"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000424",
-      "pred" : "https://w3id.org/hto/HTO_0000087",
-      "obj" : "https://w3id.org/hto/HTO_0000113"
+      "sub" : "https://w3id.org/tasteo/HTO_0000424",
+      "pred" : "https://w3id.org/tasteo/HTO_0000087",
+      "obj" : "https://w3id.org/tasteo/HTO_0000113"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000424",
-      "pred" : "https://w3id.org/hto/HTO_0000088",
-      "obj" : "https://w3id.org/hto/HTO_0000123"
+      "sub" : "https://w3id.org/tasteo/HTO_0000424",
+      "pred" : "https://w3id.org/tasteo/HTO_0000088",
+      "obj" : "https://w3id.org/tasteo/HTO_0000123"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000430",
+      "sub" : "https://w3id.org/tasteo/HTO_0000430",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000440"
+      "obj" : "https://w3id.org/tasteo/HTO_0000440"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000431",
+      "sub" : "https://w3id.org/tasteo/HTO_0000431",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000440"
+      "obj" : "https://w3id.org/tasteo/HTO_0000440"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000432",
+      "sub" : "https://w3id.org/tasteo/HTO_0000432",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000440"
+      "obj" : "https://w3id.org/tasteo/HTO_0000440"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000433",
+      "sub" : "https://w3id.org/tasteo/HTO_0000433",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000440"
+      "obj" : "https://w3id.org/tasteo/HTO_0000440"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000434",
+      "sub" : "https://w3id.org/tasteo/HTO_0000434",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000433"
+      "obj" : "https://w3id.org/tasteo/HTO_0000433"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000435",
+      "sub" : "https://w3id.org/tasteo/HTO_0000435",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000433"
+      "obj" : "https://w3id.org/tasteo/HTO_0000433"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000436",
+      "sub" : "https://w3id.org/tasteo/HTO_0000436",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000440"
+      "obj" : "https://w3id.org/tasteo/HTO_0000440"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000437",
+      "sub" : "https://w3id.org/tasteo/HTO_0000437",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000436"
+      "obj" : "https://w3id.org/tasteo/HTO_0000436"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000438",
+      "sub" : "https://w3id.org/tasteo/HTO_0000438",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000436"
+      "obj" : "https://w3id.org/tasteo/HTO_0000436"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000439",
+      "sub" : "https://w3id.org/tasteo/HTO_0000439",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000436"
+      "obj" : "https://w3id.org/tasteo/HTO_0000436"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000440",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
-    }, {
-      "sub" : "https://w3id.org/hto/HTO_0000441",
+      "sub" : "https://w3id.org/tasteo/HTO_0000440",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000500",
+      "sub" : "https://w3id.org/tasteo/HTO_0000441",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
+    }, {
+      "sub" : "https://w3id.org/tasteo/HTO_0000500",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/SO_0000704"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000501",
+      "sub" : "https://w3id.org/tasteo/HTO_0000501",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000500"
+      "obj" : "https://w3id.org/tasteo/HTO_0000500"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000502",
+      "sub" : "https://w3id.org/tasteo/HTO_0000502",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000500"
+      "obj" : "https://w3id.org/tasteo/HTO_0000500"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000503",
+      "sub" : "https://w3id.org/tasteo/HTO_0000503",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000500"
+      "obj" : "https://w3id.org/tasteo/HTO_0000500"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000504",
+      "sub" : "https://w3id.org/tasteo/HTO_0000504",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000500"
+      "obj" : "https://w3id.org/tasteo/HTO_0000500"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000505",
+      "sub" : "https://w3id.org/tasteo/HTO_0000505",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000500"
+      "obj" : "https://w3id.org/tasteo/HTO_0000500"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000506",
+      "sub" : "https://w3id.org/tasteo/HTO_0000506",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/hto/HTO_0000500"
+      "obj" : "https://w3id.org/tasteo/HTO_0000500"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000031",
+      "sub" : "https://w3id.org/tasteo/HTO_0000031",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000028"
+      "obj" : "https://w3id.org/tasteo/HTO_0000028"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000032",
+      "sub" : "https://w3id.org/tasteo/HTO_0000032",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000028"
+      "obj" : "https://w3id.org/tasteo/HTO_0000028"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000033",
+      "sub" : "https://w3id.org/tasteo/HTO_0000033",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000028"
+      "obj" : "https://w3id.org/tasteo/HTO_0000028"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000034",
+      "sub" : "https://w3id.org/tasteo/HTO_0000034",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000028"
+      "obj" : "https://w3id.org/tasteo/HTO_0000028"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000035",
+      "sub" : "https://w3id.org/tasteo/HTO_0000035",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000028"
+      "obj" : "https://w3id.org/tasteo/HTO_0000028"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000037",
+      "sub" : "https://w3id.org/tasteo/HTO_0000037",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000015"
+      "obj" : "https://w3id.org/tasteo/HTO_0000015"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000038",
+      "sub" : "https://w3id.org/tasteo/HTO_0000038",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000015"
+      "obj" : "https://w3id.org/tasteo/HTO_0000015"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000039",
+      "sub" : "https://w3id.org/tasteo/HTO_0000039",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000015"
+      "obj" : "https://w3id.org/tasteo/HTO_0000015"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000201",
+      "sub" : "https://w3id.org/tasteo/HTO_0000201",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000200"
+      "obj" : "https://w3id.org/tasteo/HTO_0000200"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000202",
+      "sub" : "https://w3id.org/tasteo/HTO_0000202",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000200"
+      "obj" : "https://w3id.org/tasteo/HTO_0000200"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000203",
+      "sub" : "https://w3id.org/tasteo/HTO_0000203",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000200"
+      "obj" : "https://w3id.org/tasteo/HTO_0000200"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000204",
+      "sub" : "https://w3id.org/tasteo/HTO_0000204",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000200"
+      "obj" : "https://w3id.org/tasteo/HTO_0000200"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000205",
+      "sub" : "https://w3id.org/tasteo/HTO_0000205",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000200"
+      "obj" : "https://w3id.org/tasteo/HTO_0000200"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000211",
+      "sub" : "https://w3id.org/tasteo/HTO_0000211",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000210"
+      "obj" : "https://w3id.org/tasteo/HTO_0000210"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000212",
+      "sub" : "https://w3id.org/tasteo/HTO_0000212",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000210"
+      "obj" : "https://w3id.org/tasteo/HTO_0000210"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000213",
+      "sub" : "https://w3id.org/tasteo/HTO_0000213",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000210"
+      "obj" : "https://w3id.org/tasteo/HTO_0000210"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000214",
+      "sub" : "https://w3id.org/tasteo/HTO_0000214",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000210"
+      "obj" : "https://w3id.org/tasteo/HTO_0000210"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000221",
+      "sub" : "https://w3id.org/tasteo/HTO_0000221",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000220"
+      "obj" : "https://w3id.org/tasteo/HTO_0000220"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000224",
+      "sub" : "https://w3id.org/tasteo/HTO_0000224",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000222"
+      "obj" : "https://w3id.org/tasteo/HTO_0000222"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000225",
+      "sub" : "https://w3id.org/tasteo/HTO_0000225",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000222"
+      "obj" : "https://w3id.org/tasteo/HTO_0000222"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000226",
+      "sub" : "https://w3id.org/tasteo/HTO_0000226",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000222"
+      "obj" : "https://w3id.org/tasteo/HTO_0000222"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000227",
+      "sub" : "https://w3id.org/tasteo/HTO_0000227",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000223"
+      "obj" : "https://w3id.org/tasteo/HTO_0000223"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000228",
+      "sub" : "https://w3id.org/tasteo/HTO_0000228",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000223"
+      "obj" : "https://w3id.org/tasteo/HTO_0000223"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000229",
+      "sub" : "https://w3id.org/tasteo/HTO_0000229",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000223"
+      "obj" : "https://w3id.org/tasteo/HTO_0000223"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000231",
+      "sub" : "https://w3id.org/tasteo/HTO_0000231",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000230"
+      "obj" : "https://w3id.org/tasteo/HTO_0000230"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000232",
+      "sub" : "https://w3id.org/tasteo/HTO_0000232",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000230"
+      "obj" : "https://w3id.org/tasteo/HTO_0000230"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000241",
+      "sub" : "https://w3id.org/tasteo/HTO_0000241",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000240"
+      "obj" : "https://w3id.org/tasteo/HTO_0000240"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000242",
+      "sub" : "https://w3id.org/tasteo/HTO_0000242",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000240"
+      "obj" : "https://w3id.org/tasteo/HTO_0000240"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000243",
+      "sub" : "https://w3id.org/tasteo/HTO_0000243",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000240"
+      "obj" : "https://w3id.org/tasteo/HTO_0000240"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000244",
+      "sub" : "https://w3id.org/tasteo/HTO_0000244",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000240"
+      "obj" : "https://w3id.org/tasteo/HTO_0000240"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000245",
+      "sub" : "https://w3id.org/tasteo/HTO_0000245",
       "pred" : "type",
-      "obj" : "https://w3id.org/hto/HTO_0000240"
+      "obj" : "https://w3id.org/tasteo/HTO_0000240"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000037",
-      "pred" : "https://w3id.org/hto/HTO_0000600",
-      "obj" : "https://w3id.org/hto/HTO_0000031"
+      "sub" : "https://w3id.org/tasteo/HTO_0000037",
+      "pred" : "https://w3id.org/tasteo/HTO_0000600",
+      "obj" : "https://w3id.org/tasteo/HTO_0000031"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000038",
-      "pred" : "https://w3id.org/hto/HTO_0000600",
-      "obj" : "https://w3id.org/hto/HTO_0000031"
+      "sub" : "https://w3id.org/tasteo/HTO_0000038",
+      "pred" : "https://w3id.org/tasteo/HTO_0000600",
+      "obj" : "https://w3id.org/tasteo/HTO_0000031"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000038",
-      "pred" : "https://w3id.org/hto/HTO_0000600",
-      "obj" : "https://w3id.org/hto/HTO_0000032"
+      "sub" : "https://w3id.org/tasteo/HTO_0000038",
+      "pred" : "https://w3id.org/tasteo/HTO_0000600",
+      "obj" : "https://w3id.org/tasteo/HTO_0000032"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000039",
-      "pred" : "https://w3id.org/hto/HTO_0000600",
-      "obj" : "https://w3id.org/hto/HTO_0000032"
+      "sub" : "https://w3id.org/tasteo/HTO_0000039",
+      "pred" : "https://w3id.org/tasteo/HTO_0000600",
+      "obj" : "https://w3id.org/tasteo/HTO_0000032"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000224",
-      "pred" : "https://w3id.org/hto/HTO_0000097",
-      "obj" : "https://w3id.org/hto/HTO_0000037"
+      "sub" : "https://w3id.org/tasteo/HTO_0000224",
+      "pred" : "https://w3id.org/tasteo/HTO_0000097",
+      "obj" : "https://w3id.org/tasteo/HTO_0000037"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000225",
-      "pred" : "https://w3id.org/hto/HTO_0000097",
-      "obj" : "https://w3id.org/hto/HTO_0000038"
+      "sub" : "https://w3id.org/tasteo/HTO_0000225",
+      "pred" : "https://w3id.org/tasteo/HTO_0000097",
+      "obj" : "https://w3id.org/tasteo/HTO_0000038"
     }, {
-      "sub" : "https://w3id.org/hto/HTO_0000226",
-      "pred" : "https://w3id.org/hto/HTO_0000097",
-      "obj" : "https://w3id.org/hto/HTO_0000039"
+      "sub" : "https://w3id.org/tasteo/HTO_0000226",
+      "pred" : "https://w3id.org/tasteo/HTO_0000097",
+      "obj" : "https://w3id.org/tasteo/HTO_0000039"
     } ],
     "domainRangeAxioms" : [ {
-      "predicateId" : "https://w3id.org/hto/HTO_0000050",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000001" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000050",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000001" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000051",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000001" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000003" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000051",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000001" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000003" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000052",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000005" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000100" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000052",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000005" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000100" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000053",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000005" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000006" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000053",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000005" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000006" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000054",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000026" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000008" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000054",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000026" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000008" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000055",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000001" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000007" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000055",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000001" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000007" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000056",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000001" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000017" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000056",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000001" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000017" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000059",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000003" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000059",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000003" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000060",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000003" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000060",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000003" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000061",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000100" ],
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000061",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000100" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/GO_0008150" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000062",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000100" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000062",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000100" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000063",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000001" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000005" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000063",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000001" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000005" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000064",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000011" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000015" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000064",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000011" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000015" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000066",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000009" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000100" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000066",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000009" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000100" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000081",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000400" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000100" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000081",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000400" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000100" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000082",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000440" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000200" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000082",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000440" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000200" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000083",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000400" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000210" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000083",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000400" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000210" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000084",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000400" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000220" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000084",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000400" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000220" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000085",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000100" ],
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000085",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000100" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/CHEBI_24431" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000087",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000410" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000100" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000087",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000410" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000100" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000088",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000410" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000100" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000088",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000410" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000100" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000090",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000410" ],
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000090",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000410" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/CHEBI_24431" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000091",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000400" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000410" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000091",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000400" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000410" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000094",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000440" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000240" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000094",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000440" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000240" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000097",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000222" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000015" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000097",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000222" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000015" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000600",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000015" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000028" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000600",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000015" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000028" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000602",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000440" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000100" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000602",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000440" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000100" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000603",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000431" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000603",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000431" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000604",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000430" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000220" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000604",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000430" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000220" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000607",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000440" ],
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000607",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000440" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/UO_0000000" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000609",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000433" ],
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000609",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000433" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/SO_0000704" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000613",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000027" ],
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000613",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000027" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/SO_0000704" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000614",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000436" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000220" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000614",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000436" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000220" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000615",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000436" ],
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000441" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000615",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000436" ],
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000441" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000625",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000438" ],
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000625",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000438" ],
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/CHEBI_24431" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000627",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000439" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000627",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000439" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000629",
-      "domainClassIds" : [ "https://w3id.org/hto/HTO_0000438" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000629",
+      "domainClassIds" : [ "https://w3id.org/tasteo/HTO_0000438" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000057",
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000011" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000057",
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000011" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000058",
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000016" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000058",
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000016" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000065",
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000015" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000065",
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000015" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000080",
-      "rangeClassIds" : [ "https://w3id.org/hto/HTO_0000400" ]
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000080",
+      "rangeClassIds" : [ "https://w3id.org/tasteo/HTO_0000400" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000086",
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000086",
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/CHEBI_24431" ]
     }, {
-      "predicateId" : "https://w3id.org/hto/HTO_0000601",
+      "predicateId" : "https://w3id.org/tasteo/HTO_0000601",
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/CHEBI_24431" ]
     } ]
   } ]

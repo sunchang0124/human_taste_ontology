@@ -62,7 +62,7 @@ def main(out: pathlib.Path = KG / "void.ttl") -> int:
         for lic in lics:
             v.add((ds, DCTERMS.license, lic))
         v.add((ds, VOID.dataDump, URIRef(RAW_URL + name)))
-        v.add((ds, VOID.vocabulary, URIRef("https://w3id.org/hto/hto.owl")))
+        v.add((ds, VOID.vocabulary, URIRef("https://w3id.org/tasteo/hto.owl")))
         v.add((ds, VOID.triples, Literal(len(d), datatype=XSD.integer)))
         v.add((ds, VOID.entities, Literal(len(set(d.subjects())), datatype=XSD.integer)))
         v.add((ds, VOID.classes, Literal(len(set(d.objects(None, RDF.type))), datatype=XSD.integer)))

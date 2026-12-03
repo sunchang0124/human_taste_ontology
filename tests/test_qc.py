@@ -1,7 +1,7 @@
 import pathlib, subprocess, sys, rdflib
 from rdflib.namespace import OWL, RDF
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "https://w3id.org/hto/HTO_"
+HTO = "https://w3id.org/tasteo/HTO_"
 
 def test_no_class_individual_punning():
     """Review focus 5. No IRI in the release is both a class and an individual."""
@@ -25,7 +25,7 @@ def test_perception_metrics_count_the_studies_and_countries_in_the_graph():
     import re, rdflib
     text = (ROOT / "docs" / "qa" / "metrics.md").read_text()
     g = rdflib.Graph(); g.parse(ROOT / "kg" / "perception.ttl", format="turtle")
-    studies = set(g.objects(None, rdflib.URIRef("https://w3id.org/hto/HTO_0000615")))
+    studies = set(g.objects(None, rdflib.URIRef("https://w3id.org/tasteo/HTO_0000615")))
     assert len(studies) > 0
     assert f"|   with at least one claim in the graph | {len(studies)} |" in text
     m = re.search(r"\| countries \| (\d+) \(", text)

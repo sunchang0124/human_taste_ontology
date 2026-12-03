@@ -2,7 +2,7 @@ import json, pathlib, sys, rdflib
 from rdflib.namespace import RDF
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts")); sys.path.insert(0, str(ROOT / "scripts" / "kg"))
-HTO = "https://w3id.org/hto/HTO_"; PROV = rdflib.Namespace("http://www.w3.org/ns/prov#")
+HTO = "https://w3id.org/tasteo/HTO_"; PROV = rdflib.Namespace("http://www.w3.org/ns/prov#")
 def T(l): return rdflib.URIRef(HTO + l)
 
 def activities_json(tmp_path, acts):
@@ -28,25 +28,25 @@ def run(tmp_path, acts, ids=None):
 
 def test_ec50_row_is_an_activation_claim_with_pchembl_potency(tmp_path):
     n, g = run(tmp_path, [act()])
-    c = rdflib.URIRef("https://w3id.org/hto/data/claim/chembl/1"); assert n == 1
+    c = rdflib.URIRef("https://w3id.org/tasteo/data/claim/chembl/1"); assert n == 1
     assert (c, RDF.type, T("0000434")) in g
     assert (c, T("0000609"), rdflib.URIRef("https://identifiers.org/hgnc/9584")) in g
     assert (c, T("0000611"), rdflib.Literal("4.82", datatype=rdflib.XSD.decimal)) in g
     assert (c, T("0000612"), rdflib.Literal("pEC50")) in g
     assert (c, T("0000601"), rdflib.URIRef("https://identifiers.org/chembl.compound:CHEMBL4524588")) in g
     assert (c, PROV.wasDerivedFrom, rdflib.URIRef("https://www.ebi.ac.uk/chembl/document_report_card/CHEMBL4419120")) in g
-    assert (c, PROV.wasAttributedTo, rdflib.URIRef("https://w3id.org/hto/data/agent/chembl")) in g
+    assert (c, PROV.wasAttributedTo, rdflib.URIRef("https://w3id.org/tasteo/data/agent/chembl")) in g
 
 def test_ic50_row_is_inhibition_and_pubmed_document_adds_pmid(tmp_path):
     _, g = run(tmp_path, [act(activity_id=2, standard_type="IC50", document_chembl_id="CHEMBL1148466")])
-    c = rdflib.URIRef("https://w3id.org/hto/data/claim/chembl/2")
+    c = rdflib.URIRef("https://w3id.org/tasteo/data/claim/chembl/2")
     assert (c, RDF.type, T("0000435")) in g and (c, T("0000612"), rdflib.Literal("pIC50")) in g
     assert (c, PROV.wasDerivedFrom, rdflib.URIRef("https://identifiers.org/pubmed:20605094")) in g
 
 def test_bounded_relation_marks_potency_type(tmp_path):
     """Review focus 5."""
     _, g = run(tmp_path, [act(activity_id=3, standard_relation=">")])
-    assert (rdflib.URIRef("https://w3id.org/hto/data/claim/chembl/3"), T("0000612"), rdflib.Literal("pEC50 (bound)")) in g
+    assert (rdflib.URIRef("https://w3id.org/tasteo/data/claim/chembl/3"), T("0000612"), rdflib.Literal("pEC50 (bound)")) in g
 
 def test_resolved_molecule_uses_the_chebi_node(tmp_path):
     ids = {"chembl:CHEMBL4524588": {"key": "chembl:CHEMBL4524588", "cid": "2723593", "chebi": "CHEBI:188350"}}

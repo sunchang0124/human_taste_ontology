@@ -2,7 +2,7 @@ import csv, pathlib, subprocess, sys, rdflib
 from rdflib.namespace import RDF, RDFS
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts")); sys.path.insert(0, str(ROOT / "scripts" / "kg"))
-HTO = "https://w3id.org/hto/HTO_"
+HTO = "https://w3id.org/tasteo/HTO_"
 PROV = rdflib.Namespace("http://www.w3.org/ns/prov#")
 def T(l): return rdflib.URIRef(HTO + l)
 HGNC = "https://identifiers.org/hgnc/"
@@ -56,7 +56,7 @@ def convert(tmp_path, rows, ids_text=None):
 
 def test_agonist_row_becomes_an_activation_claim_with_potency(tmp_path):
     r, g = convert(tmp_path, [row()]); assert r.returncode == 0, r.stderr
-    c = rdflib.URIRef("https://w3id.org/hto/data/claim/gtopdb/12496/682/1")
+    c = rdflib.URIRef("https://w3id.org/tasteo/data/claim/gtopdb/12496/682/1")
     assert (c, RDF.type, T("0000434")) in g
     assert (c, T("0000601"), rdflib.URIRef("http://purl.obolibrary.org/obo/CHEBI_46261")) in g
     assert (c, T("0000609"), rdflib.URIRef(HGNC + "9584")) in g
@@ -65,18 +65,18 @@ def test_agonist_row_becomes_an_activation_claim_with_potency(tmp_path):
     assert (c, T("0000612"), rdflib.Literal("pEC50")) in g
     assert (c, T("0000094"), T("0000245")) in g
     assert (c, PROV.wasDerivedFrom, rdflib.URIRef("https://identifiers.org/pubmed:15723792")) in g
-    assert (c, PROV.wasAttributedTo, rdflib.URIRef("https://w3id.org/hto/data/agent/gtopdb")) in g
+    assert (c, PROV.wasAttributedTo, rdflib.URIRef("https://w3id.org/tasteo/data/agent/gtopdb")) in g
     assert "2026.3.1" in str(next(g.objects(c, T("0000093"))))
 
 def test_multi_pmid_row_derives_from_each(tmp_path):
     """Review focus 3."""
     _, g = convert(tmp_path, [row(**{"PubMed ID": "15603956|20605094"})])
-    c = rdflib.URIRef("https://w3id.org/hto/data/claim/gtopdb/12496/682/1")
+    c = rdflib.URIRef("https://w3id.org/tasteo/data/claim/gtopdb/12496/682/1")
     assert {str(o) for o in g.objects(c, PROV.wasDerivedFrom)} >= {"https://identifiers.org/pubmed:15603956", "https://identifiers.org/pubmed:20605094"}
 
 def test_row_without_pmid_derives_from_gtopdb_page(tmp_path):
     _, g = convert(tmp_path, [row(**{"PubMed ID": ""})])
-    c = rdflib.URIRef("https://w3id.org/hto/data/claim/gtopdb/12496/682/1")
+    c = rdflib.URIRef("https://w3id.org/tasteo/data/claim/gtopdb/12496/682/1")
     assert (c, PROV.wasDerivedFrom, rdflib.URIRef("https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=12496")) in g
 
 def test_inhibitor_without_median_uses_high_low_mean_and_two_rows_get_two_claims(tmp_path):
@@ -85,7 +85,7 @@ def test_inhibitor_without_median_uses_high_low_mean_and_two_rows_get_two_claims
             row(**{"Target Gene Symbol": "CA4", "Target ID": "2599", "Ligand ID": "6792", "Ligand": "acetazolamide", "Type": "Inhibitor",
                    "Affinity Units": "-", "Affinity Median": ""})]
     r, g = convert(tmp_path, rows); assert r.returncode == 0, r.stderr
-    c1 = rdflib.URIRef("https://w3id.org/hto/data/claim/gtopdb/6792/2599/1"); c2 = rdflib.URIRef("https://w3id.org/hto/data/claim/gtopdb/6792/2599/2")
+    c1 = rdflib.URIRef("https://w3id.org/tasteo/data/claim/gtopdb/6792/2599/1"); c2 = rdflib.URIRef("https://w3id.org/tasteo/data/claim/gtopdb/6792/2599/2")
     assert (c1, RDF.type, T("0000435")) in g and (c2, RDF.type, T("0000435")) in g
     assert (c1, T("0000611"), rdflib.Literal("7.35", datatype=rdflib.XSD.decimal)) in g
     assert (c2, T("0000611"), None) not in g and (c2, T("0000612"), None) not in g
@@ -110,25 +110,25 @@ def test_html_markup_in_gtopdb_names_is_stripped_from_labels(tmp_path):
 
 def test_allosteric_modulator_keeps_the_source_direction_word(tmp_path):
     r, g = convert(tmp_path, [row(Type="Allosteric modulator", Action="Positive")]); assert r.returncode == 0, r.stderr
-    c = rdflib.URIRef("https://w3id.org/hto/data/claim/gtopdb/12496/682/1")
+    c = rdflib.URIRef("https://w3id.org/tasteo/data/claim/gtopdb/12496/682/1")
     assert (c, RDF.type, T("0000433")) in g
     assert (c, T("0000610"), rdflib.Literal("allosteric modulator (positive)")) in g
 
 def test_partial_agonist_action_is_kept_next_to_the_type(tmp_path):
     _, g = convert(tmp_path, [row(Type="Agonist", Action="Partial agonist")])
-    c = rdflib.URIRef("https://w3id.org/hto/data/claim/gtopdb/12496/682/1")
+    c = rdflib.URIRef("https://w3id.org/tasteo/data/claim/gtopdb/12496/682/1")
     assert (c, RDF.type, T("0000434")) in g and (c, T("0000610"), rdflib.Literal("agonist (partial agonist)")) in g
 
 def test_gtopdb_inequality_relation_marks_the_potency_as_a_bound(tmp_path):
     """Review focus 5 holds for GtoPdb too: 'compound 5a' at CA4 has relation '>'."""
     _, g = convert(tmp_path, [row(**{"Target Gene Symbol": "CA4", "Target ID": "2599", "Affinity Units": "pKi",
                                      "Affinity Median": "5.0", "Original Affinity Relation": ">"})])
-    c = rdflib.URIRef("https://w3id.org/hto/data/claim/gtopdb/12496/2599/1")
+    c = rdflib.URIRef("https://w3id.org/tasteo/data/claim/gtopdb/12496/2599/1")
     assert (c, T("0000612"), rdflib.Literal("pKi (bound)")) in g
 
 def test_gtopdb_range_midpoint_is_labelled_as_such(tmp_path):
     _, g = convert(tmp_path, [row(**{"Affinity Units": "pKi", "Affinity Median": "", "Affinity High": "4.4", "Affinity Low": "2.6"})])
-    c = rdflib.URIRef("https://w3id.org/hto/data/claim/gtopdb/12496/682/1")
+    c = rdflib.URIRef("https://w3id.org/tasteo/data/claim/gtopdb/12496/682/1")
     assert (c, T("0000611"), rdflib.Literal("3.50", datatype=rdflib.XSD.decimal)) in g
     assert (c, T("0000612"), rdflib.Literal("pKi (midpoint of range 2.6–4.4)")) in g
 
@@ -140,7 +140,7 @@ def test_cid_zero_ligand_gets_no_pubchem_xref(tmp_path):
     subprocess.run([sys.executable, "scripts/kg/receptors2rdf.py", "--gtopdb", str(inter), "--gtopdb-ligands", str(lig),
                     "--ids", str(ids), "--out", str(out)], cwd=ROOT, capture_output=True, text=True)
     g = rdflib.Graph(); g.parse(out, format="turtle")
-    node = rdflib.URIRef("https://w3id.org/hto/data/compound/gtopdb/707")
+    node = rdflib.URIRef("https://w3id.org/tasteo/data/compound/gtopdb/707")
     assert (node, RDFS.label, rdflib.Literal("Ca2+")) in g
     assert (node, rdflib.URIRef("http://www.geneontology.org/formats/oboInOwl#hasDbXref"), rdflib.Literal("PubChem:0")) not in g
 

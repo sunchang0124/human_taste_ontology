@@ -6,7 +6,7 @@ from rdflib.namespace import RDF, RDFS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-HTO = "https://w3id.org/hto/HTO_"
+HTO = "https://w3id.org/tasteo/HTO_"
 
 HEADER = ("food_id,food_label,quality,level,phase,taster_group,"
           "source_type,source,explained_by\n")

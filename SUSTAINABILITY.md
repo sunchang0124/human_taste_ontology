@@ -12,7 +12,7 @@ released file from the committed sources with `make test`.
 
 ## Where the resource lives
 
-- **Identifiers:** `https://w3id.org/hto/`, a permanent-identifier service
+- **Identifiers:** `https://w3id.org/tasteo/`, a permanent-identifier service
   independent of the hosting. If the repository moves, only the redirect rules
   in the w3id.org repository change; the IRIs stay the same.
 - **Source and releases:** GitHub, one Git tag per release.

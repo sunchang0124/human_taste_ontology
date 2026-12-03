@@ -14,8 +14,8 @@ import argparse, csv, pathlib, sys
 from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef, XSD
 
 OBO = Namespace("http://purl.obolibrary.org/obo/")
-EX = Namespace("https://w3id.org/hto/data/")
-HTO_NS = "https://w3id.org/hto/HTO_"
+EX = Namespace("https://w3id.org/tasteo/data/")
+HTO_NS = "https://w3id.org/tasteo/HTO_"
 HTO = {n: URIRef(HTO_NS + n) for n in (
     "0000001", "0000003", "0000005", "0000006", "0000007", "0000011", "0000012",
     "0000013", "0000014", "0000017", "0000021", "0000022", "0000023", "0000050",

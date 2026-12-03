@@ -3,7 +3,7 @@ their properties, and the category intensity scale."""
 import pathlib, pytest, rdflib
 from rdflib.namespace import OWL, RDF, RDFS, XSD
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "https://w3id.org/hto/HTO_"; OBO = "http://purl.obolibrary.org/obo/"
+HTO = "https://w3id.org/tasteo/HTO_"; OBO = "http://purl.obolibrary.org/obo/"
 def T(l): return rdflib.URIRef(HTO + l)
 
 @pytest.fixture(scope="module")

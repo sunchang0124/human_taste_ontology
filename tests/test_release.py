@@ -10,7 +10,7 @@ def test_citation_cff_is_valid_and_names_version_and_licences():
     text = (ROOT / "CITATION.cff").read_text()
     for needle in ("cff-version: 1.2.0", 'version: "2.0.0"', 'date-released: "2026-12-01"',
                    "CC-BY-4.0", "MIT ", "CC-BY-SA-4.0", "orcid: \"https://orcid.org/0000-0001-8325-8848\"",
-                   f"repository-code: \"https://github.com/{REPO}\"", "url: \"https://w3id.org/hto/\""):
+                   f"repository-code: \"https://github.com/{REPO}\"", "url: \"https://w3id.org/tasteo/\""):
         assert needle in text, needle
     assert not re.search(r"^\t", text, re.M), "tabs are not valid YAML indentation"
     assert text.startswith("# ") or text.startswith("cff-version")
@@ -96,7 +96,7 @@ def test_instance_iris_of_each_graph_redirect_to_the_file_that_holds_them():
     for f in sorted((ROOT / "kg").glob("*.ttl")):
         if f.name == "void.ttl":
             continue
-        kinds = set(_re.findall(r"<https://w3id\.org/hto/(data/[a-z]+/[a-z0-9]+[^>\s]*)>", f.read_text()))
+        kinds = set(_re.findall(r"<https://w3id\.org/tasteo/(data/[a-z]+/[a-z0-9]+[^>\s]*)>", f.read_text()))
         seen = {}
         for k in sorted(kinds):
             seen.setdefault("/".join(k.split("/")[:2]) + "/" + _re.match(r"[a-z]+", k.split("/")[2]).group(0), k)

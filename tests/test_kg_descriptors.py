@@ -44,12 +44,12 @@ def test_common_compound_node_policy():
            "chemtastes:0003": {"cid": "", "chebi": ""}}
     assert str(compound_node("chemtastes:0001", ids)) == "http://purl.obolibrary.org/obo/CHEBI_5660"
     assert str(compound_node("chemtastes:0002", ids)) == PUBCHEM + "126862"
-    assert str(compound_node("chemtastes:0003", ids)) == "https://w3id.org/hto/data/compound/chemtastes/0003"
+    assert str(compound_node("chemtastes:0003", ids)) == "https://w3id.org/tasteo/data/compound/chemtastes/0003"
     assert str(compound_node("gtopdb:12496", {}, fallback_cid="4813")) == PUBCHEM + "4813"
 
 def test_pubchem_cid_zero_means_no_cid():
     """GtoPdb writes PubChem CID 0 for ligands PubChem does not hold (ions,
     peptides, nanobodies); 0 is not a compound and must not become one node."""
     from kg_common import compound_node
-    assert str(compound_node("gtopdb:707", {}, fallback_cid="0")) == "https://w3id.org/hto/data/compound/gtopdb/707"
-    assert str(compound_node("gtopdb:707", {"gtopdb:707": {"cid": "0", "chebi": ""}})) == "https://w3id.org/hto/data/compound/gtopdb/707"
+    assert str(compound_node("gtopdb:707", {}, fallback_cid="0")) == "https://w3id.org/tasteo/data/compound/gtopdb/707"
+    assert str(compound_node("gtopdb:707", {"gtopdb:707": {"cid": "0", "chebi": ""}})) == "https://w3id.org/tasteo/data/compound/gtopdb/707"

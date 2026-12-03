@@ -13,7 +13,7 @@ def test_widoco_index_names_every_hto_class():
     g = rdflib.Graph(); g.parse(ROOT / "hto.owl")
     missing = []
     for c in g.subjects(RDF.type, OWL.Class):
-        if str(c).startswith("https://w3id.org/hto/HTO_"):
+        if str(c).startswith("https://w3id.org/tasteo/HTO_"):
             if f'id="{str(c).rsplit("/", 1)[1]}"' not in html:
                 missing.append(str(c))
             label = str(g.value(c, RDFS.label))
@@ -23,7 +23,7 @@ def test_widoco_index_names_every_hto_class():
 
 def test_widoco_documents_the_current_version():
     html = (DOCS / "widoco" / "index-en.html").read_text()
-    assert "https://w3id.org/hto/2026-12-01/hto.owl" in html
+    assert "https://w3id.org/tasteo/2026-12-01/hto.owl" in html
 
 
 def test_landing_page_links_resolve_locally():
@@ -39,7 +39,7 @@ def test_landing_page_links_resolve_locally():
             path = DOCS / link.split("#")[0]
         assert path.exists(), link
     for needle in ("widoco/index-en.html", "kg/README.md", "qa/metrics.md", "queries", "figures/schema.svg",
-                   "https://w3id.org/hto/", "CC BY 4.0"):
+                   "https://w3id.org/tasteo/", "CC BY 4.0"):
         assert needle in html, needle
     assert (DOCS / ".nojekyll").exists()
 

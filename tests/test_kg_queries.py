@@ -57,12 +57,12 @@ def test_metrics_report_kg_rows():
 def test_void_names_source_versions_and_the_odbl_licence_and_is_date_stable():
     g = rdflib.Graph(); g.parse(ROOT / "kg" / "void.ttl", format="turtle")
     dct = rdflib.Namespace("http://purl.org/dc/terms/")
-    receptors = rdflib.URIRef("https://w3id.org/hto/data/dataset/tastant-receptors")
+    receptors = rdflib.URIRef("https://w3id.org/tasteo/data/dataset/tastant-receptors")
     lic = {str(o) for o in g.objects(receptors, dct.license)}
     assert "https://opendatacommons.org/licenses/odbl/1-0/" in lic and "https://creativecommons.org/licenses/by-sa/4.0/" in lic
     text = " ".join(str(o) for o in g.objects(receptors, dct.description))
     assert "2026.3.1" in text and "ChEMBL_37" in text
-    chem = rdflib.URIRef("https://w3id.org/hto/data/dataset/tastant-chemtastes")
+    chem = rdflib.URIRef("https://w3id.org/tasteo/data/dataset/tastant-chemtastes")
     assert str(g.value(chem, dct.modified)) == "2026-11-02"   # the retrieval date from SOURCES.tsv, not today
 
 
@@ -74,7 +74,7 @@ def test_cq21_joins_receptor_activation_to_group_results_by_diplotype():
     rows = _rows("cq21"); assert rows
     compounds = {str(r.compound) for r in rows}
     assert compounds <= {"http://purl.obolibrary.org/obo/CHEBI_8502", "http://purl.obolibrary.org/obo/CHEBI_46261"}
-    g = kg_graph(); hto = "https://w3id.org/hto/HTO_"
+    g = kg_graph(); hto = "https://w3id.org/tasteo/HTO_"
     for r in rows:
         assert (r.group, rdflib.RDF.type, rdflib.URIRef(hto + "0000222")) in g, r.group
         assert r.value is not None and r.unit and r.locator and r.diplotype
@@ -86,7 +86,7 @@ def test_cq22_pairs_each_mixture_rating_with_its_baseline():
         assert r.alone is not None and r.mixed is not None and r.condition and r.locator
     # Junge 2020: sucrose sweetness 6.32 alone, 4.53 with citric acid
     assert any(float(r.alone) == 6.32 and float(r.mixed) == 4.53 for r in rows)
-    mixtures = set(kg_graph().subjects(rdflib.URIRef("https://w3id.org/hto/HTO_0000629"), None))
+    mixtures = set(kg_graph().subjects(rdflib.URIRef("https://w3id.org/tasteo/HTO_0000629"), None))
     assert len(rows) == len(mixtures)          # every mixture row finds exactly one baseline
 
 def test_cq23_lists_taster_status_distributions_with_country():
@@ -103,7 +103,7 @@ def test_cq24_returns_sucrose_detection_thresholds_in_concentration_units_only()
 def test_void_describes_the_perception_graph_as_cc_by_and_is_date_stable():
     g = rdflib.Graph(); g.parse(ROOT / "kg" / "void.ttl", format="turtle")
     void = rdflib.Namespace("http://rdfs.org/ns/void#"); dct = rdflib.Namespace("http://purl.org/dc/terms/")
-    ds = rdflib.URIRef("https://w3id.org/hto/data/dataset/perception")
+    ds = rdflib.URIRef("https://w3id.org/tasteo/data/dataset/perception")
     assert {str(o) for o in g.objects(ds, dct.license)} == {"https://creativecommons.org/licenses/by/4.0/"}
     assert int(g.value(ds, void.triples)) > 1000
     sys.path.insert(0, str(ROOT / "scripts" / "kg"))

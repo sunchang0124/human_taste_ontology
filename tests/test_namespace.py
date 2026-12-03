@@ -1,4 +1,4 @@
-"""HTO terms live under https://w3id.org/hto/ ; imported terms keep their own IRIs."""
+"""HTO terms live under https://w3id.org/tasteo/ ; imported terms keep their own IRIs."""
 import pathlib, sys
 import rdflib
 from rdflib.namespace import OWL, RDF
@@ -30,9 +30,9 @@ def test_no_obo_hto_iri_remains_anywhere():
 
 def test_ontology_and_version_iri():
     g = rdflib.Graph(); g.parse(ROOT / "hto.owl")
-    onto = rdflib.URIRef("https://w3id.org/hto/hto.owl")
+    onto = rdflib.URIRef("https://w3id.org/tasteo/hto.owl")
     assert (onto, RDF.type, OWL.Ontology) in g
-    assert (onto, OWL.versionIRI, rdflib.URIRef("https://w3id.org/hto/2026-12-01/hto.owl")) in g
+    assert (onto, OWL.versionIRI, rdflib.URIRef("https://w3id.org/tasteo/2026-12-01/hto.owl")) in g
 
 
 def test_imported_terms_keep_their_iris():
@@ -43,25 +43,25 @@ def test_imported_terms_keep_their_iris():
 
 def test_curie_hto_still_expands():
     import hto_common
-    assert hto_common.HTO_NS == "https://w3id.org/hto/HTO_"
-    assert str(hto_common.curie_to_iri("HTO:0000111")) == "https://w3id.org/hto/HTO_0000111"
-    assert str(hto_common.hto("0000111")) == "https://w3id.org/hto/HTO_0000111"
+    assert hto_common.HTO_NS == "https://w3id.org/tasteo/HTO_"
+    assert str(hto_common.curie_to_iri("HTO:0000111")) == "https://w3id.org/tasteo/HTO_0000111"
+    assert str(hto_common.hto("0000111")) == "https://w3id.org/tasteo/HTO_0000111"
     assert str(hto_common.curie_to_iri("PATO:0001241")) == "http://purl.obolibrary.org/obo/PATO_0001241"
 
 
 def test_obo_file_keeps_short_hto_ids():
     text = (ROOT / "hto.obo").read_text()
     assert "\nid: HTO:0000111\n" in text
-    assert "idspace: HTO https://w3id.org/hto/HTO_" in text
+    assert "idspace: HTO https://w3id.org/tasteo/HTO_" in text
 
 
 def test_ontology_header_carries_the_metadata_a_fair_checker_reads():
     g = rdflib.Graph(); g.parse(ROOT / "hto.owl")
-    onto = rdflib.URIRef("https://w3id.org/hto/hto.owl")
+    onto = rdflib.URIRef("https://w3id.org/tasteo/hto.owl")
     DCT = rdflib.Namespace("http://purl.org/dc/terms/")
     VANN = rdflib.Namespace("http://purl.org/vocab/vann/")
     assert g.value(onto, DCT.license) == rdflib.URIRef("https://creativecommons.org/licenses/by/4.0/")
-    assert str(g.value(onto, VANN.preferredNamespaceUri)) == "https://w3id.org/hto/"
+    assert str(g.value(onto, VANN.preferredNamespaceUri)) == "https://w3id.org/tasteo/"
     assert str(g.value(onto, VANN.preferredNamespacePrefix)) == "hto"
     assert str(g.value(onto, OWL.versionInfo)) == "2.0.0"
     assert str(g.value(onto, DCT.created)) == "2026-09-17"
@@ -70,4 +70,4 @@ def test_ontology_header_carries_the_metadata_a_fair_checker_reads():
     assert g.value(onto, DCT.creator) == rdflib.URIRef("https://orcid.org/0000-0001-8325-8848")
     assert "Human Taste Ontology" in str(g.value(onto, DCT.title))
     assert g.value(onto, DCT.description) is not None
-    assert "https://w3id.org/hto/" in str(g.value(onto, DCT.bibliographicCitation))
+    assert "https://w3id.org/tasteo/" in str(g.value(onto, DCT.bibliographicCitation))

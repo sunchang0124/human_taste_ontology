@@ -3,7 +3,7 @@
   "upload_type": "dataset",
   "version": "2.0.0",
   "publication_date": "2026-12-01",
-  "description": "<p>An ontology of human taste perception with two knowledge graphs. The ontology defines taste qualities, tasting events, rating scales, taster status, receptor genes, interaction rules and graded evidence. The tastant graph records which compound has which taste and which receptor it activates or inhibits. The perception graph records thresholds, intensity ratings and taster-status counts printed in published human studies, each traceable to the printed number.</p><p>Term IRIs: https://w3id.org/hto/HTO_nnnnnnn. Source repository: https://github.com/sunchang0124/human_taste_ontology</p>",
+  "description": "<p>An ontology of human taste perception with two knowledge graphs. The ontology defines taste qualities, tasting events, rating scales, taster status, receptor genes, interaction rules and graded evidence. The tastant graph records which compound has which taste and which receptor it activates or inhibits. The perception graph records thresholds, intensity ratings and taster-status counts printed in published human studies, each traceable to the printed number.</p><p>Term IRIs: https://w3id.org/tasteo/HTO_nnnnnnn. Source repository: https://github.com/sunchang0124/human_taste_ontology</p>",
   "creators": [
     {
       "name": "Sun, Chang",
@@ -19,7 +19,7 @@
     {"identifier": "10.5281/zenodo.15051366", "relation": "isDerivedFrom", "resource_type": "dataset"},
     {"identifier": "https://www.guidetopharmacology.org/", "relation": "isDerivedFrom", "resource_type": "dataset"},
     {"identifier": "https://www.ebi.ac.uk/chembl/", "relation": "isDerivedFrom", "resource_type": "dataset"},
-    {"identifier": "https://w3id.org/hto/", "relation": "isIdenticalTo", "resource_type": "dataset"},
+    {"identifier": "https://w3id.org/tasteo/", "relation": "isIdenticalTo", "resource_type": "dataset"},
     {"identifier": "https://github.com/sunchang0124/human_taste_ontology", "relation": "isSupplementTo", "resource_type": "software"}
   ]
 }

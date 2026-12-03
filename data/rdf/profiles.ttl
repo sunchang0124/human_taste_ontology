@@ -1,61 +1,61 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix ns1: <https://w3id.org/hto/> .
+@prefix ns1: <https://w3id.org/tasteo/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://w3id.org/hto/data/composition/foodon-03306174/28819> a ns1:HTO_0000431 ;
+<https://w3id.org/tasteo/data/composition/foodon-03306174/28819> a ns1:HTO_0000431 ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     ns1:HTO_0000093 "naringin is the flavanone glycoside responsible for grapefruit juice's characteristic bitterness" ;
     ns1:HTO_0000094 ns1:HTO_0000243 ;
     ns1:HTO_0000601 obo:CHEBI_28819 ;
     ns1:HTO_0000603 obo:FOODON_03306174 .
 
-<https://w3id.org/hto/data/composition/iyokan-juice/16226> a ns1:HTO_0000431 ;
+<https://w3id.org/tasteo/data/composition/iyokan-juice/16226> a ns1:HTO_0000431 ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     ns1:HTO_0000093 "limonin is the limonoid responsible for citrus juice's characteristic delayed bitterness; no PMID is cited here because PMID:12595690 is unrelated (TAS2R38/PTC genetics) and PMID:25615579 discusses bitter limonoids as a class without naming limonin specifically" ;
     ns1:HTO_0000094 ns1:HTO_0000243 ;
     ns1:HTO_0000601 obo:CHEBI_16226 ;
-    ns1:HTO_0000603 <https://w3id.org/hto/data/food/iyokan-juice> .
+    ns1:HTO_0000603 <https://w3id.org/tasteo/data/food/iyokan-juice> .
 
-<https://w3id.org/hto/data/composition/iyokan-juice/30769> a ns1:HTO_0000431 ;
+<https://w3id.org/tasteo/data/composition/iyokan-juice/30769> a ns1:HTO_0000431 ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     ns1:HTO_0000093 "citrus juice contains citric acid" ;
     ns1:HTO_0000094 ns1:HTO_0000243 ;
     ns1:HTO_0000601 obo:CHEBI_30769 ;
-    ns1:HTO_0000603 <https://w3id.org/hto/data/food/iyokan-juice> .
+    ns1:HTO_0000603 <https://w3id.org/tasteo/data/food/iyokan-juice> .
 
-<https://w3id.org/hto/data/composition/prop-test-strip/8502> a ns1:HTO_0000431 ;
+<https://w3id.org/tasteo/data/composition/prop-test-strip/8502> a ns1:HTO_0000431 ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     ns1:HTO_0000093 "the strip is impregnated with PROP" ;
     ns1:HTO_0000094 ns1:HTO_0000243 ;
     ns1:HTO_0000601 obo:CHEBI_8502 ;
-    ns1:HTO_0000603 <https://w3id.org/hto/data/food/prop-test-strip> .
+    ns1:HTO_0000603 <https://w3id.org/tasteo/data/food/prop-test-strip> .
 
-<https://w3id.org/hto/data/composition/setoka-juice/16226> a ns1:HTO_0000431 ;
+<https://w3id.org/tasteo/data/composition/setoka-juice/16226> a ns1:HTO_0000431 ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     ns1:HTO_0000093 "setoka is a tangor, a complex citrus hybrid; complex citrus hybrids develop limonoid delayed bitterness in stored juice (see HTO:0000132). Limonin has not been measured in setoka juice specifically, which is why this is an expert assertion and not literature" ;
     ns1:HTO_0000094 ns1:HTO_0000243 ;
     ns1:HTO_0000601 obo:CHEBI_16226 ;
-    ns1:HTO_0000603 <https://w3id.org/hto/data/food/setoka-juice> .
+    ns1:HTO_0000603 <https://w3id.org/tasteo/data/food/setoka-juice> .
 
-<https://w3id.org/hto/data/food/satsuma-juice> rdfs:label "satsuma juice" ;
-    ns1:HTO_0000080 <https://w3id.org/hto/data/profile/satsuma-juice/0000111/0000214/0000221>,
-        <https://w3id.org/hto/data/profile/satsuma-juice/0000112/0000214/0000221> .
+<https://w3id.org/tasteo/data/food/satsuma-juice> rdfs:label "satsuma juice" ;
+    ns1:HTO_0000080 <https://w3id.org/tasteo/data/profile/satsuma-juice/0000111/0000214/0000221>,
+        <https://w3id.org/tasteo/data/profile/satsuma-juice/0000112/0000214/0000221> .
 
 obo:FOODON_03306174 rdfs:label "grapefruit juice" ;
     ns1:HTO_0000086 obo:CHEBI_28819 .
 
-<https://w3id.org/hto/data/food/prop-test-strip> rdfs:label "PROP test strip" ;
-    ns1:HTO_0000080 <https://w3id.org/hto/data/profile/prop-test-strip/0000131/0000214/0000224>,
-        <https://w3id.org/hto/data/profile/prop-test-strip/0000131/0000214/0000225>,
-        <https://w3id.org/hto/data/profile/prop-test-strip/0000131/0000214/0000226> ;
+<https://w3id.org/tasteo/data/food/prop-test-strip> rdfs:label "PROP test strip" ;
+    ns1:HTO_0000080 <https://w3id.org/tasteo/data/profile/prop-test-strip/0000131/0000214/0000224>,
+        <https://w3id.org/tasteo/data/profile/prop-test-strip/0000131/0000214/0000225>,
+        <https://w3id.org/tasteo/data/profile/prop-test-strip/0000131/0000214/0000226> ;
     ns1:HTO_0000086 obo:CHEBI_8502 .
 
-<https://w3id.org/hto/data/food/setoka-juice> rdfs:label "setoka juice" ;
+<https://w3id.org/tasteo/data/food/setoka-juice> rdfs:label "setoka juice" ;
     ns1:HTO_0000086 obo:CHEBI_16226 .
 
-<https://w3id.org/hto/data/profile/iyokan-juice/0000111/0000214/0000221> a ns1:HTO_0000400 ;
+<https://w3id.org/tasteo/data/profile/iyokan-juice/0000111/0000214/0000221> a ns1:HTO_0000400 ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     ns1:HTO_0000081 ns1:HTO_0000111 ;
     ns1:HTO_0000082 ns1:HTO_0000203 ;
@@ -64,7 +64,7 @@ obo:FOODON_03306174 rdfs:label "grapefruit juice" ;
     ns1:HTO_0000093 "C. Sun 2026-09-18" ;
     ns1:HTO_0000094 ns1:HTO_0000244 .
 
-<https://w3id.org/hto/data/profile/iyokan-juice/0000112/0000214/0000221> a ns1:HTO_0000400 ;
+<https://w3id.org/tasteo/data/profile/iyokan-juice/0000112/0000214/0000221> a ns1:HTO_0000400 ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     ns1:HTO_0000081 ns1:HTO_0000112 ;
     ns1:HTO_0000082 ns1:HTO_0000204 ;
@@ -73,7 +73,7 @@ obo:FOODON_03306174 rdfs:label "grapefruit juice" ;
     ns1:HTO_0000093 "C. Sun 2026-09-18" ;
     ns1:HTO_0000094 ns1:HTO_0000244 .
 
-<https://w3id.org/hto/data/profile/iyokan-juice/0000114/0000213/0000221> a ns1:HTO_0000400 ;
+<https://w3id.org/tasteo/data/profile/iyokan-juice/0000114/0000213/0000221> a ns1:HTO_0000400 ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     ns1:HTO_0000081 ns1:HTO_0000114 ;
     ns1:HTO_0000082 ns1:HTO_0000202 ;
@@ -83,7 +83,7 @@ obo:FOODON_03306174 rdfs:label "grapefruit juice" ;
     ns1:HTO_0000093 "C. Sun 2026-09-18" ;
     ns1:HTO_0000094 ns1:HTO_0000244 .
 
-<https://w3id.org/hto/data/profile/prop-test-strip/0000131/0000214/0000224> a ns1:HTO_0000400 ;
+<https://w3id.org/tasteo/data/profile/prop-test-strip/0000131/0000214/0000224> a ns1:HTO_0000400 ;
     dcterms:source <https://identifiers.org/pubmed:37242298> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     prov:wasDerivedFrom <https://identifiers.org/pubmed:37242298> ;
@@ -94,7 +94,7 @@ obo:FOODON_03306174 rdfs:label "grapefruit juice" ;
     ns1:HTO_0000093 "PMID:37242298" ;
     ns1:HTO_0000094 ns1:HTO_0000241 .
 
-<https://w3id.org/hto/data/profile/prop-test-strip/0000131/0000214/0000225> a ns1:HTO_0000400 ;
+<https://w3id.org/tasteo/data/profile/prop-test-strip/0000131/0000214/0000225> a ns1:HTO_0000400 ;
     dcterms:source <https://identifiers.org/pubmed:37242298> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     prov:wasDerivedFrom <https://identifiers.org/pubmed:37242298> ;
@@ -105,7 +105,7 @@ obo:FOODON_03306174 rdfs:label "grapefruit juice" ;
     ns1:HTO_0000093 "PMID:37242298" ;
     ns1:HTO_0000094 ns1:HTO_0000241 .
 
-<https://w3id.org/hto/data/profile/prop-test-strip/0000131/0000214/0000226> a ns1:HTO_0000400 ;
+<https://w3id.org/tasteo/data/profile/prop-test-strip/0000131/0000214/0000226> a ns1:HTO_0000400 ;
     dcterms:source <https://identifiers.org/pubmed:37242298> ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     prov:wasDerivedFrom <https://identifiers.org/pubmed:37242298> ;
@@ -116,7 +116,7 @@ obo:FOODON_03306174 rdfs:label "grapefruit juice" ;
     ns1:HTO_0000093 "PMID:37242298" ;
     ns1:HTO_0000094 ns1:HTO_0000241 .
 
-<https://w3id.org/hto/data/profile/satsuma-juice/0000111/0000214/0000221> a ns1:HTO_0000400 ;
+<https://w3id.org/tasteo/data/profile/satsuma-juice/0000111/0000214/0000221> a ns1:HTO_0000400 ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     ns1:HTO_0000081 ns1:HTO_0000111 ;
     ns1:HTO_0000082 ns1:HTO_0000204 ;
@@ -125,7 +125,7 @@ obo:FOODON_03306174 rdfs:label "grapefruit juice" ;
     ns1:HTO_0000093 "C. Sun 2026-09-18" ;
     ns1:HTO_0000094 ns1:HTO_0000244 .
 
-<https://w3id.org/hto/data/profile/satsuma-juice/0000112/0000214/0000221> a ns1:HTO_0000400 ;
+<https://w3id.org/tasteo/data/profile/satsuma-juice/0000112/0000214/0000221> a ns1:HTO_0000400 ;
     prov:wasAttributedTo <https://orcid.org/0000-0001-8325-8848> ;
     ns1:HTO_0000081 ns1:HTO_0000112 ;
     ns1:HTO_0000082 ns1:HTO_0000203 ;
@@ -134,10 +134,10 @@ obo:FOODON_03306174 rdfs:label "grapefruit juice" ;
     ns1:HTO_0000093 "C. Sun 2026-09-18" ;
     ns1:HTO_0000094 ns1:HTO_0000244 .
 
-<https://w3id.org/hto/data/food/iyokan-juice> rdfs:label "iyokan juice" ;
-    ns1:HTO_0000080 <https://w3id.org/hto/data/profile/iyokan-juice/0000111/0000214/0000221>,
-        <https://w3id.org/hto/data/profile/iyokan-juice/0000112/0000214/0000221>,
-        <https://w3id.org/hto/data/profile/iyokan-juice/0000114/0000213/0000221> ;
+<https://w3id.org/tasteo/data/food/iyokan-juice> rdfs:label "iyokan juice" ;
+    ns1:HTO_0000080 <https://w3id.org/tasteo/data/profile/iyokan-juice/0000111/0000214/0000221>,
+        <https://w3id.org/tasteo/data/profile/iyokan-juice/0000112/0000214/0000221>,
+        <https://w3id.org/tasteo/data/profile/iyokan-juice/0000114/0000213/0000221> ;
     ns1:HTO_0000086 obo:CHEBI_16226,
         obo:CHEBI_30769 .
 

@@ -26,7 +26,7 @@ SKOS = Namespace("http://www.w3.org/2004/02/skos/core#")
 # listed explicitly because it is the one prefix whose OBO-library form is not
 # obvious from the CURIE alone.
 PREFIXES = {
-    "HTO": "https://w3id.org/hto/HTO_",
+    "HTO": "https://w3id.org/tasteo/HTO_",
     "PATO": OBO + "PATO_",
     "GO": OBO + "GO_",
     "CHEBI": OBO + "CHEBI_",

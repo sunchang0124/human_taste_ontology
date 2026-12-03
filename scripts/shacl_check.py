@@ -12,7 +12,7 @@ from rdflib.namespace import RDF, RDFS
 from pyshacl import validate
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = rdflib.Namespace("https://w3id.org/hto/HTO_")
+HTO = rdflib.Namespace("https://w3id.org/tasteo/HTO_")
 SH = rdflib.Namespace("http://www.w3.org/ns/shacl#")
 ROOT_CLASS = HTO["0000440"]
 

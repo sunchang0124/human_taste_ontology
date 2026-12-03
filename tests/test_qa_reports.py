@@ -5,7 +5,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts" / "qa"))
 import oops, foops, reasoning
 
-VERSION = "https://w3id.org/hto/2026-12-01/hto.owl"
+VERSION = "https://w3id.org/tasteo/2026-12-01/hto.owl"
 RESPONSE = """<?xml version="1.0"?>
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:oops="http://oops.linkeddata.es/def#">
   <rdf:Description rdf:about="http://oops.linkeddata.es/data/a">
@@ -13,8 +13,8 @@ RESPONSE = """<?xml version="1.0"?>
     <oops:hasCode>P11</oops:hasCode><oops:hasName>Missing domain or range in properties</oops:hasName>
     <oops:hasImportanceLevel>Important</oops:hasImportanceLevel>
     <oops:hasNumberAffectedElements rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</oops:hasNumberAffectedElements>
-    <oops:hasAffectedElement>https://w3id.org/hto/HTO_0000092</oops:hasAffectedElement>
-    <oops:hasAffectedElement>https://w3id.org/hto/HTO_0000091</oops:hasAffectedElement>
+    <oops:hasAffectedElement>https://w3id.org/tasteo/HTO_0000092</oops:hasAffectedElement>
+    <oops:hasAffectedElement>https://w3id.org/tasteo/HTO_0000091</oops:hasAffectedElement>
   </rdf:Description>
   <rdf:Description rdf:about="http://oops.linkeddata.es/data/b">
     <rdf:type rdf:resource="http://oops.linkeddata.es/def#pitfall"/>
@@ -29,7 +29,7 @@ def test_oops_response_is_read_by_code_level_and_element():
     found = oops.pitfalls(RESPONSE)
     assert [p["code"] for p in found] == ["P08", "P11"]
     assert found[1]["level"] == "Important" and found[1]["cases"] == 2
-    assert found[1]["elements"] == ["https://w3id.org/hto/HTO_0000091", "https://w3id.org/hto/HTO_0000092"]
+    assert found[1]["elements"] == ["https://w3id.org/tasteo/HTO_0000091", "https://w3id.org/tasteo/HTO_0000092"]
 
 
 def test_an_important_pitfall_needs_a_written_decision_and_a_minor_one_does_not():

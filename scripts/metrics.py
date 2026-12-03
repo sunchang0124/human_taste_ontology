@@ -4,7 +4,7 @@ from __future__ import annotations
 import pathlib, sys, collections, rdflib
 from rdflib.namespace import OWL, RDF, RDFS
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "https://w3id.org/hto/HTO_"
+HTO = "https://w3id.org/tasteo/HTO_"
 
 
 def main(out: pathlib.Path) -> int:

@@ -64,7 +64,7 @@ instead:
 
 Compound nodes follow one policy: the ChEBI class IRI when UniChem knows a
 ChEBI id for the PubChem CID, else `https://identifiers.org/pubchem.compound:CID`,
-else a local `https://w3id.org/hto/data/compound/<source>/<id>` node. Every
+else a local `https://w3id.org/tasteo/data/compound/<source>/<id>` node. Every
 node carries `rdfs:label`, the source identifier as `dcterms:identifier` or
 `oboInOwl:hasDbXref`, and `HTO:0000608 canonical SMILES` where the source
 gives one.

@@ -34,12 +34,12 @@ repository is public.
 File this early: a w3id.org maintainer has to merge it, which can take days.
 
 - [ ] Fork https://github.com/perma-id/w3id.org
-- [ ] In the fork, create the folder `hto/` and copy into it
+- [ ] In the fork, create the folder `ids/tasteo/` (the registry keeps all names under `ids/` since September 2026) and copy into it
       `docs/release/w3id/.htaccess` and `docs/release/w3id/README.md`.
-- [ ] Open a pull request titled "Add /hto/ (Human Taste Ontology)".
+- [ ] Open a pull request titled "Add /tasteo/ (Human Taste Ontology)".
 - [ ] When it is merged, check in a browser:
-      https://w3id.org/hto/HTO_0000111 → the documentation entry for sweetness;
-      and in a terminal: `curl -sIL https://w3id.org/hto/hto.owl | grep -i location`
+      https://w3id.org/tasteo/HTO_0000111 → the documentation entry for sweetness;
+      and in a terminal: `curl -sIL https://w3id.org/tasteo/hto.owl | grep -i location`
       → a `raw.githubusercontent.com/.../hto.owl` address.
 - [ ] Tell Claude it is merged, so the FOOPS! check can be re-run on the
       resolving IRI (`make qa-external`).
@@ -52,7 +52,7 @@ File this early: a w3id.org maintainer has to merge it, which can take days.
 - [ ] On GitHub: Releases → Draft a new release → choose tag `v2.0.0` → Publish.
       Zenodo archives it automatically, using `.zenodo.json`.
 - [ ] Check the versioned address now works:
-      `curl -sIL https://w3id.org/hto/2026-12-01/hto.owl | grep -i location` (it needs the tag, so it fails before this step).
+      `curl -sIL https://w3id.org/tasteo/2026-12-01/hto.owl | grep -i location` (it needs the tag, so it fails before this step).
 - [ ] Copy the DOI Zenodo shows (use the "all versions" DOI) and give it to
       Claude: it goes into `CITATION.cff`, `README.md` and the paper.
 
@@ -61,7 +61,7 @@ File this early: a w3id.org maintainer has to merge it, which can take days.
 - [ ] BioPortal: https://bioportal.bioontology.org → Submit New Ontology,
       upload `hto.owl`, acronym `HTO`.
 - [ ] Linked Open Vocabularies: https://lov.linkeddata.es/dataset/lov/suggest →
-      suggest `https://w3id.org/hto/hto.owl`.
+      suggest `https://w3id.org/tasteo/hto.owl`.
 - [ ] FoodOn term requests: file the drafts in `docs/term-requests/` as issues
       at https://github.com/FoodOntology/foodon/issues
 

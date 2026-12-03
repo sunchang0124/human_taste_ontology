@@ -529,7 +529,7 @@ Recorded while planning and executing
   gene IRIs, and BitterDB/GtoPdb key on gene symbols. Import IRIs are
   `https://identifiers.org/hgnc/<id>`; `scripts/build_imports.py` gained an
   `hgnc` branch (HGNC REST). Proteins are out of scope.
-- **D-P2 Keep OBO IRIs.** The v2 spec proposed moving to `https://w3id.org/hto/`.
+- **D-P2 Keep OBO IRIs.** The v2 spec proposed moving to `https://w3id.org/tasteo/`.
   OBO Foundry registration requires `purl.obolibrary.org/obo/HTO_`, and a
   mid-project rename would break every script, test and query. The w3id is
   used for docs and data; the Zenodo DOI is the persistent identifier for the

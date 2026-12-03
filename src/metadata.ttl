@@ -7,7 +7,7 @@
 
 # Both the dc: and the dcterms: forms are given: OBO tools read the first,
 # FAIR checkers and WIDOCO read the second.
-<https://w3id.org/hto/hto.owl> a owl:Ontology ;
+<https://w3id.org/tasteo/hto.owl> a owl:Ontology ;
   dc:title "Human Taste Ontology" ;
   dcterms:title "Human Taste Ontology"@en ;
   dc:description "An ontology of human taste perception: the qualities people perceive when they taste, and the tasting events in which they report them." ;
@@ -22,10 +22,10 @@
   dcterms:modified "2026-12-01"^^xsd:date ;
   owl:versionInfo "2.0.0" ;
   vann:preferredNamespacePrefix "hto" ;
-  vann:preferredNamespaceUri "https://w3id.org/hto/" ;
-  dcterms:bibliographicCitation "Sun, C. (2026). Human Taste Ontology (HTO) and taste knowledge graphs, version 2.0.0. https://w3id.org/hto/" ;
+  vann:preferredNamespaceUri "https://w3id.org/tasteo/" ;
+  dcterms:bibliographicCitation "Sun, C. (2026). Human Taste Ontology (HTO) and taste knowledge graphs, version 2.0.0. https://w3id.org/tasteo/" ;
   dcterms:source <https://github.com/sunchang0124/human_taste_ontology> ;
-  rdfs:comment "Developed at BioHackathon 2026, Matsuyama, Japan. HTO term IRIs are permanent identifiers under https://w3id.org/hto/ and keep OBO-style local names (HTO_0000111)." .
+  rdfs:comment "Developed at BioHackathon 2026, Matsuyama, Japan. HTO term IRIs are permanent identifiers under https://w3id.org/tasteo/ and keep OBO-style local names (HTO_0000111)." .
 
 <https://orcid.org/0000-0001-8325-8848> rdfs:label "Chang Sun" .
 

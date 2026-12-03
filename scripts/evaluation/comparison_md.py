@@ -56,7 +56,7 @@ def hto_row(kg_files=None, instance_files=None) -> dict[str, tuple[str, str]]:
     status_claims = len(set(kg.subjects(RDF.type, T("0000439"))))
     claims = set(kg.subjects(T("0000093"), None)) | set(kg.subjects(T("0000094"), None))
     typed = sum(1 for c in claims if (c, T("0000094"), None) in kg and (c, T("0000093"), None) in kg)
-    licence = onto.value(rdflib.URIRef("https://w3id.org/hto/hto.owl"), rdflib.URIRef("http://purl.org/dc/terms/license"))
+    licence = onto.value(rdflib.URIRef("https://w3id.org/tasteo/hto.owl"), rdflib.URIRef("http://purl.org/dc/terms/license"))
     return {
         "qualities": (yn(qualities), f"{qualities} classes under perceptual taste quality"),
         "tasting event": (yn(events), f"{events} taste percept assertions in the synthetic example data; no real tasting data is released"),

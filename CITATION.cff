@@ -15,7 +15,7 @@ authors:
     affiliation: "Department of Advanced Computing Sciences, Maastricht University"
 version: "2.0.0"
 date-released: "2026-12-01"
-url: "https://w3id.org/hto/"
+url: "https://w3id.org/tasteo/"
 repository-code: "https://github.com/sunchang0124/human_taste_ontology"
 keywords:
   - ontology
