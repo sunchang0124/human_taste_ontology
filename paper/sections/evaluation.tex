@@ -23,8 +23,9 @@ compounds recorded as TAS2R38 agonists. Generated from the query output.}
 \paragraph{Validation.} SHACL shapes~\cite{shacl} constrain every claim class. A claim needs a source statement and
 an evidence type. A potency value needs its measure, and the reverse. A group result needs its group, study,
 statistic, value, unit and locator, and a dispersion value needs its type. All instance graphs conform. The ROBOT
-report~\cite{robot} finds no violation, and the ontology is consistent with no unsatisfiable class. Classification
-with ELK takes a median of \num{reason-median}~s for \num{logical-axioms} logical axioms on a laptop, including the start
+report~\cite{robot} finds no violation. The release checks verify OWL 2 DL conformance and HermiT consistency and
+class satisfiability for the ontology both on its own and with the tasting example. Classification
+with HermiT takes a median of \num{reason-median}~s for \num{logical-axioms} logical axioms, including the start
 of the Java virtual machine.
 
 \paragraph{FAIR assessment.} We ran FOOPS!~\cite{foops}, which scores an ontology against tests grouped by the FAIR

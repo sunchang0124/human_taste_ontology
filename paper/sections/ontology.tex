@@ -2,18 +2,17 @@
 \label{sec:ontology}
 \paragraph{Method.} TasteO is written as ROBOT templates~\cite{robot}, with one tab-separated file per module (core,
 qualities, scales, receptors and their axioms, profiles and claims, interactions, properties). The build produces OWL,
-OBO and OBO Graphs JSON from these files. Every term has a label, a definition and a definition source, and the build
-fails otherwise. Classification uses the ELK reasoner~\cite{elk}. Imported terms are extracted from their source
-ontologies and keep their own IRIs: ChEBI~\cite{chebi} for chemical entities, FoodOn~\cite{foodon} for foods,
-PATO~\cite{pato} for the parent of all qualities, GO for perception processes, ECO~\cite{eco} for evidence, and OBI,
-IAO, UO, UBERON, CL, HP, OBA and SO for the rest. Receptor genes are HGNC identifiers. Mappings to PATO, ChEBI, GO,
-OBA, NCIT and ECO are published as SSSOM sets~\cite{sssom} and not as equivalence axioms, so that a user can accept
-or reject each one. For example, \emph{bitterness} has an exact match in PATO's \emph{bitter}, the only basic taste
-PATO defines.
+OBO and OBO Graphs JSON from these files. Each TasteO term has a label, a definition and a definition source.
+SULO 0.2.14 supplies the upper ontology and is bundled for offline classification with HermiT~\cite{sulo,hermit}.
+Domain terms retain their source IRIs, including ChEBI~\cite{chebi} for chemicals,
+FoodOn~\cite{foodon} for foods, GO for perception processes and ECO~\cite{eco} for evidence.
+Receptor genes use HGNC identifiers. SSSOM mappings~\cite{sssom} include a related match between perceived
+bitterness and PATO's \emph{bitter}, a quality of a physical entity~\cite{pato}.
 
-\paragraph{Qualities.} The quality hierarchy has \num{quality-classes} classes under \emph{perceptual taste quality}.
-This root class is a quality of a material entity that is realised when a person tastes it, and it is placed under
-PATO's \emph{physical object quality}.
+\paragraph{Qualities.} The hierarchy has \num{quality-classes} classes under \emph{perceptual taste quality},
+a SULO quality whose bearer is an oral sensory experience. Lexicon classes can have reference-elicitor annotations.
+For example, sucrose is a reference stimulus for sweetness. Evidence-bearing claims describe particular tastants
+and conditions.
 \emph{Basic taste qualities} are sweetness, sourness, saltiness, bitterness and umami. \emph{Candidate taste
 qualities} (fattiness, kokumi, metallic, calcium, starchy and alkaline taste) are kept apart because their status as
 tastes is not settled. \emph{Chemesthetic qualities} (astringency, pungency, cooling, warming, tingling, numbing,
@@ -23,13 +22,14 @@ taste is linked by an existential restriction to the GO process by which it is p
 established, to the receptor gene or gene family that detects it. For example, \emph{thiourea bitterness}, the
 bitterness of PROP and PTC, is \emph{detected by receptor} \textit{TAS2R38}.
 
-\paragraph{Tasting events.} A \emph{tasting event} has a taster, a stimulus and one or more \emph{taste percept
-assertions}. Each assertion names a quality and carries an intensity rating on a stated scale (the general Labelled
-Magnitude Scale, a visual analogue scale, a category scale) and, optionally, a hedonic rating. A taster has a taster
-status (PROP non-taster, medium taster, super-taster) and may have a \textit{TAS2R38} diplotype, built from named
-haplotypes that are defined by their variants. Confounders (tobacco use, a recent upper respiratory infection,
-xerostomia, medication associated with dysgeusia) are classes that a taster can be typed with. This part of the
-ontology addresses requirement R1.
+\paragraph{Tasting events.} A \emph{tasting event} is a process with a taster role and a stimulus role in SULO's
+Process--Role--Object pattern. The role links identify the person and sample as participants. The oral sensory
+experience is a subprocess. The tasting precedes a reporting event in the same session. Percept and liking reports
+participate in that event. A percept report refers to the episode and to a descriptor individual that shares the IRI
+of its lexicon class through OWL~2 punning. Each rating has one literal value and a link to its scale, following
+SULO's SOLID pattern. An aftertaste report records a yes or no answer about the finish phase. A reported PROP status
+is a datum about the taster in that session. Confounder records can capture tobacco use and recent smell loss.
+This addresses requirement R1.
 
 \paragraph{Claims.} Statements that TasteO takes from elsewhere are reified as claims (Fig.~\ref{fig:schema}). A
 \emph{taste claim} is an information content entity with a source statement and an evidence type. Its subclasses fix
