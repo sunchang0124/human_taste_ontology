@@ -1,59 +1,66 @@
 [ {
   "@id" : "_:genid1",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000613"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://identifiers.org/hgnc/9584"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/sulo/Object"
+    }, {
+      "@id" : "https://w3id.org/sulo/Process"
+    } ]
   } ]
 }, {
   "@id" : "_:genid10",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000061"
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/GO_0050915"
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasItem"
   } ]
 }, {
-  "@id" : "_:genid11",
+  "@id" : "_:genid100",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://identifiers.org/hgnc/19656"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000123"
   } ]
 }, {
-  "@id" : "_:genid12",
+  "@id" : "_:genid101",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000113"
+  } ]
+}, {
+  "@id" : "_:genid102",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000123"
+  } ]
+}, {
+  "@id" : "_:genid103",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:29371428"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "OTOP1 is the proton channel of sour taste cells; PMID:31543453 shows sour responses require it."
+    "@value" : "TASTEO:0000000"
   } ],
   "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#comment"
   } ],
   "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000112"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
   } ],
   "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid11"
+    "@value" : "PATO has no term for this quality as of 2026-09-17; proposed to PATO."
   } ]
 }, {
-  "@id" : "_:genid13",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_30769"
-  } ]
-}, {
-  "@id" : "_:genid14",
+  "@id" : "_:genid104",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -68,52 +75,7 @@
     "@value" : "PATO has no term for this quality as of 2026-09-17; proposed to PATO."
   } ]
 }, {
-  "@id" : "_:genid15",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000061"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/GO_0050914"
-  } ]
-}, {
-  "@id" : "_:genid16",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000504"
-  } ]
-}, {
-  "@id" : "_:genid17",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:20107438"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Mouse evidence for ENaC in sodium taste; the human role is contested (see TASTEO:0000113's definition)."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000113"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid16"
-  } ]
-}, {
-  "@id" : "_:genid18",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_26710"
-  } ]
-}, {
-  "@id" : "_:genid19",
+  "@id" : "_:genid105",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -128,61 +90,7 @@
     "@value" : "PATO has no term for this quality as of 2026-09-17; proposed to PATO."
   } ]
 }, {
-  "@id" : "_:genid2",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:12595690"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "The TAS2R38 diplotype records two TAS2R38 haplotypes; this axiom lets a query walk from a receptor to the genotype groups defined on it."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000015"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid1"
-  } ]
-}, {
-  "@id" : "_:genid20",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000061"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/GO_0050913"
-  } ]
-}, {
-  "@id" : "_:genid21",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000501"
-  } ]
-}, {
-  "@id" : "_:genid22",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:10761935"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Bitterness is detected by the TAS2R family as a whole; which TAS2R detects which compound is a claim about the compound, not the quality, and lives in the tastant KG (PMID:20022913)."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000114"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid21"
-  } ]
-}, {
-  "@id" : "_:genid23",
+  "@id" : "_:genid106",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -194,91 +102,10 @@
     "@id" : "https://w3id.org/tasteo/TASTEO_0000114"
   } ],
   "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@value" : "Mapped to PATO:0002474 by skos:exactMatch in mappings/tasteo-pato.sssom.tsv."
+    "@value" : "Related to PATO:0002474, which describes a quality borne by a physical entity."
   } ]
 }, {
-  "@id" : "_:genid24",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000061"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/GO_0050917"
-  } ]
-}, {
-  "@id" : "_:genid25",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://identifiers.org/hgnc/14448"
-  } ]
-}, {
-  "@id" : "_:genid26",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:11894099"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "TAS1R1 with TAS1R3 forms the umami (L-amino-acid) receptor."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000115"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid25"
-  } ]
-}, {
-  "@id" : "_:genid27",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://identifiers.org/hgnc/15661"
-  } ]
-}, {
-  "@id" : "_:genid28",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:11894099"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Shared subunit of the sweet and umami receptors."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000115"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid27"
-  } ]
-}, {
-  "@id" : "_:genid29",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_16015"
-  } ]
-}, {
-  "@id" : "_:genid3",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000061"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/GO_0050916"
-  } ]
-}, {
-  "@id" : "_:genid30",
+  "@id" : "_:genid107",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -293,7 +120,7 @@
     "@value" : "PATO has no term for this quality as of 2026-09-17; proposed to PATO."
   } ]
 }, {
-  "@id" : "_:genid31",
+  "@id" : "_:genid108",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -308,70 +135,7 @@
     "@value" : "Grouped separately so that including these terms does not commit a user of TasteO to the claim that they are basic tastes."
   } ]
 }, {
-  "@id" : "_:genid32",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://identifiers.org/hgnc/1663"
-  } ]
-}, {
-  "@id" : "_:genid33",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:22210925"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "CD36 variation affects oral fat sensitivity; fattiness remains a candidate taste."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000121"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid32"
-  } ]
-}, {
-  "@id" : "_:genid34",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://identifiers.org/hgnc/1514"
-  } ]
-}, {
-  "@id" : "_:genid35",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:19892707"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Gamma-glutamyl peptides act on CaSR; kokumi remains a candidate taste."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000122"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid34"
-  } ]
-}, {
-  "@id" : "_:genid36",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_32139"
-  } ]
-}, {
-  "@id" : "_:genid37",
+  "@id" : "_:genid109",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -386,61 +150,16 @@
     "@value" : "Included because sensory panels record it; no receptor or transduction evidence is asserted."
   } ]
 }, {
-  "@id" : "_:genid38",
+  "@id" : "_:genid11",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
+    "@id" : "https://w3id.org/sulo/hasValue"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://identifiers.org/hgnc/9584"
+    "@id" : "_:genid12"
   } ]
 }, {
-  "@id" : "_:genid39",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:12595690"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "TAS2R38 is the locus for phenylthiocarbamide and propylthiouracil sensitivity."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000131"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid38"
-  } ]
-}, {
-  "@id" : "_:genid4",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://identifiers.org/hgnc/14905"
-  } ]
-}, {
-  "@id" : "_:genid40",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_46261"
-  } ]
-}, {
-  "@id" : "_:genid41",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_8502"
-  } ]
-}, {
-  "@id" : "_:genid42",
+  "@id" : "_:genid110",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -455,16 +174,7 @@
     "@value" : "The quality whose perception varies most sharply between people."
   } ]
 }, {
-  "@id" : "_:genid43",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_16226"
-  } ]
-}, {
-  "@id" : "_:genid44",
+  "@id" : "_:genid111",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -479,25 +189,7 @@
     "@value" : "Limonin (CHEBI:16226) is the limonoid usually named for this bitterness, and is commonly described as forming from a tasteless precursor after juicing. Both statements are editorial: PMID:25615579, the citation on this term, discusses bitter limonoids only as a class and names no individual compound, so neither is asserted here as cited fact. The elicited by tastant axiom to limonin is a curatorial modelling choice on the same footing."
   } ]
 }, {
-  "@id" : "_:genid45",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_28819"
-  } ]
-}, {
-  "@id" : "_:genid46",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_27732"
-  } ]
-}, {
-  "@id" : "_:genid47",
+  "@id" : "_:genid112",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -512,7 +204,7 @@
     "@value" : "Not a taste sensu stricto. Included because panels record it and because astringency is central to citrus assessment."
   } ]
 }, {
-  "@id" : "_:genid48",
+  "@id" : "_:genid113",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -527,133 +219,7 @@
     "@value" : "CHEBI:74783 astringent exists but denotes a chemical role, not a perceptual quality."
   } ]
 }, {
-  "@id" : "_:genid49",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://identifiers.org/hgnc/12716"
-  } ]
-}, {
-  "@id" : "_:genid5",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:11509186"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "TAS1R2 with TAS1R3 forms the sweet receptor."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid4"
-  } ]
-}, {
-  "@id" : "_:genid50",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:9349813"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Capsaicin activates TRPV1."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000142"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid49"
-  } ]
-}, {
-  "@id" : "_:genid51",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://identifiers.org/hgnc/497"
-  } ]
-}, {
-  "@id" : "_:genid52",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:14712238"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Allyl isothiocyanate (mustard oil) activates TRPA1."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000142"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid51"
-  } ]
-}, {
-  "@id" : "_:genid53",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://identifiers.org/hgnc/17961"
-  } ]
-}, {
-  "@id" : "_:genid54",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:11882888"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Menthol and cold activate TRPM8 (also PMID:11893340)."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000143"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid53"
-  } ]
-}, {
-  "@id" : "_:genid55",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://identifiers.org/hgnc/1375"
-  } ]
-}, {
-  "@id" : "_:genid56",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "PMID:19833970"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Carbonic anhydrase 4 on sour cells converts CO2; the trigeminal route is separate."
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000145"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid55"
-  } ]
-}, {
-  "@id" : "_:genid57",
+  "@id" : "_:genid114",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -668,7 +234,7 @@
     "@value" : "Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity and is accepted by scripts/profile2rdf.py, which normalises it to that form."
   } ]
 }, {
-  "@id" : "_:genid58",
+  "@id" : "_:genid115",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -683,34 +249,7 @@
     "@value" : "Characteristic of citrus juice: the cited study found it developing in mandarin-hybrid juice stored for more than four hours. Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity — the published walkthrough cites it — and is accepted by scripts/profile2rdf.py, which normalises it to that form."
   } ]
 }, {
-  "@id" : "_:genid59",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_16236"
-  } ]
-}, {
-  "@id" : "_:genid6",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://identifiers.org/hgnc/15661"
-  } ]
-}, {
-  "@id" : "_:genid60",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_3374"
-  } ]
-}, {
-  "@id" : "_:genid61",
+  "@id" : "_:genid116",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -725,25 +264,7 @@
     "@value" : "Distinguished from pungency (TASTEO:0000142) by intensity and the absence of pain; panels record both."
   } ]
 }, {
-  "@id" : "_:genid62",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_172306"
-  } ]
-}, {
-  "@id" : "_:genid63",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_4917"
-  } ]
-}, {
-  "@id" : "_:genid64",
+  "@id" : "_:genid117",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -758,52 +279,288 @@
     "@value" : "Distinguished from tingling (TASTEO:0000144), which is a vibratory paraesthesia rather than a loss of sensation."
   } ]
 }, {
-  "@id" : "_:genid65",
+  "@id" : "_:genid118",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/sulo/Capability"
+    }, {
+      "@id" : "https://w3id.org/sulo/InformationObject"
+    }, {
+      "@id" : "https://w3id.org/sulo/Quality"
+    }, {
+      "@id" : "https://w3id.org/sulo/Role"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid12",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "http://www.w3.org/2002/07/owl#onDatatype" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
+  } ],
+  "http://www.w3.org/2002/07/owl#withRestrictions" : [ {
+    "@list" : [ {
+      "@id" : "_:genid14"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid123",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/sulo/Duration"
+    }, {
+      "@id" : "https://w3id.org/sulo/TimeInstant"
+    }, {
+      "@id" : "https://w3id.org/sulo/TimeInterval"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid14",
+  "http://www.w3.org/2001/XMLSchema#minInclusive" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "@value" : "0.0"
+  } ]
+}, {
+  "@id" : "_:genid15",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
+    "@id" : "https://w3id.org/sulo/isFeatureOf"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "_:genid16"
+  } ]
+}, {
+  "@id" : "_:genid16",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/sulo/Object"
+    }, {
+      "@id" : "https://w3id.org/sulo/Process"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid19",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "https://w3id.org/sulo/Feature"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasPart"
+  } ]
+}, {
+  "@id" : "_:genid24",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "https://w3id.org/sulo/InformationObject"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasPart"
+  } ]
+}, {
+  "@id" : "_:genid25",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#Literal"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasValue"
+  } ]
+}, {
+  "@id" : "_:genid26",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#complementOf" : [ {
+    "@id" : "_:genid27"
+  } ]
+}, {
+  "@id" : "_:genid27",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasPart"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/sulo/Process"
+  } ]
+}, {
+  "@id" : "_:genid28",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "https://w3id.org/sulo/Object"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasPart"
+  } ]
+}, {
+  "@id" : "_:genid29",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "https://w3id.org/sulo/Process"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasPart"
+  } ]
+}, {
+  "@id" : "_:genid30",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasPart"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/sulo/Unit"
+  } ]
+}, {
+  "@id" : "_:genid31",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "https://w3id.org/sulo/SpatialObject"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasPart"
+  } ]
+}, {
+  "@id" : "_:genid35",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "_:genid36"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasValue"
+  } ]
+}, {
+  "@id" : "_:genid36",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
+    }, {
+      "@id" : "http://www.w3.org/2001/XMLSchema#dateTimeStamp"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid39",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasDirectPart"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/sulo/EndTime"
+  } ]
+}, {
+  "@id" : "_:genid40",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasDirectPart"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/sulo/StartTime"
+  } ]
+}, {
+  "@id" : "_:genid41",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasPart"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/sulo/Duration"
+  } ]
+}, {
+  "@id" : "_:genid42",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/hasPart"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/sulo/Unit"
+  } ]
+}, {
+  "@id" : "_:genid43",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000613"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://identifiers.org/hgnc/9584"
+  } ]
+}, {
+  "@id" : "_:genid44",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:12595690"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The TAS2R38 diplotype records two TAS2R38 haplotypes; this axiom lets a query walk from a receptor to the genotype groups defined on it."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000015"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid43"
+  } ]
+}, {
+  "@id" : "_:genid45",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#allValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000040"
+  } ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/sulo/isFeatureOf"
+  } ]
+}, {
+  "@id" : "_:genid46",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000061"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/GO_0050916"
+  } ]
+}, {
+  "@id" : "_:genid47",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://identifiers.org/hgnc/14905"
+  } ]
+}, {
+  "@id" : "_:genid48",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:11509186"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "TAS1R2 with TAS1R3 forms the sweet receptor."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid47"
   } ]
 }, {
-  "@id" : "_:genid66",
+  "@id" : "_:genid49",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000114"
+    "@id" : "https://identifiers.org/hgnc/15661"
   } ]
 }, {
-  "@id" : "_:genid67",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
+  "@id" : "_:genid5",
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "https://w3id.org/sulo/hasFeature"
   } ]
 }, {
-  "@id" : "_:genid68",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000134"
-  } ]
-}, {
-  "@id" : "_:genid69",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
-  } ]
-}, {
-  "@id" : "_:genid7",
+  "@id" : "_:genid50",
   "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "PMID:11509186"
@@ -818,88 +575,377 @@
     "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
   } ],
   "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@id" : "_:genid6"
+    "@id" : "_:genid49"
+  } ]
+}, {
+  "@id" : "_:genid51",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000061"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/GO_0050915"
+  } ]
+}, {
+  "@id" : "_:genid52",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://identifiers.org/hgnc/19656"
+  } ]
+}, {
+  "@id" : "_:genid53",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:29371428"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "OTOP1 is the proton channel of sour taste cells; PMID:31543453 shows sour responses require it."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000112"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid52"
+  } ]
+}, {
+  "@id" : "_:genid54",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000061"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/GO_0050914"
+  } ]
+}, {
+  "@id" : "_:genid55",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000504"
+  } ]
+}, {
+  "@id" : "_:genid56",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:20107438"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Mouse evidence for ENaC in sodium taste; the human role is contested (see TASTEO:0000113's definition)."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000113"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid55"
+  } ]
+}, {
+  "@id" : "_:genid57",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000061"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/GO_0050913"
+  } ]
+}, {
+  "@id" : "_:genid58",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000501"
+  } ]
+}, {
+  "@id" : "_:genid59",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:10761935"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Bitterness is detected by the TAS2R family as a whole; which TAS2R detects which compound is a claim about the compound, not the quality, and lives in the tastant KG (PMID:20022913)."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000114"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid58"
+  } ]
+}, {
+  "@id" : "_:genid60",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000061"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/GO_0050917"
+  } ]
+}, {
+  "@id" : "_:genid61",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://identifiers.org/hgnc/14448"
+  } ]
+}, {
+  "@id" : "_:genid62",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:11894099"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "TAS1R1 with TAS1R3 forms the umami (L-amino-acid) receptor."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid61"
+  } ]
+}, {
+  "@id" : "_:genid63",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://identifiers.org/hgnc/15661"
+  } ]
+}, {
+  "@id" : "_:genid64",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:11894099"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Shared subunit of the sweet and umami receptors."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000115"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid63"
+  } ]
+}, {
+  "@id" : "_:genid65",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://identifiers.org/hgnc/1663"
+  } ]
+}, {
+  "@id" : "_:genid66",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:22210925"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "CD36 variation affects oral fat sensitivity; fattiness remains a candidate taste."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000121"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid65"
+  } ]
+}, {
+  "@id" : "_:genid67",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://identifiers.org/hgnc/1514"
+  } ]
+}, {
+  "@id" : "_:genid68",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:19892707"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Gamma-glutamyl peptides act on CaSR; kokumi remains a candidate taste."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000122"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid67"
+  } ]
+}, {
+  "@id" : "_:genid69",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://identifiers.org/hgnc/9584"
+  } ]
+}, {
+  "@id" : "_:genid7",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#unionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/sulo/Object"
+    }, {
+      "@id" : "https://w3id.org/sulo/Process"
+    } ]
   } ]
 }, {
   "@id" : "_:genid70",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:12595690"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "TAS2R38 is the locus for phenylthiocarbamide and propylthiouracil sensitivity."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000131"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid69"
   } ]
 }, {
   "@id" : "_:genid71",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000113"
+    "@id" : "https://identifiers.org/hgnc/12716"
   } ]
 }, {
   "@id" : "_:genid72",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:9349813"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000114"
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Capsaicin activates TRPV1."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000142"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid71"
   } ]
 }, {
   "@id" : "_:genid73",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
+    "@id" : "https://identifiers.org/hgnc/497"
   } ]
 }, {
   "@id" : "_:genid74",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:14712238"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000112"
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Allyl isothiocyanate (mustard oil) activates TRPA1."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000142"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid73"
   } ]
 }, {
   "@id" : "_:genid75",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000112"
+    "@id" : "https://identifiers.org/hgnc/17961"
   } ]
 }, {
   "@id" : "_:genid76",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:11882888"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Menthol and cold activate TRPM8 (also PMID:11893340)."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000143"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid75"
   } ]
 }, {
   "@id" : "_:genid77",
   "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
   "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000062"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000114"
+    "@id" : "https://identifiers.org/hgnc/1375"
   } ]
 }, {
   "@id" : "_:genid78",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
+  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "PMID:19833970"
   } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "Carbonic anhydrase 4 on sour cells converts CO2; the trigeminal route is separate."
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
+    "@id" : "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000145"
+  } ],
+  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
+    "@id" : "_:genid77"
   } ]
 }, {
   "@id" : "_:genid79",
@@ -908,16 +954,7 @@
     "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000131"
-  } ]
-}, {
-  "@id" : "_:genid8",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
-  "http://www.w3.org/2002/07/owl#onProperty" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000085"
-  } ],
-  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_17992"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
   } ]
 }, {
   "@id" : "_:genid80",
@@ -926,7 +963,7 @@
     "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000114"
   } ]
 }, {
   "@id" : "_:genid81",
@@ -935,7 +972,7 @@
     "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000112"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
   } ]
 }, {
   "@id" : "_:genid82",
@@ -944,7 +981,7 @@
     "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000113"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000134"
   } ]
 }, {
   "@id" : "_:genid83",
@@ -962,7 +999,7 @@
     "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000123"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000131"
   } ]
 }, {
   "@id" : "_:genid85",
@@ -971,7 +1008,7 @@
     "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000112"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000113"
   } ]
 }, {
   "@id" : "_:genid86",
@@ -980,7 +1017,7 @@
     "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000123"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000114"
   } ]
 }, {
   "@id" : "_:genid87",
@@ -989,7 +1026,7 @@
     "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000113"
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
   } ]
 }, {
   "@id" : "_:genid88",
@@ -998,22 +1035,106 @@
     "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
   } ],
   "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000112"
+  } ]
+}, {
+  "@id" : "_:genid89",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000112"
+  } ]
+}, {
+  "@id" : "_:genid90",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
+  } ]
+}, {
+  "@id" : "_:genid91",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000114"
+  } ]
+}, {
+  "@id" : "_:genid92",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
+  } ]
+}, {
+  "@id" : "_:genid93",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000131"
+  } ]
+}, {
+  "@id" : "_:genid94",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
+  } ]
+}, {
+  "@id" : "_:genid95",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000112"
+  } ]
+}, {
+  "@id" : "_:genid96",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000113"
+  } ]
+}, {
+  "@id" : "_:genid97",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
+  } ]
+}, {
+  "@id" : "_:genid98",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000088"
+  } ],
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000123"
   } ]
 }, {
-  "@id" : "_:genid9",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Axiom" ],
-  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
-    "@value" : "TASTEO:0000000"
+  "@id" : "_:genid99",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Restriction" ],
+  "http://www.w3.org/2002/07/owl#onProperty" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000087"
   } ],
-  "http://www.w3.org/2002/07/owl#annotatedProperty" : [ {
-    "@id" : "http://www.w3.org/2000/01/rdf-schema#comment"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedSource" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000111"
-  } ],
-  "http://www.w3.org/2002/07/owl#annotatedTarget" : [ {
-    "@value" : "PATO has no term for this quality as of 2026-09-17; proposed to PATO."
+  "http://www.w3.org/2002/07/owl#someValuesFrom" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000112"
   } ]
 }, {
   "@id" : "http://purl.obolibrary.org/obo/CHEBI_15854",
@@ -1853,6 +1974,15 @@
     "@id" : "http://www.w3.org/2002/07/owl#Thing"
   } ]
 }, {
+  "@id" : "http://purl.obolibrary.org/obo/UO_0000031",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "minute"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ]
+}, {
   "@id" : "http://purl.obolibrary.org/obo/UO_0000063",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
@@ -1889,7 +2019,13 @@
   "@id" : "http://purl.org/dc/elements/1.1/title",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
+  "@id" : "http://purl.org/dc/terms/alternative",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
   "@id" : "http://purl.org/dc/terms/bibliographicCitation",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/contributor",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "http://purl.org/dc/terms/created",
@@ -1902,6 +2038,9 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "http://purl.org/dc/terms/issued",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://purl.org/dc/terms/language",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "http://purl.org/dc/terms/license",
@@ -1919,6 +2058,9 @@
   "@id" : "http://purl.org/dc/terms/title",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
+  "@id" : "http://purl.org/pav/authoredBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
   "@id" : "http://purl.org/vocab/vann/preferredNamespacePrefix",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
@@ -1933,6 +2075,15 @@
 }, {
   "@id" : "http://www.w3.org/2001/XMLSchema#date",
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ]
+}, {
+  "@id" : "http://www.w3.org/2004/02/skos/core#example",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://www.w3.org/ns/dcat#accessURL",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://xmlns.com/foaf/0.1/homepage",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "https://identifiers.org/hgnc/10599",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
@@ -2407,6 +2558,695 @@
     "@value" : "Chang Sun"
   } ]
 }, {
+  "@id" : "https://schema.org/funding",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://schema.org/includedInDataCatalog",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://w3id.org/mod#definitionProperty",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://w3id.org/mod#hasRepresentationLanguage",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://w3id.org/mod#hasSyntax",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://w3id.org/mod#prefLabelProperty",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://w3id.org/mod#status",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://w3id.org/sulo/Capability",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A capability is a feature that describes what an entity is able to do, under some set of circumstances."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "capability"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Feature"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "the capability to fly, the capabilty to reduce the activation energy of a chemical reaction, the capability to reason"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/Collection",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A collection is an information object for which there may be zero or more items."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "collection"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/InformationObject"
+  }, {
+    "@id" : "_:genid10"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://w3id.org/sulo/Quantity"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "a stamp collection, a murder of crows, the arm of a clinical trial"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/Duration",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Duration is a temporal quantity that represents the extent or (non-negative) amount of time that elapses between two temporal points, typically the start and end of a time interval."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "duration"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Time"
+  }, {
+    "@id" : "_:genid11"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/EndTime",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "an end time is a time instant at the end of a process/time interval."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "end time"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/TimeInstant"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://w3id.org/sulo/StartTime"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/Feature",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A feature is any characteristic that stems from the intrisinc structure and/or context"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "feature"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Object"
+  }, {
+    "@id" : "_:genid15"
+  }, {
+    "@id" : "_:genid19"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointUnionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/sulo/Capability"
+    }, {
+      "@id" : "https://w3id.org/sulo/InformationObject"
+    }, {
+      "@id" : "https://w3id.org/sulo/Quality"
+    }, {
+      "@id" : "https://w3id.org/sulo/Role"
+    } ]
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://w3id.org/sulo/SpatialObject"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "the capability to fly, a collection of cards, a measured height of 170cm."
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/InformationObject",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "an information object is a feature that represents, is about, or encodes some information."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "information object"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Feature"
+  }, {
+    "@id" : "_:genid24"
+  }, {
+    "@id" : "_:genid25"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/Object",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "An object is an entity that maintains its identity through time, and does not have processes as its parts."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "object"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  }, {
+    "@id" : "_:genid26"
+  }, {
+    "@id" : "_:genid28"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://w3id.org/sulo/Process"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "a heart, the function to pump blood, the role of a doctor"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/Process",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "a process is a entity that unfolds in time, has temporal parts, and has objects that participate in the process."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "process"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  }, {
+    "@id" : "_:genid29"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "the process of diagnosing a problem condition, the process of walking down the street, the process of teaching a class"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/Quality",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A quality is a feature that is intrinsically associated with its bearer (or its parts)."
+  }, {
+    "@language" : "en",
+    "@value" : "the color of an apple, the smoothness of skin, the brightness of a star, the speed of an event"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "quality"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Feature"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/Quantity",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A quantity is an information object that represents the magnitude (and unit) of an object or process."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "quantity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/InformationObject"
+  }, {
+    "@id" : "_:genid30"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/Role",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A role is a feature that describes a context-dependent behaviour."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "role"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Feature"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "a teacher, a student, a catalyst, a substrate, a product, a patient"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/SpatialObject",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A spatial object is an object that occupies space"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "spatial object"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Object"
+  }, {
+    "@id" : "_:genid31"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "a mountain, a planet, a photon, the lining of the stomach, the cavity of the stomach, the space between mars and earth"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/StartTime",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "a start time is a time instant at the beginning of a process/time interval."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "start time"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/TimeInstant"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/Time",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "time is a quantity pertaining to the duration of some interval of time or a particular instant of time (against some frame of reference)."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "time"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Quantity"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointUnionOf" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/sulo/Duration"
+    }, {
+      "@id" : "https://w3id.org/sulo/TimeInstant"
+    }, {
+      "@id" : "https://w3id.org/sulo/TimeInterval"
+    } ]
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://w3id.org/sulo/Unit"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/TimeInstant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "time instant is a quantity of time a particular moment in time."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "time instant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Time"
+  }, {
+    "@id" : "_:genid35"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/TimeInterval",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A time interval is a quantity for a continuous and bounded extent of time, characterized by a start time and an end time."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "time interval"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Time"
+  }, {
+    "@id" : "_:genid39"
+  }, {
+    "@id" : "_:genid40"
+  }, {
+    "@id" : "_:genid41"
+  }, {
+    "@id" : "_:genid42"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/Unit",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "a unit is a standardized quantity that is used as a reference for a particular quantity."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "unit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Quantity"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/atTime",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://purl.org/dc/terms/alternative" : [ {
+    "@language" : "en",
+    "@value" : "existsAt"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "a relation between any thing and the time in which it occurs at."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "at time"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/sulo/Time"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "https://w3id.org/sulo/isTimeOf"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/contains",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#TransitiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A binary relation where the subject entity includes the object entity within its spatial, temporal, structural, or conceptual extent."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "contains"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "https://w3id.org/sulo/isIn"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/hasDirectPart",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "has direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a whole and its parts."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "has direct part"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "https://w3id.org/sulo/hasPart"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "https://w3id.org/sulo/isDirectPartOf"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/hasFeature",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "has feature is a relation between a thing and an internal, contextual, or externally attributed characteristic."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "_:genid1"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has feature"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/sulo/Feature"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "https://w3id.org/sulo/isFeatureOf"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/hasItem",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "has item is a relation between a collection and an item contained therein."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/sulo/Collection"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has item"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "https://w3id.org/sulo/isItemIn"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/hasPart",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#TransitiveProperty", "http://www.w3.org/2002/07/owl#ReflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "has part is a transitive, reflexive and antisymmetric relation between a whole and itself or a whole and its part."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has part"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "https://w3id.org/sulo/contains"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "https://w3id.org/sulo/isPartOf"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/hasParticipant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "has participant is a relation that describes the participation of a (non-process) thing in a process."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/sulo/Process"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has participant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/sulo/Object"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "https://w3id.org/sulo/isParticipantIn"
+  } ],
+  "http://www.w3.org/2002/07/owl#propertyChainAxiom" : [ {
+    "@list" : [ {
+      "@id" : "https://w3id.org/sulo/hasParticipant"
+    }, {
+      "@id" : "_:genid5"
+    } ]
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/hasValue",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty", "http://www.w3.org/2002/07/owl#FunctionalProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "has value is the (only) data type attribute to store the values of information objects."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/sulo/InformationObject"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "has value"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/isDirectPartOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "is direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a part and its whole."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is direct part of"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "https://w3id.org/sulo/isPartOf"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/isFeatureOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "is feature of is a relation between an internal, contextual, or externally attributed characteristic and some Thing."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/sulo/Feature"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is feature of"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "_:genid7"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/isIn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#TransitiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A binary relation where the object entity includes the subject entity within its spatial, temporal, structural, or conceptual extent."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is in"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/isItemIn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "has item is a relation between an item and the collection in which it contained."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is item in"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/sulo/Collection"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/isPartOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty", "http://www.w3.org/2002/07/owl#TransitiveProperty", "http://www.w3.org/2002/07/owl#ReflexiveProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "is part of is a transitive, reflexive and antisymmetric relation between a part and itself or a part and a whole."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is part of"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "https://w3id.org/sulo/isIn"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/isParticipantIn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "is participant in is a relation to relate an object and the process in which it participates."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/sulo/Object"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is participant in"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/sulo/Process"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/isPrecededBy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A relation in which one process occurs after to another process."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/sulo/Process"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is preceded by"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/sulo/Process"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "https://w3id.org/sulo/precedes"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/isReferredToIn",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "is referred to in is relation between an object that is the subject of an information object."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "is referred to in"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/sulo/InformationObject"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "https://w3id.org/sulo/refersTo"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/isTimeOf",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "a relation between a time and an object that occurs within it."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/sulo/Time"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "is time of"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/precedes",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A relation in which one process occurs prior to another process."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/sulo/Process"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "precedes"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/sulo/Process"
+  } ]
+}, {
+  "@id" : "https://w3id.org/sulo/refersTo",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "refers to is a binary relation between an information object and any other object that it mentions, describes, represents, encodes, or otherwise provides information about."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/sulo/InformationObject"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "refers to"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+  } ]
+}, {
   "@id" : "https://w3id.org/tasteo/",
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
   "http://purl.org/dc/elements/1.1/creator" : [ {
@@ -2451,6 +3291,8 @@
   } ],
   "http://purl.org/dc/terms/source" : [ {
     "@id" : "https://github.com/sunchang0124/human_taste_ontology"
+  }, {
+    "@id" : "https://w3id.org/sulo/"
   } ],
   "http://purl.org/dc/terms/title" : [ {
     "@language" : "en",
@@ -2487,7 +3329,7 @@
   "@id" : "https://w3id.org/tasteo/TASTEO_0000001",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "A planned process in which a human taster orally samples a stimulus and reports one or more perceived taste qualities."
+    "@value" : "A planned process in which a human taster orally samples a stimulus."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -2496,7 +3338,7 @@
     "@value" : "tasting event"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/OBI_0000070"
+    "@id" : "https://w3id.org/sulo/Process"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000002",
@@ -2511,7 +3353,7 @@
     "@value" : "taster role"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+    "@id" : "https://w3id.org/sulo/Role"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000003",
@@ -2526,7 +3368,7 @@
     "@value" : "taste stimulus"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+    "@id" : "https://w3id.org/sulo/SpatialObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000004",
@@ -2547,7 +3389,7 @@
   "@id" : "https://w3id.org/tasteo/TASTEO_0000005",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "An information content entity recording that one taster perceived one perceptual taste quality in one stimulus on one occasion."
+    "@value" : "A report recording one taster's response about a taste-related sensory attribute during one tasting, including a zero intensity score."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -2556,7 +3398,7 @@
     "@value" : "taste percept assertion"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/IAO_0000030"
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000006",
@@ -2602,6 +3444,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000030"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000009",
@@ -2617,6 +3461,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000032"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000010",
@@ -2632,6 +3478,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000032"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000011",
@@ -2647,6 +3495,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/OBA_VT0001986"
+  }, {
+    "@id" : "https://w3id.org/sulo/Quality"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000012",
@@ -2708,7 +3558,7 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000027"
   }, {
-    "@id" : "_:genid1"
+    "@id" : "_:genid43"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000016",
@@ -2724,12 +3574,14 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000030"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000017",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "A planned process comprising the tasting events performed by one or more tasters on one occasion under one protocol."
+    "@value" : "A planned process comprising tasting and reporting events on one occasion under one protocol."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -2738,7 +3590,7 @@
     "@value" : "tasting session"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/OBI_0000070"
+    "@id" : "https://w3id.org/sulo/Process"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000018",
@@ -2753,7 +3605,7 @@
     "@value" : "palate cleansing process"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://www.w3.org/2002/07/owl#Thing"
+    "@id" : "https://w3id.org/sulo/Process"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000019",
@@ -2769,6 +3621,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000030"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000020",
@@ -2784,6 +3638,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000032"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000021",
@@ -2799,6 +3655,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000030"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000022",
@@ -2874,6 +3732,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000032"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000027",
@@ -2889,6 +3749,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000030"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000028",
@@ -2904,6 +3766,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000030"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000031",
@@ -3052,6 +3916,158 @@
     "@id" : "https://w3id.org/tasteo/TASTEO_0000032"
   } ]
 }, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000040",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "A biological sensory episode in which a taster experiences an oral stimulus during a tasting, including gustation and oral chemesthesis."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "oral sensory experience"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/GO_0008150"
+  }, {
+    "@id" : "https://w3id.org/sulo/Process"
+  } ]
+}, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000041",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "A role borne by a material sample when it is presented to a taster in a tasting event."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "tasting stimulus role"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Role"
+  } ]
+}, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000042",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "A process in which one or more responses about a preceding tasting event are recorded."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "taste reporting event"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Process"
+  } ]
+}, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000043",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "A report recording how much a taster liked the stimulus in one tasting."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "liking report"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/InformationObject"
+  } ]
+}, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000044",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "A code that identifies a class from the perceptual taste lexicon in a taste percept assertion."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "taste descriptor code"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/InformationObject"
+  } ]
+}, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000045",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "A datum recording the PROP status category assigned to a taster in one session."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "reported PROP status datum"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/InformationObject"
+  } ]
+}, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000046",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "A datum giving the ordinal position of a sample in the sequence presented to a taster."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "sample order datum"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/InformationObject"
+  } ]
+}, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000047",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "The elapsed time between opening a sample and tasting it."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "opening to tasting duration"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/Duration"
+  } ]
+}, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000048",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "A datum recording whether the taster reported an aftertaste."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "aftertaste presence datum"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/InformationObject"
+  } ]
+}, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000049",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "A taste confounder recording that the taster reported a recent loss of smell."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "recent smell loss confounder"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000021"
+  } ]
+}, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000050",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
@@ -3065,6 +4081,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "has taster"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "https://w3id.org/sulo/hasParticipant"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000051",
@@ -3083,6 +4102,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000003"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "https://w3id.org/sulo/hasParticipant"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000052",
@@ -3119,6 +4141,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000006"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "https://w3id.org/sulo/hasDirectPart"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000054",
@@ -3137,6 +4162,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000008"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "https://w3id.org/sulo/refersTo"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000055",
@@ -3173,6 +4201,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000017"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "https://w3id.org/sulo/isDirectPartOf"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000057",
@@ -3188,6 +4219,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000011"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "https://w3id.org/sulo/hasFeature"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000058",
@@ -3350,6 +4384,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "rating value"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
+    "@id" : "https://w3id.org/sulo/hasValue"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000071",
@@ -3440,6 +4477,18 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "minutes since preparation"
+  } ]
+}, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000078",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "Names a chemical class used as a reference stimulus for a sensory quality."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "reference elicitor"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000080",
@@ -3740,7 +4789,7 @@
   "@id" : "https://w3id.org/tasteo/TASTEO_0000100",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "A quality of a material entity that is realised when a human perceiver tastes that entity."
+    "@value" : "A sensory quality of an oral sensory experience that may be described in a tasting report."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -3749,16 +4798,21 @@
     "@value" : "perceptual taste quality"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/PATO_0001241"
+    "@id" : "https://w3id.org/sulo/Quality"
+  }, {
+    "@id" : "_:genid45"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000110",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "A perceptual taste quality for which a dedicated class of human taste receptor and a dedicated transduction pathway are established."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "basic taste quality"
@@ -3768,7 +4822,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000111",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The basic taste quality typically elicited by sucrose and other sugars, transduced by the TAS1R2 and TAS1R3 receptor pair."
   } ],
@@ -3780,6 +4834,9 @@
   }, {
     "@value" : "sweet taste"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "PATO has no term for this quality as of 2026-09-17; proposed to PATO."
   } ],
@@ -3789,17 +4846,18 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000110"
   }, {
-    "@id" : "_:genid3"
+    "@id" : "_:genid46"
   }, {
-    "@id" : "_:genid4"
+    "@id" : "_:genid47"
   }, {
-    "@id" : "_:genid6"
-  }, {
-    "@id" : "_:genid8"
+    "@id" : "_:genid49"
+  } ],
+  "https://w3id.org/tasteo/TASTEO_0000078" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_17992"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000112",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The basic taste quality typically elicited by citric acid and other acids, transduced by proton-sensitive channels of taste receptor cells."
   } ],
@@ -3820,6 +4878,9 @@
   }, {
     "@value" : "tart"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "PATO has no term for this quality as of 2026-09-17; proposed to PATO."
   } ],
@@ -3829,15 +4890,16 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000110"
   }, {
-    "@id" : "_:genid10"
+    "@id" : "_:genid51"
   }, {
-    "@id" : "_:genid11"
-  }, {
-    "@id" : "_:genid13"
+    "@id" : "_:genid52"
+  } ],
+  "https://w3id.org/tasteo/TASTEO_0000078" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_30769"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000113",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The basic taste quality typically elicited by sodium chloride. The epithelial sodium channel is implicated in its transduction, and is well supported in rodents, but a substantial part of human salt taste is amiloride-insensitive and the channel's role in humans remains contested."
   } ],
@@ -3852,6 +4914,9 @@
   "http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym" : [ {
     "@value" : "salt"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "PATO has no term for this quality as of 2026-09-17; proposed to PATO."
   } ],
@@ -3861,15 +4926,16 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000110"
   }, {
-    "@id" : "_:genid15"
+    "@id" : "_:genid54"
   }, {
-    "@id" : "_:genid16"
-  }, {
-    "@id" : "_:genid18"
+    "@id" : "_:genid55"
+  } ],
+  "https://w3id.org/tasteo/TASTEO_0000078" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_26710"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000114",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The basic taste quality typically elicited by quinine and by many plant alkaloids and glycosides, transduced by the TAS2R receptor family."
   } ],
@@ -3881,8 +4947,11 @@
   }, {
     "@value" : "bitter taste"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@value" : "Mapped to PATO:0002474 by skos:exactMatch in mappings/tasteo-pato.sssom.tsv."
+    "@value" : "Related to PATO:0002474, which describes a quality borne by a physical entity."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "bitterness"
@@ -3890,13 +4959,13 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000110"
   }, {
-    "@id" : "_:genid20"
+    "@id" : "_:genid57"
   }, {
-    "@id" : "_:genid21"
+    "@id" : "_:genid58"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000115",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The basic taste quality typically elicited by L-glutamate and by certain ribonucleotides, transduced by the TAS1R1 and TAS1R3 receptor pair."
   } ],
@@ -3911,6 +4980,9 @@
   }, {
     "@value" : "savoury"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "PATO has no term for this quality as of 2026-09-17; proposed to PATO."
   } ],
@@ -3920,22 +4992,26 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000110"
   }, {
-    "@id" : "_:genid24"
+    "@id" : "_:genid60"
   }, {
-    "@id" : "_:genid25"
+    "@id" : "_:genid61"
   }, {
-    "@id" : "_:genid27"
-  }, {
-    "@id" : "_:genid29"
+    "@id" : "_:genid63"
+  } ],
+  "https://w3id.org/tasteo/TASTEO_0000078" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_16015"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000120",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "A perceptual taste quality that has been proposed as basic but for which receptor or transduction evidence remains contested."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Grouped separately so that including these terms does not commit a user of TasteO to the claim that they are basic tastes."
@@ -3948,7 +5024,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000121",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The candidate taste quality elicited by non-esterified fatty acids, proposed under the name oleogustus and distinct from the texture of fat."
   } ],
@@ -3958,22 +5034,28 @@
   "http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym" : [ {
     "@value" : "fatty taste"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "fattiness"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000120"
   }, {
-    "@id" : "_:genid32"
+    "@id" : "_:genid65"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000122",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The candidate taste quality described as mouthfulness, continuity and thickness, elicited by certain gamma-glutamyl peptides acting on the calcium-sensing receptor."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "PMID:39890873"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "kokumi"
@@ -3981,11 +5063,11 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000120"
   }, {
-    "@id" : "_:genid34"
+    "@id" : "_:genid67"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000123",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The candidate taste quality elicited by certain metal salts and reported as a side effect of some medications."
   } ],
@@ -3995,6 +5077,9 @@
   "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
     "@value" : "metallic"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "metallic taste"
   } ],
@@ -4003,12 +5088,15 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000124",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The candidate taste quality elicited by calcium salts, reported as chalky and somewhat bitter."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "calcium taste"
@@ -4018,12 +5106,15 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000125",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The candidate taste quality elicited by oligomeric glucose polymers independently of sweetness."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "PMID:27553043"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "starchy taste"
@@ -4033,12 +5124,15 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000126",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The candidate taste quality elicited by alkaline solutions such as sodium bicarbonate, described as soapy or lye-like; listed as a taste descriptor by ISO 5492 but without an established receptor."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "ISO 5492:2008"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Included because sensory panels record it; no receptor or transduction evidence is asserted."
@@ -4048,17 +5142,21 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000120"
-  }, {
-    "@id" : "_:genid36"
+  } ],
+  "https://w3id.org/tasteo/TASTEO_0000078" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_32139"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000130",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "A bitterness distinguished by the chemical class of the compound that elicits it and, where known, by the receptor that detects it."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "bitterness subtype"
@@ -4068,12 +5166,15 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000131",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The bitterness elicited by compounds bearing a thiourea group, notably phenylthiocarbamide and propylthiouracil, detected by TAS2R38."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "PMID:12595690"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "The quality whose perception varies most sharply between people."
@@ -4084,20 +5185,24 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000130"
   }, {
-    "@id" : "_:genid38"
+    "@id" : "_:genid69"
+  } ],
+  "https://w3id.org/tasteo/TASTEO_0000078" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_46261"
   }, {
-    "@id" : "_:genid40"
-  }, {
-    "@id" : "_:genid41"
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_8502"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000132",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The bitterness elicited by limonoid triterpenoids, the compound class whose bitterness develops in citrus juice after juicing and storage."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "PMID:25615579"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Limonin (CHEBI:16226) is the limonoid usually named for this bitterness, and is commonly described as forming from a tasteless precursor after juicing. Both statements are editorial: PMID:25615579, the citation on this term, discusses bitter limonoids only as a class and names no individual compound, so neither is asserted here as cited fact. The elicited by tastant axiom to limonin is a curatorial modelling choice on the same footing."
@@ -4107,51 +5212,63 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000130"
-  }, {
-    "@id" : "_:genid43"
+  } ],
+  "https://w3id.org/tasteo/TASTEO_0000078" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_16226"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000133",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The bitterness elicited by flavanone glycosides, notably naringin, characteristic of grapefruit and pomelo."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "PMID:9250119"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "flavanone bitterness"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000130"
-  }, {
-    "@id" : "_:genid45"
+  } ],
+  "https://w3id.org/tasteo/TASTEO_0000078" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_28819"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000134",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The bitterness elicited by plant alkaloids such as quinine and caffeine."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "alkaloid bitterness"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000130"
-  }, {
-    "@id" : "_:genid46"
+  } ],
+  "https://w3id.org/tasteo/TASTEO_0000078" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_27732"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000135",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The bitterness elicited by hydrophobic amino acids and by peptides rich in them, prominent in protein hydrolysates and aged cheese."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "amino acid bitterness"
@@ -4161,12 +5278,15 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000140",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "A quality perceived in the mouth through the trigeminal nerve rather than through taste receptor cells, recorded alongside taste by sensory panels."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Not a taste sensu stricto. Included because panels record it and because astringency is central to citrus assessment."
@@ -4179,7 +5299,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000141",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The chemesthetic quality of drying, roughening and puckering in the mouth, elicited by tannins and other polyphenols binding salivary proteins."
   } ],
@@ -4190,6 +5310,9 @@
     "@value" : "astringent"
   }, {
     "@value" : "astringent sensation"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "CHEBI:74783 astringent exists but denotes a chemical role, not a perceptual quality."
@@ -4202,7 +5325,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000142",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The chemesthetic quality of burning or stinging, elicited by capsaicinoids, piperine and allyl isothiocyanate."
   } ],
@@ -4219,19 +5342,22 @@
   }, {
     "@value" : "spicy"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "pungency"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000140"
   }, {
-    "@id" : "_:genid49"
+    "@id" : "_:genid71"
   }, {
-    "@id" : "_:genid51"
+    "@id" : "_:genid73"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000143",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds."
   } ],
@@ -4241,17 +5367,20 @@
   "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
     "@value" : "cooling"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "cooling sensation"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000140"
   }, {
-    "@id" : "_:genid53"
+    "@id" : "_:genid75"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000144",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The chemesthetic quality of vibration or numbness, elicited by alkylamides such as sanshool."
   } ],
@@ -4261,6 +5390,9 @@
   "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
     "@value" : "tingling"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "tingling sensation"
   } ],
@@ -4269,12 +5401,15 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000145",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The chemesthetic quality elicited by dissolved carbon dioxide, arising from two distinct routes: conversion of carbon dioxide by carbonic anhydrase 4 on sour-sensing taste cells, and a separate trigeminal contribution."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "carbonation bite"
@@ -4282,16 +5417,19 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000140"
   }, {
-    "@id" : "_:genid55"
+    "@id" : "_:genid77"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000150",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "A perceptual taste quality defined by when it appears or how long it persists relative to the stimulus entering the mouth."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "temporal taste quality"
@@ -4301,12 +5439,15 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000151",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The temporal taste quality of how long after the stimulus enters the mouth a taste is first perceived."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "taste onset latency"
@@ -4316,7 +5457,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000152",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The temporal taste quality of a taste that persists after the stimulus has been swallowed or expectorated."
   } ],
@@ -4326,6 +5467,9 @@
   "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
     "@value" : "after taste"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "aftertaste"
   } ],
@@ -4334,12 +5478,15 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000153",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "An aftertaste that is bitter in quality."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity and is accepted by scripts/profile2rdf.py, which normalises it to that form."
@@ -4352,12 +5499,15 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000154",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "A bitterness that is absent or weak when the stimulus is first tasted and appears or strengthens over subsequent minutes to hours."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "PMID:25615579"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Characteristic of citrus juice: the cited study found it developing in mandarin-hybrid juice stored for more than four hours. Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity — the published walkthrough cites it — and is accepted by scripts/profile2rdf.py, which normalises it to that form."
@@ -4370,12 +5520,15 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000155",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The temporal taste quality of a perceived intensity declining during continued exposure to an unchanging stimulus."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "taste adaptation"
@@ -4385,12 +5538,15 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000160",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "A quality of a stimulus consisting in how much a perceiver likes or dislikes tasting it, as distinct from what they perceive."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "hedonic taste quality"
@@ -4400,12 +5556,15 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000161",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The hedonic taste quality of being pleasant to taste for a given perceiver."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "palatability"
@@ -4415,12 +5574,15 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000162",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The hedonic taste quality of being unpleasant to taste for a given perceiver, whether innately or through learning."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "taste aversion"
@@ -4430,7 +5592,7 @@
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000163",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The chemesthetic quality of warmth in the absence of a temperature change, elicited at low intensity by capsaicinoids, gingerols and ethanol."
   } ],
@@ -4440,6 +5602,9 @@
   "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym" : [ {
     "@value" : "warming"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Distinguished from pungency (TASTEO:0000142) by intensity and the absence of pain; panels record both."
   } ],
@@ -4448,14 +5613,15 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000140"
+  } ],
+  "https://w3id.org/tasteo/TASTEO_0000078" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_16236"
   }, {
-    "@id" : "_:genid59"
-  }, {
-    "@id" : "_:genid60"
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_3374"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000164",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
     "@value" : "The chemesthetic quality of reduced sensation in part of the mouth, elicited by sanshool and by local anaesthetics such as eugenol."
   } ],
@@ -4467,6 +5633,9 @@
   }, {
     "@value" : "numbness"
   } ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000044"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "Distinguished from tingling (TASTEO:0000144), which is a vibratory paraesthesia rather than a loss of sensation."
   } ],
@@ -4475,10 +5644,11 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000140"
+  } ],
+  "https://w3id.org/tasteo/TASTEO_0000078" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_172306"
   }, {
-    "@id" : "_:genid62"
-  }, {
-    "@id" : "_:genid63"
+    "@id" : "http://purl.obolibrary.org/obo/CHEBI_4917"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000200",
@@ -4494,6 +5664,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000030"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000201",
@@ -4604,6 +5776,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000030"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000211",
@@ -4679,6 +5853,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/OBI_0000181"
+  }, {
+    "@id" : "https://w3id.org/sulo/Object"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000221",
@@ -4910,6 +6086,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000030"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000241",
@@ -5075,6 +6253,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/OBI_0000070"
+  }, {
+    "@id" : "https://w3id.org/sulo/Process"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000306",
@@ -5136,9 +6316,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000420"
   }, {
-    "@id" : "_:genid65"
+    "@id" : "_:genid79"
   }, {
-    "@id" : "_:genid66"
+    "@id" : "_:genid80"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000412",
@@ -5155,9 +6335,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000420"
   }, {
-    "@id" : "_:genid67"
+    "@id" : "_:genid81"
   }, {
-    "@id" : "_:genid68"
+    "@id" : "_:genid82"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000413",
@@ -5174,9 +6354,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000420"
   }, {
-    "@id" : "_:genid69"
+    "@id" : "_:genid83"
   }, {
-    "@id" : "_:genid70"
+    "@id" : "_:genid84"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000414",
@@ -5193,9 +6373,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000420"
   }, {
-    "@id" : "_:genid71"
+    "@id" : "_:genid85"
   }, {
-    "@id" : "_:genid72"
+    "@id" : "_:genid86"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000415",
@@ -5212,9 +6392,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000420"
   }, {
-    "@id" : "_:genid73"
+    "@id" : "_:genid87"
   }, {
-    "@id" : "_:genid74"
+    "@id" : "_:genid88"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000416",
@@ -5231,9 +6411,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000420"
   }, {
-    "@id" : "_:genid75"
+    "@id" : "_:genid89"
   }, {
-    "@id" : "_:genid76"
+    "@id" : "_:genid90"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000417",
@@ -5250,9 +6430,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000420"
   }, {
-    "@id" : "_:genid77"
+    "@id" : "_:genid91"
   }, {
-    "@id" : "_:genid78"
+    "@id" : "_:genid92"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000418",
@@ -5269,9 +6449,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000420"
   }, {
-    "@id" : "_:genid79"
+    "@id" : "_:genid93"
   }, {
-    "@id" : "_:genid80"
+    "@id" : "_:genid94"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000419",
@@ -5288,9 +6468,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000421"
   }, {
-    "@id" : "_:genid81"
+    "@id" : "_:genid95"
   }, {
-    "@id" : "_:genid82"
+    "@id" : "_:genid96"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000420",
@@ -5337,9 +6517,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000420"
   }, {
-    "@id" : "_:genid83"
+    "@id" : "_:genid97"
   }, {
-    "@id" : "_:genid84"
+    "@id" : "_:genid98"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000423",
@@ -5356,9 +6536,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000420"
   }, {
-    "@id" : "_:genid85"
+    "@id" : "_:genid99"
   }, {
-    "@id" : "_:genid86"
+    "@id" : "_:genid100"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000424",
@@ -5375,9 +6555,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/tasteo/TASTEO_0000420"
   }, {
-    "@id" : "_:genid87"
+    "@id" : "_:genid101"
   }, {
-    "@id" : "_:genid88"
+    "@id" : "_:genid102"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000430",
@@ -5543,6 +6723,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000030"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000441",
@@ -5558,6 +6740,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/IAO_0000030"
+  }, {
+    "@id" : "https://w3id.org/sulo/InformationObject"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000500",
@@ -5576,6 +6760,8 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/SO_0000704"
+  }, {
+    "@id" : "https://w3id.org/sulo/Object"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000501",

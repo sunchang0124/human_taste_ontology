@@ -2,14 +2,20 @@
 <rdf:RDF xmlns="https://w3id.org/tasteo/"
      xml:base="https://w3id.org/tasteo/"
      xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:mod="https://w3id.org/mod#"
      xmlns:obo="http://purl.obolibrary.org/obo/"
      xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:pav="http://purl.org/pav/"
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:dcat="http://www.w3.org/ns/dcat#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:schema="https://schema.org/"
      xmlns:tasteo="https://w3id.org/tasteo/"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="https://w3id.org/tasteo/">
@@ -27,6 +33,7 @@
         <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</terms:modified>
         <terms:publisher rdf:resource="https://orcid.org/0000-0001-8325-8848"/>
         <terms:source rdf:resource="https://github.com/sunchang0124/human_taste_ontology"/>
+        <terms:source rdf:resource="https://w3id.org/sulo/"/>
         <terms:title xml:lang="en">Human Taste Ontology</terms:title>
         <vann:preferredNamespacePrefix>tasteo</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/tasteo/</vann:preferredNamespaceUri>
@@ -99,10 +106,24 @@
     
 
 
+    <!-- http://purl.org/dc/terms/alternative -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/alternative"/>
+    
+
+
     <!-- http://purl.org/dc/terms/bibliographicCitation -->
 
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/bibliographicCitation"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/contributor -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor"/>
     
 
 
@@ -131,6 +152,13 @@
 
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/language -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/language"/>
     
 
 
@@ -169,6 +197,13 @@
     
 
 
+    <!-- http://purl.org/pav/authoredBy -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/pav/authoredBy"/>
+    
+
+
     <!-- http://purl.org/vocab/vann/preferredNamespacePrefix -->
 
 
@@ -197,6 +232,76 @@
     
 
 
+    <!-- http://www.w3.org/2004/02/skos/core#example -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#example"/>
+    
+
+
+    <!-- http://www.w3.org/ns/dcat#accessURL -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/ns/dcat#accessURL"/>
+    
+
+
+    <!-- http://xmlns.com/foaf/0.1/homepage -->
+
+
+    <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/homepage"/>
+    
+
+
+    <!-- https://schema.org/funding -->
+
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/funding"/>
+    
+
+
+    <!-- https://schema.org/includedInDataCatalog -->
+
+
+    <owl:AnnotationProperty rdf:about="https://schema.org/includedInDataCatalog"/>
+    
+
+
+    <!-- https://w3id.org/mod#definitionProperty -->
+
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/mod#definitionProperty"/>
+    
+
+
+    <!-- https://w3id.org/mod#hasRepresentationLanguage -->
+
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/mod#hasRepresentationLanguage"/>
+    
+
+
+    <!-- https://w3id.org/mod#hasSyntax -->
+
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/mod#hasSyntax"/>
+    
+
+
+    <!-- https://w3id.org/mod#prefLabelProperty -->
+
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/mod#prefLabelProperty"/>
+    
+
+
+    <!-- https://w3id.org/mod#status -->
+
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/mod#status"/>
+    
+
+
     <!-- https://w3id.org/tasteo/TASTEO_0000000 -->
 
 
@@ -204,6 +309,17 @@
         <obo:IAO_0000115>Definition source denoting a term authored by the TasteO editors for this release rather than taken from a cited publication.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>TasteO editors</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000078 -->
+
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000078">
+        <obo:IAO_0000115>Names a chemical class used as a reference stimulus for a sensory quality.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>reference elicitor</rdfs:label>
     </owl:AnnotationProperty>
     
 
@@ -283,10 +399,257 @@
     
 
 
+    <!-- https://w3id.org/sulo/atTime -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/atTime">
+        <owl:inverseOf rdf:resource="https://w3id.org/sulo/isTimeOf"/>
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="https://w3id.org/sulo/Time"/>
+        <terms:alternative xml:lang="en">existsAt</terms:alternative>
+        <rdfs:comment xml:lang="en">a relation between any thing and the time in which it occurs at.</rdfs:comment>
+        <rdfs:label xml:lang="en">at time</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/contains -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/contains">
+        <owl:inverseOf rdf:resource="https://w3id.org/sulo/isIn"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:comment xml:lang="en">A binary relation where the subject entity includes the object entity within its spatial, temporal, structural, or conceptual extent.</rdfs:comment>
+        <rdfs:label xml:lang="en">contains</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/hasDirectPart -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/hasDirectPart">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/sulo/hasPart"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/sulo/isDirectPartOf"/>
+        <rdfs:comment xml:lang="en">has direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a whole and its parts.</rdfs:comment>
+        <rdfs:label>has direct part</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/hasFeature -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/hasFeature">
+        <owl:inverseOf rdf:resource="https://w3id.org/sulo/isFeatureOf"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/sulo/Object"/>
+                    <rdf:Description rdf:about="https://w3id.org/sulo/Process"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="https://w3id.org/sulo/Feature"/>
+        <rdfs:comment xml:lang="en">has feature is a relation between a thing and an internal, contextual, or externally attributed characteristic.</rdfs:comment>
+        <rdfs:label xml:lang="en">has feature</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/hasItem -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/hasItem">
+        <owl:inverseOf rdf:resource="https://w3id.org/sulo/isItemIn"/>
+        <rdfs:domain rdf:resource="https://w3id.org/sulo/Collection"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">has item is a relation between a collection and an item contained therein.</rdfs:comment>
+        <rdfs:label xml:lang="en">has item</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/hasPart -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/hasPart">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/sulo/contains"/>
+        <owl:inverseOf rdf:resource="https://w3id.org/sulo/isPartOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ReflexiveProperty"/>
+        <rdfs:comment>has part is a transitive, reflexive and antisymmetric relation between a whole and itself or a whole and its part.</rdfs:comment>
+        <rdfs:label xml:lang="en">has part</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/hasParticipant -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/hasParticipant">
+        <owl:inverseOf rdf:resource="https://w3id.org/sulo/isParticipantIn"/>
+        <rdfs:domain rdf:resource="https://w3id.org/sulo/Process"/>
+        <rdfs:range rdf:resource="https://w3id.org/sulo/Object"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://w3id.org/sulo/hasParticipant"/>
+            <rdf:Description>
+                <owl:inverseOf rdf:resource="https://w3id.org/sulo/hasFeature"/>
+            </rdf:Description>
+        </owl:propertyChainAxiom>
+        <rdfs:comment xml:lang="en">has participant is a relation that describes the participation of a (non-process) thing in a process.</rdfs:comment>
+        <rdfs:label xml:lang="en">has participant</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/isDirectPartOf -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/isDirectPartOf">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/sulo/isPartOf"/>
+        <rdfs:comment xml:lang="en">is direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a part and its whole.</rdfs:comment>
+        <rdfs:label xml:lang="en">is direct part of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/isFeatureOf -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/isFeatureOf">
+        <rdfs:domain rdf:resource="https://w3id.org/sulo/Feature"/>
+        <rdfs:range>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/sulo/Object"/>
+                    <rdf:Description rdf:about="https://w3id.org/sulo/Process"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:range>
+        <rdfs:comment xml:lang="en">is feature of is a relation between an internal, contextual, or externally attributed characteristic and some Thing.</rdfs:comment>
+        <rdfs:label xml:lang="en">is feature of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/isIn -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/isIn">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:comment xml:lang="en">A binary relation where the object entity includes the subject entity within its spatial, temporal, structural, or conceptual extent.</rdfs:comment>
+        <rdfs:label xml:lang="en">is in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/isItemIn -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/isItemIn">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="https://w3id.org/sulo/Collection"/>
+        <rdfs:comment xml:lang="en">has item is a relation between an item and the collection in which it contained.</rdfs:comment>
+        <rdfs:label xml:lang="en">is item in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/isPartOf -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/isPartOf">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/sulo/isIn"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ReflexiveProperty"/>
+        <rdfs:comment xml:lang="en">is part of is a transitive, reflexive and antisymmetric relation between a part and itself or a part and a whole.</rdfs:comment>
+        <rdfs:label xml:lang="en">is part of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/isParticipantIn -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/isParticipantIn">
+        <rdfs:domain rdf:resource="https://w3id.org/sulo/Object"/>
+        <rdfs:range rdf:resource="https://w3id.org/sulo/Process"/>
+        <rdfs:comment xml:lang="en">is participant in is a relation to relate an object and the process in which it participates.</rdfs:comment>
+        <rdfs:label xml:lang="en">is participant in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/isPrecededBy -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/isPrecededBy">
+        <owl:inverseOf rdf:resource="https://w3id.org/sulo/precedes"/>
+        <rdfs:domain rdf:resource="https://w3id.org/sulo/Process"/>
+        <rdfs:range rdf:resource="https://w3id.org/sulo/Process"/>
+        <rdfs:comment xml:lang="en">A relation in which one process occurs after to another process.</rdfs:comment>
+        <rdfs:label xml:lang="en">is preceded by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/isReferredToIn -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/isReferredToIn">
+        <owl:inverseOf rdf:resource="https://w3id.org/sulo/refersTo"/>
+        <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:range rdf:resource="https://w3id.org/sulo/InformationObject"/>
+        <rdfs:comment xml:lang="en">is referred to in is relation between an object that is the subject of an information object.</rdfs:comment>
+        <rdfs:label xml:lang="en">is referred to in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/isTimeOf -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/isTimeOf">
+        <rdfs:domain rdf:resource="https://w3id.org/sulo/Time"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">a relation between a time and an object that occurs within it.</rdfs:comment>
+        <rdfs:label>is time of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/precedes -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/precedes">
+        <rdfs:domain rdf:resource="https://w3id.org/sulo/Process"/>
+        <rdfs:range rdf:resource="https://w3id.org/sulo/Process"/>
+        <rdfs:comment xml:lang="en">A relation in which one process occurs prior to another process.</rdfs:comment>
+        <rdfs:label>precedes</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://w3id.org/sulo/refersTo -->
+
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/sulo/refersTo">
+        <rdfs:domain rdf:resource="https://w3id.org/sulo/InformationObject"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:comment xml:lang="en">refers to is a binary relation between an information object and any other object that it mentions, describes, represents, encodes, or otherwise provides information about.</rdfs:comment>
+        <rdfs:label xml:lang="en">refers to</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
     <!-- https://w3id.org/tasteo/TASTEO_0000050 -->
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000050">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/sulo/hasParticipant"/>
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000001"/>
         <obo:IAO_0000115>Relates a tasting event to the person who performed the tasting.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
@@ -299,6 +662,7 @@
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000051">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/sulo/hasParticipant"/>
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000001"/>
         <rdfs:range rdf:resource="https://w3id.org/tasteo/TASTEO_0000003"/>
         <obo:IAO_0000115>Relates a tasting event to the material that was tasted.</obo:IAO_0000115>
@@ -325,6 +689,7 @@
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000053">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/sulo/hasDirectPart"/>
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000005"/>
         <rdfs:range rdf:resource="https://w3id.org/tasteo/TASTEO_0000006"/>
         <obo:IAO_0000115>Relates a taste percept assertion to the intensity value reported for it.</obo:IAO_0000115>
@@ -338,6 +703,7 @@
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000054">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/sulo/refersTo"/>
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000026"/>
         <rdfs:range rdf:resource="https://w3id.org/tasteo/TASTEO_0000008"/>
         <obo:IAO_0000115>Relates a rating to the scale on which it was recorded.</obo:IAO_0000115>
@@ -364,6 +730,7 @@
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000056">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/sulo/isDirectPartOf"/>
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000001"/>
         <rdfs:range rdf:resource="https://w3id.org/tasteo/TASTEO_0000017"/>
         <obo:IAO_0000115>Relates a tasting event to the session in which it took place.</obo:IAO_0000115>
@@ -377,6 +744,7 @@
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000057">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/sulo/hasFeature"/>
         <rdfs:range rdf:resource="https://w3id.org/tasteo/TASTEO_0000011"/>
         <obo:IAO_0000115>Relates a person to their assessed taster status.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
@@ -853,10 +1221,23 @@
     
 
 
+    <!-- https://w3id.org/sulo/hasValue -->
+
+
+    <owl:DatatypeProperty rdf:about="https://w3id.org/sulo/hasValue">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="https://w3id.org/sulo/InformationObject"/>
+        <rdfs:comment xml:lang="en">has value is the (only) data type attribute to store the values of information objects.</rdfs:comment>
+        <rdfs:label xml:lang="en">has value</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
     <!-- https://w3id.org/tasteo/TASTEO_0000070 -->
 
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000070">
+        <rdfs:subPropertyOf rdf:resource="https://w3id.org/sulo/hasValue"/>
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000026"/>
         <obo:IAO_0000115>The numeric value of a rating on its stated scale.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
@@ -1928,6 +2309,16 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/UO_0000031 -->
+
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/UO_0000031">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:label>minute</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/UO_0000063 -->
 
 
@@ -2379,12 +2770,346 @@
     
 
 
+    <!-- https://w3id.org/sulo/Capability -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/Capability">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Feature"/>
+        <rdfs:comment xml:lang="en">A capability is a feature that describes what an entity is able to do, under some set of circumstances.</rdfs:comment>
+        <rdfs:label>capability</rdfs:label>
+        <skos:example xml:lang="en">the capability to fly, the capabilty to reduce the activation energy of a chemical reaction, the capability to reason</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/Collection -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/Collection">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasItem"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="https://w3id.org/sulo/Quantity"/>
+        <rdfs:comment xml:lang="en">A collection is an information object for which there may be zero or more items.</rdfs:comment>
+        <rdfs:label xml:lang="en">collection</rdfs:label>
+        <skos:example xml:lang="en">a stamp collection, a murder of crows, the arm of a clinical trial</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/Duration -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/Duration">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Time"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasValue"/>
+                <owl:someValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                        <owl:withRestrictions rdf:parseType="Collection">
+                            <rdf:Description>
+                                <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</xsd:minInclusive>
+                            </rdf:Description>
+                        </owl:withRestrictions>
+                    </rdfs:Datatype>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">Duration is a temporal quantity that represents the extent or (non-negative) amount of time that elapses between two temporal points, typically the start and end of a time interval.</rdfs:comment>
+        <rdfs:label xml:lang="en">duration</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/EndTime -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/EndTime">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/TimeInstant"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/sulo/StartTime"/>
+        <rdfs:comment xml:lang="en">an end time is a time instant at the end of a process/time interval.</rdfs:comment>
+        <rdfs:label xml:lang="en">end time</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/Feature -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/Feature">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/isFeatureOf"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="https://w3id.org/sulo/Object"/>
+                            <rdf:Description rdf:about="https://w3id.org/sulo/Process"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasPart"/>
+                <owl:allValuesFrom rdf:resource="https://w3id.org/sulo/Feature"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="https://w3id.org/sulo/SpatialObject"/>
+        <owl:disjointUnionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://w3id.org/sulo/Capability"/>
+            <rdf:Description rdf:about="https://w3id.org/sulo/InformationObject"/>
+            <rdf:Description rdf:about="https://w3id.org/sulo/Quality"/>
+            <rdf:Description rdf:about="https://w3id.org/sulo/Role"/>
+        </owl:disjointUnionOf>
+        <rdfs:comment xml:lang="en">A feature is any characteristic that stems from the intrisinc structure and/or context</rdfs:comment>
+        <rdfs:label xml:lang="en">feature</rdfs:label>
+        <skos:example xml:lang="en">the capability to fly, a collection of cards, a measured height of 170cm.</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/InformationObject -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/InformationObject">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Feature"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasPart"/>
+                <owl:allValuesFrom rdf:resource="https://w3id.org/sulo/InformationObject"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasValue"/>
+                <owl:allValuesFrom rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">an information object is a feature that represents, is about, or encodes some information.</rdfs:comment>
+        <rdfs:label xml:lang="en">information object</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/Object -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/Object">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:complementOf>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/sulo/hasPart"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/sulo/Process"/>
+                    </owl:Restriction>
+                </owl:complementOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasPart"/>
+                <owl:allValuesFrom rdf:resource="https://w3id.org/sulo/Object"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="https://w3id.org/sulo/Process"/>
+        <rdfs:comment>An object is an entity that maintains its identity through time, and does not have processes as its parts.</rdfs:comment>
+        <rdfs:label xml:lang="en">object</rdfs:label>
+        <skos:example xml:lang="en">a heart, the function to pump blood, the role of a doctor</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/Process -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/Process">
+        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasPart"/>
+                <owl:allValuesFrom rdf:resource="https://w3id.org/sulo/Process"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">a process is a entity that unfolds in time, has temporal parts, and has objects that participate in the process.</rdfs:comment>
+        <rdfs:label xml:lang="en">process</rdfs:label>
+        <skos:example xml:lang="en">the process of diagnosing a problem condition, the process of walking down the street, the process of teaching a class</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/Quality -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/Quality">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Feature"/>
+        <rdfs:comment xml:lang="en">A quality is a feature that is intrinsically associated with its bearer (or its parts).</rdfs:comment>
+        <rdfs:comment xml:lang="en">the color of an apple, the smoothness of skin, the brightness of a star, the speed of an event</rdfs:comment>
+        <rdfs:label xml:lang="en">quality</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/Quantity -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/Quantity">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasPart"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/sulo/Unit"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A quantity is an information object that represents the magnitude (and unit) of an object or process.</rdfs:comment>
+        <rdfs:label xml:lang="en">quantity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/Role -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/Role">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Feature"/>
+        <rdfs:comment xml:lang="en">A role is a feature that describes a context-dependent behaviour.</rdfs:comment>
+        <rdfs:label xml:lang="en">role</rdfs:label>
+        <skos:example xml:lang="en">a teacher, a student, a catalyst, a substrate, a product, a patient</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/SpatialObject -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/SpatialObject">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Object"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasPart"/>
+                <owl:allValuesFrom rdf:resource="https://w3id.org/sulo/SpatialObject"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A spatial object is an object that occupies space</rdfs:comment>
+        <rdfs:label xml:lang="en">spatial object</rdfs:label>
+        <skos:example xml:lang="en">a mountain, a planet, a photon, the lining of the stomach, the cavity of the stomach, the space between mars and earth</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/StartTime -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/StartTime">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/TimeInstant"/>
+        <rdfs:comment xml:lang="en">a start time is a time instant at the beginning of a process/time interval.</rdfs:comment>
+        <rdfs:label xml:lang="en">start time</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/Time -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/Time">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Quantity"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/sulo/Unit"/>
+        <owl:disjointUnionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://w3id.org/sulo/Duration"/>
+            <rdf:Description rdf:about="https://w3id.org/sulo/TimeInstant"/>
+            <rdf:Description rdf:about="https://w3id.org/sulo/TimeInterval"/>
+        </owl:disjointUnionOf>
+        <rdfs:comment xml:lang="en">time is a quantity pertaining to the duration of some interval of time or a particular instant of time (against some frame of reference).</rdfs:comment>
+        <rdfs:label xml:lang="en">time</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/TimeInstant -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/TimeInstant">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Time"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasValue"/>
+                <owl:allValuesFrom>
+                    <rdfs:Datatype>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#dateTime"/>
+                            <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+                        </owl:unionOf>
+                    </rdfs:Datatype>
+                </owl:allValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">time instant is a quantity of time a particular moment in time.</rdfs:comment>
+        <rdfs:label xml:lang="en">time instant</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/TimeInterval -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/TimeInterval">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Time"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasDirectPart"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/sulo/EndTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasDirectPart"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/sulo/StartTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasPart"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/sulo/Duration"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/hasPart"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/sulo/Unit"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A time interval is a quantity for a continuous and bounded extent of time, characterized by a start time and an end time.</rdfs:comment>
+        <rdfs:label>time interval</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/sulo/Unit -->
+
+
+    <owl:Class rdf:about="https://w3id.org/sulo/Unit">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Quantity"/>
+        <rdfs:comment xml:lang="en">a unit is a standardized quantity that is used as a reference for a particular quantity.</rdfs:comment>
+        <rdfs:label>unit</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/tasteo/TASTEO_0000001 -->
 
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000001">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0000070"/>
-        <obo:IAO_0000115>A planned process in which a human taster orally samples a stimulus and reports one or more perceived taste qualities.</obo:IAO_0000115>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Process"/>
+        <obo:IAO_0000115>A planned process in which a human taster orally samples a stimulus.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>tasting event</rdfs:label>
     </owl:Class>
@@ -2395,7 +3120,7 @@
 
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000002">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Role"/>
         <obo:IAO_0000115>A role borne by a person in virtue of taking part in a tasting event as the person doing the tasting.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>taster role</rdfs:label>
@@ -2407,7 +3132,7 @@
 
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000003">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/SpatialObject"/>
         <obo:IAO_0000115>A material entity presented to a taster to be tasted.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>taste stimulus</rdfs:label>
@@ -2431,8 +3156,8 @@
 
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000005">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
-        <obo:IAO_0000115>An information content entity recording that one taster perceived one perceptual taste quality in one stimulus on one occasion.</obo:IAO_0000115>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
+        <obo:IAO_0000115>A report recording one taster&apos;s response about a taste-related sensory attribute during one tasting, including a zero intensity score.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>taste percept assertion</rdfs:label>
     </owl:Class>
@@ -2468,6 +3193,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000008">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>An information content entity specifying the permitted values and anchors used to record a rating.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>rating scale</rdfs:label>
@@ -2480,6 +3206,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000009">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000032"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>A scalar measurement datum recording the lowest concentration of a tastant at which a taster reliably detects that something differs from the blank.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>detection threshold datum</rdfs:label>
@@ -2492,6 +3219,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000010">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000032"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>A scalar measurement datum recording the lowest concentration of a tastant at which a taster reliably names the quality correctly.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>recognition threshold datum</rdfs:label>
@@ -2504,6 +3232,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000011">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBA_VT0001986"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Quality"/>
         <obo:IAO_0000115>An organism trait classifying a person by their sensitivity to a reference bitter tastant, conventionally propylthiouracil.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>taster status</rdfs:label>
@@ -2552,19 +3281,19 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000015">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000027"/>
-        <rdfs:subClassOf rdf:nodeID="genid1"/>
+        <rdfs:subClassOf rdf:nodeID="genid43"/>
         <obo:IAO_0000115>An information content entity recording the pair of TAS2R38 haplotypes carried by a person, each haplotype being the combination of the amino acid states at positions 49, 262 and 296.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>TAS2R38 diplotype</rdfs:label>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid1">
+    <owl:Restriction rdf:nodeID="genid43">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000613"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/9584"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000015"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid1"/>
+        <owl:annotatedTarget rdf:nodeID="genid43"/>
         <obo:IAO_0000119>PMID:12595690</obo:IAO_0000119>
         <rdfs:comment>The TAS2R38 diplotype records two TAS2R38 haplotypes; this axiom lets a query walk from a receptor to the genotype groups defined on it.</rdfs:comment>
     </owl:Axiom>
@@ -2576,6 +3305,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000016">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>An information content entity recording an assertion about a person&apos;s genotype at a locus relevant to taste perception.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>taste genotype assertion</rdfs:label>
@@ -2587,8 +3317,8 @@
 
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000017">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0000070"/>
-        <obo:IAO_0000115>A planned process comprising the tasting events performed by one or more tasters on one occasion under one protocol.</obo:IAO_0000115>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Process"/>
+        <obo:IAO_0000115>A planned process comprising tasting and reporting events on one occasion under one protocol.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>tasting session</rdfs:label>
     </owl:Class>
@@ -2599,7 +3329,7 @@
 
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000018">
-        <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Process"/>
         <obo:IAO_0000115>A process performed between tasting events in order to reduce carry-over of taste from the previous stimulus.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>palate cleansing process</rdfs:label>
@@ -2612,6 +3342,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000019">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>An information content entity stating what the taster was able to know about the identity of the stimulus at the time of tasting.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>blinding condition</rdfs:label>
@@ -2624,6 +3355,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000020">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000032"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>A scalar measurement datum recording perceived intensity as a function of time since the stimulus entered the mouth.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>time-intensity profile datum</rdfs:label>
@@ -2636,6 +3368,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000021">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>An information content entity recording a property of a taster that is known to alter taste perception and that should be accounted for when analysing their ratings.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>taste confounder</rdfs:label>
@@ -2696,6 +3429,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000026">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000032"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>A scalar measurement datum recording a value a taster reported on a stated scale, whether of a perceived quality&apos;s intensity or of liking.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>rating</rdfs:label>
@@ -2708,6 +3442,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000027">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>An information content entity recording the pair of haplotypes a person carries at a locus relevant to taste perception.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>taste receptor diplotype</rdfs:label>
@@ -2720,9 +3455,131 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000028">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>An information content entity recording the combination of amino acid states at TAS2R38 positions 49 (rs713598), 262 (rs1726866) and 296 (rs10246939) on one chromosome. The cited abstract states that the three coding SNPs give rise to five haplotypes worldwide; the haplotype names come from the paper&apos;s full text.</obo:IAO_0000115>
         <obo:IAO_0000119>PMID:12595690</obo:IAO_0000119>
         <rdfs:label>TAS2R38 haplotype</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000040 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000040">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0008150"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Process"/>
+        <obo:IAO_0000115>A biological sensory episode in which a taster experiences an oral stimulus during a tasting, including gustation and oral chemesthesis.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>oral sensory experience</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000041 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000041">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Role"/>
+        <obo:IAO_0000115>A role borne by a material sample when it is presented to a taster in a tasting event.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>tasting stimulus role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000042 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000042">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Process"/>
+        <obo:IAO_0000115>A process in which one or more responses about a preceding tasting event are recorded.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>taste reporting event</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000043 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000043">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
+        <obo:IAO_0000115>A report recording how much a taster liked the stimulus in one tasting.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>liking report</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000044 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000044">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
+        <obo:IAO_0000115>A code that identifies a class from the perceptual taste lexicon in a taste percept assertion.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>taste descriptor code</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000045 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000045">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
+        <obo:IAO_0000115>A datum recording the PROP status category assigned to a taster in one session.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>reported PROP status datum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000046 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000046">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
+        <obo:IAO_0000115>A datum giving the ordinal position of a sample in the sequence presented to a taster.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>sample order datum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000047 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000047">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Duration"/>
+        <obo:IAO_0000115>The elapsed time between opening a sample and tasting it.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>opening to tasting duration</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000048 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000048">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
+        <obo:IAO_0000115>A datum recording whether the taster reported an aftertaste.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>aftertaste presence datum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000049 -->
+
+
+    <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000049">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000021"/>
+        <obo:IAO_0000115>A taste confounder recording that the taster reported a recent loss of smell.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>recent smell loss confounder</rdfs:label>
     </owl:Class>
     
 
@@ -2731,8 +3588,14 @@
 
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000100">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PATO_0001241"/>
-        <obo:IAO_0000115>A quality of a material entity that is realised when a human perceiver tastes that entity.</obo:IAO_0000115>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Quality"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://w3id.org/sulo/isFeatureOf"/>
+                <owl:allValuesFrom rdf:resource="https://w3id.org/tasteo/TASTEO_0000040"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>A sensory quality of an oral sensory experience that may be described in a tasting report.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>perceptual taste quality</rdfs:label>
     </owl:Class>
@@ -2744,9 +3607,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000110">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000100"/>
-        <obo:IAO_0000115>A perceptual taste quality for which a dedicated class of human taste receptor and a dedicated transduction pathway are established.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:label>basic taste quality</rdfs:label>
     </owl:Class>
     
 
@@ -2762,48 +3622,30 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/GO_0050916"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:subClassOf rdf:nodeID="genid4"/>
-        <rdfs:subClassOf rdf:nodeID="genid6"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_17992"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <obo:IAO_0000115>The basic taste quality typically elicited by sucrose and other sugars, transduced by the TAS1R2 and TAS1R3 receptor pair.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <oboInOwl:hasExactSynonym>sweet</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym>sweet taste</oboInOwl:hasExactSynonym>
-        <rdfs:comment>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</rdfs:comment>
-        <rdfs:label>sweetness</rdfs:label>
+        <rdfs:subClassOf rdf:nodeID="genid47"/>
+        <rdfs:subClassOf rdf:nodeID="genid49"/>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid4">
+    <owl:Restriction rdf:nodeID="genid47">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/14905"/>
     </owl:Restriction>
-    <owl:Restriction rdf:nodeID="genid6">
+    <owl:Restriction rdf:nodeID="genid49">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/15661"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000111"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid4"/>
+        <owl:annotatedTarget rdf:nodeID="genid47"/>
         <obo:IAO_0000119>PMID:11509186</obo:IAO_0000119>
         <rdfs:comment>TAS1R2 with TAS1R3 forms the sweet receptor.</rdfs:comment>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000111"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid6"/>
+        <owl:annotatedTarget rdf:nodeID="genid49"/>
         <obo:IAO_0000119>PMID:11509186</obo:IAO_0000119>
         <rdfs:comment>Shared subunit of the sweet and umami receptors.</rdfs:comment>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000111"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
     </owl:Axiom>
     
 
@@ -2819,40 +3661,18 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/GO_0050915"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:subClassOf rdf:nodeID="genid11"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_30769"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <obo:IAO_0000115>The basic taste quality typically elicited by citric acid and other acids, transduced by proton-sensitive channels of taste receptor cells.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <oboInOwl:hasExactSynonym>sour</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym>sour taste</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasRelatedSynonym>acid</oboInOwl:hasRelatedSynonym>
-        <oboInOwl:hasRelatedSynonym>acid taste</oboInOwl:hasRelatedSynonym>
-        <oboInOwl:hasRelatedSynonym>acidity</oboInOwl:hasRelatedSynonym>
-        <oboInOwl:hasRelatedSynonym>tart</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</rdfs:comment>
-        <rdfs:label>sourness</rdfs:label>
+        <rdfs:subClassOf rdf:nodeID="genid52"/>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid11">
+    <owl:Restriction rdf:nodeID="genid52">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/19656"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000112"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid11"/>
+        <owl:annotatedTarget rdf:nodeID="genid52"/>
         <obo:IAO_0000119>PMID:29371428</obo:IAO_0000119>
         <rdfs:comment>OTOP1 is the proton channel of sour taste cells; PMID:31543453 shows sour responses require it.</rdfs:comment>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000112"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
     </owl:Axiom>
     
 
@@ -2868,37 +3688,18 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/GO_0050914"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:subClassOf rdf:nodeID="genid16"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_26710"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <obo:IAO_0000115>The basic taste quality typically elicited by sodium chloride. The epithelial sodium channel is implicated in its transduction, and is well supported in rodents, but a substantial part of human salt taste is amiloride-insensitive and the channel&apos;s role in humans remains contested.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <oboInOwl:hasExactSynonym>salty</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym>salty taste</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasRelatedSynonym>salt</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</rdfs:comment>
-        <rdfs:label>saltiness</rdfs:label>
+        <rdfs:subClassOf rdf:nodeID="genid55"/>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid16">
+    <owl:Restriction rdf:nodeID="genid55">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://w3id.org/tasteo/TASTEO_0000504"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000113"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid16"/>
+        <owl:annotatedTarget rdf:nodeID="genid55"/>
         <obo:IAO_0000119>PMID:20107438</obo:IAO_0000119>
         <rdfs:comment>Mouse evidence for ENaC in sodium taste; the human role is contested (see TASTEO:0000113&apos;s definition).</rdfs:comment>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000113"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
     </owl:Axiom>
     
 
@@ -2914,30 +3715,18 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/GO_0050913"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:subClassOf rdf:nodeID="genid21"/>
-        <obo:IAO_0000115>The basic taste quality typically elicited by quinine and by many plant alkaloids and glycosides, transduced by the TAS2R receptor family.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <oboInOwl:hasExactSynonym>bitter</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym>bitter taste</oboInOwl:hasExactSynonym>
-        <rdfs:comment>Mapped to PATO:0002474 by skos:exactMatch in mappings/tasteo-pato.sssom.tsv.</rdfs:comment>
-        <rdfs:label>bitterness</rdfs:label>
+        <rdfs:subClassOf rdf:nodeID="genid58"/>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid21">
+    <owl:Restriction rdf:nodeID="genid58">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://w3id.org/tasteo/TASTEO_0000501"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000114"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid21"/>
+        <owl:annotatedTarget rdf:nodeID="genid58"/>
         <obo:IAO_0000119>PMID:10761935</obo:IAO_0000119>
         <rdfs:comment>Bitterness is detected by the TAS2R family as a whole; which TAS2R detects which compound is a claim about the compound, not the quality, and lives in the tastant KG (PMID:20022913).</rdfs:comment>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000114"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>Mapped to PATO:0002474 by skos:exactMatch in mappings/tasteo-pato.sssom.tsv.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
     </owl:Axiom>
     
 
@@ -2953,49 +3742,30 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/GO_0050917"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <rdfs:subClassOf rdf:nodeID="genid25"/>
-        <rdfs:subClassOf rdf:nodeID="genid27"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_16015"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <obo:IAO_0000115>The basic taste quality typically elicited by L-glutamate and by certain ribonucleotides, transduced by the TAS1R1 and TAS1R3 receptor pair.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <oboInOwl:hasExactSynonym>umami taste</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasRelatedSynonym>savory</oboInOwl:hasRelatedSynonym>
-        <oboInOwl:hasRelatedSynonym>savoury</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</rdfs:comment>
-        <rdfs:label>umami</rdfs:label>
+        <rdfs:subClassOf rdf:nodeID="genid61"/>
+        <rdfs:subClassOf rdf:nodeID="genid63"/>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid25">
+    <owl:Restriction rdf:nodeID="genid61">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/14448"/>
     </owl:Restriction>
-    <owl:Restriction rdf:nodeID="genid27">
+    <owl:Restriction rdf:nodeID="genid63">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/15661"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000115"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid25"/>
+        <owl:annotatedTarget rdf:nodeID="genid61"/>
         <obo:IAO_0000119>PMID:11894099</obo:IAO_0000119>
         <rdfs:comment>TAS1R1 with TAS1R3 forms the umami (L-amino-acid) receptor.</rdfs:comment>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000115"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid27"/>
+        <owl:annotatedTarget rdf:nodeID="genid63"/>
         <obo:IAO_0000119>PMID:11894099</obo:IAO_0000119>
         <rdfs:comment>Shared subunit of the sweet and umami receptors.</rdfs:comment>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000115"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
     </owl:Axiom>
     
 
@@ -3005,17 +3775,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000120">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000100"/>
-        <obo:IAO_0000115>A perceptual taste quality that has been proposed as basic but for which receptor or transduction evidence remains contested.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:comment>Grouped separately so that including these terms does not commit a user of TasteO to the claim that they are basic tastes.</rdfs:comment>
-        <rdfs:label>candidate taste quality</rdfs:label>
     </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000120"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>Grouped separately so that including these terms does not commit a user of TasteO to the claim that they are basic tastes.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-    </owl:Axiom>
     
 
 
@@ -3024,20 +3784,16 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000121">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000120"/>
-        <rdfs:subClassOf rdf:nodeID="genid32"/>
-        <obo:IAO_0000115>The candidate taste quality elicited by non-esterified fatty acids, proposed under the name oleogustus and distinct from the texture of fat.</obo:IAO_0000115>
-        <obo:IAO_0000119>PMID:26142421</obo:IAO_0000119>
-        <oboInOwl:hasRelatedSynonym>fatty taste</oboInOwl:hasRelatedSynonym>
-        <rdfs:label>fattiness</rdfs:label>
+        <rdfs:subClassOf rdf:nodeID="genid65"/>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid32">
+    <owl:Restriction rdf:nodeID="genid65">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/1663"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000121"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid32"/>
+        <owl:annotatedTarget rdf:nodeID="genid65"/>
         <obo:IAO_0000119>PMID:22210925</obo:IAO_0000119>
         <rdfs:comment>CD36 variation affects oral fat sensitivity; fattiness remains a candidate taste.</rdfs:comment>
     </owl:Axiom>
@@ -3049,19 +3805,16 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000122">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000120"/>
-        <rdfs:subClassOf rdf:nodeID="genid34"/>
-        <obo:IAO_0000115>The candidate taste quality described as mouthfulness, continuity and thickness, elicited by certain gamma-glutamyl peptides acting on the calcium-sensing receptor.</obo:IAO_0000115>
-        <obo:IAO_0000119>PMID:39890873</obo:IAO_0000119>
-        <rdfs:label>kokumi</rdfs:label>
+        <rdfs:subClassOf rdf:nodeID="genid67"/>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid34">
+    <owl:Restriction rdf:nodeID="genid67">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/1514"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000122"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid34"/>
+        <owl:annotatedTarget rdf:nodeID="genid67"/>
         <obo:IAO_0000119>PMID:19892707</obo:IAO_0000119>
         <rdfs:comment>Gamma-glutamyl peptides act on CaSR; kokumi remains a candidate taste.</rdfs:comment>
     </owl:Axiom>
@@ -3073,10 +3826,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000123">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000120"/>
-        <obo:IAO_0000115>The candidate taste quality elicited by certain metal salts and reported as a side effect of some medications.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <oboInOwl:hasExactSynonym>metallic</oboInOwl:hasExactSynonym>
-        <rdfs:label>metallic taste</rdfs:label>
     </owl:Class>
     
 
@@ -3086,9 +3835,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000124">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000120"/>
-        <obo:IAO_0000115>The candidate taste quality elicited by calcium salts, reported as chalky and somewhat bitter.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:label>calcium taste</rdfs:label>
     </owl:Class>
     
 
@@ -3098,9 +3844,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000125">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000120"/>
-        <obo:IAO_0000115>The candidate taste quality elicited by oligomeric glucose polymers independently of sweetness.</obo:IAO_0000115>
-        <obo:IAO_0000119>PMID:27553043</obo:IAO_0000119>
-        <rdfs:label>starchy taste</rdfs:label>
     </owl:Class>
     
 
@@ -3110,23 +3853,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000126">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000120"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_32139"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <obo:IAO_0000115>The candidate taste quality elicited by alkaline solutions such as sodium bicarbonate, described as soapy or lye-like; listed as a taste descriptor by ISO 5492 but without an established receptor.</obo:IAO_0000115>
-        <obo:IAO_0000119>ISO 5492:2008</obo:IAO_0000119>
-        <rdfs:comment>Included because sensory panels record it; no receptor or transduction evidence is asserted.</rdfs:comment>
-        <rdfs:label>alkaline taste</rdfs:label>
     </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000126"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>Included because sensory panels record it; no receptor or transduction evidence is asserted.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-    </owl:Axiom>
     
 
 
@@ -3135,9 +3862,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000130">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000114"/>
-        <obo:IAO_0000115>A bitterness distinguished by the chemical class of the compound that elicits it and, where known, by the receptor that detects it.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:label>bitterness subtype</rdfs:label>
     </owl:Class>
     
 
@@ -3147,40 +3871,18 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000131">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000130"/>
-        <rdfs:subClassOf rdf:nodeID="genid38"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46261"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8502"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <obo:IAO_0000115>The bitterness elicited by compounds bearing a thiourea group, notably phenylthiocarbamide and propylthiouracil, detected by TAS2R38.</obo:IAO_0000115>
-        <obo:IAO_0000119>PMID:12595690</obo:IAO_0000119>
-        <rdfs:comment>The quality whose perception varies most sharply between people.</rdfs:comment>
-        <rdfs:label>thiourea bitterness</rdfs:label>
+        <rdfs:subClassOf rdf:nodeID="genid69"/>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid38">
+    <owl:Restriction rdf:nodeID="genid69">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/9584"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000131"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid38"/>
+        <owl:annotatedTarget rdf:nodeID="genid69"/>
         <obo:IAO_0000119>PMID:12595690</obo:IAO_0000119>
         <rdfs:comment>TAS2R38 is the locus for phenylthiocarbamide and propylthiouracil sensitivity.</rdfs:comment>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000131"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>The quality whose perception varies most sharply between people.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
     </owl:Axiom>
     
 
@@ -3190,23 +3892,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000132">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000130"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_16226"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <obo:IAO_0000115>The bitterness elicited by limonoid triterpenoids, the compound class whose bitterness develops in citrus juice after juicing and storage.</obo:IAO_0000115>
-        <obo:IAO_0000119>PMID:25615579</obo:IAO_0000119>
-        <rdfs:comment>Limonin (CHEBI:16226) is the limonoid usually named for this bitterness, and is commonly described as forming from a tasteless precursor after juicing. Both statements are editorial: PMID:25615579, the citation on this term, discusses bitter limonoids only as a class and names no individual compound, so neither is asserted here as cited fact. The elicited by tastant axiom to limonin is a curatorial modelling choice on the same footing.</rdfs:comment>
-        <rdfs:label>limonoid bitterness</rdfs:label>
     </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000132"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>Limonin (CHEBI:16226) is the limonoid usually named for this bitterness, and is commonly described as forming from a tasteless precursor after juicing. Both statements are editorial: PMID:25615579, the citation on this term, discusses bitter limonoids only as a class and names no individual compound, so neither is asserted here as cited fact. The elicited by tastant axiom to limonin is a curatorial modelling choice on the same footing.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-    </owl:Axiom>
     
 
 
@@ -3215,15 +3901,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000133">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000130"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_28819"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <obo:IAO_0000115>The bitterness elicited by flavanone glycosides, notably naringin, characteristic of grapefruit and pomelo.</obo:IAO_0000115>
-        <obo:IAO_0000119>PMID:9250119</obo:IAO_0000119>
-        <rdfs:label>flavanone bitterness</rdfs:label>
     </owl:Class>
     
 
@@ -3233,15 +3910,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000134">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000130"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_27732"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <obo:IAO_0000115>The bitterness elicited by plant alkaloids such as quinine and caffeine.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:label>alkaloid bitterness</rdfs:label>
     </owl:Class>
     
 
@@ -3251,9 +3919,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000135">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000130"/>
-        <obo:IAO_0000115>The bitterness elicited by hydrophobic amino acids and by peptides rich in them, prominent in protein hydrolysates and aged cheese.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:label>amino acid bitterness</rdfs:label>
     </owl:Class>
     
 
@@ -3263,17 +3928,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000140">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000100"/>
-        <obo:IAO_0000115>A quality perceived in the mouth through the trigeminal nerve rather than through taste receptor cells, recorded alongside taste by sensory panels.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:comment>Not a taste sensu stricto. Included because panels record it and because astringency is central to citrus assessment.</rdfs:comment>
-        <rdfs:label>chemesthetic quality</rdfs:label>
     </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000140"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>Not a taste sensu stricto. Included because panels record it and because astringency is central to citrus assessment.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-    </owl:Axiom>
     
 
 
@@ -3282,19 +3937,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000141">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000140"/>
-        <obo:IAO_0000115>The chemesthetic quality of drying, roughening and puckering in the mouth, elicited by tannins and other polyphenols binding salivary proteins.</obo:IAO_0000115>
-        <obo:IAO_0000119>PMID:27640622</obo:IAO_0000119>
-        <oboInOwl:hasExactSynonym>astringent</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym>astringent sensation</oboInOwl:hasExactSynonym>
-        <rdfs:comment>CHEBI:74783 astringent exists but denotes a chemical role, not a perceptual quality.</rdfs:comment>
-        <rdfs:label>astringency</rdfs:label>
     </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000141"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>CHEBI:74783 astringent exists but denotes a chemical role, not a perceptual quality.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-    </owl:Axiom>
     
 
 
@@ -3303,35 +3946,28 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000142">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000140"/>
-        <rdfs:subClassOf rdf:nodeID="genid49"/>
-        <rdfs:subClassOf rdf:nodeID="genid51"/>
-        <obo:IAO_0000115>The chemesthetic quality of burning or stinging, elicited by capsaicinoids, piperine and allyl isothiocyanate.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <oboInOwl:hasExactSynonym>pungent</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasRelatedSynonym>hot</oboInOwl:hasRelatedSynonym>
-        <oboInOwl:hasRelatedSynonym>spiciness</oboInOwl:hasRelatedSynonym>
-        <oboInOwl:hasRelatedSynonym>spicy</oboInOwl:hasRelatedSynonym>
-        <rdfs:label>pungency</rdfs:label>
+        <rdfs:subClassOf rdf:nodeID="genid71"/>
+        <rdfs:subClassOf rdf:nodeID="genid73"/>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid49">
+    <owl:Restriction rdf:nodeID="genid71">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/12716"/>
     </owl:Restriction>
-    <owl:Restriction rdf:nodeID="genid51">
+    <owl:Restriction rdf:nodeID="genid73">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/497"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000142"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid49"/>
+        <owl:annotatedTarget rdf:nodeID="genid71"/>
         <obo:IAO_0000119>PMID:9349813</obo:IAO_0000119>
         <rdfs:comment>Capsaicin activates TRPV1.</rdfs:comment>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000142"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid51"/>
+        <owl:annotatedTarget rdf:nodeID="genid73"/>
         <obo:IAO_0000119>PMID:14712238</obo:IAO_0000119>
         <rdfs:comment>Allyl isothiocyanate (mustard oil) activates TRPA1.</rdfs:comment>
     </owl:Axiom>
@@ -3343,20 +3979,16 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000143">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000140"/>
-        <rdfs:subClassOf rdf:nodeID="genid53"/>
-        <obo:IAO_0000115>The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <oboInOwl:hasExactSynonym>cooling</oboInOwl:hasExactSynonym>
-        <rdfs:label>cooling sensation</rdfs:label>
+        <rdfs:subClassOf rdf:nodeID="genid75"/>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid53">
+    <owl:Restriction rdf:nodeID="genid75">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/17961"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000143"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid53"/>
+        <owl:annotatedTarget rdf:nodeID="genid75"/>
         <obo:IAO_0000119>PMID:11882888</obo:IAO_0000119>
         <rdfs:comment>Menthol and cold activate TRPM8 (also PMID:11893340).</rdfs:comment>
     </owl:Axiom>
@@ -3368,10 +4000,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000144">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000140"/>
-        <obo:IAO_0000115>The chemesthetic quality of vibration or numbness, elicited by alkylamides such as sanshool.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <oboInOwl:hasExactSynonym>tingling</oboInOwl:hasExactSynonym>
-        <rdfs:label>tingling sensation</rdfs:label>
     </owl:Class>
     
 
@@ -3381,19 +4009,16 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000145">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000140"/>
-        <rdfs:subClassOf rdf:nodeID="genid55"/>
-        <obo:IAO_0000115>The chemesthetic quality elicited by dissolved carbon dioxide, arising from two distinct routes: conversion of carbon dioxide by carbonic anhydrase 4 on sour-sensing taste cells, and a separate trigeminal contribution.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:label>carbonation bite</rdfs:label>
+        <rdfs:subClassOf rdf:nodeID="genid77"/>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid55">
+    <owl:Restriction rdf:nodeID="genid77">
         <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000062"/>
         <owl:someValuesFrom rdf:resource="https://identifiers.org/hgnc/1375"/>
     </owl:Restriction>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000145"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid55"/>
+        <owl:annotatedTarget rdf:nodeID="genid77"/>
         <obo:IAO_0000119>PMID:19833970</obo:IAO_0000119>
         <rdfs:comment>Carbonic anhydrase 4 on sour cells converts CO2; the trigeminal route is separate.</rdfs:comment>
     </owl:Axiom>
@@ -3405,9 +4030,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000150">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000100"/>
-        <obo:IAO_0000115>A perceptual taste quality defined by when it appears or how long it persists relative to the stimulus entering the mouth.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:label>temporal taste quality</rdfs:label>
     </owl:Class>
     
 
@@ -3417,9 +4039,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000151">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000150"/>
-        <obo:IAO_0000115>The temporal taste quality of how long after the stimulus enters the mouth a taste is first perceived.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:label>taste onset latency</rdfs:label>
     </owl:Class>
     
 
@@ -3429,10 +4048,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000152">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000150"/>
-        <obo:IAO_0000115>The temporal taste quality of a taste that persists after the stimulus has been swallowed or expectorated.</obo:IAO_0000115>
-        <obo:IAO_0000119>SNOMEDCT:110365009</obo:IAO_0000119>
-        <oboInOwl:hasExactSynonym>after taste</oboInOwl:hasExactSynonym>
-        <rdfs:label>aftertaste</rdfs:label>
     </owl:Class>
     
 
@@ -3442,17 +4057,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000153">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000152"/>
-        <obo:IAO_0000115>An aftertaste that is bitter in quality.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:comment>Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity and is accepted by scripts/profile2rdf.py, which normalises it to that form.</rdfs:comment>
-        <rdfs:label>lingering bitterness</rdfs:label>
     </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000153"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity and is accepted by scripts/profile2rdf.py, which normalises it to that form.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-    </owl:Axiom>
     
 
 
@@ -3461,17 +4066,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000154">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000152"/>
-        <obo:IAO_0000115>A bitterness that is absent or weak when the stimulus is first tasted and appears or strengthens over subsequent minutes to hours.</obo:IAO_0000115>
-        <obo:IAO_0000119>PMID:25615579</obo:IAO_0000119>
-        <rdfs:comment>Characteristic of citrus juice: the cited study found it developing in mandarin-hybrid juice stored for more than four hours. Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity — the published walkthrough cites it — and is accepted by scripts/profile2rdf.py, which normalises it to that form.</rdfs:comment>
-        <rdfs:label>delayed bitterness</rdfs:label>
     </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000154"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>Characteristic of citrus juice: the cited study found it developing in mandarin-hybrid juice stored for more than four hours. Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity — the published walkthrough cites it — and is accepted by scripts/profile2rdf.py, which normalises it to that form.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-    </owl:Axiom>
     
 
 
@@ -3480,9 +4075,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000155">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000150"/>
-        <obo:IAO_0000115>The temporal taste quality of a perceived intensity declining during continued exposure to an unchanging stimulus.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:label>taste adaptation</rdfs:label>
     </owl:Class>
     
 
@@ -3492,9 +4084,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000160">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000100"/>
-        <obo:IAO_0000115>A quality of a stimulus consisting in how much a perceiver likes or dislikes tasting it, as distinct from what they perceive.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:label>hedonic taste quality</rdfs:label>
     </owl:Class>
     
 
@@ -3504,9 +4093,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000161">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000160"/>
-        <obo:IAO_0000115>The hedonic taste quality of being pleasant to taste for a given perceiver.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:label>palatability</rdfs:label>
     </owl:Class>
     
 
@@ -3516,9 +4102,6 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000162">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000160"/>
-        <obo:IAO_0000115>The hedonic taste quality of being unpleasant to taste for a given perceiver, whether innately or through learning.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <rdfs:label>taste aversion</rdfs:label>
     </owl:Class>
     
 
@@ -3528,30 +4111,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000163">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000140"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_16236"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3374"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <obo:IAO_0000115>The chemesthetic quality of warmth in the absence of a temperature change, elicited at low intensity by capsaicinoids, gingerols and ethanol.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <oboInOwl:hasExactSynonym>warming</oboInOwl:hasExactSynonym>
-        <rdfs:comment>Distinguished from pungency (TASTEO:0000142) by intensity and the absence of pain; panels record both.</rdfs:comment>
-        <rdfs:label>warming sensation</rdfs:label>
     </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000163"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>Distinguished from pungency (TASTEO:0000142) by intensity and the absence of pain; panels record both.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-    </owl:Axiom>
     
 
 
@@ -3560,31 +4120,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000164">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000140"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_172306"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="https://w3id.org/tasteo/TASTEO_0000085"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4917"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
-        <obo:IAO_0000115>The chemesthetic quality of reduced sensation in part of the mouth, elicited by sanshool and by local anaesthetics such as eugenol.</obo:IAO_0000115>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-        <oboInOwl:hasExactSynonym>numbing</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym>numbness</oboInOwl:hasExactSynonym>
-        <rdfs:comment>Distinguished from tingling (TASTEO:0000144), which is a vibratory paraesthesia rather than a loss of sensation.</rdfs:comment>
-        <rdfs:label>numbing sensation</rdfs:label>
     </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000164"/>
-        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
-        <owl:annotatedTarget>Distinguished from tingling (TASTEO:0000144), which is a vibratory paraesthesia rather than a loss of sensation.</owl:annotatedTarget>
-        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
-    </owl:Axiom>
     
 
 
@@ -3593,6 +4129,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000200">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>An ordinal degree at which a perceptual taste quality is reported to be present in a kind of food or drink.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>taste intensity level</rdfs:label>
@@ -3605,6 +4142,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000210">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>A stage of a single tasting, from the first contact of the sample with the tongue to the sensation remaining after swallowing.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>tasting phase</rdfs:label>
@@ -3617,6 +4155,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000220">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0000181"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Object"/>
         <obo:IAO_0000115>A group of human tasters sharing a characteristic relevant to how they perceive taste.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>taster group</rdfs:label>
@@ -3666,6 +4205,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000240">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>The kind of evidence on which a taste profile entry&apos;s claim rests.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>evidence type</rdfs:label>
@@ -3738,6 +4278,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000305">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0000070"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Process"/>
         <obo:IAO_0000115>An assay in which a taster places a filter paper impregnated with propylthiouracil on the tongue and reports the bitterness, used to assign taster status.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>PROP filter paper strip protocol</rdfs:label>
@@ -4218,6 +4759,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000440">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>An information content entity asserting something about taste — a food&apos;s profile, a compound&apos;s taste, or a food&apos;s composition — that carries its own evidence type and source.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>taste claim</rdfs:label>
@@ -4230,6 +4772,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000441">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
         <obo:IAO_0000115>An information content entity that reports the methods and results of a study of human taste perception, identified by its publication; group result claims are read from it.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>published study report</rdfs:label>
@@ -4242,6 +4785,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000500">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/SO_0000704"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/Object"/>
         <obo:IAO_0000115>A human gene whose product is established or proposed to transduce a perceptual taste quality or a chemesthetic quality in the oral cavity.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:comment>Grouping class. Members are HGNC genes imported by identifier; TasteO asserts only their membership here, never their definition. Much receptor evidence is from rodent or heterologous-cell studies; which axioms rest on human data is not yet annotated per axiom.</rdfs:comment>
@@ -4438,6 +4982,330 @@
         <obo:IAO_0000115>The diplotype of a person carrying AVI on both chromosomes.</obo:IAO_0000115>
         <obo:IAO_0000119>PMID:12595690</obo:IAO_0000119>
         <rdfs:label>TAS2R38 AVI/AVI</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000110 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000110">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000111 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000111">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000112 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000112">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000113 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000113">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000114 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000114">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000115 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000115">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000120 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000120">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000121 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000121">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000122 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000122">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000123 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000123">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000124 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000124">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000125 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000125">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000126 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000126">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000130 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000130">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000131 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000131">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000132 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000132">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000133 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000133">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000134 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000134">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000135 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000135">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000140 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000140">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000141 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000141">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000142 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000142">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000143 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000143">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000144 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000144">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000145 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000145">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000150 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000150">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000151 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000151">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000152 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000152">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000153 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000153">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000154 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000154">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000155 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000155">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000160 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000160">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000161 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000161">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000162 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000162">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000163 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000163">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000164 -->
+
+
+    <owl:NamedIndividual rdf:about="https://w3id.org/tasteo/TASTEO_0000164">
+        <rdf:type rdf:resource="https://w3id.org/tasteo/TASTEO_0000044"/>
     </owl:NamedIndividual>
     
 
@@ -4744,6 +5612,364 @@
 
     <rdf:Description rdf:about="https://orcid.org/0000-0001-8325-8848">
         <rdfs:label>Chang Sun</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000110">
+        <obo:IAO_0000115>A perceptual taste quality for which a dedicated class of human taste receptor and a dedicated transduction pathway are established.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>basic taste quality</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000111">
+        <obo:IAO_0000115>The basic taste quality typically elicited by sucrose and other sugars, transduced by the TAS1R2 and TAS1R3 receptor pair.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>sweet</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>sweet taste</oboInOwl:hasExactSynonym>
+        <rdfs:comment>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</rdfs:comment>
+        <rdfs:label>sweetness</rdfs:label>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_17992"/>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000111"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000112">
+        <obo:IAO_0000115>The basic taste quality typically elicited by citric acid and other acids, transduced by proton-sensitive channels of taste receptor cells.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>sour</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>sour taste</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>acid</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>acid taste</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>acidity</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>tart</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</rdfs:comment>
+        <rdfs:label>sourness</rdfs:label>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_30769"/>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000112"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000113">
+        <obo:IAO_0000115>The basic taste quality typically elicited by sodium chloride. The epithelial sodium channel is implicated in its transduction, and is well supported in rodents, but a substantial part of human salt taste is amiloride-insensitive and the channel&apos;s role in humans remains contested.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>salty</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>salty taste</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>salt</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</rdfs:comment>
+        <rdfs:label>saltiness</rdfs:label>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_26710"/>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000113"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000114">
+        <obo:IAO_0000115>The basic taste quality typically elicited by quinine and by many plant alkaloids and glycosides, transduced by the TAS2R receptor family.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>bitter</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>bitter taste</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Related to PATO:0002474, which describes a quality borne by a physical entity.</rdfs:comment>
+        <rdfs:label>bitterness</rdfs:label>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000114"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>Related to PATO:0002474, which describes a quality borne by a physical entity.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000115">
+        <obo:IAO_0000115>The basic taste quality typically elicited by L-glutamate and by certain ribonucleotides, transduced by the TAS1R1 and TAS1R3 receptor pair.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>umami taste</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>savory</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>savoury</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</rdfs:comment>
+        <rdfs:label>umami</rdfs:label>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_16015"/>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000115"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>PATO has no term for this quality as of 2026-09-17; proposed to PATO.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000120">
+        <obo:IAO_0000115>A perceptual taste quality that has been proposed as basic but for which receptor or transduction evidence remains contested.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:comment>Grouped separately so that including these terms does not commit a user of TasteO to the claim that they are basic tastes.</rdfs:comment>
+        <rdfs:label>candidate taste quality</rdfs:label>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000120"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>Grouped separately so that including these terms does not commit a user of TasteO to the claim that they are basic tastes.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000121">
+        <obo:IAO_0000115>The candidate taste quality elicited by non-esterified fatty acids, proposed under the name oleogustus and distinct from the texture of fat.</obo:IAO_0000115>
+        <obo:IAO_0000119>PMID:26142421</obo:IAO_0000119>
+        <oboInOwl:hasRelatedSynonym>fatty taste</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>fattiness</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000122">
+        <obo:IAO_0000115>The candidate taste quality described as mouthfulness, continuity and thickness, elicited by certain gamma-glutamyl peptides acting on the calcium-sensing receptor.</obo:IAO_0000115>
+        <obo:IAO_0000119>PMID:39890873</obo:IAO_0000119>
+        <rdfs:label>kokumi</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000123">
+        <obo:IAO_0000115>The candidate taste quality elicited by certain metal salts and reported as a side effect of some medications.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>metallic</oboInOwl:hasExactSynonym>
+        <rdfs:label>metallic taste</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000124">
+        <obo:IAO_0000115>The candidate taste quality elicited by calcium salts, reported as chalky and somewhat bitter.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>calcium taste</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000125">
+        <obo:IAO_0000115>The candidate taste quality elicited by oligomeric glucose polymers independently of sweetness.</obo:IAO_0000115>
+        <obo:IAO_0000119>PMID:27553043</obo:IAO_0000119>
+        <rdfs:label>starchy taste</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000126">
+        <obo:IAO_0000115>The candidate taste quality elicited by alkaline solutions such as sodium bicarbonate, described as soapy or lye-like; listed as a taste descriptor by ISO 5492 but without an established receptor.</obo:IAO_0000115>
+        <obo:IAO_0000119>ISO 5492:2008</obo:IAO_0000119>
+        <rdfs:comment>Included because sensory panels record it; no receptor or transduction evidence is asserted.</rdfs:comment>
+        <rdfs:label>alkaline taste</rdfs:label>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_32139"/>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000126"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>Included because sensory panels record it; no receptor or transduction evidence is asserted.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000130">
+        <obo:IAO_0000115>A bitterness distinguished by the chemical class of the compound that elicits it and, where known, by the receptor that detects it.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>bitterness subtype</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000131">
+        <obo:IAO_0000115>The bitterness elicited by compounds bearing a thiourea group, notably phenylthiocarbamide and propylthiouracil, detected by TAS2R38.</obo:IAO_0000115>
+        <obo:IAO_0000119>PMID:12595690</obo:IAO_0000119>
+        <rdfs:comment>The quality whose perception varies most sharply between people.</rdfs:comment>
+        <rdfs:label>thiourea bitterness</rdfs:label>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46261"/>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_8502"/>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000131"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>The quality whose perception varies most sharply between people.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000132">
+        <obo:IAO_0000115>The bitterness elicited by limonoid triterpenoids, the compound class whose bitterness develops in citrus juice after juicing and storage.</obo:IAO_0000115>
+        <obo:IAO_0000119>PMID:25615579</obo:IAO_0000119>
+        <rdfs:comment>Limonin (CHEBI:16226) is the limonoid usually named for this bitterness, and is commonly described as forming from a tasteless precursor after juicing. Both statements are editorial: PMID:25615579, the citation on this term, discusses bitter limonoids only as a class and names no individual compound, so neither is asserted here as cited fact. The elicited by tastant axiom to limonin is a curatorial modelling choice on the same footing.</rdfs:comment>
+        <rdfs:label>limonoid bitterness</rdfs:label>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_16226"/>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000132"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>Limonin (CHEBI:16226) is the limonoid usually named for this bitterness, and is commonly described as forming from a tasteless precursor after juicing. Both statements are editorial: PMID:25615579, the citation on this term, discusses bitter limonoids only as a class and names no individual compound, so neither is asserted here as cited fact. The elicited by tastant axiom to limonin is a curatorial modelling choice on the same footing.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000133">
+        <obo:IAO_0000115>The bitterness elicited by flavanone glycosides, notably naringin, characteristic of grapefruit and pomelo.</obo:IAO_0000115>
+        <obo:IAO_0000119>PMID:9250119</obo:IAO_0000119>
+        <rdfs:label>flavanone bitterness</rdfs:label>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_28819"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000134">
+        <obo:IAO_0000115>The bitterness elicited by plant alkaloids such as quinine and caffeine.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>alkaloid bitterness</rdfs:label>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_27732"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000135">
+        <obo:IAO_0000115>The bitterness elicited by hydrophobic amino acids and by peptides rich in them, prominent in protein hydrolysates and aged cheese.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>amino acid bitterness</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000140">
+        <obo:IAO_0000115>A quality perceived in the mouth through the trigeminal nerve rather than through taste receptor cells, recorded alongside taste by sensory panels.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:comment>Not a taste sensu stricto. Included because panels record it and because astringency is central to citrus assessment.</rdfs:comment>
+        <rdfs:label>chemesthetic quality</rdfs:label>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000140"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>Not a taste sensu stricto. Included because panels record it and because astringency is central to citrus assessment.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000141">
+        <obo:IAO_0000115>The chemesthetic quality of drying, roughening and puckering in the mouth, elicited by tannins and other polyphenols binding salivary proteins.</obo:IAO_0000115>
+        <obo:IAO_0000119>PMID:27640622</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>astringent</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>astringent sensation</oboInOwl:hasExactSynonym>
+        <rdfs:comment>CHEBI:74783 astringent exists but denotes a chemical role, not a perceptual quality.</rdfs:comment>
+        <rdfs:label>astringency</rdfs:label>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000141"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>CHEBI:74783 astringent exists but denotes a chemical role, not a perceptual quality.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000142">
+        <obo:IAO_0000115>The chemesthetic quality of burning or stinging, elicited by capsaicinoids, piperine and allyl isothiocyanate.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>pungent</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>hot</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>spiciness</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>spicy</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>pungency</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000143">
+        <obo:IAO_0000115>The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>cooling</oboInOwl:hasExactSynonym>
+        <rdfs:label>cooling sensation</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000144">
+        <obo:IAO_0000115>The chemesthetic quality of vibration or numbness, elicited by alkylamides such as sanshool.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>tingling</oboInOwl:hasExactSynonym>
+        <rdfs:label>tingling sensation</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000145">
+        <obo:IAO_0000115>The chemesthetic quality elicited by dissolved carbon dioxide, arising from two distinct routes: conversion of carbon dioxide by carbonic anhydrase 4 on sour-sensing taste cells, and a separate trigeminal contribution.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>carbonation bite</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000150">
+        <obo:IAO_0000115>A perceptual taste quality defined by when it appears or how long it persists relative to the stimulus entering the mouth.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>temporal taste quality</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000151">
+        <obo:IAO_0000115>The temporal taste quality of how long after the stimulus enters the mouth a taste is first perceived.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>taste onset latency</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000152">
+        <obo:IAO_0000115>The temporal taste quality of a taste that persists after the stimulus has been swallowed or expectorated.</obo:IAO_0000115>
+        <obo:IAO_0000119>SNOMEDCT:110365009</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>after taste</oboInOwl:hasExactSynonym>
+        <rdfs:label>aftertaste</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000153">
+        <obo:IAO_0000115>An aftertaste that is bitter in quality.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:comment>Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity and is accepted by scripts/profile2rdf.py, which normalises it to that form.</rdfs:comment>
+        <rdfs:label>lingering bitterness</rdfs:label>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000153"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity and is accepted by scripts/profile2rdf.py, which normalises it to that form.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000154">
+        <obo:IAO_0000115>A bitterness that is absent or weak when the stimulus is first tasted and appears or strengthens over subsequent minutes to hours.</obo:IAO_0000115>
+        <obo:IAO_0000119>PMID:25615579</obo:IAO_0000119>
+        <rdfs:comment>Characteristic of citrus juice: the cited study found it developing in mandarin-hybrid juice stored for more than four hours. Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity — the published walkthrough cites it — and is accepted by scripts/profile2rdf.py, which normalises it to that form.</rdfs:comment>
+        <rdfs:label>delayed bitterness</rdfs:label>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000154"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>Characteristic of citrus juice: the cited study found it developing in mandarin-hybrid juice stored for more than four hours. Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity — the published walkthrough cites it — and is accepted by scripts/profile2rdf.py, which normalises it to that form.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000155">
+        <obo:IAO_0000115>The temporal taste quality of a perceived intensity declining during continued exposure to an unchanging stimulus.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>taste adaptation</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000160">
+        <obo:IAO_0000115>A quality of a stimulus consisting in how much a perceiver likes or dislikes tasting it, as distinct from what they perceive.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>hedonic taste quality</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000161">
+        <obo:IAO_0000115>The hedonic taste quality of being pleasant to taste for a given perceiver.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>palatability</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000162">
+        <obo:IAO_0000115>The hedonic taste quality of being unpleasant to taste for a given perceiver, whether innately or through learning.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>taste aversion</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000163">
+        <obo:IAO_0000115>The chemesthetic quality of warmth in the absence of a temperature change, elicited at low intensity by capsaicinoids, gingerols and ethanol.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>warming</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Distinguished from pungency (TASTEO:0000142) by intensity and the absence of pain; panels record both.</rdfs:comment>
+        <rdfs:label>warming sensation</rdfs:label>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_16236"/>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_3374"/>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000163"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>Distinguished from pungency (TASTEO:0000142) by intensity and the absence of pain; panels record both.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    <rdf:Description rdf:about="https://w3id.org/tasteo/TASTEO_0000164">
+        <obo:IAO_0000115>The chemesthetic quality of reduced sensation in part of the mouth, elicited by sanshool and by local anaesthetics such as eugenol.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <oboInOwl:hasExactSynonym>numbing</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>numbness</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Distinguished from tingling (TASTEO:0000144), which is a vibratory paraesthesia rather than a loss of sensation.</rdfs:comment>
+        <rdfs:label>numbing sensation</rdfs:label>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_172306"/>
+        <TASTEO_0000078 rdf:resource="http://purl.obolibrary.org/obo/CHEBI_4917"/>
+    </rdf:Description>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/tasteo/TASTEO_0000164"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+        <owl:annotatedTarget>Distinguished from tingling (TASTEO:0000144), which is a vibratory paraesthesia rather than a loss of sensation.</owl:annotatedTarget>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+    </owl:Axiom>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://w3id.org/sulo/Capability"/>
+            <rdf:Description rdf:about="https://w3id.org/sulo/InformationObject"/>
+            <rdf:Description rdf:about="https://w3id.org/sulo/Quality"/>
+            <rdf:Description rdf:about="https://w3id.org/sulo/Role"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="https://w3id.org/sulo/Duration"/>
+            <rdf:Description rdf:about="https://w3id.org/sulo/TimeInstant"/>
+            <rdf:Description rdf:about="https://w3id.org/sulo/TimeInterval"/>
+        </owl:members>
     </rdf:Description>
 </rdf:RDF>
 
