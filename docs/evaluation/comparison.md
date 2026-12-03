@@ -26,7 +26,7 @@ What the columns ask:
 ## What the TasteO row rests on
 
 - **Taste qualities as perceptions**: yes — 36 classes under perceptual taste quality.
-- **Tasting event**: yes — 70 taste percept assertions in the synthetic example data; no real tasting data is released.
+- **Tasting event**: yes — 75 taste percept assertions in the synthetic example data; no real tasting data is released.
 - **Receptors**: yes — 931 receptor claims in the tastant graph; 14 receptor axioms on qualities.
 - **Genotype or taster status**: yes — 13 study groups linked to a TAS2R38 diplotype; 34 taster status distribution claims.
 - **Typed evidence per claim**: yes — 5765 of 5765 claims carry a source statement and an evidence type.
