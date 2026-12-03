@@ -30,7 +30,7 @@ def slug(text: str) -> str:
 
 def quality_parents() -> dict[str, str]:
     return {r["ID"].split(":", 1)[1]: r["SC %"].split(":", 1)[1]
-            for r in template_rows("qualities.tsv") if r["SC %"].startswith("HTO:")}
+            for r in template_rows("qualities.tsv") if r["SC %"].startswith("TASTEO:")}
 
 
 def quality_labels() -> dict[str, str]:
@@ -40,7 +40,7 @@ def quality_labels() -> dict[str, str]:
 def rule_targets() -> dict[str, str]:
     """Rule CURIE -> local id of its target quality."""
     return {r["ID"].strip(): r["target"].split(":", 1)[1]
-            for r in template_rows("interactions.tsv") if (r.get("target") or "").startswith("HTO:")}
+            for r in template_rows("interactions.tsv") if (r.get("target") or "").startswith("TASTEO:")}
 
 
 def _related(a: str, b: str, parents: dict[str, str]) -> bool:

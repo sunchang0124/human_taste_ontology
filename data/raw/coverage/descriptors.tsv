@@ -1,15 +1,15 @@
 pmid	descriptor	locator	modality	hto_term	match	note
-42073297	sweetness	foods-15-01409-t002	taste	HTO:0000111	exact	
-42073297	salty	foods-15-01409-t002	taste	HTO:0000113	exact	
-42073297	acidity	foods-15-01409-t002	taste	HTO:0000112	related	
-42073297	bitterness	foods-15-01409-t002	taste	HTO:0000114	exact	
-42073297	umami	foods-15-01409-t002	taste	HTO:0000115	exact	
-42073297	astringency	foods-15-01409-t002	mouthfeel	HTO:0000141	exact	
-42073297	dryness	foods-15-01409-t002	mouthfeel	HTO:0000141	broader	a component of astringency
-42073297	roughness	foods-15-01409-t002	mouthfeel	HTO:0000141	broader	a component of astringency
-42073297	puckering	foods-15-01409-t002	mouthfeel	HTO:0000141	broader	a component of astringency
-42073297	numbness	foods-15-01409-t002	mouthfeel	HTO:0000164	exact	
-42073297	pungency	foods-15-01409-t002	mouthfeel	HTO:0000142	exact	
+42073297	sweetness	foods-15-01409-t002	taste	TASTEO:0000111	exact	
+42073297	salty	foods-15-01409-t002	taste	TASTEO:0000113	exact	
+42073297	acidity	foods-15-01409-t002	taste	TASTEO:0000112	related	
+42073297	bitterness	foods-15-01409-t002	taste	TASTEO:0000114	exact	
+42073297	umami	foods-15-01409-t002	taste	TASTEO:0000115	exact	
+42073297	astringency	foods-15-01409-t002	mouthfeel	TASTEO:0000141	exact	
+42073297	dryness	foods-15-01409-t002	mouthfeel	TASTEO:0000141	broader	a component of astringency
+42073297	roughness	foods-15-01409-t002	mouthfeel	TASTEO:0000141	broader	a component of astringency
+42073297	puckering	foods-15-01409-t002	mouthfeel	TASTEO:0000141	broader	a component of astringency
+42073297	numbness	foods-15-01409-t002	mouthfeel	TASTEO:0000164	exact	
+42073297	pungency	foods-15-01409-t002	mouthfeel	TASTEO:0000142	exact	
 42073297	oily	foods-15-01409-t002	mouthfeel		out of scope	tactile mouthfeel
 41965400	Durability	Tab2	aroma		out of scope	aroma
 41965400	Flowery	Tab2	aroma		out of scope	aroma
@@ -21,14 +21,14 @@ pmid	descriptor	locator	modality	hto_term	match	note
 41965400	Bake	Tab2	aroma		out of scope	aroma
 41965400	Sweet potato	Tab2	aroma		out of scope	aroma
 41965400	Pungent	Tab2	aroma		out of scope	aroma
-41965400	Sweet	Tab3	taste	HTO:0000111	exact	
-41965400	Bitter	Tab3	taste	HTO:0000114	exact	
-41965400	Sour	Tab3	taste	HTO:0000112	exact	
-41965400	Umami	Tab3	taste	HTO:0000115	exact	
+41965400	Sweet	Tab3	taste	TASTEO:0000111	exact	
+41965400	Bitter	Tab3	taste	TASTEO:0000114	exact	
+41965400	Sour	Tab3	taste	TASTEO:0000112	exact	
+41965400	Umami	Tab3	taste	TASTEO:0000115	exact	
 41965400	Concentration	Tab3	taste		out of scope	overall intensity, not a quality
-41965400	Astringent	Tab3	mouthfeel	HTO:0000141	exact	
+41965400	Astringent	Tab3	mouthfeel	TASTEO:0000141	exact	
 41965400	Thick	Tab3	mouthfeel		out of scope	tactile mouthfeel
-41965400	Dry	Tab3	mouthfeel	HTO:0000141	broader	a component of astringency
+41965400	Dry	Tab3	mouthfeel	TASTEO:0000141	broader	a component of astringency
 41601356	Fruity	jsfa70465-tbl-0001	aroma		out of scope	aroma
 41601356	Citric	jsfa70465-tbl-0001	aroma		out of scope	aroma
 41601356	Exotic fruit	jsfa70465-tbl-0001	aroma		out of scope	aroma
@@ -106,19 +106,19 @@ pmid	descriptor	locator	modality	hto_term	match	note
 41601356	Vinegar	jsfa70465-tbl-0001	aroma		out of scope	aroma
 41601356	Smoked	jsfa70465-tbl-0001	aroma		out of scope	aroma
 41601356	Cabbage	jsfa70465-tbl-0001	aroma		out of scope	aroma
-41601356	Sweetness	jsfa70465-tbl-0002	taste	HTO:0000111	exact	
-41601356	Bitterness	jsfa70465-tbl-0002	taste	HTO:0000114	exact	
-41601356	Saltiness	jsfa70465-tbl-0002	taste	HTO:0000113	exact	
-41601356	Acidity	jsfa70465-tbl-0002	taste	HTO:0000112	related	
-41601356	Astringency	jsfa70465-tbl-0002	mouthfeel	HTO:0000141	exact	
+41601356	Sweetness	jsfa70465-tbl-0002	taste	TASTEO:0000111	exact	
+41601356	Bitterness	jsfa70465-tbl-0002	taste	TASTEO:0000114	exact	
+41601356	Saltiness	jsfa70465-tbl-0002	taste	TASTEO:0000113	exact	
+41601356	Acidity	jsfa70465-tbl-0002	taste	TASTEO:0000112	related	
+41601356	Astringency	jsfa70465-tbl-0002	mouthfeel	TASTEO:0000141	exact	
 41601356	Passion fruit	jsfa70465-tbl-0003	aroma		out of scope	aroma
 41601356	Toasted	jsfa70465-tbl-0003	aroma		out of scope	aroma
 41601356	Ethereal/alcohol	jsfa70465-tbl-0003	aroma		out of scope	aroma
 41601356	Spicy	jsfa70465-tbl-0003	aroma		out of scope	aroma
 41601356	Dehydrated fruit	jsfa70465-tbl-0003	aroma		out of scope	aroma
-41601356	Drying	jsfa70465-tbl-0003	mouthfeel	HTO:0000141	broader	a component of astringency
+41601356	Drying	jsfa70465-tbl-0003	mouthfeel	TASTEO:0000141	broader	a component of astringency
 41601356	Viscosity	jsfa70465-tbl-0003	mouthfeel		out of scope	tactile mouthfeel
-41601356	Tingling	jsfa70465-tbl-0003	mouthfeel	HTO:0000144	exact	
+41601356	Tingling	jsfa70465-tbl-0003	mouthfeel	TASTEO:0000144	exact	
 41899111	Colour intensity	jcm-15-02188-t004	appearance		out of scope	appearance
 41899111	Colour uniformity	jcm-15-02188-t004	appearance		out of scope	appearance
 41899111	Clarity	jcm-15-02188-t004	appearance		out of scope	appearance
@@ -158,10 +158,10 @@ pmid	descriptor	locator	modality	hto_term	match	note
 41306341	Fermented	fsn371278-tbl-0002	flavour		out of scope	flavour note
 41306341	Dried Fruit	fsn371278-tbl-0002	flavour		out of scope	flavour note
 41306341	Bergamot	fsn371278-tbl-0002	flavour		out of scope	flavour note
-41306341	Sweet	fsn371278-tbl-0002	taste	HTO:0000111	exact	
-41306341	Sour	fsn371278-tbl-0002	taste	HTO:0000112	exact	
-41306341	Bitter	fsn371278-tbl-0002	taste	HTO:0000114	exact	
-41306341	Tart	fsn371278-tbl-0002	taste	HTO:0000112	related	
+41306341	Sweet	fsn371278-tbl-0002	taste	TASTEO:0000111	exact	
+41306341	Sour	fsn371278-tbl-0002	taste	TASTEO:0000112	exact	
+41306341	Bitter	fsn371278-tbl-0002	taste	TASTEO:0000114	exact	
+41306341	Tart	fsn371278-tbl-0002	taste	TASTEO:0000112	related	
 41684289	Barny	jfds70925-tbl-0001	aroma		out of scope	aroma
 41684289	Beany	jfds70925-tbl-0001	aroma		out of scope	aroma
 41684289	Cardboard	jfds70925-tbl-0001	aroma		out of scope	aroma
@@ -172,11 +172,11 @@ pmid	descriptor	locator	modality	hto_term	match	note
 41684289	Nutty	jfds70925-tbl-0001	aroma		out of scope	aroma
 41684289	Rice	jfds70925-tbl-0001	aroma		out of scope	aroma
 41684289	Starchy	jfds70925-tbl-0001	aroma		out of scope	aroma
-41684289	Bitter	jfds70925-tbl-0001	taste	HTO:0000114	exact	
-41684289	Salty	jfds70925-tbl-0001	taste	HTO:0000113	exact	
-41684289	Sweet	jfds70925-tbl-0001	taste	HTO:0000111	exact	
-41684289	Umami	jfds70925-tbl-0001	taste	HTO:0000115	exact	
-41684289	Astringent	jfds70925-tbl-0001	texture	HTO:0000141	exact	
+41684289	Bitter	jfds70925-tbl-0001	taste	TASTEO:0000114	exact	
+41684289	Salty	jfds70925-tbl-0001	taste	TASTEO:0000113	exact	
+41684289	Sweet	jfds70925-tbl-0001	taste	TASTEO:0000111	exact	
+41684289	Umami	jfds70925-tbl-0001	taste	TASTEO:0000115	exact	
+41684289	Astringent	jfds70925-tbl-0001	texture	TASTEO:0000141	exact	
 41684289	Mouth coating	jfds70925-tbl-0001	texture		out of scope	texture
 41684289	Powdery	jfds70925-tbl-0001	texture		out of scope	texture
 41684289	Residual coating	jfds70925-tbl-0001	texture		out of scope	texture
@@ -191,26 +191,26 @@ pmid	descriptor	locator	modality	hto_term	match	note
 41154033	tea	foods-14-03497-t005	aroma		out of scope	aroma
 41154033	mint	foods-14-03497-t005	aroma		out of scope	aroma
 41154033	herbal	foods-14-03497-t005	aroma		out of scope	aroma
-41154033	sour	foods-14-03497-t005	taste	HTO:0000112	exact	
-41154033	sweet	foods-14-03497-t005	taste	HTO:0000111	exact	
+41154033	sour	foods-14-03497-t005	taste	TASTEO:0000112	exact	
+41154033	sweet	foods-14-03497-t005	taste	TASTEO:0000111	exact	
 41154033	acetic	foods-14-03497-t005	flavour		out of scope	flavour note
 41154033	fruit	foods-14-03497-t005	flavour		out of scope	flavour note
 41154033	tea	foods-14-03497-t005	flavour		out of scope	flavour note
 41154033	mint	foods-14-03497-t005	flavour		out of scope	flavour note
 41154033	herbal	foods-14-03497-t005	flavour		out of scope	flavour note
 41154033	sharp	foods-14-03497-t005	mouthfeel		none	
-41154033	tingling	foods-14-03497-t005	mouthfeel	HTO:0000144	exact	
-41154033	pungent	foods-14-03497-t005	mouthfeel	HTO:0000142	exact	
-40870782	Acid	foods-14-02870-t0A1	taste	HTO:0000112	related	
-40870782	Bitterness	foods-14-02870-t0A1	taste	HTO:0000114	exact	
-40870782	Sweetness	foods-14-02870-t0A1	taste	HTO:0000111	exact	
-40870782	Salty	foods-14-02870-t0A1	taste	HTO:0000113	exact	
-40870782	Umami	foods-14-02870-t0A1	taste	HTO:0000115	exact	
+41154033	tingling	foods-14-03497-t005	mouthfeel	TASTEO:0000144	exact	
+41154033	pungent	foods-14-03497-t005	mouthfeel	TASTEO:0000142	exact	
+40870782	Acid	foods-14-02870-t0A1	taste	TASTEO:0000112	related	
+40870782	Bitterness	foods-14-02870-t0A1	taste	TASTEO:0000114	exact	
+40870782	Sweetness	foods-14-02870-t0A1	taste	TASTEO:0000111	exact	
+40870782	Salty	foods-14-02870-t0A1	taste	TASTEO:0000113	exact	
+40870782	Umami	foods-14-02870-t0A1	taste	TASTEO:0000115	exact	
 40870782	Aqueous	foods-14-02870-t0A1	mouthfeel		out of scope	tactile mouthfeel
 40870782	Alcohol	foods-14-02870-t0A1	mouthfeel		none	
 40870782	Fat	foods-14-02870-t0A1	mouthfeel		out of scope	tactile mouthfeel
-40870782	Short	foods-14-02870-t002	aftertaste	HTO:0000152	broader	duration of aftertaste; HTO has aftertaste but no persistence term
-40870782	Long	foods-14-02870-t002	aftertaste	HTO:0000152	broader	duration of aftertaste; HTO has aftertaste but no persistence term
+40870782	Short	foods-14-02870-t002	aftertaste	TASTEO:0000152	broader	duration of aftertaste; TasteO has aftertaste but no persistence term
+40870782	Long	foods-14-02870-t002	aftertaste	TASTEO:0000152	broader	duration of aftertaste; TasteO has aftertaste but no persistence term
 40646985	Chocolate	foods-14-02233-t002	aroma		out of scope	aroma
 40646985	Flour	foods-14-02233-t002	aroma		out of scope	aroma
 40646985	Buttery	foods-14-02233-t002	aroma		out of scope	aroma
@@ -229,9 +229,9 @@ pmid	descriptor	locator	modality	hto_term	match	note
 40646985	Artificial	foods-14-02233-t002	flavour		out of scope	flavour note
 40646985	Sweet aroma complex	foods-14-02233-t002	flavour		out of scope	flavour note
 40646985	Off-note	foods-14-02233-t002	flavour		out of scope	flavour note
-40646985	Saltiness	foods-14-02233-t002	taste	HTO:0000113	exact	
-40646985	Sweetness	foods-14-02233-t002	taste	HTO:0000111	exact	
-40646985	Bitterness	foods-14-02233-t002	taste	HTO:0000114	exact	
+40646985	Saltiness	foods-14-02233-t002	taste	TASTEO:0000113	exact	
+40646985	Sweetness	foods-14-02233-t002	taste	TASTEO:0000111	exact	
+40646985	Bitterness	foods-14-02233-t002	taste	TASTEO:0000114	exact	
 40646985	Hardness	foods-14-02233-t002	texture		out of scope	texture
 40646985	Cohesiveness	foods-14-02233-t002	texture		out of scope	texture
 40646985	Fracturability	foods-14-02233-t002	texture		out of scope	texture
@@ -242,8 +242,8 @@ pmid	descriptor	locator	modality	hto_term	match	note
 40646985	Loose particles	foods-14-02233-t002	texture		out of scope	texture
 40646985	Powdery mouthcoat	foods-14-02233-t002	mouthfeel		out of scope	tactile mouthfeel
 40646985	Oily mouthcoat	foods-14-02233-t002	mouthfeel		out of scope	tactile mouthfeel
-40646985	Astringent	foods-14-02233-t002	mouthfeel	HTO:0000141	exact	
-40646985	Aftertaste	foods-14-02233-t002	aftertaste	HTO:0000152	exact	
+40646985	Astringent	foods-14-02233-t002	mouthfeel	TASTEO:0000141	exact	
+40646985	Aftertaste	foods-14-02233-t002	aftertaste	TASTEO:0000152	exact	
 40646944	beef-like	foods-14-02191-t002	flavour		out of scope	flavour note
 40646944	pork-like	foods-14-02191-t002	flavour		out of scope	flavour note
 40646944	chicken-like	foods-14-02191-t002	flavour		out of scope	flavour note
@@ -257,12 +257,12 @@ pmid	descriptor	locator	modality	hto_term	match	note
 40646944	liver-like	foods-14-02191-t002	flavour		out of scope	flavour note
 40646944	full-bodied	foods-14-02191-t002	flavour		out of scope	flavour note
 40646944	light	foods-14-02191-t002	flavour		out of scope	flavour note
-40646944	sweet	foods-14-02191-t002	taste	HTO:0000111	exact	
-40646944	bitter	foods-14-02191-t002	taste	HTO:0000114	exact	
-40646944	salty	foods-14-02191-t002	taste	HTO:0000113	exact	
-40646944	sour	foods-14-02191-t002	taste	HTO:0000112	exact	
-40646944	umami	foods-14-02191-t002	taste	HTO:0000115	exact	
-40646944	having aftertaste	foods-14-02191-t002	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+40646944	sweet	foods-14-02191-t002	taste	TASTEO:0000111	exact	
+40646944	bitter	foods-14-02191-t002	taste	TASTEO:0000114	exact	
+40646944	salty	foods-14-02191-t002	taste	TASTEO:0000113	exact	
+40646944	sour	foods-14-02191-t002	taste	TASTEO:0000112	exact	
+40646944	umami	foods-14-02191-t002	taste	TASTEO:0000115	exact	
+40646944	having aftertaste	foods-14-02191-t002	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
 40646944	chewy	foods-14-02191-t002	texture		out of scope	texture
 40646944	juicy	foods-14-02191-t002	texture		out of scope	texture
 40646944	tender	foods-14-02191-t002	texture		out of scope	texture
@@ -280,11 +280,11 @@ pmid	descriptor	locator	modality	hto_term	match	note
 40422893	sulfury	metabolites-15-00317-t001	aroma		out of scope	"aroma; printed as ""sulfury-od""; the suffix is the paper's attribute group"
 40422893	off-odor	metabolites-15-00317-t001	aroma		out of scope	"aroma; printed as ""off-odor-od""; the suffix is the paper's attribute group"
 40422893	intensity	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""intensity-fl""; the suffix is the paper's attribute group"
-40422893	sweet	metabolites-15-00317-t001	flavour	HTO:0000111	exact	"printed as ""sweet-fl""; the suffix is the paper's attribute group"
-40422893	sour	metabolites-15-00317-t001	flavour	HTO:0000112	exact	"printed as ""sour-fl""; the suffix is the paper's attribute group"
-40422893	bitter	metabolites-15-00317-t001	flavour	HTO:0000114	exact	"printed as ""bitter-fl""; the suffix is the paper's attribute group"
-40422893	salt	metabolites-15-00317-t001	flavour	HTO:0000113	related	"printed as ""salt-fl""; the suffix is the paper's attribute group"
-40422893	umami	metabolites-15-00317-t001	flavour	HTO:0000115	exact	"printed as ""umami-fl""; the suffix is the paper's attribute group"
+40422893	sweet	metabolites-15-00317-t001	flavour	TASTEO:0000111	exact	"printed as ""sweet-fl""; the suffix is the paper's attribute group"
+40422893	sour	metabolites-15-00317-t001	flavour	TASTEO:0000112	exact	"printed as ""sour-fl""; the suffix is the paper's attribute group"
+40422893	bitter	metabolites-15-00317-t001	flavour	TASTEO:0000114	exact	"printed as ""bitter-fl""; the suffix is the paper's attribute group"
+40422893	salt	metabolites-15-00317-t001	flavour	TASTEO:0000113	related	"printed as ""salt-fl""; the suffix is the paper's attribute group"
+40422893	umami	metabolites-15-00317-t001	flavour	TASTEO:0000115	exact	"printed as ""umami-fl""; the suffix is the paper's attribute group"
 40422893	yeast	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""yeast-fl""; the suffix is the paper's attribute group"
 40422893	roast	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""roast-fl""; the suffix is the paper's attribute group"
 40422893	chicken	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""chicken-fl""; the suffix is the paper's attribute group"
@@ -294,15 +294,15 @@ pmid	descriptor	locator	modality	hto_term	match	note
 40422893	balance	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""balance-fl""; the suffix is the paper's attribute group"
 40422893	off-flavor	metabolites-15-00317-t001	flavour		out of scope	"flavour note; printed as ""off-flavor-fl""; the suffix is the paper's attribute group"
 40422893	fullness	metabolites-15-00317-t001	mouthfeel		out of scope	"tactile mouthfeel; printed as ""fullness-mf""; the suffix is the paper's attribute group"
-40422893	pungent	metabolites-15-00317-t001	mouthfeel	HTO:0000142	exact	"printed as ""pungent-mf""; the suffix is the paper's attribute group"
+40422893	pungent	metabolites-15-00317-t001	mouthfeel	TASTEO:0000142	exact	"printed as ""pungent-mf""; the suffix is the paper's attribute group"
 40422893	fatty	metabolites-15-00317-t001	mouthfeel		out of scope	"tactile mouthfeel; printed as ""fatty-mf""; the suffix is the paper's attribute group"
-40422893	astringent	metabolites-15-00317-t001	mouthfeel	HTO:0000141	exact	"printed as ""astringent-mf""; the suffix is the paper's attribute group"
+40422893	astringent	metabolites-15-00317-t001	mouthfeel	TASTEO:0000141	exact	"printed as ""astringent-mf""; the suffix is the paper's attribute group"
 40422893	intensity	metabolites-15-00317-t001	aftertaste		out of scope	"overall intensity, not a quality; printed as ""intensity-at""; the suffix is the paper's attribute group"
-40422893	sweet	metabolites-15-00317-t001	aftertaste	HTO:0000152	broader	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""sweet-at""; the suffix is the paper's attribute group"
-40422893	salt	metabolites-15-00317-t001	aftertaste	HTO:0000152	broader	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""salt-at""; the suffix is the paper's attribute group"
-40422893	bitter	metabolites-15-00317-t001	aftertaste	HTO:0000152	broader	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""bitter-at""; the suffix is the paper's attribute group"
-40422893	sour	metabolites-15-00317-t001	aftertaste	HTO:0000152	broader	"a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only; printed as ""sour-at""; the suffix is the paper's attribute group"
-40422893	length	metabolites-15-00317-t001	aftertaste	HTO:0000152	broader	"duration of aftertaste; HTO has aftertaste but no persistence term; printed as ""length-at""; the suffix is the paper's attribute group"
+40422893	sweet	metabolites-15-00317-t001	aftertaste	TASTEO:0000152	broader	"a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only; printed as ""sweet-at""; the suffix is the paper's attribute group"
+40422893	salt	metabolites-15-00317-t001	aftertaste	TASTEO:0000152	broader	"a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only; printed as ""salt-at""; the suffix is the paper's attribute group"
+40422893	bitter	metabolites-15-00317-t001	aftertaste	TASTEO:0000152	broader	"a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only; printed as ""bitter-at""; the suffix is the paper's attribute group"
+40422893	sour	metabolites-15-00317-t001	aftertaste	TASTEO:0000152	broader	"a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only; printed as ""sour-at""; the suffix is the paper's attribute group"
+40422893	length	metabolites-15-00317-t001	aftertaste	TASTEO:0000152	broader	"duration of aftertaste; TasteO has aftertaste but no persistence term; printed as ""length-at""; the suffix is the paper's attribute group"
 40422893	mouthcoating	metabolites-15-00317-t001	mouthfeel		out of scope	"tactile mouthfeel; printed as ""mouthcoating-af""; the suffix is the paper's attribute group"
 40361592	Crust	foods-14-01509-t001	appearance		out of scope	appearance
 40361592	Shape and consistency	foods-14-01509-t001	appearance		out of scope	appearance
@@ -314,13 +314,13 @@ pmid	descriptor	locator	modality	hto_term	match	note
 40291927	Gumminess	fsn370154-tbl-0005	texture		out of scope	texture
 40291927	Graininess	fsn370154-tbl-0005	texture		out of scope	texture
 40291927	Moisture	fsn370154-tbl-0005	texture		out of scope	texture
-40291927	Pungency	fsn370154-tbl-0005	mouthfeel	HTO:0000142	exact	
-40291927	Astringency	fsn370154-tbl-0005	mouthfeel	HTO:0000141	exact	
-40291927	Salty	fsn370154-tbl-0005	taste	HTO:0000113	exact	
-40291927	Acid	fsn370154-tbl-0005	taste	HTO:0000112	related	
-40291927	Bitter	fsn370154-tbl-0005	taste	HTO:0000114	exact	
-40291927	Sweet	fsn370154-tbl-0005	taste	HTO:0000111	exact	
-40291927	Umami	fsn370154-tbl-0005	taste	HTO:0000115	exact	
+40291927	Pungency	fsn370154-tbl-0005	mouthfeel	TASTEO:0000142	exact	
+40291927	Astringency	fsn370154-tbl-0005	mouthfeel	TASTEO:0000141	exact	
+40291927	Salty	fsn370154-tbl-0005	taste	TASTEO:0000113	exact	
+40291927	Acid	fsn370154-tbl-0005	taste	TASTEO:0000112	related	
+40291927	Bitter	fsn370154-tbl-0005	taste	TASTEO:0000114	exact	
+40291927	Sweet	fsn370154-tbl-0005	taste	TASTEO:0000111	exact	
+40291927	Umami	fsn370154-tbl-0005	taste	TASTEO:0000115	exact	
 40291927	Dried fruit	fsn370154-tbl-0005	aroma		out of scope	aroma
 40291927	Red fruits	fsn370154-tbl-0005	aroma		out of scope	aroma
 40291927	Honey	fsn370154-tbl-0005	aroma		out of scope	aroma
@@ -356,24 +356,24 @@ pmid	descriptor	locator	modality	hto_term	match	note
 39456388	Spicy	foods-13-03326-t005	aroma		out of scope	aroma
 39456388	Moldy	foods-13-03326-t005	aroma		out of scope	aroma
 39456388	Fish sauce	foods-13-03326-t005	aroma		out of scope	aroma
-39456388	Sweetness	foods-13-03326-t005	taste	HTO:0000111	exact	
-39456388	Sourness	foods-13-03326-t005	taste	HTO:0000112	exact	
-39456388	Bitterness	foods-13-03326-t005	taste	HTO:0000114	exact	
-39456388	Saltiness	foods-13-03326-t005	taste	HTO:0000113	exact	
-39456388	Umami	foods-13-03326-t005	taste	HTO:0000115	exact	
+39456388	Sweetness	foods-13-03326-t005	taste	TASTEO:0000111	exact	
+39456388	Sourness	foods-13-03326-t005	taste	TASTEO:0000112	exact	
+39456388	Bitterness	foods-13-03326-t005	taste	TASTEO:0000114	exact	
+39456388	Saltiness	foods-13-03326-t005	taste	TASTEO:0000113	exact	
+39456388	Umami	foods-13-03326-t005	taste	TASTEO:0000115	exact	
 39456388	Doenjang	foods-13-03326-t005	flavour		out of scope	flavour note
-39456388	Savory	foods-13-03326-t005	flavour	HTO:0000115	related	
+39456388	Savory	foods-13-03326-t005	flavour	TASTEO:0000115	related	
 39456388	Fish sauce	foods-13-03326-t005	flavour		out of scope	flavour note
 39456388	Thickness	foods-13-03326-t005	mouthfeel		out of scope	tactile mouthfeel
-39456388	Spiciness	foods-13-03326-t005	mouthfeel	HTO:0000142	related	
-39456388	Astringent	foods-13-03326-t005	mouthfeel	HTO:0000141	exact	
-39456388	Sweet	foods-13-03326-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
-39456388	Sour	foods-13-03326-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
-39456388	Bitter	foods-13-03326-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
-39456388	Salty	foods-13-03326-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
-39456388	Umami	foods-13-03326-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
-39456388	Savory	foods-13-03326-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
-39456388	Tingling	foods-13-03326-t005	mouthfeel	HTO:0000144	exact	
+39456388	Spiciness	foods-13-03326-t005	mouthfeel	TASTEO:0000142	related	
+39456388	Astringent	foods-13-03326-t005	mouthfeel	TASTEO:0000141	exact	
+39456388	Sweet	foods-13-03326-t005	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
+39456388	Sour	foods-13-03326-t005	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
+39456388	Bitter	foods-13-03326-t005	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
+39456388	Salty	foods-13-03326-t005	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
+39456388	Umami	foods-13-03326-t005	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
+39456388	Savory	foods-13-03326-t005	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
+39456388	Tingling	foods-13-03326-t005	mouthfeel	TASTEO:0000144	exact	
 39456388	Stinging	foods-13-03326-t005	mouthfeel		none	
 39456331	Fruity	foods-13-03269-t001	aroma		out of scope	aroma
 39456331	Floral	foods-13-03269-t001	aroma		out of scope	aroma
@@ -382,9 +382,9 @@ pmid	descriptor	locator	modality	hto_term	match	note
 39456331	Pungent	foods-13-03269-t001	aroma		out of scope	aroma
 39456331	Overripe	foods-13-03269-t001	aroma		out of scope	aroma
 39456331	Overall aroma	foods-13-03269-t001	aroma		out of scope	aroma
-39456331	Sweet	foods-13-03269-t001	taste	HTO:0000111	exact	
-39456331	Sour	foods-13-03269-t001	taste	HTO:0000112	exact	
-39456331	Bitter	foods-13-03269-t001	taste	HTO:0000114	exact	
+39456331	Sweet	foods-13-03269-t001	taste	TASTEO:0000111	exact	
+39456331	Sour	foods-13-03269-t001	taste	TASTEO:0000112	exact	
+39456331	Bitter	foods-13-03269-t001	taste	TASTEO:0000114	exact	
 39063374	Almond	foods-13-02290-t002	aroma		out of scope	aroma
 39063374	Beany	foods-13-02290-t002	aroma		out of scope	aroma
 39063374	Burnt sugar	foods-13-02290-t002	aroma		out of scope	aroma
@@ -437,13 +437,13 @@ pmid	descriptor	locator	modality	hto_term	match	note
 39063374	Almond	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Aroma intensity	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Asparagus	foods-13-02290-t002	flavour		out of scope	flavour note
-39063374	Astringent	foods-13-02290-t002	flavour	HTO:0000141	exact	
+39063374	Astringent	foods-13-02290-t002	flavour	TASTEO:0000141	exact	
 39063374	Beans-like	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Beany	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Beany aroma	foods-13-02290-t002	flavour		out of scope	flavour note
-39063374	Bitter	foods-13-02290-t002	flavour	HTO:0000114	exact	
-39063374	Bitter aftertaste	foods-13-02290-t002	flavour	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
-39063374	Bitter taste	foods-13-02290-t002	flavour	HTO:0000114	exact	
+39063374	Bitter	foods-13-02290-t002	flavour	TASTEO:0000114	exact	
+39063374	Bitter aftertaste	foods-13-02290-t002	flavour	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
+39063374	Bitter taste	foods-13-02290-t002	flavour	TASTEO:0000114	exact	
 39063374	Brazil nut	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Brothy	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Buttery	foods-13-02290-t002	flavour		out of scope	flavour note
@@ -485,7 +485,7 @@ pmid	descriptor	locator	modality	hto_term	match	note
 39063374	Licorice	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Malty	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Meaty	foods-13-02290-t002	flavour		out of scope	flavour note
-39063374	Metallic	foods-13-02290-t002	flavour	HTO:0000123	exact	
+39063374	Metallic	foods-13-02290-t002	flavour	TASTEO:0000123	exact	
 39063374	Milk chocolate	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Milk-like	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Mineral	foods-13-02290-t002	flavour		out of scope	flavour note
@@ -504,39 +504,39 @@ pmid	descriptor	locator	modality	hto_term	match	note
 39063374	Porous	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Potato	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Potato-like	foods-13-02290-t002	flavour		out of scope	flavour note
-39063374	Pungent	foods-13-02290-t002	flavour	HTO:0000142	exact	
+39063374	Pungent	foods-13-02290-t002	flavour	TASTEO:0000142	exact	
 39063374	Raw beans	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Roasted	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Roasty	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Root fruit	foods-13-02290-t002	flavour		out of scope	flavour note
-39063374	Salt	foods-13-02290-t002	flavour	HTO:0000113	related	
-39063374	Salty	foods-13-02290-t002	flavour	HTO:0000113	exact	
+39063374	Salt	foods-13-02290-t002	flavour	TASTEO:0000113	related	
+39063374	Salty	foods-13-02290-t002	flavour	TASTEO:0000113	exact	
 39063374	Shiitake	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Silage	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Smoky	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Soft	foods-13-02290-t002	flavour		out of scope	flavour note
-39063374	Sour	foods-13-02290-t002	flavour	HTO:0000112	exact	
+39063374	Sour	foods-13-02290-t002	flavour	TASTEO:0000112	exact	
 39063374	Sour odour	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Spicy	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Stable	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Starchy flavour	foods-13-02290-t002	flavour		none	
 39063374	Sunflower seed	foods-13-02290-t002	flavour		out of scope	flavour note
-39063374	Sweet	foods-13-02290-t002	flavour	HTO:0000111	exact	
+39063374	Sweet	foods-13-02290-t002	flavour	TASTEO:0000111	exact	
 39063374	Sweet aroma	foods-13-02290-t002	flavour		out of scope	flavour note
-39063374	Sweet taste	foods-13-02290-t002	flavour	HTO:0000111	exact	
+39063374	Sweet taste	foods-13-02290-t002	flavour	TASTEO:0000111	exact	
 39063374	Tender	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Tough	foods-13-02290-t002	flavour		out of scope	flavour note
-39063374	Umami	foods-13-02290-t002	flavour	HTO:0000115	exact	
+39063374	Umami	foods-13-02290-t002	flavour	TASTEO:0000115	exact	
 39063374	Vegan butter	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Vegetable	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Walnut	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Woody	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Yeasty	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	Yellow apple	foods-13-02290-t002	flavour		out of scope	flavour note
-39063374	Acid	foods-13-02290-t002	taste	HTO:0000112	related	
-39063374	Astringent	foods-13-02290-t002	taste	HTO:0000141	exact	
+39063374	Acid	foods-13-02290-t002	taste	TASTEO:0000112	related	
+39063374	Astringent	foods-13-02290-t002	taste	TASTEO:0000141	exact	
 39063374	Beany	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
-39063374	Bitter	foods-13-02290-t002	taste	HTO:0000114	exact	
+39063374	Bitter	foods-13-02290-t002	taste	TASTEO:0000114	exact	
 39063374	Buttery	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
 39063374	Cacao	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
 39063374	Corn	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
@@ -546,14 +546,14 @@ pmid	descriptor	locator	modality	hto_term	match	note
 39063374	Green	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
 39063374	Herby	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
 39063374	Nutty	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
-39063374	Pungent	foods-13-02290-t002	taste	HTO:0000142	exact	
+39063374	Pungent	foods-13-02290-t002	taste	TASTEO:0000142	exact	
 39063374	Rancid	foods-13-02290-t002	taste		out of scope	flavour note listed under taste
-39063374	Salt	foods-13-02290-t002	taste	HTO:0000113	related	
-39063374	Sour	foods-13-02290-t002	taste	HTO:0000112	exact	
-39063374	Spicy	foods-13-02290-t002	taste	HTO:0000142	related	
-39063374	Sweet	foods-13-02290-t002	taste	HTO:0000111	exact	
+39063374	Salt	foods-13-02290-t002	taste	TASTEO:0000113	related	
+39063374	Sour	foods-13-02290-t002	taste	TASTEO:0000112	exact	
+39063374	Spicy	foods-13-02290-t002	taste	TASTEO:0000142	related	
+39063374	Sweet	foods-13-02290-t002	taste	TASTEO:0000111	exact	
 39063374	Taste intensity	foods-13-02290-t002	taste		out of scope	overall intensity, not a quality
-39063374	Umami	foods-13-02290-t002	taste	HTO:0000115	exact	
+39063374	Umami	foods-13-02290-t002	taste	TASTEO:0000115	exact	
 39063374	Chewiness	foods-13-02290-t002	texture		out of scope	texture
 39063374	Chewing resistance	foods-13-02290-t002	texture		out of scope	texture
 39063374	Cotyledon hardness	foods-13-02290-t002	texture		out of scope	texture
@@ -593,10 +593,10 @@ pmid	descriptor	locator	modality	hto_term	match	note
 39063374	sulfur	foods-13-02290-t002	aroma		out of scope	aroma
 39063374	Sulphur	foods-13-02290-t002	flavour		out of scope	flavour note
 39063374	sulfur	foods-13-02290-t002	flavour		out of scope	flavour note
-38790744	Bitter	foods-13-01444-t002	taste	HTO:0000114	exact	
-38790744	Sweet	foods-13-01444-t002	taste	HTO:0000111	exact	
+38790744	Bitter	foods-13-01444-t002	taste	TASTEO:0000114	exact	
+38790744	Sweet	foods-13-01444-t002	taste	TASTEO:0000111	exact	
 38790744	Tasteless	foods-13-01444-t002	taste		none	
-38790744	Umami	foods-13-01444-t002	taste	HTO:0000115	exact	
+38790744	Umami	foods-13-01444-t002	taste	TASTEO:0000115	exact	
 38790744	Beany	foods-13-01444-t002	flavour		out of scope	flavour note
 38790744	Cereal	foods-13-01444-t002	flavour		out of scope	flavour note
 38790744	Meaty	foods-13-01444-t002	flavour		out of scope	flavour note
@@ -618,12 +618,12 @@ pmid	descriptor	locator	modality	hto_term	match	note
 37893641	Musty	foods-12-03745-t001	flavour		out of scope	flavour note
 37893641	Woody	foods-12-03745-t001	flavour		out of scope	flavour note
 37893641	Dry	foods-12-03745-t001	flavour		out of scope	flavour note
-37893641	Sweet	foods-12-03745-t001	taste	HTO:0000111	exact	
-37893641	Sour	foods-12-03745-t001	taste	HTO:0000112	exact	
-37893641	Salty	foods-12-03745-t001	taste	HTO:0000113	exact	
-37893641	Bitter	foods-12-03745-t001	taste	HTO:0000114	exact	
-37893641	Umami	foods-12-03745-t001	taste	HTO:0000115	exact	
-37893641	Astringent	foods-12-03745-t001	mouthfeel	HTO:0000141	exact	
+37893641	Sweet	foods-12-03745-t001	taste	TASTEO:0000111	exact	
+37893641	Sour	foods-12-03745-t001	taste	TASTEO:0000112	exact	
+37893641	Salty	foods-12-03745-t001	taste	TASTEO:0000113	exact	
+37893641	Bitter	foods-12-03745-t001	taste	TASTEO:0000114	exact	
+37893641	Umami	foods-12-03745-t001	taste	TASTEO:0000115	exact	
+37893641	Astringent	foods-12-03745-t001	mouthfeel	TASTEO:0000141	exact	
 37685121	Apple	foods-12-03188-t001	aroma		out of scope	aroma
 37685121	Cooked swede	foods-12-03188-t001	aroma		out of scope	aroma
 37685121	Green vegetable	foods-12-03188-t001	aroma		out of scope	aroma
@@ -637,10 +637,10 @@ pmid	descriptor	locator	modality	hto_term	match	note
 37685121	Burnt	foods-12-03188-t001	aroma		out of scope	aroma
 37685121	Wet	foods-12-03188-t001	aroma		out of scope	aroma
 37685121	Oily	foods-12-03188-t001	aroma		out of scope	aroma
-37685121	Salty	foods-12-03188-t001	taste	HTO:0000113	exact	
-37685121	Umami	foods-12-03188-t001	taste	HTO:0000115	exact	
-37685121	Sweet	foods-12-03188-t001	taste	HTO:0000111	exact	
-37685121	Bitter	foods-12-03188-t001	taste	HTO:0000114	exact	
+37685121	Salty	foods-12-03188-t001	taste	TASTEO:0000113	exact	
+37685121	Umami	foods-12-03188-t001	taste	TASTEO:0000115	exact	
+37685121	Sweet	foods-12-03188-t001	taste	TASTEO:0000111	exact	
+37685121	Bitter	foods-12-03188-t001	taste	TASTEO:0000114	exact	
 37685121	Earthy	foods-12-03188-t001	flavour		out of scope	flavour note
 37685121	Tannin	foods-12-03188-t001	flavour		out of scope	flavour note
 37685121	Burnt	foods-12-03188-t001	flavour		out of scope	flavour note
@@ -655,9 +655,9 @@ pmid	descriptor	locator	modality	hto_term	match	note
 37509802	Burnt and smoky aroma	foods-12-02711-t002	aroma		out of scope	aroma
 37509802	Vanilla and caramel aroma	foods-12-02711-t002	aroma		out of scope	aroma
 37509802	Off odor	foods-12-02711-t002	aroma		out of scope	aroma
-37509802	Sweetness	foods-12-02711-t002	taste	HTO:0000111	exact	
-37509802	Bitterness	foods-12-02711-t002	taste	HTO:0000114	exact	
-37509802	Sourness	foods-12-02711-t002	taste	HTO:0000112	exact	
+37509802	Sweetness	foods-12-02711-t002	taste	TASTEO:0000111	exact	
+37509802	Bitterness	foods-12-02711-t002	taste	TASTEO:0000114	exact	
+37509802	Sourness	foods-12-02711-t002	taste	TASTEO:0000112	exact	
 37509802	Cocoa flavor	foods-12-02711-t002	flavour		out of scope	flavour note
 37509802	Chocolate flavor	foods-12-02711-t002	flavour		out of scope	flavour note
 37509802	Cream flavor	foods-12-02711-t002	flavour		out of scope	flavour note
@@ -666,21 +666,21 @@ pmid	descriptor	locator	modality	hto_term	match	note
 37509802	Off flavor	foods-12-02711-t002	flavour		out of scope	flavour note
 37509802	Viscosity	foods-12-02711-t002	texture		out of scope	texture
 37509802	Dusty sensation	foods-12-02711-t002	texture		out of scope	texture
-37509802	Mouth-drying	foods-12-02711-t002	mouthfeel	HTO:0000141	broader	a component of astringency
+37509802	Mouth-drying	foods-12-02711-t002	mouthfeel	TASTEO:0000141	broader	a component of astringency
 37509802	Mouth-watering	foods-12-02711-t002	mouthfeel		out of scope	tactile mouthfeel
 37509802	Mouth-coating	foods-12-02711-t002	mouthfeel		out of scope	tactile mouthfeel
-37509802	Sour aftertaste	foods-12-02711-t002	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
-37509802	Bitter aftertaste	foods-12-02711-t002	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
-37509802	Sweet aftertaste	foods-12-02711-t002	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+37509802	Sour aftertaste	foods-12-02711-t002	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
+37509802	Bitter aftertaste	foods-12-02711-t002	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
+37509802	Sweet aftertaste	foods-12-02711-t002	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
 36900514	Milk flavor	foods-12-00997-t002	flavour		out of scope	flavour note
 36900514	Milk fat	foods-12-00997-t002	mouthfeel		out of scope	tactile mouthfeel
 36900514	Cooked	foods-12-00997-t002	aroma		out of scope	aroma
 36900514	Fishy flavor	foods-12-00997-t002	aroma		out of scope	aroma
-36900514	Sweet taste	foods-12-00997-t002	taste	HTO:0000111	exact	
-36900514	Sour	foods-12-00997-t002	taste	HTO:0000112	exact	
-36900514	Saltiness	foods-12-00997-t002	taste	HTO:0000113	exact	
-36900514	Astringent	foods-12-00997-t002	mouthfeel	HTO:0000141	exact	
-36900514	Aftertaste	foods-12-00997-t002	aftertaste	HTO:0000152	exact	
+36900514	Sweet taste	foods-12-00997-t002	taste	TASTEO:0000111	exact	
+36900514	Sour	foods-12-00997-t002	taste	TASTEO:0000112	exact	
+36900514	Saltiness	foods-12-00997-t002	taste	TASTEO:0000113	exact	
+36900514	Astringent	foods-12-00997-t002	mouthfeel	TASTEO:0000141	exact	
+36900514	Aftertaste	foods-12-00997-t002	aftertaste	TASTEO:0000152	exact	
 36632432	Floral	tbl4	aroma		out of scope	aroma
 36632432	Clarity	tbl4	appearance		out of scope	appearance
 36632432	Nutty	tbl4	flavour		out of scope	flavour note
@@ -688,34 +688,34 @@ pmid	descriptor	locator	modality	hto_term	match	note
 36632432	Pear	tbl4	aroma		out of scope	aroma
 36632432	Citrus	tbl4	aroma		out of scope	aroma
 36632432	Malt	tbl4	flavour		out of scope	flavour note
-36632432	Sour	tbl4	taste	HTO:0000112	exact	
+36632432	Sour	tbl4	taste	TASTEO:0000112	exact	
 36632432	Phenolic	tbl4	flavour		out of scope	flavour note
 36632432	Fermented	tbl4	flavour		out of scope	flavour note
 36632432	Wheat	tbl4	flavour		out of scope	flavour note
-36632432	Sweet	tbl4	taste	HTO:0000111	exact	
-36632432	Metallic	tbl4	mouthfeel	HTO:0000123	exact	
+36632432	Sweet	tbl4	taste	TASTEO:0000111	exact	
+36632432	Metallic	tbl4	mouthfeel	TASTEO:0000123	exact	
 36632432	Banana	tbl4	aroma		out of scope	aroma
 36387473	Appearance	tbl1	appearance		out of scope	appearance
 36387473	Aroma	tbl1	aroma		out of scope	aroma
 36387473	Flavor	tbl1	flavour		out of scope	flavour note
-36387473	Aftertaste	tbl1	aftertaste	HTO:0000152	exact	
-36387473	Acidity	tbl1	taste	HTO:0000112	related	
-36387473	Bitterness	tbl1	taste	HTO:0000114	exact	
-36387473	Sweetness	tbl1	taste	HTO:0000111	exact	
+36387473	Aftertaste	tbl1	aftertaste	TASTEO:0000152	exact	
+36387473	Acidity	tbl1	taste	TASTEO:0000112	related	
+36387473	Bitterness	tbl1	taste	TASTEO:0000114	exact	
+36387473	Sweetness	tbl1	taste	TASTEO:0000111	exact	
 36387473	Mouthfeel	tbl1	mouthfeel		out of scope	tactile mouthfeel
 36387473	Taste	tbl2	taste		out of scope	overall intensity, not a quality
 36387473	Color	tbl2	appearance		out of scope	appearance
-36230046	Acidity/sourness	foods-11-02970-t003	taste	HTO:0000112	broader	composite of acidity and sourness
-36230046	Astringency	foods-11-02970-t003	mouthfeel	HTO:0000141	exact	
+36230046	Acidity/sourness	foods-11-02970-t003	taste	TASTEO:0000112	broader	composite of acidity and sourness
+36230046	Astringency	foods-11-02970-t003	mouthfeel	TASTEO:0000141	exact	
 36230046	Balance/equilibrium	foods-11-02970-t003	other		out of scope	not a sensory quality
 36230046	Chemical Complexity	foods-11-02970-t003	other		out of scope	not a sensory quality
-36230046	Presence and CO2 integration	foods-11-02970-t003	mouthfeel	HTO:0000145	broader	composite attribute about carbonation
+36230046	Presence and CO2 integration	foods-11-02970-t003	mouthfeel	TASTEO:0000145	broader	composite attribute about carbonation
 36230046	Saltines	foods-11-02970-t003	taste		none	misprint of saltiness in the source
 36230046	Structure	foods-11-02970-t003	mouthfeel		out of scope	tactile mouthfeel
-36230046	Sweetness	foods-11-02970-t003	taste	HTO:0000111	exact	
-36230046	Well-integrated alcohol/warm	foods-11-02970-t003	mouthfeel	HTO:0000163	broader	composite attribute about alcohol warmth
-36141046	Bitter	foods-11-02919-t002	taste	HTO:0000114	exact	
-36141046	Astringency	foods-11-02919-t002	mouthfeel	HTO:0000141	exact	
+36230046	Sweetness	foods-11-02970-t003	taste	TASTEO:0000111	exact	
+36230046	Well-integrated alcohol/warm	foods-11-02970-t003	mouthfeel	TASTEO:0000163	broader	composite attribute about alcohol warmth
+36141046	Bitter	foods-11-02919-t002	taste	TASTEO:0000114	exact	
+36141046	Astringency	foods-11-02919-t002	mouthfeel	TASTEO:0000141	exact	
 36141046	Global aromatic intensity	foods-11-02919-t002	aroma		out of scope	aroma
 35682992	overall aroma intensity	ijms-23-06313-t005	aroma		out of scope	aroma
 35682992	sweet fruit	ijms-23-06313-t005	aroma		out of scope	aroma
@@ -729,23 +729,23 @@ pmid	descriptor	locator	modality	hto_term	match	note
 35682992	fibrous	ijms-23-06313-t005	texture		out of scope	texture
 35682992	flavour intensity	ijms-23-06313-t005	flavour		out of scope	flavour note
 35682992	sweet caramelised	ijms-23-06313-t005	flavour		out of scope	flavour note
-35682992	bitterness	ijms-23-06313-t005	flavour	HTO:0000114	exact	
+35682992	bitterness	ijms-23-06313-t005	flavour	TASTEO:0000114	exact	
 35682992	musty	ijms-23-06313-t005	flavour		out of scope	flavour note
 35682992	floral	ijms-23-06313-t005	flavour		out of scope	flavour note
-35682992	bitter	ijms-23-06313-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
-35682992	sweet	ijms-23-06313-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
-35682992	metallic	ijms-23-06313-t005	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+35682992	bitter	ijms-23-06313-t005	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
+35682992	sweet	ijms-23-06313-t005	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
+35682992	metallic	ijms-23-06313-t005	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
 35454661	Overall intensity	foods-11-01074-t0A1	aroma		out of scope	aroma
 35454661	Animal/barn	foods-11-01074-t0A1	aroma		out of scope	aroma
 35454661	Metallic	foods-11-01074-t0A1	aroma		out of scope	aroma
 35454661	Cooked chicken	foods-11-01074-t0A1	aroma		out of scope	aroma
 35454661	Fibrousness	foods-11-01074-t0A1	appearance		out of scope	appearance
 35454661	Overall intensity	foods-11-01074-t0A1	taste		out of scope	overall intensity, not a quality
-35454661	Sour	foods-11-01074-t0A1	taste	HTO:0000112	exact	
-35454661	Umami	foods-11-01074-t0A1	taste	HTO:0000115	exact	
+35454661	Sour	foods-11-01074-t0A1	taste	TASTEO:0000112	exact	
+35454661	Umami	foods-11-01074-t0A1	taste	TASTEO:0000115	exact	
 35454661	Cooked chicken	foods-11-01074-t0A1	flavour		out of scope	flavour note
-35454661	Metallic	foods-11-01074-t0A1	taste	HTO:0000123	exact	
-35454661	Aftertaste	foods-11-01074-t0A1	aftertaste	HTO:0000152	exact	
+35454661	Metallic	foods-11-01074-t0A1	taste	TASTEO:0000123	exact	
+35454661	Aftertaste	foods-11-01074-t0A1	aftertaste	TASTEO:0000152	exact	
 35454661	Firmness	foods-11-01074-t0A1	texture		out of scope	texture
 35454661	Juiciness	foods-11-01074-t0A1	texture		out of scope	texture
 35454661	Cohesiveness	foods-11-01074-t0A1	texture		out of scope	texture
@@ -760,7 +760,7 @@ pmid	descriptor	locator	modality	hto_term	match	note
 35053912	Ashy	foods-11-00180-t003	flavour		out of scope	flavour note
 35053912	Woody	foods-11-00180-t003	flavour		out of scope	flavour note
 35053912	Molasses	foods-11-00180-t003	flavour		out of scope	flavour note
-35053912	Overall sweet	foods-11-00180-t003	flavour	HTO:0000111	broader	overall sweetness impression
+35053912	Overall sweet	foods-11-00180-t003	flavour	TASTEO:0000111	broader	overall sweetness impression
 35053912	Nutty	foods-11-00180-t003	flavour		out of scope	flavour note
 35053912	Dark chocolate	foods-11-00180-t003	flavour		out of scope	flavour note
 35053912	Fruity	foods-11-00180-t003	flavour		out of scope	flavour note
@@ -770,12 +770,12 @@ pmid	descriptor	locator	modality	hto_term	match	note
 35053912	Musty/earthy	foods-11-00180-t003	flavour		out of scope	flavour note
 35053912	Creosote/tar	foods-11-00180-t003	flavour		out of scope	flavour note
 35053912	Rubber	foods-11-00180-t003	flavour		out of scope	flavour note
-35053912	Bitter taste	foods-11-00180-t003	taste	HTO:0000114	exact	
-35053912	Sour taste	foods-11-00180-t003	taste	HTO:0000112	exact	
-35053912	Astringent	foods-11-00180-t003	mouthfeel	HTO:0000141	exact	
+35053912	Bitter taste	foods-11-00180-t003	taste	TASTEO:0000114	exact	
+35053912	Sour taste	foods-11-00180-t003	taste	TASTEO:0000112	exact	
+35053912	Astringent	foods-11-00180-t003	mouthfeel	TASTEO:0000141	exact	
 35053912	Overall impact	foods-11-00180-t003	other		out of scope	not a sensory quality
 35053912	Balance/Blended	foods-11-00180-t003	other		out of scope	not a sensory quality
-35053912	Longevity	foods-11-00180-t003	aftertaste	HTO:0000152	broader	duration of aftertaste; HTO has aftertaste but no persistence term
+35053912	Longevity	foods-11-00180-t003	aftertaste	TASTEO:0000152	broader	duration of aftertaste; TasteO has aftertaste but no persistence term
 35053912	Fullness	foods-11-00180-t003	flavour		out of scope	flavour note
 36249348	Shiny	Tab3	appearance		out of scope	appearance
 36249348	Translucent/opaque	Tab3	appearance		out of scope	appearance
@@ -786,12 +786,12 @@ pmid	descriptor	locator	modality	hto_term	match	note
 36249348	Earthy /mouldy	Tab3	aroma		out of scope	aroma
 36249348	Mineral	Tab3	aroma		out of scope	aroma
 36249348	Caramel	Tab3	aroma		out of scope	aroma
-36249348	Sweet	Tab3	taste	HTO:0000111	exact	
-36249348	Bitter	Tab3	taste	HTO:0000114	exact	
-36249348	Salty	Tab3	taste	HTO:0000113	exact	
-36249348	Acid	Tab3	taste	HTO:0000112	related	
-36249348	Umami	Tab3	taste	HTO:0000115	exact	
-36249348	Astringent	Tab3	mouthfeel	HTO:0000141	exact	
+36249348	Sweet	Tab3	taste	TASTEO:0000111	exact	
+36249348	Bitter	Tab3	taste	TASTEO:0000114	exact	
+36249348	Salty	Tab3	taste	TASTEO:0000113	exact	
+36249348	Acid	Tab3	taste	TASTEO:0000112	related	
+36249348	Umami	Tab3	taste	TASTEO:0000115	exact	
+36249348	Astringent	Tab3	mouthfeel	TASTEO:0000141	exact	
 36249348	Slimy	Tab3	mouthfeel		out of scope	tactile mouthfeel
 36249348	Sticky	Tab3	texture		out of scope	texture
 36249348	Elastic	Tab3	texture		out of scope	texture
@@ -800,7 +800,7 @@ pmid	descriptor	locator	modality	hto_term	match	note
 36249348	Cartilaginous	Tab3	texture		out of scope	texture
 36249348	Hard	Tab3	texture		out of scope	texture
 36249348	Toothstick	Tab3	aftertaste		out of scope	tactile residue
-36249348	Bitter	Tab3	aftertaste	HTO:0000152	broader	a quality-specific aftertaste; HTO has aftertaste and lingering bitterness only
+36249348	Bitter	Tab3	aftertaste	TASTEO:0000152	broader	a quality-specific aftertaste; TasteO has aftertaste and lingering bitterness only
 36249348	Mineral	Tab3	aftertaste		none	
 35011238	Fresh odor	molecules-27-00005-t002	aroma		out of scope	aroma
 35011238	Natural basil odor	molecules-27-00005-t002	aroma		out of scope	aroma
@@ -813,7 +813,7 @@ pmid	descriptor	locator	modality	hto_term	match	note
 35011238	Natural basil flavor	molecules-27-00005-t002	flavour		out of scope	flavour note
 35011238	Fresh flavor	molecules-27-00005-t002	flavour		out of scope	flavour note
 35011238	Herbal flavor	molecules-27-00005-t002	flavour		out of scope	flavour note
-35011238	Sweet taste	molecules-27-00005-t002	taste	HTO:0000111	exact	
-35011238	Bitter taste	molecules-27-00005-t002	taste	HTO:0000114	exact	
-35011238	Astringent sensation	molecules-27-00005-t002	mouthfeel	HTO:0000141	exact	
-35011238	Aftertaste	molecules-27-00005-t002	aftertaste	HTO:0000152	exact	
+35011238	Sweet taste	molecules-27-00005-t002	taste	TASTEO:0000111	exact	
+35011238	Bitter taste	molecules-27-00005-t002	taste	TASTEO:0000114	exact	
+35011238	Astringent sensation	molecules-27-00005-t002	mouthfeel	TASTEO:0000141	exact	
+35011238	Aftertaste	molecules-27-00005-t002	aftertaste	TASTEO:0000152	exact	

@@ -1,10 +1,10 @@
 import pathlib, rdflib
 from rdflib.namespace import OWL, RDF, RDFS
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "https://w3id.org/tasteo/HTO_"
-def T(l): return rdflib.URIRef(HTO + l)
+TasteO = "https://w3id.org/tasteo/TASTEO_"
+def T(l): return rdflib.URIRef(TasteO + l)
 def graph():
-    g = rdflib.Graph(); g.parse(ROOT / "hto.owl", format="xml"); return g
+    g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl", format="xml"); return g
 
 def test_new_terms_sit_under_the_right_parents():
     g = graph()
@@ -15,11 +15,11 @@ def test_new_terms_sit_under_the_right_parents():
 
 def test_editorial_comment_on_limonoid_bitterness_names_its_source_as_annotation():
     """findings 8.3: the comment's own source must be machine-readable."""
-    g = rdflib.Graph(); g.parse(ROOT / "hto.owl", format="xml")
+    g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl", format="xml")
     hits = [a for a in g.subjects(OWL.annotatedSource, T("0000132"))
             if (a, OWL.annotatedProperty, RDFS.comment) in g
             and (a, rdflib.URIRef("http://purl.obolibrary.org/obo/IAO_0000119"), None) in g]
-    assert hits, "rdfs:comment on HTO:0000132 carries no axiom-level IAO:0000119"
+    assert hits, "rdfs:comment on TASTEO:0000132 carries no axiom-level IAO:0000119"
 
 
 def test_new_terms_carry_an_elicitor_axiom():
@@ -29,4 +29,4 @@ def test_new_terms_carry_an_elicitor_axiom():
     for l in ("0000126", "0000163", "0000164"):
         fillers = {v for r in g.objects(T(l), RDFS.subClassOf)
                    if (r, OWL.onProperty, elicited_by) in g for v in g.objects(r, OWL.someValuesFrom)}
-        assert fillers, f"HTO:{l} has no elicited-by-tastant axiom"
+        assert fillers, f"TASTEO:{l} has no elicited-by-tastant axiom"

@@ -24,7 +24,7 @@ def test_zenodo_json_lists_every_released_file_licence():
     notes = z["notes"]
     for f in sorted((ROOT / "kg").glob("*.ttl")):
         assert f"kg/{f.name}" in notes, f.name
-    for needle in ("hto.owl", "CC BY 4.0", "CC BY-SA 4.0", "ODbL", "MIT"):
+    for needle in ("tasteo.owl", "CC BY 4.0", "CC BY-SA 4.0", "ODbL", "MIT"):
         assert needle in notes, needle
     assert {"identifier": "10.5281/zenodo.15051366", "relation": "isDerivedFrom"}.items() <= z["related_identifiers"][0].items()
 
@@ -61,20 +61,20 @@ def test_every_htaccess_target_exists():
         assert path is not None, f"unrecognised redirect target {target}"
         assert path.exists(), f"{pattern} -> {target}: {path.relative_to(ROOT)} is not in the repository"
     targets = " ".join(t for _, t in rules)
-    for f in ("hto.owl", "hto.obo", "hto.json", "kg/perception.ttl", "kg/tastant-chemtastes.ttl",
+    for f in ("tasteo.owl", "tasteo.obo", "tasteo.json", "kg/perception.ttl", "kg/tastant-chemtastes.ttl",
               "kg/tastant-receptors.ttl", "kg/void.ttl", "widoco/index-en.html"):
         assert f in targets, f
 
 
 def test_htaccess_sends_browsers_to_documentation_and_rdf_clients_to_files():
     text = HTACCESS.read_text()
-    term = [l for l in text.splitlines() if "HTO_" in l and l.strip().startswith("RewriteRule")]
+    term = [l for l in text.splitlines() if "TASTEO_" in l and l.strip().startswith("RewriteRule")]
     assert len(term) == 2
     assert "widoco/index-en.html#$1 " in term[0] and "NE" in term[0]
-    assert term[1].split()[2].endswith("hto.owl")
+    assert term[1].split()[2].endswith("tasteo.owl")
     before_first = text[:text.index(term[0])].rstrip().splitlines()[-1]
     assert "HTTP_ACCEPT" in before_first and "text/html" in before_first
-    assert "2026-12-01" in text and "v2.0.0" in text
+    assert "^2\\.0\\.0$" in text and "v2.0.0" in text
 
 
 def test_sustainability_names_maintainer_cadence_and_issue_policy():

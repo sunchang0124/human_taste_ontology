@@ -1,6 +1,6 @@
 \section{Ontology Design}
 \label{sec:ontology}
-\paragraph{Method.} HTO is written as ROBOT templates~\cite{robot}, with one tab-separated file per module (core,
+\paragraph{Method.} TasteO is written as ROBOT templates~\cite{robot}, with one tab-separated file per module (core,
 qualities, scales, receptors and their axioms, profiles and claims, interactions, properties). The build produces OWL,
 OBO and OBO Graphs JSON from these files. Every term has a label, a definition and a definition source, and the build
 fails otherwise. Classification uses the ELK reasoner~\cite{elk}. Imported terms are extracted from their source
@@ -31,7 +31,7 @@ haplotypes that are defined by their variants. Confounders (tobacco use, a recen
 xerostomia, medication associated with dysgeusia) are classes that a taster can be typed with. This part of the
 ontology addresses requirement R1.
 
-\paragraph{Claims.} Statements that HTO takes from elsewhere are reified as claims (Fig.~\ref{fig:schema}). A
+\paragraph{Claims.} Statements that TasteO takes from elsewhere are reified as claims (Fig.~\ref{fig:schema}). A
 \emph{taste claim} is an information content entity with a source statement and an evidence type. Its subclasses fix
 what is claimed. A \emph{tastant taste claim} states that a compound elicits a quality, and a \emph{tastant taste
 absence claim} states that it does not. A \emph{receptor activation claim} and a \emph{receptor inhibition claim}
@@ -46,13 +46,13 @@ disagree about a compound without a logical contradiction, and a statement of ab
 \begin{figure}[t]
 \centering
 \resizebox{\textwidth}{!}{\input{figures/schema}}
-\caption{How the knowledge graphs use the ontology. Box and arrow labels are the labels of HTO classes and properties;
+\caption{How the knowledge graphs use the ontology. Box and arrow labels are the labels of TasteO classes and properties;
 the figure is generated from a list that a test checks against the ontology.}
 \label{fig:schema}
 \end{figure}
 
 \paragraph{Interaction rules.} The literature on binary taste--taste interactions reports rules such as ``saltiness
-suppresses bitterness'' and ``sourness enhances saltiness''~\cite{keast2003}. HTO models \num{rule-classes} such rules
+suppresses bitterness'' and ``sourness enhances saltiness''~\cite{keast2003}. TasteO models \num{rule-classes} such rules
 as classes under \emph{suppression interaction} and \emph{enhancement interaction}. Each rule names the agent quality
 and the target quality. A group intensity claim measured in a mixture can be linked to the rule it bears on, so that
 a rule is accompanied by the published measurements that concern it.

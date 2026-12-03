@@ -1,4 +1,4 @@
-# HTO v2 schema
+# TasteO v2 schema
 
 The five layers and the chain they close, as a Mermaid class diagram
 (renders on GitHub). Arrows are object properties or `rdfs:subClassOf`;
@@ -8,31 +8,31 @@ dotted arrows are annotation or mapping links.
 classDiagram
     direction LR
     class HGNC_gene["HGNC gene (imported)"]
-    class TasteReceptorGene["HTO:0000500 taste receptor gene"]
-    class Quality["HTO:0000100 perceptual taste quality"]
-    class TastantClaim["HTO:0000430 tastant taste claim"]
-    class AbsenceClaim["HTO:0000432 tastant taste absence claim"]
-    class ReceptorClaim["HTO:0000433 receptor ligand claim"]
-    class ActivationClaim["HTO:0000434 receptor activation claim"]
-    class InhibitionClaim["HTO:0000435 receptor inhibition claim"]
-    class CompositionClaim["HTO:0000431 food composition claim"]
-    class ProfileEntry["HTO:0000400 taste profile entry"]
-    class Interaction["HTO:0000410 taste interaction (rule class)"]
+    class TasteReceptorGene["TASTEO:0000500 taste receptor gene"]
+    class Quality["TASTEO:0000100 perceptual taste quality"]
+    class TastantClaim["TASTEO:0000430 tastant taste claim"]
+    class AbsenceClaim["TASTEO:0000432 tastant taste absence claim"]
+    class ReceptorClaim["TASTEO:0000433 receptor ligand claim"]
+    class ActivationClaim["TASTEO:0000434 receptor activation claim"]
+    class InhibitionClaim["TASTEO:0000435 receptor inhibition claim"]
+    class CompositionClaim["TASTEO:0000431 food composition claim"]
+    class ProfileEntry["TASTEO:0000400 taste profile entry"]
+    class Interaction["TASTEO:0000410 taste interaction (rule class)"]
     class Observation["observation (instance of a rule)"]
-    class TasteClaim["HTO:0000440 taste claim"]
-    class GroupResult["HTO:0000436 group result claim (threshold, intensity, status distribution)"]
-    class Study["HTO:0000441 published study report"]
+    class TasteClaim["TASTEO:0000440 taste claim"]
+    class GroupResult["TASTEO:0000436 group result claim (threshold, intensity, status distribution)"]
+    class Study["TASTEO:0000441 published study report"]
     class ChEBI["ChEBI chemical entity (imported)"]
     class Food["FoodOn food (imported) or local IRI"]
-    class TasterGroup["HTO:0000220 taster group"]
-    class Diplotype["HTO:0000015 TAS2R38 diplotype"]
-    class Haplotype["HTO:0000028 TAS2R38 haplotype"]
-    class TasterStatus["HTO:0000011 taster status"]
-    class EvidenceType["HTO:0000240 evidence type"]
+    class TasterGroup["TASTEO:0000220 taster group"]
+    class Diplotype["TASTEO:0000015 TAS2R38 diplotype"]
+    class Haplotype["TASTEO:0000028 TAS2R38 haplotype"]
+    class TasterStatus["TASTEO:0000011 taster status"]
+    class EvidenceType["TASTEO:0000240 evidence type"]
     class ECO["ECO evidence (imported)"]
     class Source["PMID / DOI IRI"]
-    class PerceptAssertion["HTO:0000005 taste percept assertion"]
-    class TastingEvent["HTO:0000001 tasting event"]
+    class PerceptAssertion["TASTEO:0000005 taste percept assertion"]
+    class TastingEvent["TASTEO:0000001 tasting event"]
 
     HGNC_gene --|> TasteReceptorGene : subClassOf
     Quality --> TasteReceptorGene : detected by receptor (cited axiom)

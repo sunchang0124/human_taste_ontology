@@ -3,30 +3,30 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://w3id.org/tasteo/data/dataset/perception> a void:Dataset ;
-    dcterms:description "Thresholds, intensity ratings and PROP taster-status counts read from the tables and text of published studies, each value recorded as printed with its locator and checked against the source. Extracted facts and HTO's own curation; no source text." ;
+    dcterms:description "Thresholds, intensity ratings and PROP taster-status counts read from the tables and text of published studies, each value recorded as printed with its locator and checked against the source. Extracted facts and TasteO's own curation; no source text." ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:modified "2026-11-25"^^xsd:date ;
     dcterms:source <https://pubmed.ncbi.nlm.nih.gov/> ;
-    dcterms:title "HTO Perception-evidence KG: group results of published human taste studies" ;
+    dcterms:title "TasteO Perception-evidence KG: group results of published human taste studies" ;
     void:classes 8 ;
     void:dataDump <https://github.com/sunchang0124/human_taste_ontology/raw/main/kg/perception.ttl> ;
     void:entities 248 ;
     void:properties 32 ;
     void:triples 3726 ;
-    void:vocabulary <https://w3id.org/tasteo/hto.owl> .
+    void:vocabulary <https://w3id.org/tasteo/> .
 
 <https://w3id.org/tasteo/data/dataset/tastant-chemtastes> a void:Dataset ;
     dcterms:description "Derived from ChemTastesDB v2.1 (published 2025-03-19; Zenodo 10.5281/zenodo.15051366, CC BY 4.0)." ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:modified "2026-11-02"^^xsd:date ;
     dcterms:source <https://doi.org/10.5281/zenodo.15051366> ;
-    dcterms:title "HTO Tastant KG: ChemTastesDB taste claims" ;
+    dcterms:title "TasteO Tastant KG: ChemTastesDB taste claims" ;
     void:classes 5 ;
     void:dataDump <https://github.com/sunchang0124/human_taste_ontology/raw/main/kg/tastant-chemtastes.ttl> ;
     void:entities 8728 ;
     void:properties 21 ;
     void:triples 67636 ;
-    void:vocabulary <https://w3id.org/tasteo/hto.owl> .
+    void:vocabulary <https://w3id.org/tasteo/> .
 
 <https://w3id.org/tasteo/data/dataset/tastant-receptors> a void:Dataset ;
     dcterms:description "Derived from the IUPHAR/BPS Guide to PHARMACOLOGY 2026.3.1 - published: 2026-10-12 (ODbL 1.0 database, CC BY-SA 4.0 contents) and ChEMBL_37 (CC BY-SA 3.0)." ;
@@ -35,11 +35,11 @@
     dcterms:modified "2026-11-02"^^xsd:date ;
     dcterms:source <https://www.ebi.ac.uk/chembl/>,
         <https://www.guidetopharmacology.org/> ;
-    dcterms:title "HTO Tastant KG: receptor ligand claims" ;
+    dcterms:title "TasteO Tastant KG: receptor ligand claims" ;
     void:classes 6 ;
     void:dataDump <https://github.com/sunchang0124/human_taste_ontology/raw/main/kg/tastant-receptors.ttl> ;
     void:entities 1655 ;
     void:properties 19 ;
     void:triples 13849 ;
-    void:vocabulary <https://w3id.org/tasteo/hto.owl> .
+    void:vocabulary <https://w3id.org/tasteo/> .
 

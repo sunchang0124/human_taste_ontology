@@ -3,11 +3,11 @@ import rdflib
 from rdflib.namespace import OWL, RDF, RDFS
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-HTO = "https://w3id.org/tasteo/HTO_"
-def T(l): return rdflib.URIRef(HTO + l)
+TasteO = "https://w3id.org/tasteo/TASTEO_"
+def T(l): return rdflib.URIRef(TasteO + l)
 
 def graph():
-    g = rdflib.Graph(); g.parse(ROOT / "hto.owl", format="xml"); return g
+    g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl", format="xml"); return g
 
 def restrictions(g, cls, prop):
     out = set()
@@ -28,7 +28,7 @@ def test_rules_are_classes_with_agent_and_target_restrictions():
 def test_no_rule_is_a_named_individual_in_the_release():
     g = graph()
     assert not [s for s in g.subjects(RDF.type, OWL.NamedIndividual)
-                if str(s).startswith(HTO + "00004")]
+                if str(s).startswith(TasteO + "00004")]
 
 def test_effect_vocabulary_is_obsoleted_not_deleted():
     g = graph()
@@ -52,7 +52,7 @@ def test_shipped_observations_convert_one_per_row(tmp_path):
                        cwd=ROOT, capture_output=True, text=True)
     assert r.returncode == 0, r.stderr
     g = rdflib.Graph(); g.parse(tmp_path / "i.ttl", format="turtle")
-    typed = [s for s, o in g.subject_objects(RDF.type) if str(o).startswith(HTO + "00004")]
+    typed = [s for s, o in g.subject_objects(RDF.type) if str(o).startswith(TasteO + "00004")]
     assert len(typed) == len(rows) >= 9
     for s in typed:
         assert (s, T("0000090"), None) in g and (s, T("0000095"), None) in g
@@ -60,19 +60,19 @@ def test_shipped_observations_convert_one_per_row(tmp_path):
 
 def test_unknown_rule_and_unimported_compound_are_rejected(tmp_path):
     """Review focus 2."""
-    r, out = run_obs(tmp_path, HEADER + "x\tHTO:0000499\tCHEBI:17992|CHEBI:15854\tc\tliterature\tPMID:1\n")
-    assert r.returncode == 1 and "HTO:0000499" in r.stderr and not out.exists()
-    r, out = run_obs(tmp_path, HEADER + "x\tHTO:0000411\tCHEBI:17992|CHEBI:99999999\tc\tliterature\tPMID:1\n")
+    r, out = run_obs(tmp_path, HEADER + "x\tTASTEO:0000499\tCHEBI:17992|CHEBI:15854\tc\tliterature\tPMID:1\n")
+    assert r.returncode == 1 and "TASTEO:0000499" in r.stderr and not out.exists()
+    r, out = run_obs(tmp_path, HEADER + "x\tTASTEO:0000411\tCHEBI:17992|CHEBI:99999999\tc\tliterature\tPMID:1\n")
     assert r.returncode == 1 and "CHEBI:99999999" in r.stderr and not out.exists()
 
 def test_v7_still_checks_target_after_rules_became_classes(tmp_path):
     """Review focus 4: explained_by must still be checked against the rule's target."""
     sheet = ("food_id,food_label,quality,level,phase,taster_group,source_type,source,explained_by\n"
-             ",iyokan juice,sourness,slight,,,personal tasting,C. Sun,HTO:0000411\n")
+             ",iyokan juice,sourness,slight,,,personal tasting,C. Sun,TASTEO:0000411\n")
     p = tmp_path / "p.csv"; p.write_text(sheet)
     r = subprocess.run([sys.executable, "scripts/profile2rdf.py", str(p), str(tmp_path / "p.ttl"),
                         "--gap-report", str(tmp_path / "g.md")], cwd=ROOT, capture_output=True, text=True)
-    assert r.returncode == 1 and "targets HTO:0000114" in r.stderr
+    assert r.returncode == 1 and "targets TASTEO:0000114" in r.stderr
 
 
 def test_interaction_root_is_labelled_as_an_observation_class():

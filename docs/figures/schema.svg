@@ -58,7 +58,7 @@
 <rect x="30" y="409" width="16" height="13" fill="#fdf1d6" stroke="#444"/>
 <text x="54" y="420" font-size="11.5">claim class (one node per sourced statement)</text>
 <rect x="30" y="429" width="16" height="13" fill="#e3eefb" stroke="#444"/>
-<text x="54" y="440" font-size="11.5">HTO class</text>
+<text x="54" y="440" font-size="11.5">TasteO class</text>
 <rect x="30" y="449" width="16" height="13" fill="#eeeeee" stroke="#444"/>
 <text x="54" y="460" font-size="11.5">imported class (ChEBI)</text>
 </svg>

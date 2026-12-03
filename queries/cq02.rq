@@ -1,4 +1,4 @@
-PREFIX hto:  <https://w3id.org/tasteo/HTO_>
+PREFIX tasteo:  <https://w3id.org/tasteo/TASTEO_>
 PREFIX obo:  <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -6,9 +6,9 @@ PREFIX ex:   <https://w3id.org/tasteo/data/>
 
 SELECT ?statusLabel (AVG(?value) AS ?meanBitterness) (COUNT(?value) AS ?n)
 WHERE {
-  ?person hto:0000057 ?status .
+  ?person tasteo:0000057 ?status .
   OPTIONAL { ?status rdfs:label ?statusLabel }
-  ?event hto:0000050 ?person ; hto:0000063 ?assertion .
-  ?assertion hto:0000052 hto:0000114 ; hto:0000053 ?rating .
-  ?rating hto:0000070 ?value .
+  ?event tasteo:0000050 ?person ; tasteo:0000063 ?assertion .
+  ?assertion tasteo:0000052 tasteo:0000114 ; tasteo:0000053 ?rating .
+  ?rating tasteo:0000070 ?value .
 } GROUP BY ?statusLabel ORDER BY DESC(?meanBitterness)

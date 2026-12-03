@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Convert src/interactions/observations.tsv into instance data: one observation
 per cited study, typed by the rule class it instantiates. Rules are classes in
-hto.owl; observations are data, so the release carries no punned compounds."""
+tasteo.owl; observations are data, so the release carries no punned compounds."""
 from __future__ import annotations
 import argparse, csv, pathlib, re, sys
 

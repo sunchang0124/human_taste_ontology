@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the OOPS! pitfall scanner (https://oops.linkeddata.es) on hto.owl.
+"""Run the OOPS! pitfall scanner (https://oops.linkeddata.es) on tasteo.owl.
 
 Network step, not part of `make test`. The raw response is kept under
 docs/qa/oops/ with the date it was fetched; `report()` turns a saved response
@@ -105,7 +105,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--label", default="scan"); ap.add_argument("--report-only", action="store_true")
     a = ap.parse_args()
-    owl = ROOT / "hto.owl"
+    owl = ROOT / "tasteo.owl"
     RAW.mkdir(parents=True, exist_ok=True)
     if not a.report_only:
         today = datetime.date.today().isoformat()

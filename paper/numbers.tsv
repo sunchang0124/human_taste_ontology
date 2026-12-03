@@ -1,5 +1,5 @@
 key	value	source_file	pattern
-classes	113	docs/qa/metrics.md	\| +HTO classes \(active\) \| (\d+)
+classes	113	docs/qa/metrics.md	\| +TasteO classes \(active\) \| (\d+)
 object-properties	44	docs/qa/metrics.md	\| +object properties \| (\d+)
 data-properties	24	docs/qa/metrics.md	\| +data properties \| (\d+)
 individuals	31	docs/qa/metrics.md	\| +named individuals \| (\d+)
@@ -44,7 +44,7 @@ cov-broader	33	docs/evaluation/coverage.md	^\| broader \| (\d+) \|
 cov-broader-share	17.9%	docs/evaluation/coverage.md	^\| broader \| \d+ \| ([\d.]+%)
 cov-none	8	docs/evaluation/coverage.md	^\| none \| (\d+) \|
 cov-none-share	4.3%	docs/evaluation/coverage.md	^\| none \| \d+ \| ([\d.]+%)
-cov-label	49	docs/evaluation/coverage.md	(\d+) of the \d+ exact matches hold on HTO's labels
+cov-label	49	docs/evaluation/coverage.md	(\d+) of the \d+ exact matches hold on TasteO's labels
 cov-label-share	26.6%	docs/evaluation/coverage.md	labels alone \(([\d.]+%) of in-scope rows\)
 quality-classes	36	docs/evaluation/comparison.md	(\d+) classes under perceptual taste quality
 receptor-claims	931	docs/evaluation/comparison.md	(\d+) receptor claims in the tastant graph

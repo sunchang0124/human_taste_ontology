@@ -1,8 +1,8 @@
-# HTO — Human Taste Ontology
+# TasteO — Human Taste Ontology
 
-No ontology of human taste perception existed before HTO: this was verified on
+No ontology of human taste perception existed before TasteO: this was verified on
 2026-09-17 against the OBO Foundry registry (267 ontologies) and the EBI
-Ontology Lookup Service, and HTO fills that gap by making a single person's
+Ontology Lookup Service, and TasteO fills that gap by making a single person's
 single perception of a single tasted sample a first-class, addressable,
 FAIR thing.
 
@@ -21,19 +21,18 @@ FAIR thing.
 
 FoodOn covers foods, FOBI covers food biomarkers, CDNO covers nutrition
 composition, and FIDEO covers food–drug interactions — none of them cover what
-a person perceives when they taste something. HTO fills exactly the gaps
+a person perceives when they taste something. TasteO fills exactly the gaps
 above and reuses everything else it can find. See `docs/findings.md` for the
 full prior-art search.
 
 **Version 2 (October 2026)** adds a receptor and genotype layer, turns the
 interaction rules into classes backed by cited observations, reifies every
-claim with its evidence, and removes all class/individual punning. The design
-is in `docs/superpowers/specs/2026-10-15-hto-v2-eswc-design.md`; the decisions
+claim with its evidence, and removes all class/individual punning. The decisions
 taken while building it are in `docs/findings.md` §9.
 
 ## One example, end to end
 
-Setoka is a tangor grown in Ehime. Here is what HTO can say about a glass of
+Setoka is a tangor grown in Ehime. Here is what TasteO can say about a glass of
 its juice, and what it can work out for itself.
 
 **The mechanism.** Setoka is a complex citrus hybrid, and complex citrus
@@ -42,13 +41,13 @@ statements, each a separate, queryable fact:
 
 ```
 setoka juice  --contains tastant-->     limonin (CHEBI:16226)
-limonin       --elicits-->              limonoid bitterness (HTO:0000132)
-limonoid bitterness --is a-->           bitterness (HTO:0000114)
+limonin       --elicits-->              limonoid bitterness (TASTEO:0000132)
+limonoid bitterness --is a-->           bitterness (TASTEO:0000114)
 bitterness    --perceived via-->        bitter perception (GO:0050913)
 ```
 
 **The ontology then tells you what to go and taste.** Nobody has recorded what
-setoka juice actually tastes like, but HTO knows it contains a compound that
+setoka juice actually tastes like, but TasteO knows it contains a compound that
 elicits a quality no one has annotated on it. Competency question `cq13` says
 so, unprompted:
 
@@ -91,7 +90,7 @@ requirements.txt`; rdflib 7 and pytest 7 or newer).
 
 ```bash
 bash scripts/setup.sh   # downloads the pinned ROBOT 1.9.10 jar
-make build               # templates -> reasoned hto.owl, hto.obo, hto.json
+make build               # templates -> reasoned tasteo.owl, tasteo.obo, tasteo.json
 make test                 # report (QC) + validate (competency questions) + pytest
 make validate             # build the instance data, run the twenty-four competency questions and the SHACL shapes
 make kg                   # rebuild the knowledge graphs (kg/tastant-*.ttl, kg/perception.ttl) offline from committed files
@@ -103,9 +102,9 @@ failures (see `docs/findings.md` for the exact competency-question output,
 generated release metrics). `source scripts/env.sh` first if `java` is not on
 your PATH.
 
-## What HTO reuses
+## What TasteO reuses
 
-HTO never redefines a term it can import. The authoritative list of every
+TasteO never redefines a term it can import. The authoritative list of every
 external term reused, with the source and why it was pulled in, is
 `src/external_terms.tsv` — currently 105 terms: HGNC (39), CHEBI (13), GO (11), FOODON (8), PATO (6), OBA (6), UBERON (4), HP (4), OBI (3), IAO (3), ECO (3), UO (3), CL (1), SO (1).
 OBO terms are imported as a small MIREOT-style module under `src/imports/`,
@@ -116,25 +115,25 @@ IRIs (see "Design decisions" for why genes rather than proteins).
 Being imported is not the same as being used. The receptor genes, the ECO
 evidence terms and the UO units are all referenced by v2 axioms, mappings or
 converters; the anatomy, cell and phenotype terms (UBERON, CL, HP) remain
-declared for the bridge layer and are not yet referenced by any HTO axiom.
+declared for the bridge layer and are not yet referenced by any TasteO axiom.
 
 ## Five-layer structure
 
 Counts are generated into `docs/qa/metrics.md` by `make metrics`; the numbers
-below are copied from it for this release (103 active HTO classes, 37 object,
+below are copied from it for this release (103 active TasteO classes, 37 object,
 9 data and 5 annotation properties, 31 named individuals, 12 interaction rule
 classes, 39 receptor genes, 52 existential restrictions, 29 axiom annotations).
 
 - **Layer 0 — Receptors and genotype** (`src/templates/receptors.tsv`,
   `src/templates/receptor_axioms.tsv`, and the haplotype rows of
-  `src/templates/core.tsv`). Seven grouping classes under `HTO:0000500 taste
+  `src/templates/core.tsv`). Seven grouping classes under `TASTEO:0000500 taste
   receptor gene` (itself under `SO:0000704 gene`), the 25 functional human
   TAS2Rs, TAS1R1/2/3, OTOP1, the three ENaC subunits, CASR, CD36, FFAR4,
   TRPV1, TRPA1, TRPM8 and CA4 parented under them, and fourteen
   `detected by receptor` axioms on qualities, each annotated with the PMID
   whose abstract was read for it (`cq15` lists them). The TAS2R38 model is
-  generalised: `HTO:0000027 taste receptor diplotype` is the parent of
-  `HTO:0000015 TAS2R38 diplotype`, the five haplotypes of PMID:12595690 (PAV, AVI,
+  generalised: `TASTEO:0000027 taste receptor diplotype` is the parent of
+  `TASTEO:0000015 TAS2R38 diplotype`, the five haplotypes of PMID:12595690 (PAV, AVI,
   AAV, PVI, AAI) and the three common diplotypes are named individuals, and genotype
   taster groups point at those individuals.
 - **Layer 1 — Percept core** (`src/templates/core.tsv`). Reifies a perception
@@ -142,18 +141,18 @@ classes, 39 receptor genes, 52 existential restrictions, 29 axiom annotations).
   taster role, taste stimulus, taste percept assertion, intensity/hedonic/
   threshold ratings, taster status, tasting session, confounders.
 - **Layer 2 — Quality lexicon** (`src/templates/qualities.tsv`, 37 classes).
-  Rooted at `HTO:0000100 perceptual taste quality`. Basic tastes, candidate
+  Rooted at `TASTEO:0000100 perceptual taste quality`. Basic tastes, candidate
   tastes (now including `alkaline taste`), bitterness subtypes, chemesthetic
   qualities flagged as trigeminal (now including `warming sensation` and
   `numbing sensation`), temporal qualities, hedonic qualities. Every
   editorial `rdfs:comment` carries its own axiom-level `IAO:0000119` source.
 - **Layer 3 — Bridges** (`mappings/*.sssom.tsv`, six files). SSSOM mappings
-  from HTO terms to NCIT, GO, ChEBI, OBA, PATO and, new in v2, ECO for the
+  from TasteO terms to NCIT, GO, ChEBI, OBA, PATO and, new in v2, ECO for the
   evidence types, each with `mapping_justification` and an honestly chosen
   predicate.
 - **Layer 4 — Claims, interactions and taster groups**
   (`src/templates/profiles.tsv`, `src/templates/interactions.tsv`). Every
-  reified statement is a `HTO:0000440 taste claim`: a food's profile entry,
+  reified statement is a `TASTEO:0000440 taste claim`: a food's profile entry,
   a tastant taste claim, a food composition claim, or an interaction
   observation. See "Taste profiles" and "Claims and evidence" below.
 
@@ -197,7 +196,7 @@ report of what one person perceived on one occasion.
 |---|---|---|
 | `food_id` | no | A FoodOn CURIE, e.g. `FOODON:03301710`. Left blank, the food gets a local identifier instead and is listed in the FoodOn gap report (below). |
 | `food_label` | yes | The name people would actually use, e.g. `iyokan juice`. |
-| `quality` | yes | An HTO taste quality, by label or CURIE, e.g. `bitterness`. |
+| `quality` | yes | An TasteO taste quality, by label or CURIE, e.g. `bitterness`. |
 | `level` | yes | One of five ordinal levels: `absent`, `slight`, `moderate`, `strong`, `intense`. |
 | `phase` | no | One of `attack`, `mid-palate`, `finish`, `overall`. **Blank means `overall`** — the whole tasting taken together, not any one stage of it. |
 | `taster_group` | no | A named taster group (see below). **Blank means `general population`** — no genotype or phenotype qualifier. |
@@ -222,9 +221,9 @@ in `taster_group`. A `personal tasting` row from one named source is a
 first-class claim too — it just has to say so honestly as its `source_type`.
 
 **Interactions.** Some qualities change how strongly another quality reads —
-sweetness commonly suppresses bitterness, for instance. HTO ships twelve such
-rules as **classes** under `HTO:0000410 taste interaction observation`, via
-`HTO:0000420 suppression interaction` or `HTO:0000421 enhancement
+sweetness commonly suppresses bitterness, for instance. TasteO ships twelve such
+rules as **classes** under `TASTEO:0000410 taste interaction observation`, via
+`TASTEO:0000420 suppression interaction` or `TASTEO:0000421 enhancement
 interaction`, each defined by existential restrictions naming its agent and
 target quality, always with a direction (never "sweet and bitter interact,"
 always "sweetness suppresses bitterness"). The evidence is kept apart from
@@ -285,10 +284,10 @@ you to discover:**
 
 - **Named individuals — the slot vocabularies (levels, phases, taster
   groups, evidence types) and the haplotype and diplotype individuals — do
-  not reach the OBO release.** `hto.obo` contains zero `[Instance]` stanzas;
+  not reach the OBO release.** `tasteo.obo` contains zero `[Instance]` stanzas;
   this is how ROBOT's OBO conversion treats named individuals in general.
   The interaction rules are no longer affected, because in v2 they are
-  classes. Use `hto.owl` or `hto.json` for the vocabularies.
+  classes. Use `tasteo.owl` or `tasteo.json` for the vocabularies.
 - **A profile entry is a claim, not a measurement**, and levels are not
   comparable across sources — one person's *strong* is another's *moderate*,
   and a `personal tasting` level is not commensurate with a `literature`
@@ -298,20 +297,20 @@ you to discover:**
 
 ## Claims and evidence
 
-Everything HTO asserts about taste that is not a definition is a **claim**,
-and every claim says where it comes from. `HTO:0000440 taste claim` (an IAO
-information content entity) has these subclasses: `HTO:0000400 taste profile
-entry` (a food carries a quality at a level), `HTO:0000430 tastant taste
+Everything TasteO asserts about taste that is not a definition is a **claim**,
+and every claim says where it comes from. `TASTEO:0000440 taste claim` (an IAO
+information content entity) has these subclasses: `TASTEO:0000400 taste profile
+entry` (a food carries a quality at a level), `TASTEO:0000430 tastant taste
 claim` (a compound elicits a quality, optionally at a concentration and for a
-taster group), `HTO:0000432 tastant taste absence claim` (a compound was found
-not to elicit a quality), `HTO:0000431 food composition claim` (a food contains a
-compound), `HTO:0000410 taste interaction observation` (one cited
-observation that one quality altered another), and `HTO:0000433 receptor
+taster group), `TASTEO:0000432 tastant taste absence claim` (a compound was found
+not to elicit a quality), `TASTEO:0000431 food composition claim` (a food contains a
+compound), `TASTEO:0000410 taste interaction observation` (one cited
+observation that one quality altered another), and `TASTEO:0000433 receptor
 ligand claim` with its subclasses `receptor activation claim` and `receptor
 inhibition claim` (a compound acts on the product of a receptor gene, with the
-source's action word and potency). All of them carry `HTO:0000094 has evidence type`
+source's action word and potency). All of them carry `TASTEO:0000094 has evidence type`
 (one of `literature`, `panel data`, `expert assertion`, `personal tasting`,
-`database record`, mapped to ECO in `mappings/hto-eco.sssom.tsv`), `HTO:0000093 source
+`database record`, mapped to ECO in `mappings/tasteo-eco.sssom.tsv`), `TASTEO:0000093 source
 statement`, and — whenever the source is a PMID or DOI —
 `prov:wasDerivedFrom` and `dcterms:source` pointing at the resolvable IRI,
 plus `prov:wasAttributedTo` the curator in `src/curators.tsv`. The helper
@@ -327,7 +326,7 @@ written, and `docs/findings.md` §4 records what each supports.
 
 ## Knowledge graphs
 
-HTO ships with the **Tastant KG**, two Turtle files under `kg/` that
+TasteO ships with the **Tastant KG**, two Turtle files under `kg/` that
 instantiate the claim classes with published database content:
 
 - `kg/tastant-chemtastes.ttl` (CC BY 4.0): one `tastant taste claim` or
@@ -340,8 +339,8 @@ instantiate the claim classes with published database content:
   Guide to PHARMACOLOGY and per EC50/IC50 potency row of ChEMBL on the human
   taste receptors, each pointing at the gene IRI the ontology already imports.
 
-Every KG claim carries the evidence type `HTO:0000245 database record`
-(ECO:0000311 imported information): HTO re-states what the source database
+Every KG claim carries the evidence type `TASTEO:0000245 database record`
+(ECO:0000311 imported information): TasteO re-states what the source database
 says and did not re-read its primary papers, but `prov:wasDerivedFrom` links
 the Zenodo record, the Crossref-matched reference DOIs, the PubMed ids and the
 source record pages so a reader can. The files are separate because their
@@ -357,7 +356,7 @@ The **Perception-evidence KG**, `kg/perception.ttl` (CC BY 4.0), holds what
 published human studies report for groups of tasters: taste thresholds,
 intensity ratings (alone and in mixtures) and counts of PROP taster statuses,
 from 24 papers. Each value is a `group result claim` with the evidence type
-`HTO:0000241 literature`, recorded exactly as printed, with its statistic,
+`TASTEO:0000241 literature`, recorded exactly as printed, with its statistic,
 unit, group, study and the table or passage it was read from. One rule
 decides what enters the graph: a row of a curation sheet
 (`data/raw/published/pmid<id>.csv`) becomes a claim only after a check
@@ -370,13 +369,13 @@ results published for groups defined by a TAS2R38 diplotype.
 
 ## Changes since v1
 
-- Obsoleted, never deleted: `HTO:0000230`–`HTO:0000232` (the effect
-  vocabulary, replaced by the classes `HTO:0000420`/`HTO:0000421`) and
-  `HTO:0000089 interaction effect` (the effect is now the rule's parent).
-- `HTO:0000096 group defined by status` is an annotation property (it was an
+- Obsoleted, never deleted: `TASTEO:0000230`–`TASTEO:0000232` (the effect
+  vocabulary, replaced by the classes `TASTEO:0000420`/`TASTEO:0000421`) and
+  `TASTEO:0000089 interaction effect` (the effect is now the rule's parent).
+- `TASTEO:0000096 group defined by status` is an annotation property (it was an
   object property), so phenotype taster groups can name a status class
-  without punning it. `HTO:0000097` now points at diplotype individuals.
-- `HTO:0000082`, `HTO:0000093` and `HTO:0000094` have domain `HTO:0000440`.
+  without punning it. `TASTEO:0000097` now points at diplotype individuals.
+- `TASTEO:0000082`, `TASTEO:0000093` and `TASTEO:0000094` have domain `TASTEO:0000440`.
 - The seed profile rows for the PROP strip now name `thiourea bitterness`.
 - Zero class/individual punning, enforced by `queries/qc_punning.rq` and
   `tests/test_qc.py`; `queries/qc_orphan.rq` now checks reachability from the
@@ -385,37 +384,37 @@ results published for groups defined by a TAS2R38 diplotype.
 ## Design decisions and deviations
 
 - **`skos:exactMatch` rather than `owl:equivalentClass` to PATO.** Only
-  `HTO:0000114 bitterness` gets `skos:exactMatch PATO:0002474`, because that
-  is the one case where the definitions genuinely coincide. Every other HTO
+  `TASTEO:0000114 bitterness` gets `skos:exactMatch PATO:0002474`, because that
+  is the one case where the definitions genuinely coincide. Every other TasteO
   quality gets a weaker predicate (`skos:relatedMatch`, `skos:closeMatch`,
   `skos:broadMatch`) rather than a false claim of logical equivalence to a
   PATO term that does not exist.
 - **Imports built from the OLS4 API rather than `robot extract`.** The
   source ontologies (ChEBI, FoodOn, GO, ...) exceed a gigabyte on disk and
-  HTO needs only 56 terms out of them; `scripts/build_imports.py` resolves
+  TasteO needs only 56 terms out of them; `scripts/build_imports.py` resolves
   each identifier live via OLS4 and writes a minimal module instead of
   running a MIREOT/SLME extraction over multi-gigabyte source files.
 - **No DOSDP tooling dependency.** The bitterness-subtype pattern
-  (`HTO:0000130`–`HTO:0000135` in `src/templates/qualities.tsv`) is
+  (`TASTEO:0000130`–`TASTEO:0000135` in `src/templates/qualities.tsv`) is
   DOSDP-*shaped* — one row per subtype, sharing a common structure — but is
   expressed inline as ordinary ROBOT template rows rather than run through
   DOSDP tooling, so the pipeline has one fewer moving part during a two-day
   build.
 - **Chemesthesis is included but flagged.** Astringency, pungency, cooling,
   tingling and carbonation bite are marked explicitly as trigeminal, not
-  gustatory (`HTO:0000140 chemesthetic quality`, not a subclass of basic
+  gustatory (`TASTEO:0000140 chemesthetic quality`, not a subclass of basic
   taste quality) — excluding them would make the ontology useless for real
   sensory panels, but asserting they are taste would be wrong.
 - **Candidate tastes are kept under a separate parent.** Fattiness
   (oleogustus), kokumi, metallic, calcium taste and starchy taste sit under
-  `HTO:0000120 candidate taste quality`, a separate parent class from
-  `HTO:0000110 basic taste quality`, so using HTO does not commit you to
+  `TASTEO:0000120 candidate taste quality`, a separate parent class from
+  `TASTEO:0000110 basic taste quality`, so using TasteO does not commit you to
   treating them as basic tastes. The controversy is recorded in each
   definition instead: the ontology does not assert a scientific consensus
   that does not exist.
-- **A common `rating` superclass was added.** `HTO:0000026 rating` was
+- **A common `rating` superclass was added.** `TASTEO:0000026 rating` was
   introduced above intensity rating and hedonic rating so that the data
-  property `rating value` (`HTO:0000070`) has one domain that legitimately
+  property `rating value` (`TASTEO:0000070`) has one domain that legitimately
   covers both, instead of being declared twice or given a domain wider than
   it should have.
 - **No punning.** v1 declared 17 IRIs as both class and individual because
@@ -426,9 +425,9 @@ results published for groups defined by a TAS2R38 diplotype.
   property kinds) was never legal and the Makefile's `tmp/qualities.owl` rule
   still prevents it.
 - **Receptors are HGNC genes, imported by identifier.** OLS resolves the Protein
-  Ontology's "TAS2R38 (human)" entry to an HGNC gene IRI, and the databases HTO will
+  Ontology's "TAS2R38 (human)" entry to an HGNC gene IRI, and the databases TasteO will
   be populated from (BitterDB, Guide to Pharmacology, ChemTastesDB) key on
-  gene symbols. HTO asserts membership of its grouping classes on those IRIs
+  gene symbols. TasteO asserts membership of its grouping classes on those IRIs
   and never redefines them.
 - **Bitterness is detected by the TAS2R family, not by 25 listed genes.**
   Which TAS2R detects which compound is a fact about the compound; it belongs
@@ -437,7 +436,7 @@ results published for groups defined by a TAS2R38 diplotype.
   strand; rather than risk a strand-flipped allele, each haplotype's
   definition states the amino acid states and `defined by variant` lists
   the three rs IDs.
-- **`HTO:0000065 has diplotype` and `HTO:0000066 threshold for quality`
+- **`TASTEO:0000065 has diplotype` and `TASTEO:0000066 threshold for quality`
   were added** during the published re-annotation work because the existing
   properties' declared domains and ranges did not fit the triples that
   re-annotation needed to assert; adding narrow, correctly scoped properties
@@ -447,7 +446,7 @@ results published for groups defined by a TAS2R38 diplotype.
 ## Licence
 
 - The ontology content (`src/templates/`, `src/imports/`, `src/metadata.ttl`,
-  and the generated `hto.owl`, `hto.obo`, `hto.json`) is licensed under
+  and the generated `tasteo.owl`, `tasteo.obo`, `tasteo.json`) is licensed under
   **CC BY 4.0**.
 - Everything under `scripts/` and `tests/` is licensed under the **MIT
   License**.
@@ -456,9 +455,9 @@ results published for groups defined by a TAS2R38 diplotype.
   `kg/tastant-receptors.ttl` is **CC BY-SA 4.0** (Guide to PHARMACOLOGY,
   ChEMBL); see `kg/README.md` for attribution.
 - See `LICENSE` for the full text of both.
-- **HTO term IRIs resolve only once the w3id redirect is merged.** Terms are
-  `https://w3id.org/tasteo/HTO_*` (OBO-style local names, w3id.org base). They moved
-  there from `purl.obolibrary.org/obo/` on 2026-11-25 because HTO is not an OBO
+- **TasteO term IRIs resolve only once the w3id redirect is merged.** Terms are
+  `https://w3id.org/tasteo/TASTEO_*` (OBO-style local names, w3id.org base). They moved
+  there from `purl.obolibrary.org/obo/` on 2026-11-25 because TasteO is not an OBO
   Foundry ontology, so the OBO PURLs could never resolve. The redirect rules are
   in `docs/release/w3id/`; until the pull request to w3id.org is merged the IRIs
   return 404.

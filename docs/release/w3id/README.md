@@ -1,4 +1,4 @@
-# Human Taste Ontology (HTO)
+# Human Taste Ontology (TasteO)
 
 Permanent identifiers for the Human Taste Ontology and its knowledge graphs.
 
@@ -13,10 +13,10 @@ Permanent identifiers for the Human Taste Ontology and its knowledge graphs.
 
 | IRI | Goes to |
 |---|---|
-| `https://w3id.org/tasteo/` | documentation (browsers) or `hto.owl` |
-| `https://w3id.org/tasteo/hto.owl`, `hto.obo`, `hto.json` | the current ontology files |
-| `https://w3id.org/tasteo/2026-12-01/hto.owl` | the ontology at release 2026-12-01 (tag `v2.0.0`) |
-| `https://w3id.org/tasteo/HTO_0000111` | the term's documentation entry (browsers) or `hto.owl` |
+| `https://w3id.org/tasteo/` | documentation (browsers) or `tasteo.owl` |
+| `https://w3id.org/tasteo/tasteo.owl`, `tasteo.obo`, `tasteo.json` | the current ontology files |
+| `https://w3id.org/tasteo/2.0.0` | the ontology at release 2026-12-01 (tag `v2.0.0`) |
+| `https://w3id.org/tasteo/TASTEO_0000111` | the term's documentation entry (browsers) or `tasteo.owl` |
 | `https://w3id.org/tasteo/data/…` | the knowledge-graph file that holds the resource |
 | `https://w3id.org/tasteo/shapes/…` | the SHACL shapes file |
 | `https://w3id.org/tasteo/mappings/…` | the SSSOM mapping sets |

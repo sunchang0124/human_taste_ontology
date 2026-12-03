@@ -13,7 +13,15 @@ import openpyxl
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kg_common import RAW, SRC  # noqa: E402
 
-CROSSREF = "https://api.crossref.org/works?rows=1&mailto=chang.sun@maastrichtuniversity.nl&query.bibliographic="
+# Crossref asks polite clients for a contact address. It is read from the
+# environment (TASTEO_CONTACT_EMAIL) so that no address is stored in the repository;
+# without it the request is anonymous.
+import os  # noqa: E402
+_CONTACT = os.environ.get("TASTEO_CONTACT_EMAIL", "").strip()
+CROSSREF = ("https://api.crossref.org/works?rows=1"
+            + (f"&mailto={urllib.parse.quote(_CONTACT)}" if _CONTACT else "")
+            + "&query.bibliographic=")
+USER_AGENT = "TasteO-kg/0.1" + (f" (mailto:{_CONTACT})" if _CONTACT else "")
 COLUMNS = ["code", "citation", "doi", "matched_title", "year", "status"]
 
 
@@ -35,7 +43,7 @@ def match(citation: str, item: dict) -> bool:
 
 
 def http_default(url, data=None, headers=None):
-    req = urllib.request.Request(url, headers={"User-Agent": "HTO-kg/0.1 (mailto:chang.sun@maastrichtuniversity.nl)"})
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.status, r.read().decode()
 

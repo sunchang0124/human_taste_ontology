@@ -1,4 +1,4 @@
-# HTO knowledge graphs
+# TasteO knowledge graphs
 
 RDF files that instantiate the Human Taste Ontology's claim classes. Sections
 1 to 7 describe the **Tastant KG**: two files of published database content,
@@ -10,8 +10,8 @@ produced by the scripts under `scripts/kg/` and rebuilt offline with `make kg`.
 
 | File | Content | Claims |
 |---|---|---|
-| `tastant-chemtastes.ttl` | ChemTastesDB v2.1 taste descriptors as `HTO:0000430 tastant taste claim` and `HTO:0000432 tastant taste absence claim`, one per compound and quality | 3,895 present, 770 absent |
-| `tastant-receptors.ttl` | Ligand–receptor rows of the IUPHAR/BPS Guide to PHARMACOLOGY and EC50/IC50 potency rows of ChEMBL as `HTO:0000434 receptor activation claim`, `HTO:0000435 receptor inhibition claim` or their parent `HTO:0000433 receptor ligand claim` | 286 activation, 616 inhibition, 29 direction unstated |
+| `tastant-chemtastes.ttl` | ChemTastesDB v2.1 taste descriptors as `TASTEO:0000430 tastant taste claim` and `TASTEO:0000432 tastant taste absence claim`, one per compound and quality | 3,895 present, 770 absent |
+| `tastant-receptors.ttl` | Ligand–receptor rows of the IUPHAR/BPS Guide to PHARMACOLOGY and EC50/IC50 potency rows of ChEMBL as `TASTEO:0000434 receptor activation claim`, `TASTEO:0000435 receptor inhibition claim` or their parent `TASTEO:0000433 receptor ligand claim` | 286 activation, 616 inhibition, 29 direction unstated |
 | `perception.ttl` | Group results of published human taste studies (section 8) | see section 8 |
 | `void.ttl` | VoID description of the three files: triples, entities, licence, sources | |
 
@@ -37,11 +37,11 @@ confirmation request was sent to the maintainer on 2026-11-25.
 
 ## 3. Evidence model
 
-Every claim in both files carries the evidence type `HTO:0000245 database
+Every claim in both files carries the evidence type `TASTEO:0000245 database
 record`, mapped to ECO:0000311 *imported information* in
-`mappings/hto-eco.sssom.tsv`. The meaning is exact: HTO re-states what the
+`mappings/tasteo-eco.sssom.tsv`. The meaning is exact: TasteO re-states what the
 source database records and did not re-read the primary papers the database
-cites, so none of these claims is `literature` evidence in HTO's sense
+cites, so none of these claims is `literature` evidence in TasteO's sense
 (ECO:0000269, where the curator read the abstract). What a reader can follow
 instead:
 
@@ -57,7 +57,7 @@ instead:
   target page.
 - `prov:wasDerivedFrom` the ChEMBL document report card and the PubMed id or
   DOI when ChEMBL has one (4 of 11 documents; the rest are patents).
-- `HTO:0000093 source statement` quotes the source row (record id, descriptor,
+- `TASTEO:0000093 source statement` quotes the source row (record id, descriptor,
   class, reference codes; or ligand, action, target, assay description).
 - `prov:wasAttributedTo` the source database as a `prov:Agent` with its
   homepage, licence and citation; `prov:wasGeneratedBy` the converter run.
@@ -66,7 +66,7 @@ Compound nodes follow one policy: the ChEBI class IRI when UniChem knows a
 ChEBI id for the PubChem CID, else `https://identifiers.org/pubchem.compound:CID`,
 else a local `https://w3id.org/tasteo/data/compound/<source>/<id>` node. Every
 node carries `rdfs:label`, the source identifier as `dcterms:identifier` or
-`oboInOwl:hasDbXref`, and `HTO:0000608 canonical SMILES` where the source
+`oboInOwl:hasDbXref`, and `TASTEO:0000608 canonical SMILES` where the source
 gives one.
 
 ## 4. How it was built
@@ -74,7 +74,7 @@ gives one.
 | Step | Script | Network | Writes |
 |---|---|---|---|
 | 1 | `scripts/kg/fetch_sources.sh` | Zenodo, Guide to PHARMACOLOGY | `data/raw/kg/ChemTastesDB_*`, `SOURCES.tsv` (sha256), `tmp/kg/gtopdb_*.csv` |
-| 2 | `scripts/kg/gtopdb_extract.py` | no | `data/raw/kg/gtopdb_taste_interactions.csv`, `gtopdb_taste_ligands.csv` (human rows on HTO's 39 genes) |
+| 2 | `scripts/kg/gtopdb_extract.py` | no | `data/raw/kg/gtopdb_taste_interactions.csv`, `gtopdb_taste_ligands.csv` (human rows on TasteO's 39 genes) |
 | 3 | `scripts/kg/chembl_fetch.py` | ChEMBL REST | `data/raw/kg/chembl_activities.json` (EC50/IC50 rows with a pChEMBL value on 27 human taste receptors) |
 | 4 | `scripts/kg/resolve_compounds.py` | PubChem PUG REST, UniChem | `src/kg/compound_ids.tsv` (resumable cache) |
 | 5 | `scripts/kg/resolve_references.py` | Crossref | `src/kg/chemtastes_references.tsv` |
@@ -148,7 +148,7 @@ taster groups. Five of its fourteen rows:
 
 - The descriptor map drops intensity words ("slightly sweet" is a sweetness
   claim) and temporal detail ("bitter aftertaste" is a bitterness claim).
-- "Tasteless" and "neutral" are modelled as absence of `HTO:0000110 basic taste
+- "Tasteless" and "neutral" are modelled as absence of `TASTEO:0000110 basic taste
   quality`, not as five separate absence claims.
 - When UniChem lists several ChEBI ids for one PubChem CID, the first is
   taken. Stereo-flat records (740) are not merged with their isomers, so a
@@ -169,27 +169,27 @@ taster groups. Five of its fourteen rows:
 ## 8. Perception-evidence KG
 
 `perception.ttl` (CC BY 4.0) records what published studies report for groups
-of human tasters. It contains extracted numbers and HTO's own curation, and no
+of human tasters. It contains extracted numbers and TasteO's own curation, and no
 source text.
 
-**What a claim is.** One number printed in a paper is one `HTO:0000436 group
+**What a claim is.** One number printed in a paper is one `TASTEO:0000436 group
 result claim`, of one of three kinds:
 
 | Class | States | Example |
 |---|---|---|
-| `HTO:0000437 group threshold claim` | a summary of the thresholds measured in a group | mean sucrose detection threshold, 5.5 mM, SE 0.8, n = 60 |
-| `HTO:0000438 group intensity claim` | a summary of intensity ratings, alone or with a mixture agent | PROP 3.2 mM rated 74.75 on the LMS by the PAV/PAV group |
-| `HTO:0000439 taster status distribution claim` | how many of a group were assigned a PROP taster status | 57 of 160 mothers were non-tasters |
+| `TASTEO:0000437 group threshold claim` | a summary of the thresholds measured in a group | mean sucrose detection threshold, 5.5 mM, SE 0.8, n = 60 |
+| `TASTEO:0000438 group intensity claim` | a summary of intensity ratings, alone or with a mixture agent | PROP 3.2 mM rated 74.75 on the LMS by the PAV/PAV group |
+| `TASTEO:0000439 taster status distribution claim` | how many of a group were assigned a PROP taster status | 57 of 160 mothers were non-tasters |
 
 Each claim carries the value as printed (`summary value`), its `summary
 statistic`, `value unit`, the `dispersion value` and `dispersion type` when the
 paper prints one, the group (`reported for group`, with `group size`), the
-study (`reported in study`, a `HTO:0000441 published study report`), the `source locator` ("Table 2") and, where they
+study (`reported in study`, a `TASTEO:0000441 published study report`), the `source locator` ("Table 2") and, where they
 apply, compound, quality, stimulus, method, threshold kind, mixture agent and
 the interaction rule the result bears on (`supports rule`). No value is
 converted, back-transformed, averaged or read off a figure.
 
-**Evidence.** Every claim has the evidence type `HTO:0000241 literature`
+**Evidence.** Every claim has the evidence type `TASTEO:0000241 literature`
 (ECO:0000269): the table or passage was read. This is the difference from the
 Tastant KG, whose claims are `database record`. `prov:wasDerivedFrom` and
 `dcterms:source` give the PubMed IRI.

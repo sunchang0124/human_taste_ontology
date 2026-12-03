@@ -10,10 +10,10 @@ REPO = "https://github.com/sunchang0124/human_taste_ontology"
 
 def test_widoco_index_names_every_hto_class():
     html = (DOCS / "widoco" / "index-en.html").read_text()
-    g = rdflib.Graph(); g.parse(ROOT / "hto.owl")
+    g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl")
     missing = []
     for c in g.subjects(RDF.type, OWL.Class):
-        if str(c).startswith("https://w3id.org/tasteo/HTO_"):
+        if str(c).startswith("https://w3id.org/tasteo/TASTEO_"):
             if f'id="{str(c).rsplit("/", 1)[1]}"' not in html:
                 missing.append(str(c))
             label = str(g.value(c, RDFS.label))
@@ -23,7 +23,7 @@ def test_widoco_index_names_every_hto_class():
 
 def test_widoco_documents_the_current_version():
     html = (DOCS / "widoco" / "index-en.html").read_text()
-    assert "https://w3id.org/tasteo/2026-12-01/hto.owl" in html
+    assert "https://w3id.org/tasteo/2.0.0" in html
 
 
 def test_landing_page_links_resolve_locally():
@@ -57,7 +57,7 @@ def test_schema_svg_exists_and_names_group_result_claim():
 
 def test_schema_svg_labels_are_ontology_labels():
     svg = (DOCS / "figures" / "schema.svg").read_text()
-    g = rdflib.Graph(); g.parse(ROOT / "hto.owl")
+    g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl")
     labels = {str(l) for l in g.objects(None, RDFS.label)}
     drawn = re.findall(r'data-term="([^"]+)"', svg)
     assert len(drawn) >= 8
@@ -70,7 +70,7 @@ def test_every_edge_of_the_schema_figure_is_used_in_the_graphs_or_the_ontology()
     import sys
     sys.path.insert(0, str(ROOT / "scripts"))
     import schema_svg
-    g = rdflib.Graph(); g.parse(ROOT / "hto.owl")
+    g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl")
     by_label = {str(l): s for s, l in g.subject_objects(RDFS.label)}
     kg = rdflib.Graph()
     for f in sorted((ROOT / "kg").glob("*.ttl")):

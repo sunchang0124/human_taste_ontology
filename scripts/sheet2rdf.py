@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Convert a tasting sheet CSV into RDF instance data typed by HTO.
+"""Convert a tasting sheet CSV into RDF instance data typed by TasteO.
 
-Every rated quality becomes one HTO:0000005 taste percept assertion so that a
+Every rated quality becomes one TASTEO:0000005 taste percept assertion so that a
 single person's single perception of a single sample is addressable.
 
 Two collected columns are deliberately not emitted. `age_band` is a
 quasi-identifier that adds nothing to any competency question, and `notes` is
-unstructured free text with no HTO property that would carry it honestly; both
+unstructured free text with no TasteO property that would carry it honestly; both
 stay in the CSV and neither reaches the RDF.
 """
 from __future__ import annotations
@@ -15,8 +15,8 @@ from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef, XSD
 
 OBO = Namespace("http://purl.obolibrary.org/obo/")
 EX = Namespace("https://w3id.org/tasteo/data/")
-HTO_NS = "https://w3id.org/tasteo/HTO_"
-HTO = {n: URIRef(HTO_NS + n) for n in (
+HTO_NS = "https://w3id.org/tasteo/TASTEO_"
+TasteO = {n: URIRef(HTO_NS + n) for n in (
     "0000001", "0000003", "0000005", "0000006", "0000007", "0000011", "0000012",
     "0000013", "0000014", "0000017", "0000021", "0000022", "0000023", "0000050",
     "0000051", "0000052", "0000053", "0000054", "0000055", "0000056", "0000057",
@@ -29,7 +29,7 @@ QUALITY_COLUMNS = {
     "bitterness":  URIRef(HTO_NS + "0000114"),
     "astringency": URIRef(HTO_NS + "0000141"),
 }
-PROP_STATUS = {"none": HTO["0000012"], "medium": HTO["0000013"], "strong": HTO["0000014"]}
+PROP_STATUS = {"none": TasteO["0000012"], "medium": TasteO["0000013"], "strong": TasteO["0000014"]}
 
 # Columns without which the sheet cannot be converted correctly. `consent` is
 # the critical one: if it is missing or misspelled, every row silently fails
@@ -74,7 +74,7 @@ def load_samples(path: pathlib.Path) -> dict:
             if ":" not in curie:
                 raise SheetError(f"sample {sid}: foodon_id {curie!r} is not a CURIE")
             prefix, local = curie.split(":", 1)
-            samples[sid] = (URIRef(HTO_NS + local) if prefix == "HTO" else OBO[f"{prefix}_{local}"], (row.get("label") or "").strip())
+            samples[sid] = (URIRef(HTO_NS + local) if prefix == "TASTEO" else OBO[f"{prefix}_{local}"], (row.get("label") or "").strip())
     return samples
 
 
@@ -98,7 +98,7 @@ def convert(csv_path: pathlib.Path, out_path: pathlib.Path, session_id: str,
     g.bind("hto", OBO)
     g.bind("ex", EX)
     session = EX[f"session/{session_id}"]
-    g.add((session, RDF.type, HTO["0000017"]))
+    g.add((session, RDF.type, TasteO["0000017"]))
 
     written = 0
     with open(csv_path) as fh:
@@ -126,40 +126,40 @@ def convert(csv_path: pathlib.Path, out_path: pathlib.Path, session_id: str,
             event = EX[f"event/{session_id}/{pid}/{sid}"]
             sample = EX[f"sample/{session_id}/{sid}"]
 
-            g.add((event, RDF.type, HTO["0000001"]))
-            g.add((sample, RDF.type, HTO["0000003"]))
+            g.add((event, RDF.type, TasteO["0000001"]))
+            g.add((sample, RDF.type, TasteO["0000003"]))
             food = samples.get(sid)
             if food is not None:
-                g.add((sample, HTO["0000059"], food[0]))
+                g.add((sample, TasteO["0000059"], food[0]))
                 if food[1]:
                     g.add((sample, RDFS.label, Literal(food[1])))
-            g.add((event, HTO["0000050"], person))
-            g.add((event, HTO["0000051"], sample))
-            g.add((event, HTO["0000056"], session))
-            g.add((event, HTO["0000073"],
+            g.add((event, TasteO["0000050"], person))
+            g.add((event, TasteO["0000051"], sample))
+            g.add((event, TasteO["0000056"], session))
+            g.add((event, TasteO["0000073"],
                    Literal(int(check_range(row, "sample_order", 1, 99)), datatype=XSD.integer)))
-            g.add((event, HTO["0000076"],
+            g.add((event, TasteO["0000076"],
                    Literal(check_range(row, "minutes_since_opening", 0, 10000), datatype=XSD.decimal)))
 
             status = PROP_STATUS.get((row.get("prop_strip") or "").strip().lower())
             if status is not None:
-                g.add((person, HTO["0000057"], status))
+                g.add((person, TasteO["0000057"], status))
             if (row.get("current_smoker") or "").strip().lower() == "yes":
-                g.add((person, RDF.type, HTO["0000022"]))
+                g.add((person, RDF.type, TasteO["0000022"]))
             if (row.get("recent_smell_loss") or "").strip().lower() == "yes":
-                g.add((person, RDF.type, HTO["0000023"]))
+                g.add((person, RDF.type, TasteO["0000023"]))
 
             for col, quality in QUALITY_COLUMNS.items():
                 value = check_range(row, col, 0, 100)
                 assertion = EX[f"assertion/{session_id}/{pid}/{sid}/{col}"]
                 rating = EX[f"rating/{session_id}/{pid}/{sid}/{col}"]
-                g.add((assertion, RDF.type, HTO["0000005"]))
-                g.add((assertion, HTO["0000052"], quality))
-                g.add((assertion, HTO["0000053"], rating))
-                g.add((rating, RDF.type, HTO["0000006"]))
-                g.add((rating, HTO["0000070"], Literal(value, datatype=XSD.decimal)))
-                g.add((rating, HTO["0000054"], HTO["0000300"]))
-                g.add((event, HTO["0000063"], assertion))
+                g.add((assertion, RDF.type, TasteO["0000005"]))
+                g.add((assertion, TasteO["0000052"], quality))
+                g.add((assertion, TasteO["0000053"], rating))
+                g.add((rating, RDF.type, TasteO["0000006"]))
+                g.add((rating, TasteO["0000070"], Literal(value, datatype=XSD.decimal)))
+                g.add((rating, TasteO["0000054"], TasteO["0000300"]))
+                g.add((event, TasteO["0000063"], assertion))
                 written += 1
 
             # Aftertaste is collected as a yes/no presence, not a magnitude,
@@ -167,17 +167,17 @@ def convert(csv_path: pathlib.Path, out_path: pathlib.Path, session_id: str,
             # it. Emitting it with a rating would invent a number nobody gave.
             if (row.get("aftertaste_present") or "").strip().lower() == "yes":
                 assertion = EX[f"assertion/{session_id}/{pid}/{sid}/aftertaste"]
-                g.add((assertion, RDF.type, HTO["0000005"]))
-                g.add((assertion, HTO["0000052"], HTO["0000152"]))
-                g.add((event, HTO["0000063"], assertion))
+                g.add((assertion, RDF.type, TasteO["0000005"]))
+                g.add((assertion, TasteO["0000052"], TasteO["0000152"]))
+                g.add((event, TasteO["0000063"], assertion))
                 written += 1
 
             liking = EX[f"liking/{session_id}/{pid}/{sid}"]
-            g.add((liking, RDF.type, HTO["0000007"]))
-            g.add((liking, HTO["0000070"],
+            g.add((liking, RDF.type, TasteO["0000007"]))
+            g.add((liking, TasteO["0000070"],
                    Literal(check_range(row, "liking", 1, 9), datatype=XSD.decimal)))
-            g.add((liking, HTO["0000054"], HTO["0000302"]))
-            g.add((event, HTO["0000055"], liking))
+            g.add((liking, TasteO["0000054"], TasteO["0000302"]))
+            g.add((event, TasteO["0000055"], liking))
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     g.serialize(destination=out_path, format="turtle")

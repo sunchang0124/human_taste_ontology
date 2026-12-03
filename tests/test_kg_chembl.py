@@ -2,8 +2,8 @@ import json, pathlib, sys, rdflib
 from rdflib.namespace import RDF
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts")); sys.path.insert(0, str(ROOT / "scripts" / "kg"))
-HTO = "https://w3id.org/tasteo/HTO_"; PROV = rdflib.Namespace("http://www.w3.org/ns/prov#")
-def T(l): return rdflib.URIRef(HTO + l)
+TasteO = "https://w3id.org/tasteo/TASTEO_"; PROV = rdflib.Namespace("http://www.w3.org/ns/prov#")
+def T(l): return rdflib.URIRef(TasteO + l)
 
 def activities_json(tmp_path, acts):
     d = {"chembl_version": "ChEMBL_37", "fetched": "2026-11-03", "activities": acts,

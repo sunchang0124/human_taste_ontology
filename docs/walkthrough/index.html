@@ -83,8 +83,8 @@ footer{border-top:1px solid var(--rule);padding-top:18px;margin-top:34px;font-si
 <header>
   <div class="kicker">BioHackathon 2026 · Matsuyama, Ehime</div>
   <h1>The taste words that no ontology had</h1>
-  <p class="standfirst">Every glass of citrus juice in Ehime tastes different to the person next to you. That variation has no standard way to be written down. HTO is a first attempt at one, built in two days on top of the ontologies the field already agrees on.</p>
-  <p class="byline">Chang Sun, Maastricht University · 17 September 2026 · <span class="cur">hto.owl</span>, CC BY 4.0 · code MIT</p>
+  <p class="standfirst">Every glass of citrus juice in Ehime tastes different to the person next to you. That variation has no standard way to be written down. TasteO is a first attempt at one, built in two days on top of the ontologies the field already agrees on.</p>
+  <p class="byline">Chang Sun, Maastricht University · 17 September 2026 · <span class="cur">tasteo.owl</span>, CC BY 4.0 · code MIT</p>
 </header>
 
 <div class="stats">
@@ -103,7 +103,7 @@ footer{border-top:1px solid var(--rule);padding-top:18px;margin-top:34px;font-si
   <p>PATO is the ontology the biomedical world uses for qualities. It has a term for <strong>bitter</strong>. It has no term for sweet, sour, salty or umami. Astringency exists in ChEBI, but as a <em>chemical role</em>, which is a category error: it describes what a compound does, not what a mouth feels. Kokumi, oleogustus and mouthfeel appear nowhere at all. Aftertaste exists only in SNOMED.</p>
 
   <div class="fig">
-    <h4>Taste qualities HTO defines, and whether PATO already had one</h4>
+    <h4>Taste qualities TasteO defines, and whether PATO already had one</h4>
     <p class="sub">Filled cell means an exact match exists upstream. One does.</p>
     <div class="grid34" id="gapgrid"></div>
     <div class="legend">
@@ -120,11 +120,11 @@ footer{border-top:1px solid var(--rule);padding-top:18px;margin-top:34px;font-si
 <section>
   <div class="sec-n">02 — WHAT IT IS</div>
   <h2>Three layers, and a rule about reuse</h2>
-  <p>HTO defines only what is genuinely missing. Everything else is imported. Twelve of the 56 imported terms carry an HTO axiom today and three more are used by the example data; the rest are staged for the Matsuyama tasting and the bridge axioms, declared but not yet referenced. The sources are: the perception processes from Gene Ontology, the anatomy from Uberon, the tastants from ChEBI, the foods from FoodOn, the taste disorders from the Human Phenotype Ontology, and, importantly, the per-modality <em>sensitivity traits</em> from the Ontology of Biological Attributes, which already existed and would have been wasteful to reinvent.</p>
+  <p>TasteO defines only what is genuinely missing. Everything else is imported. Twelve of the 56 imported terms carry an TasteO axiom today and three more are used by the example data; the rest are staged for the Matsuyama tasting and the bridge axioms, declared but not yet referenced. The sources are: the perception processes from Gene Ontology, the anatomy from Uberon, the tastants from ChEBI, the foods from FoodOn, the taste disorders from the Human Phenotype Ontology, and, importantly, the per-modality <em>sensitivity traits</em> from the Ontology of Biological Attributes, which already existed and would have been wasteful to reinvent.</p>
 
   <div class="layers">
-    <div class="layer p"><h5>Quality lexicon</h5><p>The descriptors themselves: five basic tastes, contested ones, bitterness subtypes, chemesthesis, temporal qualities, hedonics.</p><span class="c">34 classes · HTO:0000100–0000162</span></div>
-    <div class="layer"><h5>Percept core</h5><p>The tasting event, and the reified assertion that one person perceived one quality in one sample on one occasion.</p><span class="c">26 classes · HTO:0000001–0000026</span></div>
+    <div class="layer p"><h5>Quality lexicon</h5><p>The descriptors themselves: five basic tastes, contested ones, bitterness subtypes, chemesthesis, temporal qualities, hedonics.</p><span class="c">34 classes · TASTEO:0000100–0000162</span></div>
+    <div class="layer"><h5>Percept core</h5><p>The tasting event, and the reified assertion that one person perceived one quality in one sample on one occasion.</p><span class="c">26 classes · TASTEO:0000001–0000026</span></div>
     <div class="layer"><h5>Bridges</h5><p>Mappings out to PATO, NCIT, GO, ChEBI and OBA, with honest predicates rather than blanket equivalence.</p><span class="c">30 mappings · 5 SSSOM files</span></div>
   </div>
 
@@ -147,23 +147,23 @@ P01,yes,25-39,no,no,<span class="p">strong</span>,<span class="k">C</span>,3,<sp
 
 <span class="c"># becomes, among others:</span>
 ex:assertion/P01/C/bitterness
-    a                      <span class="k">hto:0000005</span>   <span class="c"># taste percept assertion</span>
-    <span class="k">hto:0000052</span>  <span class="p">hto:0000114</span> ;             <span class="c"># asserts quality: bitterness</span>
-    <span class="k">hto:0000053</span>  ex:rating/P01/C/bitterness .
+    a                      <span class="k">tasteo:0000005</span>   <span class="c"># taste percept assertion</span>
+    <span class="k">tasteo:0000052</span>  <span class="p">tasteo:0000114</span> ;             <span class="c"># asserts quality: bitterness</span>
+    <span class="k">tasteo:0000053</span>  ex:rating/P01/C/bitterness .
 
 ex:rating/P01/C/bitterness
-    <span class="k">hto:0000070</span>  <span class="p">74</span> ;                      <span class="c"># rating value</span>
-    <span class="k">hto:0000054</span>  hto:0000300 .            <span class="c"># on the gLMS</span>
+    <span class="k">tasteo:0000070</span>  <span class="p">74</span> ;                      <span class="c"># rating value</span>
+    <span class="k">tasteo:0000054</span>  tasteo:0000300 .            <span class="c"># on the gLMS</span>
 
 ex:participant/P01
-    <span class="k">hto:0000057</span>  hto:0000014 .            <span class="c"># this taster is a PROP super-taster</span>
+    <span class="k">tasteo:0000057</span>  tasteo:0000014 .            <span class="c"># this taster is a PROP super-taster</span>
 
 ex:event/P01/C
-    <span class="k">hto:0000051</span>  ex:sample/C ;            <span class="c"># which sample was tasted</span>
-    <span class="k">hto:0000076</span>  <span class="k">90</span> .                      <span class="c"># minutes since opening</span>
+    <span class="k">tasteo:0000051</span>  ex:sample/C ;            <span class="c"># which sample was tasted</span>
+    <span class="k">tasteo:0000076</span>  <span class="k">90</span> .                      <span class="c"># minutes since opening</span>
 
 ex:sample/C
-    <span class="k">hto:0000059</span>  obo:FOODON_03301103 .    <span class="c"># stimulus derived from orange juice</span></pre>
+    <span class="k">tasteo:0000059</span>  obo:FOODON_03301103 .    <span class="c"># stimulus derived from orange juice</span></pre>
 
   <p>Because the assertion is a thing in its own right, you can ask which people disagreed, or whether bitterness tracks taster status, without flattening anyone's rating into an average first.</p>
 </section>
@@ -179,7 +179,7 @@ ex:sample/C
     <h4>Mean bitterness by PROP taster status</h4>
     <p class="sub">Synthetic. Rated on the general Labelled Magnitude Scale, the instrument sensory panels actually use, with its real verbal anchors.</p>
     <svg viewBox="0 0 560 250" role="img" aria-label="Mean bitterness by taster status on the general Labelled Magnitude Scale"><g id="propchart"></g></svg>
-    <div class="legend"><span>PROP strip result determines taster status, which HTO records as <span class="cur">hto:0000012–14</span> under the OBA sensitivity trait.</span></div>
+    <div class="legend"><span>PROP strip result determines taster status, which TasteO records as <span class="cur">tasteo:0000012–14</span> under the OBA sensitivity trait.</span></div>
   </div>
 
   <div class="fig">
@@ -189,7 +189,7 @@ ex:sample/C
   </div>
 
   <div class="note">
-    <p><strong>Read that second figure carefully.</strong> It compares three different samples that happen to have been rated at different elapsed times. It is <em>not</em> a within-sample time series: no sample is ever rated twice at two different times. Testing delayed bitterness properly, the phenomenon where limonin forms after juicing and a glass turns bitter as it stands, needs a repeated-measures sheet that pours once and tastes again later. HTO has the term for it, <span class="cur">hto:0000154 delayed bitterness</span>; the example data does not demonstrate it.</p>
+    <p><strong>Read that second figure carefully.</strong> It compares three different samples that happen to have been rated at different elapsed times. It is <em>not</em> a within-sample time series: no sample is ever rated twice at two different times. Testing delayed bitterness properly, the phenomenon where limonin forms after juicing and a glass turns bitter as it stands, needs a repeated-measures sheet that pours once and tastes again later. TasteO has the term for it, <span class="cur">tasteo:0000154 delayed bitterness</span>; the example data does not demonstrate it.</p>
   </div>
 </section>
 
@@ -209,7 +209,7 @@ ex:sample/C
 
   <div class="note">
     <p><strong>Zero threshold values are published in this dataset, and that is a failure, not a feature.</strong> The paper reports its per-genotype thresholds only inside two figures, drawn on a log scale as images. The compute node could not fetch them, and neither could I through two other routes. Rather than read numbers off an unreadable plot, the row ships empty with a note recording exactly what is known: real sample sizes, the real ANOVA result, and the paper's own statement that non-tasters separate around 0.3 to 0.6 mM.</p>
-    <p>The consequence is that <span class="cur">hto:0000009 detection threshold datum</span> is exercised by the schema but by no real value. Anyone with PDF access can fill one column and complete it.</p>
+    <p>The consequence is that <span class="cur">tasteo:0000009 detection threshold datum</span> is exercised by the schema but by no real value. Anyone with PDF access can fill one column and complete it.</p>
   </div>
 </section>
 
@@ -227,7 +227,7 @@ ex:sample/C
   <div class="sec-n">07 — USING IT</div>
   <h2>Build it yourself</h2>
 <pre>bash scripts/setup.sh      <span class="c"># fetch the ROBOT jar</span>
-make build                 <span class="c"># templates → reason → hto.owl / .obo / .json</span>
+make build                 <span class="c"># templates → reason → tasteo.owl / .obo / .json</span>
 make report                <span class="c"># OBO quality checks, must be 0 errors</span>
 make validate              <span class="c"># 8 competency questions + 2 QC queries</span>
 python3 -m pytest tests/   <span class="c"># 27 tests</span></pre>
@@ -236,10 +236,10 @@ python3 -m pytest tests/   <span class="c"># 27 tests</span></pre>
   <h3>Known limits, stated plainly</h3>
   <ul>
     <li>Three of the eight competency questions query the ontology alone and so cannot fail when instance data is missing. The other five genuinely depend on it: delete the tasting graph and they return nothing. The repository marks which is which.</li>
-    <li>The HTO prefix is not registered with the OBO Foundry, so its PURLs do not resolve yet.</li>
+    <li>The TasteO prefix is not registered with the OBO Foundry, so its PURLs do not resolve yet.</li>
     <li>Imports carry each external term with its label and definition, not its full ancestor chain. This is MIREOT-style, not a full extraction.</li>
     <li>Chemesthetic qualities are included because panels record them, but flagged as trigeminal rather than gustatory.</li>
-    <li>Contested tastes sit under a separate parent, so using HTO does not commit you to calling kokumi or oleogustus a basic taste.</li>
+    <li>Contested tastes sit under a separate parent, so using TasteO does not commit you to calling kokumi or oleogustus a basic taste.</li>
     <li>Descriptor terms are English and culture-bound. The lexicon makes no claim to cross-cultural completeness.</li>
     <li>Two term requests are drafted for upstream: the four missing basic tastes to PATO, and <em>iyokan</em> to FoodOn, which has satsuma, yuzu and pomelo but not the citrus this city is known for.</li>
   </ul>
@@ -259,7 +259,7 @@ const QUAL=[["0000111","sweetness",0],["0000112","sourness",0],["0000113","salti
 ["0000161","palatability",0],["0000162","taste aversion",0],
 ["0000100","perceptual taste quality",0],["0000110","basic taste quality",0],["0000120","candidate taste quality",0],["0000130","bitterness subtype",0],["0000140","chemesthetic quality",0],["0000150","temporal taste quality",0],["0000160","hedonic taste quality",0]];
 document.getElementById('gapgrid').innerHTML=QUAL.map(([id,l,has])=>
-  `<div class="q${has?' has':''}"><b>HTO:${id}</b>${l}${has?' ✓':''}</div>`).join('');
+  `<div class="q${has?' has':''}"><b>TASTEO:${id}</b>${l}${has?' ✓':''}</div>`).join('');
 
 const REUSE=[["GO",11,"perception processes, receptor activities"],["ChEBI",11,"tastants and reference stimuli"],["FoodOn",8,"citrus foods and juices"],["PATO",6,"quality scaffolding"],["OBA",6,"taste sensitivity traits"],["UBERON",4,"taste bud, tongue, papillae"],["HPO",4,"taste disorders"],["IAO",3,"information and data"],["OBI",2,"assay and questionnaire"],["CL",1,"taste receptor cell"]];
 (function(){

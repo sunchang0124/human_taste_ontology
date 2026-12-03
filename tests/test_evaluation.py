@@ -1,4 +1,4 @@
-"""The related-resource comparison: every cell sourced, the HTO row computed."""
+"""The related-resource comparison: every cell sourced, the TasteO row computed."""
 import csv, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -27,7 +27,7 @@ def test_every_comparison_cell_has_a_source():
         if x["value"] == "partial":
             assert len(x["note"].strip()) > 30, x
     assert {(x["resource"], x["dimension"]) for x in r} == {(a, d) for a in resources for d in cm.DIMENSIONS}
-    assert "Human Taste Ontology" not in resources and "HTO" not in resources
+    assert "Human Taste Ontology" not in resources and "TasteO" not in resources
 
 
 def test_hto_row_is_derived_from_the_build():
@@ -51,7 +51,7 @@ def test_comparison_md_is_current_and_shows_all_nine_rows():
     assert text == cm.render()
     table = [l for l in text.splitlines() if l.startswith("| ")]
     assert sum(1 for l in table if not l.startswith("| Resource") and not l.startswith("|---")) >= 9
-    assert "| **HTO (this work)** |" in text and "CC BY-NC-ND 4.0" in text
+    assert "| **TasteO (this work)** |" in text and "CC BY-NC-ND 4.0" in text
     assert (ROOT / "paper" / "figures" / "comparison.tex").read_text() == cm.latex()
 
 

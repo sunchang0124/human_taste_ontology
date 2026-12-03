@@ -1,9 +1,9 @@
 import pathlib, subprocess, sys, openpyxl, rdflib
 from rdflib.namespace import RDF, RDFS
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "https://w3id.org/tasteo/HTO_"; OBO = "http://purl.obolibrary.org/obo/"
+TasteO = "https://w3id.org/tasteo/TASTEO_"; OBO = "http://purl.obolibrary.org/obo/"
 PROV = rdflib.Namespace("http://www.w3.org/ns/prov#"); DCT = rdflib.Namespace("http://purl.org/dc/terms/")
-def T(l): return rdflib.URIRef(HTO + l)
+def T(l): return rdflib.URIRef(TasteO + l)
 
 HEADER = ("ID", "Name", "PubChem CID", "CAS number", "canonical SMILES", "Taste", "Class taste", "Reference_(cod)/[pp]")
 ROWS = [("0001", "(-)-Haematoxylin", 320930, "517-28-2", "Oc1cc2c(cc1O)C1c3ccc(c(c3OCC1(O)C2)O)O", "Sweet", "Sweetness", "Arnoldi1995_((-)-1); Acton1976"),

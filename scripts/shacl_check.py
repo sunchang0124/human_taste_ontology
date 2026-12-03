@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Validate every instance graph against shapes/claims.shacl.ttl.
 
-Shapes target HTO classes. Instance data is typed with the most specific class
-(a rule class, HTO:0000434, ...), so before validating we add the superclasses
-up to HTO:0000440 from hto.owl (D-K7) instead of running a reasoner. Exit 1 on
+Shapes target TasteO classes. Instance data is typed with the most specific class
+(a rule class, TASTEO:0000434, ...), so before validating we add the superclasses
+up to TASTEO:0000440 from tasteo.owl (D-K7) instead of running a reasoner. Exit 1 on
 any violation; the report names the focus node, path and message."""
 from __future__ import annotations
 import argparse, pathlib, sys
@@ -12,9 +12,9 @@ from rdflib.namespace import RDF, RDFS
 from pyshacl import validate
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = rdflib.Namespace("https://w3id.org/tasteo/HTO_")
+TasteO = rdflib.Namespace("https://w3id.org/tasteo/TASTEO_")
 SH = rdflib.Namespace("http://www.w3.org/ns/shacl#")
-ROOT_CLASS = HTO["0000440"]
+ROOT_CLASS = TasteO["0000440"]
 
 
 def default_graphs() -> list[pathlib.Path]:
@@ -40,7 +40,7 @@ def add_superclass_types(data: rdflib.Graph, ontology: rdflib.Graph) -> int:
         if ROOT_CLASS in anc or cls == ROOT_CLASS:
             for x in list(data.subjects(RDF.type, cls)):
                 for p in anc:
-                    if str(p).startswith(str(HTO)):
+                    if str(p).startswith(str(TasteO)):
                         data.add((x, RDF.type, p))
                 typed.add(x)
     return len(typed)
@@ -64,12 +64,12 @@ def check(graphs: list[pathlib.Path], ontology: pathlib.Path, shapes: pathlib.Pa
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("graphs", nargs="*", type=pathlib.Path)
-    ap.add_argument("--ontology", type=pathlib.Path, default=ROOT / "hto.owl")
+    ap.add_argument("--ontology", type=pathlib.Path, default=ROOT / "tasteo.owl")
     ap.add_argument("--shapes", type=pathlib.Path, default=ROOT / "shapes" / "claims.shacl.ttl")
     a = ap.parse_args()
     graphs = a.graphs or default_graphs()
     conforms, report, typed = check(graphs, a.ontology, a.shapes)
-    print(f"shacl: {len(graphs)} graphs, {typed} claim nodes typed to their HTO superclasses, conforms: {conforms}")
+    print(f"shacl: {len(graphs)} graphs, {typed} claim nodes typed to their TasteO superclasses, conforms: {conforms}")
     if not conforms:
         print(report); return 1
     return 0

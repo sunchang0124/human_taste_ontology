@@ -1,4 +1,4 @@
-# HTO food -> tastant sheet. One row per compound a food contains that can elicit
+# TasteO food -> tastant sheet. One row per compound a food contains that can elicit
 # a taste. This sheet records what a food *contains*; what it tastes *like* goes
 # in data/profile_sheet.csv, and the two are kept apart on purpose.
 # food_id      a FoodOn CURIE such as FOODON:03306174; leave blank if you do not know one

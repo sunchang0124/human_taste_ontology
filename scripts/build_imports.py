@@ -5,7 +5,7 @@ Why not `robot extract`: the source ontologies total well over a gigabyte
 (ChEBI alone is ~700 MB). We need ~55 terms. Fetching those terms by IRI is
 faster, reproducible, and produces a module small enough to read in a diff.
 The trade-off is that we import each term with its label and definition but
-not its full ancestor chain; HTO asserts its own parents, so nothing is lost
+not its full ancestor chain; TasteO asserts its own parents, so nothing is lost
 for our axioms. This is documented in the README.
 """
 from __future__ import annotations
@@ -29,7 +29,7 @@ def iri_for(curie: str) -> str:
 
 
 def _get_json(url: str, accept: str = "application/json") -> dict:
-    req = urllib.request.Request(url, headers={"User-Agent": "HTO-build", "Accept": accept})
+    req = urllib.request.Request(url, headers={"User-Agent": "TasteO-build", "Accept": accept})
     for attempt in range(3):
         try:
             return json.load(urllib.request.urlopen(req, timeout=60))
@@ -42,7 +42,7 @@ def _get_json(url: str, accept: str = "application/json") -> dict:
 def fetch_hgnc(curie: str) -> dict:
     """{'iri','label','definition'} for a human gene, from the HGNC REST API.
     label = approved symbol; definition = approved name, so `robot report`'s
-    missing_definition rule is satisfied for a term HTO parents."""
+    missing_definition rule is satisfied for a term TasteO parents."""
     hid = curie.split(":", 1)[1]
     docs = _get_json(HGNC_REST.format(hid=hid)).get("response", {}).get("docs", [])
     if not docs:

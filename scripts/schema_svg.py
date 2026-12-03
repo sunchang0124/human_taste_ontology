@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Draw docs/figures/schema.svg: how the two knowledge graphs hang on the
-ontology. Every box and arrow label is a label in hto.owl (the test checks it),
+ontology. Every box and arrow label is a label in tasteo.owl (the test checks it),
 so the figure cannot drift from the ontology unnoticed."""
 from __future__ import annotations
 import pathlib, sys
@@ -76,7 +76,7 @@ def draw() -> str:
                    f'data-term="{escape(name)}">{escape(name)}</text>')
     lx, ly = 30, 420
     for i, (kind, text) in enumerate((("claim", "claim class (one node per sourced statement)"),
-                                      ("term", "HTO class"), ("imported", "imported class (ChEBI)"))):
+                                      ("term", "TasteO class"), ("imported", "imported class (ChEBI)"))):
         out.append(f'<rect x="{lx}" y="{ly + i * 20 - 11}" width="16" height="13" fill="{FILL[kind]}" stroke="#444"/>')
         out.append(f'<text x="{lx + 24}" y="{ly + i * 20}" font-size="11.5">{escape(text)}</text>')
     out.append("</svg>")

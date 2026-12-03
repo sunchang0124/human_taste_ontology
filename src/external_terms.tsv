@@ -11,7 +11,7 @@ GO:0033038	go	bitter taste receptor activity
 GO:0090682	go	GPCR bitter taste receptor activity
 GO:0008150	go	biological process, range for 'perceived via'
 PATO:0000001	pato	quality
-PATO:0001241	pato	physical object quality, parent of HTO qualities
+PATO:0001241	pato	physical object quality, parent of TasteO qualities
 PATO:0002474	pato	bitter, the only existing basic taste quality
 PATO:0000049	pato	intensity
 PATO:0001309	pato	duration

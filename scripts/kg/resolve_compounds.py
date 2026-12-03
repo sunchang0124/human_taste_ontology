@@ -18,7 +18,7 @@ COLUMNS = ["key", "name", "cid", "cid_status", "chebi", "chembl", "gtopdb", "inc
 PUBCHEM_STEREO = "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/property/UndefinedAtomStereoCount,UndefinedBondStereoCount/JSON"
 UNICHEM = "https://www.ebi.ac.uk/unichem/api/v1/compounds"
 PUBCHEM_SMILES = "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/smiles/cids/TXT"
-UA = {"User-Agent": "HTO-kg/0.1 (https://github.com/sunchang0124/human_taste_ontology)"}
+UA = {"User-Agent": "TasteO-kg/0.1 (https://github.com/sunchang0124/human_taste_ontology)"}
 SOURCE_SLOT = {7: "chebi", 1: "chembl", 4: "gtopdb"}
 
 

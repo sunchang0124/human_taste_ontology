@@ -1,6 +1,6 @@
 # Sustainability plan
 
-How the Human Taste Ontology (HTO) and its knowledge graphs are kept alive
+How the Human Taste Ontology (TasteO) and its knowledge graphs are kept alive
 after the 2.0.0 release.
 
 ## Maintainer

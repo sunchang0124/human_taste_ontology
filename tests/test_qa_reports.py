@@ -5,7 +5,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts" / "qa"))
 import oops, foops, reasoning
 
-VERSION = "https://w3id.org/tasteo/2026-12-01/hto.owl"
+VERSION = "https://w3id.org/tasteo/2.0.0"
 RESPONSE = """<?xml version="1.0"?>
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:oops="http://oops.linkeddata.es/def#">
   <rdf:Description rdf:about="http://oops.linkeddata.es/data/a">
@@ -13,8 +13,8 @@ RESPONSE = """<?xml version="1.0"?>
     <oops:hasCode>P11</oops:hasCode><oops:hasName>Missing domain or range in properties</oops:hasName>
     <oops:hasImportanceLevel>Important</oops:hasImportanceLevel>
     <oops:hasNumberAffectedElements rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</oops:hasNumberAffectedElements>
-    <oops:hasAffectedElement>https://w3id.org/tasteo/HTO_0000092</oops:hasAffectedElement>
-    <oops:hasAffectedElement>https://w3id.org/tasteo/HTO_0000091</oops:hasAffectedElement>
+    <oops:hasAffectedElement>https://w3id.org/tasteo/TASTEO_0000092</oops:hasAffectedElement>
+    <oops:hasAffectedElement>https://w3id.org/tasteo/TASTEO_0000091</oops:hasAffectedElement>
   </rdf:Description>
   <rdf:Description rdf:about="http://oops.linkeddata.es/data/b">
     <rdf:type rdf:resource="http://oops.linkeddata.es/def#pitfall"/>
@@ -29,7 +29,7 @@ def test_oops_response_is_read_by_code_level_and_element():
     found = oops.pitfalls(RESPONSE)
     assert [p["code"] for p in found] == ["P08", "P11"]
     assert found[1]["level"] == "Important" and found[1]["cases"] == 2
-    assert found[1]["elements"] == ["https://w3id.org/tasteo/HTO_0000091", "https://w3id.org/tasteo/HTO_0000092"]
+    assert found[1]["elements"] == ["https://w3id.org/tasteo/TASTEO_0000091", "https://w3id.org/tasteo/TASTEO_0000092"]
 
 
 def test_an_important_pitfall_needs_a_written_decision_and_a_minor_one_does_not():
@@ -54,10 +54,10 @@ def test_an_unavailable_service_is_reported_as_not_run_never_as_clean():
 
 
 def test_foops_upload_copy_has_no_personal_details():
-    owl = (ROOT / "hto.owl").read_text()
+    owl = (ROOT / "tasteo.owl").read_text()
     stripped = foops.without_personal_details(owl)
     assert "orcid.org" not in stripped and "Chang" not in stripped
-    assert "dcterms:license" in stripped and "HTO_0000111" in stripped
+    assert "dcterms:license" in stripped and "TASTEO_0000111" in stripped
 
 
 def test_qa_reports_carry_a_service_date_and_ontology_version():
@@ -85,12 +85,12 @@ def test_reasoning_report_states_runs_machine_and_axioms():
 def test_no_upload_to_either_service_carries_personal_details_of_the_real_ontology():
     """Review finding C3: the OOPS! request stripped only an old form of the
     creator annotation and sent the name and ORCID in the current header."""
-    owl = (ROOT / "hto.owl").read_text()
+    owl = (ROOT / "tasteo.owl").read_text()
     assert "orcid.org" in owl and "Chang" in owl          # the header does carry them
     for body in (oops.request_body(owl).decode(), foops.without_personal_details(owl)):
         for needle in ("Chang", "orcid.org", "Sun, C.", "sunchang0124"):
             assert needle not in body, needle
-        assert "HTO_0000111" in body and "dcterms:license" in body
+        assert "TASTEO_0000111" in body and "dcterms:license" in body
 
 
 def test_foops_report_groups_the_remaining_failures_by_cause():

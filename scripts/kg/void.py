@@ -29,16 +29,16 @@ def source_versions() -> tuple[str, str]:
 def files() -> dict:
     gt, ch = source_versions()
     return {
-        "tastant-chemtastes.ttl": ("HTO Tastant KG: ChemTastesDB taste claims", (CC_BY,), [CHEMTASTES_DOI],
+        "tastant-chemtastes.ttl": ("TasteO Tastant KG: ChemTastesDB taste claims", (CC_BY,), [CHEMTASTES_DOI],
                                    "Derived from ChemTastesDB v2.1 (published 2025-03-19; Zenodo 10.5281/zenodo.15051366, CC BY 4.0).",
                                    "ChemTastesDB_database.xlsx"),
-        "tastant-receptors.ttl": ("HTO Tastant KG: receptor ligand claims", (ODBL, CC_BY_SA), [GTOPDB_HOME, CHEMBL_HOME],
+        "tastant-receptors.ttl": ("TasteO Tastant KG: receptor ligand claims", (ODBL, CC_BY_SA), [GTOPDB_HOME, CHEMBL_HOME],
                                   f"Derived from the IUPHAR/BPS Guide to PHARMACOLOGY {gt} (ODbL 1.0 database, CC BY-SA 4.0 contents) "
                                   f"and {ch} (CC BY-SA 3.0).", "gtopdb_taste_interactions.csv"),
-        "perception.ttl": ("HTO Perception-evidence KG: group results of published human taste studies", (CC_BY,), [PUBMED_HOME],
+        "perception.ttl": ("TasteO Perception-evidence KG: group results of published human taste studies", (CC_BY,), [PUBMED_HOME],
                            "Thresholds, intensity ratings and PROP taster-status counts read from the tables and text of published "
                            "studies, each value recorded as printed with its locator and checked against the source. "
-                           "Extracted facts and HTO's own curation; no source text.", None),
+                           "Extracted facts and TasteO's own curation; no source text.", None),
     }
 
 
@@ -62,7 +62,7 @@ def main(out: pathlib.Path = KG / "void.ttl") -> int:
         for lic in lics:
             v.add((ds, DCTERMS.license, lic))
         v.add((ds, VOID.dataDump, URIRef(RAW_URL + name)))
-        v.add((ds, VOID.vocabulary, URIRef("https://w3id.org/tasteo/hto.owl")))
+        v.add((ds, VOID.vocabulary, URIRef("https://w3id.org/tasteo/")))
         v.add((ds, VOID.triples, Literal(len(d), datatype=XSD.integer)))
         v.add((ds, VOID.entities, Literal(len(set(d.subjects())), datatype=XSD.integer)))
         v.add((ds, VOID.classes, Literal(len(set(d.objects(None, RDF.type))), datatype=XSD.integer)))

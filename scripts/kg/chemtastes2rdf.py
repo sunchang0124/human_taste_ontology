@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """ChemTastesDB -> kg/tastant-chemtastes.ttl (CC BY 4.0).
 
-One HTO:0000430 tastant taste claim per (compound, present quality) and one
-HTO:0000432 tastant taste absence claim per (compound, absent quality), both
-read from the `Taste` descriptor (D-K1). Evidence type is HTO:0000245 database
+One TASTEO:0000430 tastant taste claim per (compound, present quality) and one
+TASTEO:0000432 tastant taste absence claim per (compound, absent quality), both
+read from the `Taste` descriptor (D-K1). Evidence type is TASTEO:0000245 database
 record (D-K3); every claim derives from the Zenodo DOI and from each reference
 DOI Crossref matched (Task 4). Compound nodes follow D-K4. Offline: reads the
 committed caches only."""

@@ -7,7 +7,7 @@ def kg_graph():
     """Ontology + the three KG files + profiles, parsed once per test session (~90k triples)."""
     global _GRAPH
     if _GRAPH is None:
-        g = rdflib.Graph(); g.parse(ROOT / "hto.owl", format="xml")
+        g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl", format="xml")
         for f in ("kg/tastant-chemtastes.ttl", "kg/tastant-receptors.ttl", "kg/perception.ttl", "data/rdf/profiles.ttl"):
             g.parse(ROOT / f, format="turtle")
         _GRAPH = g
@@ -74,7 +74,7 @@ def test_cq21_joins_receptor_activation_to_group_results_by_diplotype():
     rows = _rows("cq21"); assert rows
     compounds = {str(r.compound) for r in rows}
     assert compounds <= {"http://purl.obolibrary.org/obo/CHEBI_8502", "http://purl.obolibrary.org/obo/CHEBI_46261"}
-    g = kg_graph(); hto = "https://w3id.org/tasteo/HTO_"
+    g = kg_graph(); hto = "https://w3id.org/tasteo/TASTEO_"
     for r in rows:
         assert (r.group, rdflib.RDF.type, rdflib.URIRef(hto + "0000222")) in g, r.group
         assert r.value is not None and r.unit and r.locator and r.diplotype
@@ -86,7 +86,7 @@ def test_cq22_pairs_each_mixture_rating_with_its_baseline():
         assert r.alone is not None and r.mixed is not None and r.condition and r.locator
     # Junge 2020: sucrose sweetness 6.32 alone, 4.53 with citric acid
     assert any(float(r.alone) == 6.32 and float(r.mixed) == 4.53 for r in rows)
-    mixtures = set(kg_graph().subjects(rdflib.URIRef("https://w3id.org/tasteo/HTO_0000629"), None))
+    mixtures = set(kg_graph().subjects(rdflib.URIRef("https://w3id.org/tasteo/TASTEO_0000629"), None))
     assert len(rows) == len(mixtures)          # every mixture row finds exactly one baseline
 
 def test_cq23_lists_taster_status_distributions_with_country():

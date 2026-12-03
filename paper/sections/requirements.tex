@@ -1,6 +1,6 @@
 \section{Requirements and Competency Questions}
 \label{sec:requirements}
-HTO began at a hackathon with a practical aim: to record a tasting of citrus fruit in a form that can be queried
+TasteO began at a hackathon with a practical aim: to record a tasting of citrus fruit in a form that can be queried
 together with what is known about the compounds in the fruit. This aim and the resources reviewed above led to three
 requirements.
 
@@ -36,16 +36,16 @@ comes from a paper.
 
 \begin{lstlisting}[caption={The core of competency question cq21 (prefixes, labels and optional columns omitted).}, label={lst:cq21}]
 SELECT ?compound ?diplotype ?kind ?statistic ?value ?unit ?study WHERE {
-  ?activation rdf:type hto:0000434 ;       # receptor activation claim
-      hto:0000601 ?compound ;              # claim compound
-      hto:0000609 <https://identifiers.org/hgnc/9584> .   # claim receptor: TAS2R38
-  ?result hto:0000601 ?compound ; rdf:type ?type ;
-      hto:0000614 ?group ;                 # reported for group
-      hto:0000615 ?study ;                 # reported in study
-      hto:0000616 ?value ; hto:0000617 ?statistic ; hto:0000620 ?unit .
-  ?type rdfs:subClassOf hto:0000436 ; rdfs:label ?kind .   # group result claim
-  ?group rdf:type hto:0000222 ;            # genotype-defined taster group
-      hto:0000065 ?d .                     # has diplotype
+  ?activation rdf:type tasteo:0000434 ;       # receptor activation claim
+      tasteo:0000601 ?compound ;              # claim compound
+      tasteo:0000609 <https://identifiers.org/hgnc/9584> .   # claim receptor: TAS2R38
+  ?result tasteo:0000601 ?compound ; rdf:type ?type ;
+      tasteo:0000614 ?group ;                 # reported for group
+      tasteo:0000615 ?study ;                 # reported in study
+      tasteo:0000616 ?value ; tasteo:0000617 ?statistic ; tasteo:0000620 ?unit .
+  ?type rdfs:subClassOf tasteo:0000436 ; rdfs:label ?kind .   # group result claim
+  ?group rdf:type tasteo:0000222 ;            # genotype-defined taster group
+      tasteo:0000065 ?d .                     # has diplotype
   ?d rdfs:label ?diplotype .
 }
 \end{lstlisting}

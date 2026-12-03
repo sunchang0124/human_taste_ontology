@@ -22,7 +22,7 @@ def convert_chembl(json_path: pathlib.Path, targets_path: pathlib.Path, ids: dic
         targets = {r["target_chembl_id"]: r for r in csv.DictReader(fh, delimiter="\t")}
     for t in targets.values():
         if t["symbol"] not in genes:
-            raise ConversionError(f"chembl_targets.tsv: {t['symbol']} is not an HTO receptor gene")
+            raise ConversionError(f"chembl_targets.tsv: {t['symbol']} is not an TasteO receptor gene")
     activity = new_activity(g, "receptors2rdf/chembl", curator, [URIRef("https://www.ebi.ac.uk/chembl/")])
     ver = d.get("chembl_version", "ChEMBL"); n = 0; errors = []
     for a in d["activities"]:

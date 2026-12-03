@@ -8,7 +8,7 @@ The tastant graph records what a compound tastes of and which receptors it acts 
 different licences, kept apart so that either can be withdrawn alone.
 
 \paragraph{Taste claims.} ChemTastesDB~\cite{chemtastesdb} version 2.1 assigns taste descriptors to its molecules.
-Each descriptor was mapped by hand to an HTO quality, and each compound--quality pair became one claim:
+Each descriptor was mapped by hand to an TasteO quality, and each compound--quality pair became one claim:
 \num{taste-claims} tastant taste claims and \num{absence-claims} absence claims (from descriptors such as ``tasteless''
 and ``non-bitter''). These claims concern \num{compounds-tasted} compounds. Compounds were resolved to identifiers
 through PubChem. Of the \num{compounds} distinct compound nodes of the whole tastant graph, \num{compounds-chebi}
@@ -18,7 +18,7 @@ PubChem's record is stereochemically defined. The conversion report lists every 
 taste.
 
 \paragraph{Receptor claims.} The Guide to PHARMACOLOGY~\cite{gtopdb} and ChEMBL~\cite{chembl} were filtered to human
-targets among the \num{receptor-genes} receptor genes HTO imports. Each interaction became a receptor activation,
+targets among the \num{receptor-genes} receptor genes TasteO imports. Each interaction became a receptor activation,
 inhibition or ligand claim with the action, the potency value and its measure, the source record and, where given,
 the PubMed identifier. The result is \num{activation-claims} activation claims, \num{inhibition-claims} inhibition
 claims and \num{ligand-claims} claims with unstated direction, from \num{pubmed-sources} distinct PubMed sources. They

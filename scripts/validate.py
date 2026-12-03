@@ -11,7 +11,7 @@ import argparse, pathlib
 from rdflib import Graph
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-ONTOLOGY = ROOT / "hto.owl"
+ONTOLOGY = ROOT / "tasteo.owl"
 DATA = ROOT / "data" / "rdf" / "example.ttl"
 MAPPINGS = ROOT / "mappings" / "mappings.ttl"
 

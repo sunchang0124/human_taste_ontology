@@ -1,9 +1,9 @@
 action	class	note
-Agonist	HTO:0000434	
-Activator	HTO:0000434	ion channels (TRPV1, TRPA1, TRPM8)
-Antagonist	HTO:0000435	
-Channel blocker	HTO:0000435	
-Inhibitor	HTO:0000435	enzymes (CA4) and transporters
-Gating inhibitor	HTO:0000435	
-Allosteric modulator	HTO:0000433	the Action column says positive or negative and is kept in ligand action; the claim stays on the parent class because a modulator does not activate or inhibit the receptor on its own
-None	HTO:0000433	GtoPdb left the type empty
+Agonist	TASTEO:0000434	
+Activator	TASTEO:0000434	ion channels (TRPV1, TRPA1, TRPM8)
+Antagonist	TASTEO:0000435	
+Channel blocker	TASTEO:0000435	
+Inhibitor	TASTEO:0000435	enzymes (CA4) and transporters
+Gating inhibitor	TASTEO:0000435	
+Allosteric modulator	TASTEO:0000433	the Action column says positive or negative and is kept in ligand action; the claim stays on the parent class because a modulator does not activate or inhibit the receptor on its own
+None	TASTEO:0000433	GtoPdb left the type empty

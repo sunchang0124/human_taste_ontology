@@ -1,47 +1,47 @@
 descriptor	polarity	quality	note
-bitter	present	HTO:0000114	
-sweet	present	HTO:0000111	
-umami	present	HTO:0000115	
-sour	present	HTO:0000112	
-salty	present	HTO:0000113	
-sourness	present	HTO:0000112	
-acid	present	HTO:0000112	
-sweetish	present	HTO:0000111	
-bitter aftertaste	present	HTO:0000114	temporal detail dropped; the quality is still bitterness
-sweet aftertaste	present	HTO:0000111	temporal detail dropped
-bitter (repugnant off-taste)	present	HTO:0000114	
+bitter	present	TASTEO:0000114	
+sweet	present	TASTEO:0000111	
+umami	present	TASTEO:0000115	
+sour	present	TASTEO:0000112	
+salty	present	TASTEO:0000113	
+sourness	present	TASTEO:0000112	
+acid	present	TASTEO:0000112	
+sweetish	present	TASTEO:0000111	
+bitter aftertaste	present	TASTEO:0000114	temporal detail dropped; the quality is still bitterness
+sweet aftertaste	present	TASTEO:0000111	temporal detail dropped
+bitter (repugnant off-taste)	present	TASTEO:0000114	
 repugnant off-taste	skip		hedonic remark, not a quality
-msg-like	present	HTO:0000115	
-like msg	present	HTO:0000115	
-brothy	present	HTO:0000115	
-brothy taste	present	HTO:0000115	
-umami-like	present	HTO:0000115	
-delicious taste	present	HTO:0000115	the paper's gloss of umami
+msg-like	present	TASTEO:0000115	
+like msg	present	TASTEO:0000115	
+brothy	present	TASTEO:0000115	
+brothy taste	present	TASTEO:0000115	
+umami-like	present	TASTEO:0000115	
+delicious taste	present	TASTEO:0000115	the paper's gloss of umami
 umami increased	skip		modulation of another stimulus, not the compound's own taste
 umami-enhancing	skip		modulation, not a taste
-astringent	present	HTO:0000141	
-pungent	present	HTO:0000142	
-burning	present	HTO:0000142	
-hot burning	present	HTO:0000142	
-acrid	present	HTO:0000142	
-heating	present	HTO:0000163	
-cooling	present	HTO:0000143	
-tingling	present	HTO:0000144	
-kokumi	present	HTO:0000122	
-metallic	present	HTO:0000123	
-non-sweet	absent	HTO:0000111	
-not-sweet	absent	HTO:0000111	
-lacking sweet	absent	HTO:0000111	
-non-bitter	absent	HTO:0000114	
-tasteless	absent	HTO:0000110	absence of every basic taste
-neutral	absent	HTO:0000110	
-tastelessness	absent	HTO:0000110	
+astringent	present	TASTEO:0000141	
+pungent	present	TASTEO:0000142	
+burning	present	TASTEO:0000142	
+hot burning	present	TASTEO:0000142	
+acrid	present	TASTEO:0000142	
+heating	present	TASTEO:0000163	
+cooling	present	TASTEO:0000143	
+tingling	present	TASTEO:0000144	
+kokumi	present	TASTEO:0000122	
+metallic	present	TASTEO:0000123	
+non-sweet	absent	TASTEO:0000111	
+not-sweet	absent	TASTEO:0000111	
+lacking sweet	absent	TASTEO:0000111	
+non-bitter	absent	TASTEO:0000114	
+tasteless	absent	TASTEO:0000110	absence of every basic taste
+neutral	absent	TASTEO:0000110	
+tastelessness	absent	TASTEO:0000110	
 sulphurous	skip		odour descriptor
 menthol	skip		odour descriptor
 like fresh walnut	skip		flavour, not a taste quality
 aniline- or hydrocarbon-like	skip		odour descriptor
-hot	present	HTO:0000142	chemesthetic heat, same sense as "hot burning"
-savory	present	HTO:0000115	synonym of umami
-scratchy	present	HTO:0000142	throat-catching irritation; pungency is the closest HTO quality
-soapy	skip		flavour off-note, not an HTO taste quality
-umamiless	absent	HTO:0000115	
+hot	present	TASTEO:0000142	chemesthetic heat, same sense as "hot burning"
+savory	present	TASTEO:0000115	synonym of umami
+scratchy	present	TASTEO:0000142	throat-catching irritation; pungency is the closest TasteO quality
+soapy	skip		flavour off-note, not an TasteO taste quality
+umamiless	absent	TASTEO:0000115	

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Turn a ChemTastesDB `Taste` descriptor into HTO (quality, polarity) pairs.
+"""Turn a ChemTastesDB `Taste` descriptor into TasteO (quality, polarity) pairs.
 
 The descriptor is free text such as "Sweet(2); Slightly sweet", "Sweet/Bitter",
 "Heating, pungent, and tingling" or "Sour > Astringent > Umami > Bitter".

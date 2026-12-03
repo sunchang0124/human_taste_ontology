@@ -1,17 +1,17 @@
-ID	TYPE	receptor	SC HTO:0000062 some %	>A IAO:0000119	>A rdfs:comment	citation	diplotype of gene	gene citation	gene comment
-ID	TYPE		SC HTO:0000062 some %	>A IAO:0000119	>A rdfs:comment		SC HTO:0000613 some %	>A IAO:0000119	>A rdfs:comment
-HTO:0000111	owl:Class	HGNC:14905	HGNC:14905	PMID:11509186	TAS1R2 with TAS1R3 forms the sweet receptor.	PMID:11509186			
-HTO:0000111	owl:Class	HGNC:15661	HGNC:15661	PMID:11509186	Shared subunit of the sweet and umami receptors.	PMID:11509186			
-HTO:0000115	owl:Class	HGNC:14448	HGNC:14448	PMID:11894099	TAS1R1 with TAS1R3 forms the umami (L-amino-acid) receptor.	PMID:11894099			
-HTO:0000115	owl:Class	HGNC:15661	HGNC:15661	PMID:11894099	Shared subunit of the sweet and umami receptors.	PMID:11894099			
-HTO:0000112	owl:Class	HGNC:19656	HGNC:19656	PMID:29371428	OTOP1 is the proton channel of sour taste cells; PMID:31543453 shows sour responses require it.	PMID:29371428			
-HTO:0000114	owl:Class	HTO:0000501	HTO:0000501	PMID:10761935	Bitterness is detected by the TAS2R family as a whole; which TAS2R detects which compound is a claim about the compound, not the quality, and lives in the tastant KG (PMID:20022913).	PMID:10761935			
-HTO:0000131	owl:Class	HGNC:9584	HGNC:9584	PMID:12595690	TAS2R38 is the locus for phenylthiocarbamide and propylthiouracil sensitivity.	PMID:12595690			
-HTO:0000113	owl:Class	HTO:0000504	HTO:0000504	PMID:20107438	Mouse evidence for ENaC in sodium taste; the human role is contested (see HTO:0000113's definition).	PMID:20107438			
-HTO:0000122	owl:Class	HGNC:1514	HGNC:1514	PMID:19892707	Gamma-glutamyl peptides act on CaSR; kokumi remains a candidate taste.	PMID:19892707			
-HTO:0000121	owl:Class	HGNC:1663	HGNC:1663	PMID:22210925	CD36 variation affects oral fat sensitivity; fattiness remains a candidate taste.	PMID:22210925			
-HTO:0000142	owl:Class	HGNC:12716	HGNC:12716	PMID:9349813	Capsaicin activates TRPV1.	PMID:9349813			
-HTO:0000142	owl:Class	HGNC:497	HGNC:497	PMID:14712238	Allyl isothiocyanate (mustard oil) activates TRPA1.	PMID:14712238			
-HTO:0000143	owl:Class	HGNC:17961	HGNC:17961	PMID:11882888	Menthol and cold activate TRPM8 (also PMID:11893340).	PMID:11882888			
-HTO:0000145	owl:Class	HGNC:1375	HGNC:1375	PMID:19833970	Carbonic anhydrase 4 on sour cells converts CO2; the trigeminal route is separate.	PMID:19833970			
-HTO:0000015	owl:Class					PMID:12595690	HGNC:9584	PMID:12595690	The TAS2R38 diplotype records two TAS2R38 haplotypes; this axiom lets a query walk from a receptor to the genotype groups defined on it.
+ID	TYPE	receptor	SC TASTEO:0000062 some %	>A IAO:0000119	>A rdfs:comment	citation	diplotype of gene	gene citation	gene comment
+ID	TYPE		SC TASTEO:0000062 some %	>A IAO:0000119	>A rdfs:comment		SC TASTEO:0000613 some %	>A IAO:0000119	>A rdfs:comment
+TASTEO:0000111	owl:Class	HGNC:14905	HGNC:14905	PMID:11509186	TAS1R2 with TAS1R3 forms the sweet receptor.	PMID:11509186			
+TASTEO:0000111	owl:Class	HGNC:15661	HGNC:15661	PMID:11509186	Shared subunit of the sweet and umami receptors.	PMID:11509186			
+TASTEO:0000115	owl:Class	HGNC:14448	HGNC:14448	PMID:11894099	TAS1R1 with TAS1R3 forms the umami (L-amino-acid) receptor.	PMID:11894099			
+TASTEO:0000115	owl:Class	HGNC:15661	HGNC:15661	PMID:11894099	Shared subunit of the sweet and umami receptors.	PMID:11894099			
+TASTEO:0000112	owl:Class	HGNC:19656	HGNC:19656	PMID:29371428	OTOP1 is the proton channel of sour taste cells; PMID:31543453 shows sour responses require it.	PMID:29371428			
+TASTEO:0000114	owl:Class	TASTEO:0000501	TASTEO:0000501	PMID:10761935	Bitterness is detected by the TAS2R family as a whole; which TAS2R detects which compound is a claim about the compound, not the quality, and lives in the tastant KG (PMID:20022913).	PMID:10761935			
+TASTEO:0000131	owl:Class	HGNC:9584	HGNC:9584	PMID:12595690	TAS2R38 is the locus for phenylthiocarbamide and propylthiouracil sensitivity.	PMID:12595690			
+TASTEO:0000113	owl:Class	TASTEO:0000504	TASTEO:0000504	PMID:20107438	Mouse evidence for ENaC in sodium taste; the human role is contested (see TASTEO:0000113's definition).	PMID:20107438			
+TASTEO:0000122	owl:Class	HGNC:1514	HGNC:1514	PMID:19892707	Gamma-glutamyl peptides act on CaSR; kokumi remains a candidate taste.	PMID:19892707			
+TASTEO:0000121	owl:Class	HGNC:1663	HGNC:1663	PMID:22210925	CD36 variation affects oral fat sensitivity; fattiness remains a candidate taste.	PMID:22210925			
+TASTEO:0000142	owl:Class	HGNC:12716	HGNC:12716	PMID:9349813	Capsaicin activates TRPV1.	PMID:9349813			
+TASTEO:0000142	owl:Class	HGNC:497	HGNC:497	PMID:14712238	Allyl isothiocyanate (mustard oil) activates TRPA1.	PMID:14712238			
+TASTEO:0000143	owl:Class	HGNC:17961	HGNC:17961	PMID:11882888	Menthol and cold activate TRPM8 (also PMID:11893340).	PMID:11882888			
+TASTEO:0000145	owl:Class	HGNC:1375	HGNC:1375	PMID:19833970	Carbonic anhydrase 4 on sour cells converts CO2; the trigeminal route is separate.	PMID:19833970			
+TASTEO:0000015	owl:Class					PMID:12595690	HGNC:9584	PMID:12595690	The TAS2R38 diplotype records two TAS2R38 haplotypes; this axiom lets a query walk from a receptor to the genotype groups defined on it.

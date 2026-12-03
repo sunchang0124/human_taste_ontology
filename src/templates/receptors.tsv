@@ -1,48 +1,48 @@
 ID	LABEL	TYPE	SC %	A IAO:0000115	A IAO:0000119	A rdfs:comment
 ID	LABEL	TYPE	SC %	A IAO:0000115	A IAO:0000119	A rdfs:comment
-HTO:0000500	taste receptor gene	owl:Class	SO:0000704	A human gene whose product is established or proposed to transduce a perceptual taste quality or a chemesthetic quality in the oral cavity.	HTO:0000000	Grouping class. Members are HGNC genes imported by identifier; HTO asserts only their membership here, never their definition. Much receptor evidence is from rodent or heterologous-cell studies; which axioms rest on human data is not yet annotated per axiom.
-HTO:0000501	bitter taste receptor gene	owl:Class	HTO:0000500	A taste receptor gene of the TAS2R family, whose products are G protein-coupled receptors that transduce bitterness.	PMID:10761935	The 25 functional human TAS2R genes; pseudogenes are not imported.
-HTO:0000502	sweet and umami taste receptor gene	owl:Class	HTO:0000500	A taste receptor gene of the TAS1R family, whose products heterodimerise as TAS1R2+TAS1R3 for sweetness and TAS1R1+TAS1R3 for umami.	PMID:11509186	
-HTO:0000503	sour taste receptor gene	owl:Class	HTO:0000500	A taste receptor gene whose product is the proton channel that transduces sourness.	PMID:29371428	
-HTO:0000504	salt taste receptor gene	owl:Class	HTO:0000500	A taste receptor gene encoding a subunit of the epithelial sodium channel, implicated in amiloride-sensitive salt taste.	PMID:20107438	The evidence is from mouse; a substantial part of human salt taste is amiloride-insensitive, so this membership is contested for humans (see HTO:0000113).
-HTO:0000505	candidate taste receptor gene	owl:Class	HTO:0000500	A gene proposed to transduce a candidate taste quality, for which receptor evidence remains contested.	HTO:0000000	
-HTO:0000506	chemesthetic sensor gene	owl:Class	HTO:0000500	A gene whose product transduces a chemesthetic quality through trigeminal afferents rather than through taste receptor cells, or that enables a taste-cell response to a chemesthetic stimulus.	HTO:0000000	CA4 is included: it converts CO2 on sour-sensing taste cells (PMID:19833970) and is not a trigeminal receptor.
-HGNC:14909		owl:Class	HTO:0000501			
-HGNC:14910		owl:Class	HTO:0000501			
-HGNC:14911		owl:Class	HTO:0000501			
-HGNC:14912		owl:Class	HTO:0000501			
-HGNC:14913		owl:Class	HTO:0000501			
-HGNC:14915		owl:Class	HTO:0000501			
-HGNC:14917		owl:Class	HTO:0000501			
-HGNC:14918		owl:Class	HTO:0000501			
-HGNC:14919		owl:Class	HTO:0000501			
-HGNC:14920		owl:Class	HTO:0000501			
-HGNC:14921		owl:Class	HTO:0000501			
-HGNC:19108		owl:Class	HTO:0000501			
-HGNC:19109		owl:Class	HTO:0000501			
-HGNC:19112		owl:Class	HTO:0000501			
-HGNC:19113		owl:Class	HTO:0000501			
-HGNC:9584		owl:Class	HTO:0000501			
-HGNC:18886		owl:Class	HTO:0000501			
-HGNC:18885		owl:Class	HTO:0000501			
-HGNC:18883		owl:Class	HTO:0000501			
-HGNC:18888		owl:Class	HTO:0000501			
-HGNC:18875		owl:Class	HTO:0000501			
-HGNC:18876		owl:Class	HTO:0000501			
-HGNC:18877		owl:Class	HTO:0000501			
-HGNC:18882		owl:Class	HTO:0000501			
-HGNC:20639		owl:Class	HTO:0000501			
-HGNC:14448		owl:Class	HTO:0000502			
-HGNC:14905		owl:Class	HTO:0000502			
-HGNC:15661		owl:Class	HTO:0000502			
-HGNC:19656		owl:Class	HTO:0000503			
-HGNC:10599		owl:Class	HTO:0000504			
-HGNC:10600		owl:Class	HTO:0000504			
-HGNC:10602		owl:Class	HTO:0000504			
-HGNC:1514		owl:Class	HTO:0000505			
-HGNC:1663		owl:Class	HTO:0000505			
-HGNC:19061		owl:Class	HTO:0000505			
-HGNC:12716		owl:Class	HTO:0000506			
-HGNC:497		owl:Class	HTO:0000506			
-HGNC:17961		owl:Class	HTO:0000506			
-HGNC:1375		owl:Class	HTO:0000506			
+TASTEO:0000500	taste receptor gene	owl:Class	SO:0000704	A human gene whose product is established or proposed to transduce a perceptual taste quality or a chemesthetic quality in the oral cavity.	TASTEO:0000000	Grouping class. Members are HGNC genes imported by identifier; TasteO asserts only their membership here, never their definition. Much receptor evidence is from rodent or heterologous-cell studies; which axioms rest on human data is not yet annotated per axiom.
+TASTEO:0000501	bitter taste receptor gene	owl:Class	TASTEO:0000500	A taste receptor gene of the TAS2R family, whose products are G protein-coupled receptors that transduce bitterness.	PMID:10761935	The 25 functional human TAS2R genes; pseudogenes are not imported.
+TASTEO:0000502	sweet and umami taste receptor gene	owl:Class	TASTEO:0000500	A taste receptor gene of the TAS1R family, whose products heterodimerise as TAS1R2+TAS1R3 for sweetness and TAS1R1+TAS1R3 for umami.	PMID:11509186	
+TASTEO:0000503	sour taste receptor gene	owl:Class	TASTEO:0000500	A taste receptor gene whose product is the proton channel that transduces sourness.	PMID:29371428	
+TASTEO:0000504	salt taste receptor gene	owl:Class	TASTEO:0000500	A taste receptor gene encoding a subunit of the epithelial sodium channel, implicated in amiloride-sensitive salt taste.	PMID:20107438	The evidence is from mouse; a substantial part of human salt taste is amiloride-insensitive, so this membership is contested for humans (see TASTEO:0000113).
+TASTEO:0000505	candidate taste receptor gene	owl:Class	TASTEO:0000500	A gene proposed to transduce a candidate taste quality, for which receptor evidence remains contested.	TASTEO:0000000	
+TASTEO:0000506	chemesthetic sensor gene	owl:Class	TASTEO:0000500	A gene whose product transduces a chemesthetic quality through trigeminal afferents rather than through taste receptor cells, or that enables a taste-cell response to a chemesthetic stimulus.	TASTEO:0000000	CA4 is included: it converts CO2 on sour-sensing taste cells (PMID:19833970) and is not a trigeminal receptor.
+HGNC:14909		owl:Class	TASTEO:0000501			
+HGNC:14910		owl:Class	TASTEO:0000501			
+HGNC:14911		owl:Class	TASTEO:0000501			
+HGNC:14912		owl:Class	TASTEO:0000501			
+HGNC:14913		owl:Class	TASTEO:0000501			
+HGNC:14915		owl:Class	TASTEO:0000501			
+HGNC:14917		owl:Class	TASTEO:0000501			
+HGNC:14918		owl:Class	TASTEO:0000501			
+HGNC:14919		owl:Class	TASTEO:0000501			
+HGNC:14920		owl:Class	TASTEO:0000501			
+HGNC:14921		owl:Class	TASTEO:0000501			
+HGNC:19108		owl:Class	TASTEO:0000501			
+HGNC:19109		owl:Class	TASTEO:0000501			
+HGNC:19112		owl:Class	TASTEO:0000501			
+HGNC:19113		owl:Class	TASTEO:0000501			
+HGNC:9584		owl:Class	TASTEO:0000501			
+HGNC:18886		owl:Class	TASTEO:0000501			
+HGNC:18885		owl:Class	TASTEO:0000501			
+HGNC:18883		owl:Class	TASTEO:0000501			
+HGNC:18888		owl:Class	TASTEO:0000501			
+HGNC:18875		owl:Class	TASTEO:0000501			
+HGNC:18876		owl:Class	TASTEO:0000501			
+HGNC:18877		owl:Class	TASTEO:0000501			
+HGNC:18882		owl:Class	TASTEO:0000501			
+HGNC:20639		owl:Class	TASTEO:0000501			
+HGNC:14448		owl:Class	TASTEO:0000502			
+HGNC:14905		owl:Class	TASTEO:0000502			
+HGNC:15661		owl:Class	TASTEO:0000502			
+HGNC:19656		owl:Class	TASTEO:0000503			
+HGNC:10599		owl:Class	TASTEO:0000504			
+HGNC:10600		owl:Class	TASTEO:0000504			
+HGNC:10602		owl:Class	TASTEO:0000504			
+HGNC:1514		owl:Class	TASTEO:0000505			
+HGNC:1663		owl:Class	TASTEO:0000505			
+HGNC:19061		owl:Class	TASTEO:0000505			
+HGNC:12716		owl:Class	TASTEO:0000506			
+HGNC:497		owl:Class	TASTEO:0000506			
+HGNC:17961		owl:Class	TASTEO:0000506			
+HGNC:1375		owl:Class	TASTEO:0000506			

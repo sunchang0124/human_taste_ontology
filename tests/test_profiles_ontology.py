@@ -4,44 +4,44 @@ import rdflib
 from rdflib.namespace import OWL, RDF, RDFS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "https://w3id.org/tasteo/HTO_"
+TasteO = "https://w3id.org/tasteo/TASTEO_"
 
 
 def graph():
     g = rdflib.Graph()
-    g.parse(ROOT / "hto.owl", format="xml")
+    g.parse(ROOT / "tasteo.owl", format="xml")
     return g
 
 
 def term(local):
-    return rdflib.URIRef(HTO + local)
+    return rdflib.URIRef(TasteO + local)
 
 
 def curie_iri(curie):
-    """Resolve a CURIE to its full IRI: HTO terms under https://w3id.org/tasteo/,
+    """Resolve a CURIE to its full IRI: TasteO terms under https://w3id.org/tasteo/,
     imported OBO terms under the OBO PURL base."""
     prefix, local = curie.split(":", 1)
-    if prefix == "HTO":
-        return rdflib.URIRef(f"https://w3id.org/tasteo/HTO_{local}")
+    if prefix == "TASTEO":
+        return rdflib.URIRef(f"https://w3id.org/tasteo/TASTEO_{local}")
     return rdflib.URIRef(f"http://purl.obolibrary.org/obo/{prefix}_{local}")
 
 
 # (label, owl_type, domain CURIE or None, range CURIE or None). Domain/range
 # taken verbatim from Task 1 brief Step 4's table, including the deliberately
-# empty cells (HTO:0000080/0000086 domains; HTO:0000092/0000095 domain+range).
+# empty cells (TASTEO:0000080/0000086 domains; TASTEO:0000092/0000095 domain+range).
 NEW_PROPERTIES = {
-    "0000080": ("has profile entry", OWL.ObjectProperty, None, "HTO:0000400"),
-    "0000081": ("entry quality", OWL.ObjectProperty, "HTO:0000400", "HTO:0000100"),
-    "0000082": ("entry level", OWL.ObjectProperty, "HTO:0000440", "HTO:0000200"),
-    "0000083": ("entry phase", OWL.ObjectProperty, "HTO:0000400", "HTO:0000210"),
-    "0000084": ("holds for group", OWL.ObjectProperty, "HTO:0000400", "HTO:0000220"),
-    "0000085": ("elicited by tastant", OWL.ObjectProperty, "HTO:0000100", "CHEBI:24431"),
+    "0000080": ("has profile entry", OWL.ObjectProperty, None, "TASTEO:0000400"),
+    "0000081": ("entry quality", OWL.ObjectProperty, "TASTEO:0000400", "TASTEO:0000100"),
+    "0000082": ("entry level", OWL.ObjectProperty, "TASTEO:0000440", "TASTEO:0000200"),
+    "0000083": ("entry phase", OWL.ObjectProperty, "TASTEO:0000400", "TASTEO:0000210"),
+    "0000084": ("holds for group", OWL.ObjectProperty, "TASTEO:0000400", "TASTEO:0000220"),
+    "0000085": ("elicited by tastant", OWL.ObjectProperty, "TASTEO:0000100", "CHEBI:24431"),
     "0000086": ("contains tastant", OWL.ObjectProperty, None, "CHEBI:24431"),
-    "0000087": ("interaction agent", OWL.ObjectProperty, "HTO:0000410", "HTO:0000100"),
-    "0000088": ("interaction target", OWL.ObjectProperty, "HTO:0000410", "HTO:0000100"),
+    "0000087": ("interaction agent", OWL.ObjectProperty, "TASTEO:0000410", "TASTEO:0000100"),
+    "0000088": ("interaction target", OWL.ObjectProperty, "TASTEO:0000410", "TASTEO:0000100"),
     "0000089": ("obsolete interaction effect", OWL.ObjectProperty, None, None),
-    "0000090": ("demonstrated with", OWL.ObjectProperty, "HTO:0000410", "CHEBI:24431"),
-    "0000091": ("explained by interaction", OWL.ObjectProperty, "HTO:0000400", "HTO:0000410"),
+    "0000090": ("demonstrated with", OWL.ObjectProperty, "TASTEO:0000410", "CHEBI:24431"),
+    "0000091": ("explained by interaction", OWL.ObjectProperty, "TASTEO:0000400", "TASTEO:0000410"),
     "0000092": ("level rank", OWL.AnnotationProperty, None, None),
     # NOTE: ROBOT's template keyword for a data property is `owl:DataProperty`
     # (see properties.tsv's TYPE column); OWL serialises it as
@@ -49,12 +49,12 @@ NEW_PROPERTIES = {
     # `owl:DatatypeProperty` in the template itself is a different, silent
     # bug: ROBOT does not recognise it as a keyword and instead CURIE-resolves
     # it, declaring the subject a named individual of it - illegal
-    # property/individual punning that also drops the term from hto.obo.
-    "0000093": ("source statement", OWL.DatatypeProperty, "HTO:0000440", None),
-    "0000094": ("has evidence type", OWL.ObjectProperty, "HTO:0000440", "HTO:0000240"),
+    # property/individual punning that also drops the term from tasteo.obo.
+    "0000093": ("source statement", OWL.DatatypeProperty, "TASTEO:0000440", None),
+    "0000094": ("has evidence type", OWL.ObjectProperty, "TASTEO:0000440", "TASTEO:0000240"),
     "0000095": ("interaction condition", OWL.AnnotationProperty, None, None),
     "0000096": ("group defined by status", OWL.AnnotationProperty, None, None),
-    "0000097": ("group defined by diplotype", OWL.ObjectProperty, "HTO:0000222", "HTO:0000015"),
+    "0000097": ("group defined by diplotype", OWL.ObjectProperty, "TASTEO:0000222", "TASTEO:0000015"),
 }
 
 
@@ -68,7 +68,7 @@ def test_every_new_property_is_declared_with_the_right_type_and_label():
 
 def test_every_new_property_has_the_expected_domain_and_range():
     """A property whose keyword ROBOT does not recognise silently loses its
-    domain/range (see HTO:0000093's history) rather than failing the build,
+    domain/range (see TASTEO:0000093's history) rather than failing the build,
     so type-checking alone is not enough."""
     g = graph()
     for local, (label, _owl_type, domain, range_) in NEW_PROPERTIES.items():
@@ -86,7 +86,7 @@ def test_every_new_property_has_the_expected_domain_and_range():
 
 
 def test_every_new_property_carries_exactly_its_intended_type():
-    """Scoped to the 18 new properties only: the HTO:0000015 / HTO:0000012-14
+    """Scoped to the 18 new properties only: the TASTEO:0000015 / TASTEO:0000012-14
     class/individual punning sanctioned by ruling R3 is a different,
     deliberate case and must not be flagged here."""
     g = graph()
@@ -122,7 +122,7 @@ def test_slot_vocabularies_contain_exactly_the_enumerated_members():
     would be accepted by the ontology and rejected by the sheet, silently."""
     g = graph()
     for parent, members in VOCABULARY.items():
-        found = {str(s).replace(HTO, "") for s in g.subjects(RDF.type, term(parent))}
+        found = {str(s).replace(TasteO, "") for s in g.subjects(RDF.type, term(parent))}
         assert found == set(members), f"{parent}: expected {members}, found {sorted(found)}"
 
 
@@ -136,7 +136,7 @@ def test_intensity_levels_are_ranked_zero_to_four():
 
 def test_taster_groups_point_back_at_the_v1_core():
     """A group is not a new parallel vocabulary: genotype groups name an
-    HTO:0000015 diplotype, phenotype groups name an HTO:0000011 taster status."""
+    TASTEO:0000015 diplotype, phenotype groups name an TASTEO:0000011 taster status."""
     g = graph()
     by_diplotype, by_status = term("0000097"), term("0000096")
     assert (term("0000224"), by_diplotype, None) in g
@@ -181,14 +181,14 @@ def test_qualities_are_linked_to_the_tastants_that_elicit_them():
                 if local in chebis:
                     found.add(local)
         missing = chebis - found
-        assert not missing, f"HTO:{quality} is not linked to {sorted(missing)}"
+        assert not missing, f"TASTEO:{quality} is not linked to {sorted(missing)}"
 
 
 def test_the_two_precoordinated_temporal_terms_name_their_preferred_form():
     g = graph()
     for local in ("0000153", "0000154"):
         comments = " ".join(str(c) for c in g.objects(term(local), RDFS.comment))
-        assert "finish" in comments.lower(), f"HTO:{local} does not name the preferred form"
+        assert "finish" in comments.lower(), f"TASTEO:{local} does not name the preferred form"
 
 
 import csv
@@ -214,7 +214,7 @@ def test_every_interaction_row_is_complete():
         rule = row["ID"]
         for column in ("LABEL", "agent", "target", "effect"):
             assert (row.get(column) or "").strip(), f"{rule}: {column} is empty"
-        assert row["effect"] in ("HTO:0000420", "HTO:0000421"), f"{rule}: bad effect"
+        assert row["effect"] in ("TASTEO:0000420", "TASTEO:0000421"), f"{rule}: bad effect"
 
 
 def test_interaction_rules_reach_the_release_as_classes():
@@ -225,10 +225,10 @@ def test_interaction_rules_reach_the_release_as_classes():
 
 
 def test_obsolete_classes_with_one_successor_name_it():
-    g = rdflib.Graph(); g.parse(pathlib.Path(__file__).resolve().parent.parent / "hto.owl")
+    g = rdflib.Graph(); g.parse(pathlib.Path(__file__).resolve().parent.parent / "tasteo.owl")
     O = "http://purl.obolibrary.org/obo/"
     replaced = rdflib.URIRef(O + "IAO_0100001")
     for old, new in (("0000231", "0000420"), ("0000232", "0000421")):
-        assert (rdflib.URIRef("https://w3id.org/tasteo/HTO_" + old), replaced, rdflib.URIRef("https://w3id.org/tasteo/HTO_" + new)) in g
+        assert (rdflib.URIRef("https://w3id.org/tasteo/TASTEO_" + old), replaced, rdflib.URIRef("https://w3id.org/tasteo/TASTEO_" + new)) in g
     assert (replaced, RDF.type, OWL.AnnotationProperty) in g
     assert (replaced, RDFS.label, None) in g

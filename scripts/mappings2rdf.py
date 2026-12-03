@@ -5,7 +5,7 @@ The SSSOM TSVs under ``mappings/`` are the authoritative bridge layer, but a
 TSV cannot be joined against the ontology in SPARQL. This script emits one
 triple per mapping row -- subject IRI, SKOS mapping predicate, object IRI --
 into ``mappings/mappings.ttl``, which ``scripts/validate.py`` loads alongside
-``hto.owl`` and the instance data. Competency questions cq04, cq05 and cq08
+``tasteo.owl`` and the instance data. Competency questions cq04, cq05 and cq08
 depend on it.
 
 Nothing else is carried over: the justification, label and comment columns
@@ -26,7 +26,7 @@ SKOS = Namespace("http://www.w3.org/2004/02/skos/core#")
 # listed explicitly because it is the one prefix whose OBO-library form is not
 # obvious from the CURIE alone.
 PREFIXES = {
-    "HTO": "https://w3id.org/tasteo/HTO_",
+    "TASTEO": "https://w3id.org/tasteo/TASTEO_",
     "PATO": OBO + "PATO_",
     "GO": OBO + "GO_",
     "CHEBI": OBO + "CHEBI_",

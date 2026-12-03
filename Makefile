@@ -3,8 +3,8 @@ PYTHON ?= python3
 ROBOT = $(JAVA) -jar bin/robot.jar
 # Release version: the date in the version IRI. Fixed per release so a rebuild
 # on another day yields the same ontology.
-VERSION ?= 2026-12-01
-PREFIX = --prefix "HTO: https://w3id.org/tasteo/HTO_" --prefix "HGNC: https://identifiers.org/hgnc/"
+VERSION ?= 2.0.0
+PREFIX = --prefix "TASTEO: https://w3id.org/tasteo/TASTEO_" --prefix "HGNC: https://identifiers.org/hgnc/"
 TEMPLATES = $(wildcard src/templates/*.tsv)
 
 .PHONY: all build reason report test clean imports interactions-doc verify-citations verify-published profiles metrics kg docs-site qa-external coverage
@@ -18,9 +18,9 @@ tmp:
 tmp/%.owl: src/templates/%.tsv | tmp
 	$(ROBOT) template --template $< $(PREFIX) --output $@
 
-# The qualities module is the exception: its `SC HTO:0000061 some %` column
+# The qualities module is the exception: its `SC TASTEO:0000061 some %` column
 # references an object property declared in properties.tsv. Templated in
-# isolation, ROBOT cannot know HTO:0000061 is an object property and emits a
+# isolation, ROBOT cannot know TASTEO:0000061 is an object property and emits a
 # bare owl:DatatypeProperty declaration for it, which survives the merge and
 # makes the released ontology OWL 2 DL invalid through punning. Passing the
 # already-built properties module as --input gives ROBOT that context; it is
@@ -29,23 +29,23 @@ tmp/%.owl: src/templates/%.tsv | tmp
 tmp/qualities.owl: src/templates/qualities.tsv tmp/properties.owl | tmp
 	$(ROBOT) template --input tmp/properties.owl --template $< $(PREFIX) --output $@
 
-# profiles.tsv (I HTO:0000096 / I HTO:0000097, AT HTO:0000092) and
-# interactions.tsv (I HTO:0000087 - I HTO:0000090) assert properties on named
+# profiles.tsv (I TASTEO:0000096 / I TASTEO:0000097, AT TASTEO:0000092) and
+# interactions.tsv (I TASTEO:0000087 - I TASTEO:0000090) assert properties on named
 # individuals, and both rules used to claim that templating them in isolation
 # left ROBOT guessing at those properties' types, as it does for qualities.tsv.
 # That was never true, and it was measured: for both templates the output is
 # byte-identical with and without --input, because ROBOT types the property
 # from the `I ` and `A ` column prefixes and needs no external declaration.
 # The qualities.tsv rule above is the real case precisely because its
-# `SC HTO:0000061 some %` column carries no such prefix: built without --input
-# it emits HTO:0000061 and HTO:0000085 as owl:DatatypeProperty.
+# `SC TASTEO:0000061 some %` column carries no such prefix: built without --input
+# it emits TASTEO:0000061 and TASTEO:0000085 as owl:DatatypeProperty.
 #
 # The --input is kept on both rules as a guard against a future column that
 # would need the typing, not because either template needs it today. A build
 # comment asserting a mechanism that does not exist is the same failure class
 # as a citation that does not support its claim, so this one says what is true.
-# receptors.tsv parents imported HGNC genes under HTO grouping classes;
-# receptor_axioms.tsv asserts `SC HTO:0000062 some %` on qualities. The latter
+# receptors.tsv parents imported HGNC genes under TasteO grouping classes;
+# receptor_axioms.tsv asserts `SC TASTEO:0000062 some %` on qualities. The latter
 # needs the properties module for typing, exactly like qualities.tsv.
 tmp/receptors.owl: src/templates/receptors.tsv tmp/properties.owl | tmp
 	$(ROBOT) template --input tmp/properties.owl --template $< $(PREFIX) --output $@
@@ -66,15 +66,15 @@ build: $(MODULES) | tmp
 	    $(foreach m,$(MODULES),--input $(m)) \
 	    $(if $(wildcard src/imports/hto_imports.ttl),--input src/imports/hto_imports.ttl,) \
 	  reason --reasoner ELK --equivalent-classes-allowed none \
-	  annotate --ontology-iri "https://w3id.org/tasteo/hto.owl" \
-	           --version-iri "https://w3id.org/tasteo/$(VERSION)/hto.owl" \
-	  --output hto.owl
-	$(ROBOT) convert --input hto.owl --format obo --output hto.obo
-	$(PYTHON) scripts/obo_idspace.py hto.obo
-	$(ROBOT) convert --input hto.owl --format json --output hto.json
+	  annotate --ontology-iri "https://w3id.org/tasteo/" \
+	           --version-iri "https://w3id.org/tasteo/$(VERSION)" \
+	  --output tasteo.owl
+	$(ROBOT) convert --input tasteo.owl --format obo --output tasteo.obo
+	$(PYTHON) scripts/obo_idspace.py tasteo.obo
+	$(ROBOT) convert --input tasteo.owl --format json --output tasteo.json
 
 report: build
-	$(ROBOT) report --input hto.owl --profile src/report_profile.txt --base-iri "https://w3id.org/tasteo/HTO_" --output tmp/report.tsv --fail-on ERROR
+	$(ROBOT) report --input tasteo.owl --profile src/report_profile.txt --base-iri "https://w3id.org/tasteo/TASTEO_" --output tmp/report.tsv --fail-on ERROR
 
 validate: build kg
 	$(PYTHON) scripts/mappings2rdf.py
@@ -93,7 +93,7 @@ test: report validate metrics
 	$(PYTHON) -m pytest tests/ -q
 
 clean:
-	rm -rf tmp hto.owl hto.obo hto.json
+	rm -rf tmp tasteo.owl tasteo.obo tasteo.json
 
 interactions-doc:
 	$(PYTHON) scripts/interactions_md.py
@@ -128,7 +128,7 @@ kg: build
 # and regenerated only for a release.
 docs-site: build
 	rm -rf docs/widoco tmp/widoco-out
-	$(JAVA) -jar bin/widoco.jar -ontFile hto.owl -outFolder tmp/widoco-out -rewriteAll -webVowl -uniteSections -noPlaceHolderText -lang en
+	$(JAVA) -jar bin/widoco.jar -ontFile tasteo.owl -outFolder tmp/widoco-out -rewriteAll -webVowl -uniteSections -noPlaceHolderText -lang en
 	# WIDOCO writes into a doc/ subfolder when the ontology declares a version IRI.
 	if [ -d tmp/widoco-out/doc ]; then cp -R tmp/widoco-out/doc docs/widoco; else cp -R tmp/widoco-out docs/widoco; fi
 	$(PYTHON) scripts/schema_svg.py

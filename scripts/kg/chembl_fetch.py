@@ -16,7 +16,7 @@ FIELDS = ("activity_id", "molecule_chembl_id", "target_chembl_id", "standard_typ
 
 
 def get(url: str) -> dict:
-    req = urllib.request.Request(url, headers={"User-Agent": "HTO-kg/0.1", "Accept": "application/json"})
+    req = urllib.request.Request(url, headers={"User-Agent": "TasteO-kg/0.1", "Accept": "application/json"})
     for attempt in range(3):
         try:
             return json.load(urllib.request.urlopen(req, timeout=120))

@@ -1,7 +1,7 @@
 # New term request: iyokan (Citrus × iyo)
 
 **Tracker:** https://github.com/FoodOntology/foodon/issues
-**Requested by:** Chang Sun (chang.sun@maastrichtuniversity.nl), Human Taste Ontology (HTO)
+**Requested by:** Chang Sun (GitHub: sunchang0124), Human Taste Ontology (TasteO)
 **Date:** 2026-09-17
 
 ## Summary
@@ -17,7 +17,7 @@ in OLS or the FoodOn source on 2026-09-17.
 
 Iyokan is the characteristic citrus of Ehime prefecture, Japan — the
 prefecture whose capital, Matsuyama, is the venue for the tasting that this
-ontology (the Human Taste Ontology, HTO) was built to support. FoodOn's
+ontology (the Human Taste Ontology, TasteO) was built to support. FoodOn's
 existing coverage of satsuma (mandarin orange), yuzu and pomelo, without
 iyokan, leaves a specific and fillable gap: iyokan is a distinct, named,
 commercially significant citrus cultivar, not a synonym or minor variety of
@@ -43,23 +43,23 @@ any citrus FoodOn already lists.
   consistency with FoodOn's existing pattern of fruit + corresponding juice
   terms.
 
-## Why this matters for HTO
+## Why this matters for TasteO
 
-HTO's instance data model (`src/templates/core.tsv`,
-`HTO:0000059 stimulus derived from`) links a `taste stimulus` to the FoodOn
+TasteO's instance data model (`src/templates/core.tsv`,
+`TASTEO:0000059 stimulus derived from`) links a `taste stimulus` to the FoodOn
 food class it was prepared from. Without an `iyokan` FoodOn term, a real
 iyokan-juice tasting sample collected at the Matsuyama venue cannot be
 linked to a specific FoodOn class the way the other juices in the planned
 tasting (mandarin, grapefruit, yuzu, pomelo) can; it would have to fall back
-to the generic `citrus juice` term, losing the distinction HTO otherwise
+to the generic `citrus juice` term, losing the distinction TasteO otherwise
 preserves between its sampled juices. Filing this request is the honest
-alternative to either minting an ad hoc food term inside HTO (out of scope
+alternative to either minting an ad hoc food term inside TasteO (out of scope
 for an ontology about perception, not food classification) or silently
 under-specifying the sample.
 
 ## Cross-reference
 
-- `src/external_terms.tsv` — the eight FoodOn terms HTO currently reuses
-- `docs/superpowers/specs/2026-09-17-hto-design.md` §2 — "What HTO reuses",
+- `src/external_terms.tsv` — the eight FoodOn terms TasteO currently reuses
+- `docs/superpowers/specs/2026-09-17-hto-design.md` §2 — "What TasteO reuses",
   which records `iyokan` as absent from FoodOn and slated for this request
-  rather than being minted inside HTO
+  rather than being minted inside TasteO

@@ -1,4 +1,4 @@
-PREFIX hto:  <https://w3id.org/tasteo/HTO_>
+PREFIX tasteo:  <https://w3id.org/tasteo/TASTEO_>
 PREFIX obo:  <http://purl.obolibrary.org/obo/>
 PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -7,7 +7,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 # and the citation annotated on that axiom. TBox only.
 SELECT ?qualityLabel ?receptorLabel ?citation WHERE {
   ?quality rdfs:subClassOf ?r ; rdfs:label ?qualityLabel .
-  ?r owl:onProperty hto:0000062 ; owl:someValuesFrom ?receptor .
+  ?r owl:onProperty tasteo:0000062 ; owl:someValuesFrom ?receptor .
   OPTIONAL { ?receptor rdfs:label ?receptorLabel }
   OPTIONAL {
     ?ax owl:annotatedSource ?quality ; owl:annotatedProperty rdfs:subClassOf ;

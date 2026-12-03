@@ -1,4 +1,4 @@
-PREFIX hto:  <https://w3id.org/tasteo/HTO_>
+PREFIX tasteo:  <https://w3id.org/tasteo/TASTEO_>
 PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -11,16 +11,16 @@ PREFIX prov: <http://www.w3.org/ns/prov#>
 SELECT ?compound (SAMPLE(?lbl) AS ?compoundLabel) ?action ?potency ?qualityLabel
        (GROUP_CONCAT(DISTINCT ?groupLabel; separator=" | ") AS ?groups) (SAMPLE(?source) AS ?aSource)
 WHERE {
-  ?claim rdf:type hto:0000434 ; hto:0000601 ?compound ; hto:0000609 ?gene ; hto:0000610 ?action .
+  ?claim rdf:type tasteo:0000434 ; tasteo:0000601 ?compound ; tasteo:0000609 ?gene ; tasteo:0000610 ?action .
   FILTER(?gene = <https://identifiers.org/hgnc/9584>)
-  OPTIONAL { ?claim hto:0000611 ?potency }
+  OPTIONAL { ?claim tasteo:0000611 ?potency }
   OPTIONAL { ?claim prov:wasDerivedFrom ?source }
   ?compound rdfs:label ?lbl .
-  ?quality rdfs:subClassOf ?r . ?r owl:onProperty hto:0000062 ; owl:someValuesFrom ?gene .
+  ?quality rdfs:subClassOf ?r . ?r owl:onProperty tasteo:0000062 ; owl:someValuesFrom ?gene .
   ?quality rdfs:label ?qualityLabel .
-  ?diplotypeClass rdfs:subClassOf ?r2 . ?r2 owl:onProperty hto:0000613 ; owl:someValuesFrom ?gene .
+  ?diplotypeClass rdfs:subClassOf ?r2 . ?r2 owl:onProperty tasteo:0000613 ; owl:someValuesFrom ?gene .
   ?diplotype rdf:type ?diplotypeClass .
-  ?group hto:0000097 ?diplotype ; rdfs:label ?groupLabel .
+  ?group tasteo:0000097 ?diplotype ; rdfs:label ?groupLabel .
 }
 GROUP BY ?compound ?action ?potency ?qualityLabel
 ORDER BY DESC(?potency)

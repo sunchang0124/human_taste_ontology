@@ -3,10 +3,10 @@ database-record evidence type, the showcase axiom."""
 import pathlib, rdflib
 from rdflib.namespace import OWL, RDF, RDFS
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "https://w3id.org/tasteo/HTO_"; OBO = "http://purl.obolibrary.org/obo/"
-def T(l): return rdflib.URIRef(HTO + l)
+TasteO = "https://w3id.org/tasteo/TASTEO_"; OBO = "http://purl.obolibrary.org/obo/"
+def T(l): return rdflib.URIRef(TasteO + l)
 def graph():
-    g = rdflib.Graph(); g.parse(ROOT / "hto.owl", format="xml"); return g
+    g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl", format="xml"); return g
 
 def test_absence_and_receptor_claim_classes_sit_under_taste_claim():
     g = graph()
@@ -46,7 +46,7 @@ def test_tas2r38_diplotype_is_a_diplotype_of_the_tas2r38_gene():
         if (r, OWL.onProperty, T("0000613")) in g and \
            (r, OWL.someValuesFrom, rdflib.URIRef("https://identifiers.org/hgnc/9584")) in g:
             found = True
-    assert found, "HTO:0000015 lacks 'diplotype of gene some TAS2R38'"
+    assert found, "TASTEO:0000015 lacks 'diplotype of gene some TAS2R38'"
 
 def test_evidence_map_knows_database_record():
     import sys; sys.path.insert(0, str(ROOT / "scripts"))

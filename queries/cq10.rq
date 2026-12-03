@@ -1,4 +1,4 @@
-PREFIX hto:  <https://w3id.org/tasteo/HTO_>
+PREFIX tasteo:  <https://w3id.org/tasteo/TASTEO_>
 PREFIX obo:  <http://purl.obolibrary.org/obo/>
 PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -10,9 +10,9 @@ PREFIX ex:   <https://w3id.org/tasteo/data/>
 # a pre-coordinated "lingering bitterness" term per quality.
 SELECT DISTINCT ?foodLabel ?qualityLabel ?levelLabel
 WHERE {
-  ?food hto:0000080 ?entry ; rdfs:label ?foodLabel .
-  ?entry hto:0000081 ?quality ; hto:0000082 ?level ; hto:0000083 hto:0000213 .
-  ?quality rdfs:subClassOf* hto:0000114 ; rdfs:label ?qualityLabel .
-  ?level rdfs:label ?levelLabel ; hto:0000092 ?rank .
+  ?food tasteo:0000080 ?entry ; rdfs:label ?foodLabel .
+  ?entry tasteo:0000081 ?quality ; tasteo:0000082 ?level ; tasteo:0000083 tasteo:0000213 .
+  ?quality rdfs:subClassOf* tasteo:0000114 ; rdfs:label ?qualityLabel .
+  ?level rdfs:label ?levelLabel ; tasteo:0000092 ?rank .
   FILTER(?rank > 0)
 } ORDER BY DESC(?rank) ?foodLabel

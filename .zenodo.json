@@ -1,9 +1,9 @@
 {
-  "title": "Human Taste Ontology (HTO) and taste knowledge graphs",
+  "title": "Human Taste Ontology (TasteO) and taste knowledge graphs",
   "upload_type": "dataset",
   "version": "2.0.0",
   "publication_date": "2026-12-01",
-  "description": "<p>An ontology of human taste perception with two knowledge graphs. The ontology defines taste qualities, tasting events, rating scales, taster status, receptor genes, interaction rules and graded evidence. The tastant graph records which compound has which taste and which receptor it activates or inhibits. The perception graph records thresholds, intensity ratings and taster-status counts printed in published human studies, each traceable to the printed number.</p><p>Term IRIs: https://w3id.org/tasteo/HTO_nnnnnnn. Source repository: https://github.com/sunchang0124/human_taste_ontology</p>",
+  "description": "<p>An ontology of human taste perception with two knowledge graphs. The ontology defines taste qualities, tasting events, rating scales, taster status, receptor genes, interaction rules and graded evidence. The tastant graph records which compound has which taste and which receptor it activates or inhibits. The perception graph records thresholds, intensity ratings and taster-status counts printed in published human studies, each traceable to the printed number.</p><p>Term IRIs: https://w3id.org/tasteo/TASTEO_nnnnnnn. Source repository: https://github.com/sunchang0124/human_taste_ontology</p>",
   "creators": [
     {
       "name": "Sun, Chang",
@@ -14,7 +14,7 @@
   "license": "cc-by-4.0",
   "access_right": "open",
   "keywords": ["ontology", "knowledge graph", "taste", "sensory science", "taste receptors", "OWL", "RDF"],
-  "notes": "Licences differ by file. CC BY 4.0: hto.owl, hto.obo, hto.json, src/, mappings/, kg/perception.ttl, kg/tastant-chemtastes.ttl (derived from ChemTastesDB v2.1, Zenodo 10.5281/zenodo.15051366), kg/void.ttl. CC BY-SA 4.0: kg/tastant-receptors.ttl (derived from the IUPHAR/BPS Guide to PHARMACOLOGY, whose database is ODbL 1.0 and contents CC BY-SA 4.0, and from ChEMBL, CC BY-SA 3.0). MIT: scripts/ and tests/. See kg/README.md for attribution.",
+  "notes": "Licences differ by file. CC BY 4.0: tasteo.owl, tasteo.obo, tasteo.json, src/, mappings/, kg/perception.ttl, kg/tastant-chemtastes.ttl (derived from ChemTastesDB v2.1, Zenodo 10.5281/zenodo.15051366), kg/void.ttl. CC BY-SA 4.0: kg/tastant-receptors.ttl (derived from the IUPHAR/BPS Guide to PHARMACOLOGY, whose database is ODbL 1.0 and contents CC BY-SA 4.0, and from ChEMBL, CC BY-SA 3.0). MIT: scripts/ and tests/. See kg/README.md for attribution.",
   "related_identifiers": [
     {"identifier": "10.5281/zenodo.15051366", "relation": "isDerivedFrom", "resource_type": "dataset"},
     {"identifier": "https://www.guidetopharmacology.org/", "relation": "isDerivedFrom", "resource_type": "dataset"},

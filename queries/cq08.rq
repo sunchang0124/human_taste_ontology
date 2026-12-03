@@ -1,4 +1,4 @@
-PREFIX hto:  <https://w3id.org/tasteo/HTO_>
+PREFIX tasteo:  <https://w3id.org/tasteo/TASTEO_>
 PREFIX obo:  <http://purl.obolibrary.org/obo/>
 PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -6,17 +6,17 @@ PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX ex:   <https://w3id.org/tasteo/data/>
 
-# For each basic taste, which GO perception process (from the HTO:0000061
+# For each basic taste, which GO perception process (from the TASTEO:0000061
 # restriction in the ontology) and which OBA sensitivity trait (from the SSSOM
 # bridge) does it link to? Both sides are OPTIONAL so a basic taste missing one
 # of them shows up with an unbound column rather than dropping out of the
 # answer entirely. TBox only.
 SELECT ?taste ?label ?goProcess ?obaTrait WHERE {
-  ?taste rdfs:subClassOf hto:0000110 .
+  ?taste rdfs:subClassOf tasteo:0000110 .
   OPTIONAL { ?taste rdfs:label ?label }
   OPTIONAL {
     ?taste rdfs:subClassOf ?r .
-    ?r owl:onProperty hto:0000061 ; owl:someValuesFrom ?goProcess .
+    ?r owl:onProperty tasteo:0000061 ; owl:someValuesFrom ?goProcess .
   }
   OPTIONAL {
     ?taste skos:relatedMatch ?obaTrait .

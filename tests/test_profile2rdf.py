@@ -6,7 +6,7 @@ from rdflib.namespace import RDF, RDFS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-HTO = "https://w3id.org/tasteo/HTO_"
+TasteO = "https://w3id.org/tasteo/TASTEO_"
 
 HEADER = ("food_id,food_label,quality,level,phase,taster_group,"
           "source_type,source,explained_by\n")
@@ -35,7 +35,7 @@ def test_a_valid_sheet_produces_one_entry_per_row(tmp_path):
     result, out = run(tmp_path, GOOD)
     assert result.returncode == 0, result.stdout + result.stderr
     g = rdflib.Graph(); g.parse(out, format="turtle")
-    entries = list(g.subjects(RDF.type, rdflib.URIRef(HTO + "0000400")))
+    entries = list(g.subjects(RDF.type, rdflib.URIRef(TasteO + "0000400")))
     assert len(entries) == 2
 
 
@@ -45,10 +45,10 @@ def test_defaults_are_applied_for_blank_phase_and_group(tmp_path):
     result, out = run(tmp_path, GOOD)
     assert result.returncode == 0
     g = rdflib.Graph(); g.parse(out, format="turtle")
-    phases = set(g.objects(None, rdflib.URIRef(HTO + "0000083")))
-    groups = set(g.objects(None, rdflib.URIRef(HTO + "0000084")))
-    assert rdflib.URIRef(HTO + "0000214") in phases   # overall
-    assert rdflib.URIRef(HTO + "0000221") in groups   # general population
+    phases = set(g.objects(None, rdflib.URIRef(TasteO + "0000083")))
+    groups = set(g.objects(None, rdflib.URIRef(TasteO + "0000084")))
+    assert rdflib.URIRef(TasteO + "0000214") in phases   # overall
+    assert rdflib.URIRef(TasteO + "0000221") in groups   # general population
 
 
 def test_an_unmapped_food_is_reported_and_never_typed_as_foodon(tmp_path):
@@ -68,8 +68,8 @@ def test_a_precoordinated_quality_is_normalised(tmp_path):
     result, out = run(tmp_path, sheet)
     assert result.returncode == 0, result.stdout + result.stderr
     g = rdflib.Graph(); g.parse(out, format="turtle")
-    assert rdflib.URIRef(HTO + "0000114") in set(g.objects(None, rdflib.URIRef(HTO + "0000081")))
-    assert rdflib.URIRef(HTO + "0000213") in set(g.objects(None, rdflib.URIRef(HTO + "0000083")))
+    assert rdflib.URIRef(TasteO + "0000114") in set(g.objects(None, rdflib.URIRef(TasteO + "0000081")))
+    assert rdflib.URIRef(TasteO + "0000213") in set(g.objects(None, rdflib.URIRef(TasteO + "0000083")))
 
 
 @pytest.mark.parametrize("row,fragment", [
@@ -79,7 +79,7 @@ def test_a_precoordinated_quality_is_normalised(tmp_path):
     (",iyokan juice,bitterness,slight,,,personal tasting,,", "source"),
     (",iyokan juice,bitterness,slight,,,literature,Aoki 2023,", "PMID"),
     ("FOOD:1,iyokan juice,bitterness,slight,,,personal tasting,C. Sun,", "FOOD:1"),
-    (",iyokan juice,bitterness,slight,,,personal tasting,C. Sun,HTO:0009999", "HTO:0009999"),
+    (",iyokan juice,bitterness,slight,,,personal tasting,C. Sun,TASTEO:0009999", "TASTEO:0009999"),
 ])
 def test_bad_rows_are_rejected_with_a_useful_message(tmp_path, row, fragment):
     result, out = run(tmp_path, HEADER + row + "\n")
@@ -105,7 +105,7 @@ def test_tastants_become_contains_tastant_triples(tmp_path):
     result, out = run(tmp_path, GOOD, extra=("--tastants", str(tastants)))
     assert result.returncode == 0, result.stdout + result.stderr
     g = rdflib.Graph(); g.parse(out, format="turtle")
-    objects = set(g.objects(None, rdflib.URIRef(HTO + "0000086")))
+    objects = set(g.objects(None, rdflib.URIRef(TasteO + "0000086")))
     assert rdflib.URIRef("http://purl.obolibrary.org/obo/CHEBI_16226") in objects
 
 
@@ -122,8 +122,8 @@ def test_full_ontology_label_taster_group_is_accepted(tmp_path):
     result, out = run(tmp_path, sheet)
     assert result.returncode == 0, result.stdout + result.stderr
     g = rdflib.Graph(); g.parse(out, format="turtle")
-    groups = set(g.objects(None, rdflib.URIRef(HTO + "0000084")))
-    assert rdflib.URIRef(HTO + "0000229") in groups
+    groups = set(g.objects(None, rdflib.URIRef(TasteO + "0000084")))
+    assert rdflib.URIRef(TasteO + "0000229") in groups
 
 
 def test_two_foods_sharing_a_label_stay_two_entries(tmp_path):
@@ -141,11 +141,11 @@ def test_two_foods_sharing_a_label_stay_two_entries(tmp_path):
     result, out = run(tmp_path, sheet)
     assert result.returncode == 0, result.stdout + result.stderr
     g = rdflib.Graph(); g.parse(out, format="turtle")
-    entries = list(g.subjects(RDF.type, rdflib.URIRef(HTO + "0000400")))
+    entries = list(g.subjects(RDF.type, rdflib.URIRef(TasteO + "0000400")))
     assert len(entries) == 2, "two foods collapsed onto one profile entry"
     for entry in entries:
-        assert len(list(g.objects(entry, rdflib.URIRef(HTO + "0000082")))) == 1
-        assert len(list(g.objects(entry, rdflib.URIRef(HTO + "0000093")))) == 1
+        assert len(list(g.objects(entry, rdflib.URIRef(TasteO + "0000082")))) == 1
+        assert len(list(g.objects(entry, rdflib.URIRef(TasteO + "0000093")))) == 1
 
 
 def test_error_line_numbers_are_physical_file_lines(tmp_path):

@@ -1,4 +1,4 @@
-PREFIX hto:  <https://w3id.org/tasteo/HTO_>
+PREFIX tasteo:  <https://w3id.org/tasteo/TASTEO_>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 
@@ -13,17 +13,17 @@ PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 SELECT ?result ?compound (SAMPLE(?cl) AS ?compoundLabel) ?group ?diplotype ?studyLabel ?kind
        ?stimulus ?concentration ?concentrationUnit ?thresholdKind ?statistic ?value ?unit ?locator
 WHERE {
-  ?activation rdf:type hto:0000434 ; hto:0000601 ?compound ; hto:0000609 <https://identifiers.org/hgnc/9584> .
-  ?result hto:0000601 ?compound ; hto:0000614 ?group ; hto:0000615 ?study ; rdf:type ?type ;
-          hto:0000616 ?value ; hto:0000617 ?statistic ; hto:0000620 ?unit ; hto:0000622 ?locator .
-  ?type rdfs:subClassOf hto:0000436 ; rdfs:label ?kind .
-  ?group rdf:type hto:0000222 ; hto:0000065 ?d .
+  ?activation rdf:type tasteo:0000434 ; tasteo:0000601 ?compound ; tasteo:0000609 <https://identifiers.org/hgnc/9584> .
+  ?result tasteo:0000601 ?compound ; tasteo:0000614 ?group ; tasteo:0000615 ?study ; rdf:type ?type ;
+          tasteo:0000616 ?value ; tasteo:0000617 ?statistic ; tasteo:0000620 ?unit ; tasteo:0000622 ?locator .
+  ?type rdfs:subClassOf tasteo:0000436 ; rdfs:label ?kind .
+  ?group rdf:type tasteo:0000222 ; tasteo:0000065 ?d .
   ?d rdfs:label ?diplotype .
   ?study rdfs:label ?studyLabel .
   OPTIONAL { ?compound rdfs:label ?cl }
-  OPTIONAL { ?result hto:0000623 ?stimulus }
-  OPTIONAL { ?result hto:0000606 ?concentration ; hto:0000607 ?cu . ?cu rdfs:label ?concentrationUnit }
-  OPTIONAL { ?result hto:0000628 ?thresholdKind }
+  OPTIONAL { ?result tasteo:0000623 ?stimulus }
+  OPTIONAL { ?result tasteo:0000606 ?concentration ; tasteo:0000607 ?cu . ?cu rdfs:label ?concentrationUnit }
+  OPTIONAL { ?result tasteo:0000628 ?thresholdKind }
 }
 GROUP BY ?result ?compound ?group ?diplotype ?studyLabel ?kind ?stimulus ?concentration ?concentrationUnit
          ?thresholdKind ?statistic ?value ?unit ?locator

@@ -9,7 +9,11 @@
 \usepackage{url}
 \renewcommand\UrlFont{\color{blue}\rmfamily}
 \input{numbers}
-\newcommand{\hto}[1]{\texttt{HTO:#1}}
+% The contact address is kept out of the repository: paper/private.tex (not tracked)
+% defines \contactemail. Without that file the author block has no address.
+\newcommand{\contactemail}{}
+\IfFileExists{private.tex}{\input{private}}{}
+\newcommand{\hto}[1]{\texttt{TASTEO:#1}}
 \lstset{basicstyle=\ttfamily\scriptsize, breaklines=true, frame=single, columns=fullflexible, xleftmargin=2pt, xrightmargin=2pt}
 
 \begin{document}
@@ -19,8 +23,7 @@
 
 \author{Chang Sun\orcidID{0000-0001-8325-8848}}
 \authorrunning{C. Sun}
-\institute{Department of Advanced Computing Sciences, Maastricht University,\\ Maastricht, The Netherlands\\
-\email{chang.sun@maastrichtuniversity.nl}}
+\institute{Department of Advanced Computing Sciences, Maastricht University,\\ Maastricht, The Netherlands\contactemail}
 
 \maketitle
 

@@ -65,7 +65,7 @@ def test_threshold_needs_a_kind_and_distribution_needs_a_status(tmp_path):
 
 
 def test_rule_without_agent_is_an_error(tmp_path):
-    msg = errors(tmp_path, {"result_type": "intensity", "threshold_kind": "", "rule": "HTO:0000411"})
+    msg = errors(tmp_path, {"result_type": "intensity", "threshold_kind": "", "rule": "TASTEO:0000411"})
     assert ":3: rule without agent" in msg
 
 

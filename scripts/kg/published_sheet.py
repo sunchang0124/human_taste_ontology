@@ -34,7 +34,7 @@ TASTER_STATUS = {"PROP non-taster": "0000012", "PROP medium taster": "0000013",
 ACCESS = ("bioc", "pmc-html", "publisher")
 STATUS = ("pending", "curated", "figure-only", "no-full-text", "excluded")
 STAMP = re.compile(r"^(machine:\d{4}-\d{2}-\d{2}|human:[A-Za-z]{2,4}:\d{4}-\d{2}-\d{2})$")
-RULE = re.compile(r"^HTO:\d{7}$")
+RULE = re.compile(r"^TASTEO:\d{7}$")
 
 
 class SheetError(Exception):
@@ -71,7 +71,7 @@ class Row:
     n: int | None
     result_type: str
     threshold_kind: str
-    quality: str            # HTO local id, or "" when the row names none
+    quality: str            # TasteO local id, or "" when the row names none
     compound: str
     concentration: Decimal | None
     concentration_unit: str
@@ -93,7 +93,7 @@ class Row:
 
 
 def load_qualities() -> dict[str, str]:
-    """Lower-cased label and CURIE -> local id, for every HTO quality."""
+    """Lower-cased label and CURIE -> local id, for every TasteO quality."""
     index: dict[str, str] = {}
     for row in template_rows("qualities.tsv"):
         local = row["ID"].split(":", 1)[1]
@@ -217,7 +217,7 @@ def read_sheet(path: pathlib.Path, compounds: dict[str, str]) -> list[Row]:
                 if not c["agent"]:
                     bad.append("rule without agent")
                 if not RULE.match(c["rule"]):
-                    bad.append(f"rule '{c['rule']}' is not an HTO CURIE")
+                    bad.append(f"rule '{c['rule']}' is not an TasteO CURIE")
             if c["agent_condition"] and not c["agent"]:
                 bad.append("agent_condition without agent")
             if c["agent"] and kind != "intensity":

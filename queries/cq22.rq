@@ -1,4 +1,4 @@
-PREFIX hto:  <https://w3id.org/tasteo/HTO_>
+PREFIX tasteo:  <https://w3id.org/tasteo/TASTEO_>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
 # For each taste interaction rule that a published group result bears on: how
@@ -7,14 +7,14 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 # quality, statistic and stimulus with no mixture agent.
 SELECT ?ruleLabel ?studyLabel (SAMPLE(?tl) AS ?targetLabel) ?stimulus (SAMPLE(?al) AS ?agentLabel) ?condition ?alone ?mixed ?unit ?locator
 WHERE {
-  ?m hto:0000629 ?rule ; hto:0000625 ?agent ; hto:0000626 ?condition ;
-     hto:0000601 ?target ; hto:0000602 ?quality ; hto:0000614 ?group ; hto:0000615 ?study ;
-     hto:0000616 ?mixed ; hto:0000617 ?statistic ; hto:0000620 ?unit ; hto:0000622 ?locator ; hto:0000623 ?stimulus .
-  ?b hto:0000601 ?target ; hto:0000602 ?quality ; hto:0000614 ?group ; hto:0000615 ?study ;
-     hto:0000616 ?alone ; hto:0000617 ?statistic ; hto:0000620 ?unit ; hto:0000623 ?stimulus .
-  FILTER NOT EXISTS { ?b hto:0000625 ?anyAgent }
-  OPTIONAL { ?m hto:0000606 ?mc }
-  OPTIONAL { ?b hto:0000606 ?bc }
+  ?m tasteo:0000629 ?rule ; tasteo:0000625 ?agent ; tasteo:0000626 ?condition ;
+     tasteo:0000601 ?target ; tasteo:0000602 ?quality ; tasteo:0000614 ?group ; tasteo:0000615 ?study ;
+     tasteo:0000616 ?mixed ; tasteo:0000617 ?statistic ; tasteo:0000620 ?unit ; tasteo:0000622 ?locator ; tasteo:0000623 ?stimulus .
+  ?b tasteo:0000601 ?target ; tasteo:0000602 ?quality ; tasteo:0000614 ?group ; tasteo:0000615 ?study ;
+     tasteo:0000616 ?alone ; tasteo:0000617 ?statistic ; tasteo:0000620 ?unit ; tasteo:0000623 ?stimulus .
+  FILTER NOT EXISTS { ?b tasteo:0000625 ?anyAgent }
+  OPTIONAL { ?m tasteo:0000606 ?mc }
+  OPTIONAL { ?b tasteo:0000606 ?bc }
   FILTER((!BOUND(?mc) && !BOUND(?bc)) || (BOUND(?mc) && BOUND(?bc) && ?mc = ?bc))
   ?rule rdfs:label ?ruleLabel .
   ?study rdfs:label ?studyLabel .

@@ -3,12 +3,12 @@ their properties, and the category intensity scale."""
 import pathlib, pytest, rdflib
 from rdflib.namespace import OWL, RDF, RDFS, XSD
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "https://w3id.org/tasteo/HTO_"; OBO = "http://purl.obolibrary.org/obo/"
-def T(l): return rdflib.URIRef(HTO + l)
+TasteO = "https://w3id.org/tasteo/TASTEO_"; OBO = "http://purl.obolibrary.org/obo/"
+def T(l): return rdflib.URIRef(TasteO + l)
 
 @pytest.fixture(scope="module")
 def g():
-    g = rdflib.Graph(); g.parse(ROOT / "hto.owl", format="xml"); return g
+    g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl", format="xml"); return g
 
 O, D = OWL.ObjectProperty, OWL.DatatypeProperty
 # id: (label, kind, domain, range or None)

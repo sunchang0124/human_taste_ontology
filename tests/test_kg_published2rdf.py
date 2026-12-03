@@ -10,10 +10,10 @@ sys.path.insert(0, str(ROOT / "scripts" / "kg"))
 import published2rdf as p2r  # noqa: E402
 import published_sheet as ps  # noqa: E402
 
-HTO = "https://w3id.org/tasteo/HTO_"; OBO = "http://purl.obolibrary.org/obo/"
+TasteO = "https://w3id.org/tasteo/TASTEO_"; OBO = "http://purl.obolibrary.org/obo/"
 EX = "https://w3id.org/tasteo/data/"
 PROV = rdflib.Namespace("http://www.w3.org/ns/prov#"); DCT = rdflib.Namespace("http://purl.org/dc/terms/")
-def T(l): return URIRef(HTO + l)
+def T(l): return URIRef(TasteO + l)
 STUDY = EX + "study/pmid15547448"
 PUBMED = URIRef("https://identifiers.org/pubmed:15547448")
 
@@ -25,7 +25,7 @@ BASE = dict(group_label="PAV/PAV", group_kind="diplotype", n="18", result_type="
             printed="0.579 ± 0.10", checked="machine:2026-11-12", note="as printed")
 MIX = dict(result_type="intensity", threshold_kind="", quality="sourness", compound="citric acid",
            concentration="5", concentration_unit="mM", agent="sucrose", agent_condition="10% w/v",
-           rule="HTO:0000415", group_label="adults", group_kind="population", unit="9-point category scale",
+           rule="TASTEO:0000415", group_label="adults", group_kind="population", unit="9-point category scale",
            dispersion="", dispersion_type="", value="4.2", printed="4.2")
 DIST = dict(result_type="status distribution", threshold_kind="", quality="", compound="", taster_status="PROP non-taster",
             group_label="all participants", group_kind="population", n="60", statistic="count", value="17",
@@ -141,10 +141,10 @@ def test_rule_target_must_match_the_row_quality(tmp_path):
     raw, out, gaps = setup(tmp_path, {**MIX, "quality": "sweetness", "compound": "sucrose", "agent": "citric acid"})
     with pytest.raises(ps.SheetError) as e:
         p2r.convert(raw, out, gaps)
-    assert "pmid15547448.csv:3: rule HTO:0000415 targets sourness, but the row rates sweetness" in str(e.value)
-    assert "unknown rule" in _error(tmp_path, {**MIX, "rule": "HTO:0000499"})
+    assert "pmid15547448.csv:3: rule TASTEO:0000415 targets sourness, but the row rates sweetness" in str(e.value)
+    assert "unknown rule" in _error(tmp_path, {**MIX, "rule": "TASTEO:0000499"})
     # a rule about a kind of bitterness accepts a row that rates bitterness
-    g, _, _ = run(tmp_path, {**MIX, "quality": "bitterness", "compound": "caffeine", "rule": "HTO:0000412"})
+    g, _, _ = run(tmp_path, {**MIX, "quality": "bitterness", "compound": "caffeine", "rule": "TASTEO:0000412"})
     assert (res(tmp_path, 0), T("0000629"), T("0000412")) in g
 
 

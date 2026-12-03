@@ -10,9 +10,7 @@ affiliation and ORCID). Change anything you do not want to promise.
 ## 1. Publish the repository (10 min) — do this first
 
 - [ ] `sudo xcodebuild -license` (once; unblocks `git` after the OS update).
-- [ ] Merge `feat/v2-eswc` into `main` and push:
-      `git checkout main && git merge --ff-only feat/v2-eswc && git push origin main`
-      (if fast-forward is refused, ask before forcing anything).
+- [ ] Merge the release branch into `main` and push (if fast-forward is refused, ask before forcing anything).
 - [ ] On GitHub: Settings → General → make the repository **public**.
 
 The redirect rules point at the `main` branch, so the files must be there.
@@ -23,7 +21,7 @@ The redirect rules point at the `main` branch, so the files must be there.
       folder `/docs`. Save.
 - [ ] After a few minutes, open
       https://sunchang0124.github.io/human_taste_ontology/ — you should see the
-      HTO landing page, and "Documentation" should open the term list.
+      TasteO landing page, and "Documentation" should open the term list.
 
 Note: Pages publishes everything under `docs/`, including the working notes in
 `docs/superpowers/` and `docs/findings.md`. They are public anyway once the
@@ -38,9 +36,9 @@ File this early: a w3id.org maintainer has to merge it, which can take days.
       `docs/release/w3id/.htaccess` and `docs/release/w3id/README.md`.
 - [ ] Open a pull request titled "Add /tasteo/ (Human Taste Ontology)".
 - [ ] When it is merged, check in a browser:
-      https://w3id.org/tasteo/HTO_0000111 → the documentation entry for sweetness;
-      and in a terminal: `curl -sIL https://w3id.org/tasteo/hto.owl | grep -i location`
-      → a `raw.githubusercontent.com/.../hto.owl` address.
+      https://w3id.org/tasteo/TASTEO_0000111 → the documentation entry for sweetness;
+      and in a terminal: `curl -sIL https://w3id.org/tasteo/ | grep -i location`
+      → a `raw.githubusercontent.com/.../tasteo.owl` address.
 - [ ] Tell Claude it is merged, so the FOOPS! check can be re-run on the
       resolving IRI (`make qa-external`).
 
@@ -48,32 +46,31 @@ File this early: a w3id.org maintainer has to merge it, which can take days.
 
 - [ ] Log in to https://zenodo.org with GitHub; under GitHub settings in
       Zenodo, switch the repository **on**. (Do this before creating the release.)
-- [ ] `git tag -a v2.0.0 -m "HTO 2.0.0 (2026-12-01)" && git push origin v2.0.0`
+- [ ] `git tag -a v2.0.0 -m "TasteO 2.0.0 (2026-12-01)" && git push origin v2.0.0`
 - [ ] On GitHub: Releases → Draft a new release → choose tag `v2.0.0` → Publish.
       Zenodo archives it automatically, using `.zenodo.json`.
 - [ ] Check the versioned address now works:
-      `curl -sIL https://w3id.org/tasteo/2026-12-01/hto.owl | grep -i location` (it needs the tag, so it fails before this step).
+      `curl -sIL https://w3id.org/tasteo/2.0.0 | grep -i location` (it needs the tag, so it fails before this step).
 - [ ] Copy the DOI Zenodo shows (use the "all versions" DOI) and give it to
       Claude: it goes into `CITATION.cff`, `README.md` and the paper.
 
-## 5. After submission (not needed for the deadline)
+## 5. After the first release
 
 - [ ] BioPortal: https://bioportal.bioontology.org → Submit New Ontology,
-      upload `hto.owl`, acronym `HTO`.
+      upload `tasteo.owl`, acronym `TasteO`.
 - [ ] Linked Open Vocabularies: https://lov.linkeddata.es/dataset/lov/suggest →
-      suggest `https://w3id.org/tasteo/hto.owl`.
+      suggest `https://w3id.org/tasteo/`.
 - [ ] FoodOn term requests: file the drafts in `docs/term-requests/` as issues
       at https://github.com/FoodOntology/foodon/issues
 
 ## 6. The paper
 
-- [ ] 10 Dec: submit title and abstract on EasyChair (text in `paper/`).
-- [ ] 17 Dec: submit the PDF.
+- [ ] Submit title and abstract (text in `paper/`), then the PDF.
 
 ## Decisions the review left for you
 
-- [ ] `mappings/hto-pato.sssom.tsv` maps HTO bitterness to PATO bitter as an **exact** match, and HTO's root quality
-      is a PATO quality of the tasted thing. The paper now says exactly that. If you want HTO to mean "the percept, not a
+- [ ] `mappings/tasteo-pato.sssom.tsv` maps TasteO bitterness to PATO bitter as an **exact** match, and TasteO's root quality
+      is a PATO quality of the tasted thing. The paper now says exactly that. If you want TasteO to mean "the percept, not a
       property of the substance", the mapping should become a close match and the root definition should change.
 - [ ] Pages will publish `docs/superpowers/plans/2026-09-17-hto.md`, which still contains the ten wrong PubMed identifiers
       (kept as history). Move or remove them before step 2 if you do not want them on the site.

@@ -41,7 +41,7 @@ def test_chain_questions_return_rows(tmp_path):
 
 def test_cq16_walks_group_to_diplotype_to_haplotype():
     import rdflib
-    g = rdflib.Graph(); g.parse(ROOT / "hto.owl", format="xml")
+    g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl", format="xml")
     g.parse(ROOT / "data" / "rdf" / "profiles.ttl", format="turtle")
     rows = list(g.query((ROOT / "queries" / "cq16.rq").read_text()))
     assert rows

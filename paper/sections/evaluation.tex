@@ -33,7 +33,7 @@ form the tool reads, version information, dates and a preferred namespace. After
 uploaded file is \num{foops-after}. The remaining failures have three causes. First, the author, publisher and
 citation tests fail because we removed those fields, which identify the author, from the uploaded copy; they are
 present in the released file. Second, the header has no DOI, logo or status. Third, the tool counts a term as
-described only if it has \texttt{rdfs:comment} or \texttt{skos:definition}, whereas HTO follows the OBO convention
+described only if it has \texttt{rdfs:comment} or \texttt{skos:definition}, whereas TasteO follows the OBO convention
 and gives every definition as \texttt{IAO:0000115}. The tests that need the ontology online are not part of this run.
 We also intended to report the OOPS! pitfall scan~\cite{oops}, but the service was unavailable when this paper was
 prepared, and we report no result for it.
@@ -46,13 +46,13 @@ at least two basic tastes. From each paper, the descriptors of its attribute tab
 attributes). Each string was confirmed to occur in the paper's table text. The selection and extraction were run once
 and are recorded with the data, and the scoring is re-run by the build.
 
-Of all rows, \num{cov-out} are outside HTO's scope: aromas, retronasal flavour notes, textures and appearance. Of the
-\num{cov-in} in-scope rows, \num{cov-exact} (\num{cov-exact-share}) equal an HTO label or exact synonym, and
+Of all rows, \num{cov-out} are outside TasteO's scope: aromas, retronasal flavour notes, textures and appearance. Of the
+\num{cov-in} in-scope rows, \num{cov-exact} (\num{cov-exact-share}) equal an TasteO label or exact synonym, and
 \num{cov-related} (\num{cov-related-share}) equal a related synonym such as ``acid'' for sourness. A further
 \num{cov-broader} (\num{cov-broader-share}) are covered only by a broader term; these include every taste word that a
 paper files under aftertaste. The remaining \num{cov-none} (\num{cov-none-share}) have no term.
 
-These shares come with a caveat. HTO's labels are nouns (``bitterness''), and the papers mostly print adjectives
+These shares come with a caveat. TasteO's labels are nouns (``bitterness''), and the papers mostly print adjectives
 (``bitter''), so on labels alone only \num{cov-label} rows (\num{cov-label-share}) match. We added the adjective forms
 as synonyms after reading these papers. The shares above therefore describe the revised lexicon and are not an
 independent test of it. The study also identifies gaps in the lexicon. Quality-specific aftertastes (``sweet

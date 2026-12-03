@@ -11,3 +11,8 @@ __pycache__/
 # sdd scratch
 .superpowers/
 bin/widoco.jar
+
+# planning notes, private contact details and the built paper stay local
+docs/superpowers/
+paper/private.tex
+paper/main.pdf

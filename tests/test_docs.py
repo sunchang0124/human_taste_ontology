@@ -11,7 +11,7 @@ def test_findings_cq_table_matches_v2():
 
 def test_readme_does_not_invert_the_interaction_hierarchy():
     text = (ROOT / "README.md").read_text()
-    assert "(itself under `HTO:0000420`" not in text
+    assert "(itself under `TASTEO:0000420`" not in text
 
 def test_kg_readme_states_both_licences_and_the_evidence_caveat():
     text = (ROOT / "kg" / "README.md").read_text()
@@ -39,7 +39,7 @@ def test_readme_names_the_perception_graph_and_its_check_rule():
     assert "kg/perception.ttl" in readme and "make verify-published" in readme
     assert "twenty-four competency questions" in readme and "twenty competency questions" not in readme
     kg = (ROOT / "kg" / "README.md").read_text()
-    assert "perception.ttl" in kg and "HTO:0000241" in kg and "ECO:0000269" in kg
+    assert "perception.ttl" in kg and "TASTEO:0000241" in kg and "ECO:0000269" in kg
     assert "machine:" in kg and "human:" in kg and "cq21" in kg and "docs/kg/perception-gaps.md" in kg
     assert "twenty-four competency questions" in kg
 
@@ -61,4 +61,4 @@ def test_findings_no_longer_describe_the_retired_published_path_as_current():
 
 def test_schema_shows_group_result_claims():
     text = (ROOT / "docs" / "schema.md").read_text()
-    assert "HTO:0000436 group result claim" in text and "reported for group" in text
+    assert "TASTEO:0000436 group result claim" in text and "reported for group" in text

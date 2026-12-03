@@ -2,9 +2,9 @@ import csv, pathlib, subprocess, sys, rdflib
 from rdflib.namespace import RDF, RDFS
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts")); sys.path.insert(0, str(ROOT / "scripts" / "kg"))
-HTO = "https://w3id.org/tasteo/HTO_"
+TasteO = "https://w3id.org/tasteo/TASTEO_"
 PROV = rdflib.Namespace("http://www.w3.org/ns/prov#")
-def T(l): return rdflib.URIRef(HTO + l)
+def T(l): return rdflib.URIRef(TasteO + l)
 HGNC = "https://identifiers.org/hgnc/"
 
 INTERACTION_COLS = ["Target", "Target ID", "Target Gene Symbol", "Target UniProt ID", "Target Species", "Ligand ID", "Ligand",
@@ -150,6 +150,6 @@ def test_assay_description_entities_are_decoded_in_the_source_statement(tmp_path
     assert stmts and all("&mu;" not in s for s in stmts) and any("30 μM" in s for s in stmts)
 
 def test_ligand_action_definition_admits_inferred_words():
-    o = rdflib.Graph(); o.parse(ROOT / "hto.owl")
+    o = rdflib.Graph(); o.parse(ROOT / "tasteo.owl")
     d = str(next(o.objects(T("0000610"), rdflib.URIRef("http://purl.obolibrary.org/obo/IAO_0000115"))))
     assert "inferred" in d and "measure" in d

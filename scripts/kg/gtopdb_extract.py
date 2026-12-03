@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Filter the full Guide to PHARMACOLOGY downloads to the human rows on HTO's
+"""Filter the full Guide to PHARMACOLOGY downloads to the human rows on TasteO's
 receptor genes, so what is committed is 0.3 MB and reviewable. The version
 comment line is kept as line 1 of each output; receptors2rdf reads it."""
 from __future__ import annotations
@@ -50,7 +50,7 @@ def main() -> int:
     ap.add_argument("--out-dir", type=pathlib.Path, default=RAW)
     a = ap.parse_args()
     n = extract(a.interactions, a.ligands, a.out_dir)
-    print(f"kept {n} interactions on HTO genes -> {a.out_dir}", file=sys.stderr); return 0
+    print(f"kept {n} interactions on TasteO genes -> {a.out_dir}", file=sys.stderr); return 0
 
 
 if __name__ == "__main__":

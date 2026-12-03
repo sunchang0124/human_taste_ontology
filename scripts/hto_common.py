@@ -1,4 +1,4 @@
-"""Shared pieces for every HTO converter: namespaces, CURIE resolution, the
+"""Shared pieces for every TasteO converter: namespaces, CURIE resolution, the
 comment-aware sheet reader, and the one function that writes provenance so
 every reified claim carries it the same way."""
 from __future__ import annotations
@@ -7,7 +7,7 @@ from rdflib import Graph, Literal, Namespace, URIRef
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OBO = Namespace("http://purl.obolibrary.org/obo/")
-HTO_NS = "https://w3id.org/tasteo/HTO_"
+HTO_NS = "https://w3id.org/tasteo/TASTEO_"
 EX = Namespace("https://w3id.org/tasteo/data/")
 PROV = Namespace("http://www.w3.org/ns/prov#")
 DCTERMS = Namespace("http://purl.org/dc/terms/")
@@ -28,7 +28,7 @@ def curie_to_iri(curie: str) -> URIRef:
     prefix, local = curie.strip().split(":", 1)
     if prefix.upper() == "HGNC":
         return URIRef(f"{IDENTIFIERS}hgnc/{local}")
-    if prefix.upper() == "HTO":
+    if prefix.upper() == "TASTEO":
         return URIRef(HTO_NS + local)
     return OBO[f"{prefix}_{local}"]
 
@@ -54,7 +54,7 @@ def load_curator() -> URIRef | None:
 def add_provenance(g: Graph, node: URIRef, source: str, evidence_local: str,
                    curator: URIRef | None, claim: bool = True) -> None:
     """Write provenance on `node`. `claim=True` (the default) also writes the
-    two HTO claim properties, whose domain is HTO:0000440 taste claim; pass
+    two TasteO claim properties, whose domain is TASTEO:0000440 taste claim; pass
     `claim=False` for nodes that are not claims (a cohort group, a threshold
     datum) so the reasoner is not told they are."""
     if claim:

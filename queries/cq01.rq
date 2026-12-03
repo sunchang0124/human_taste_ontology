@@ -1,4 +1,4 @@
-PREFIX hto:  <https://w3id.org/tasteo/HTO_>
+PREFIX tasteo:  <https://w3id.org/tasteo/TASTEO_>
 PREFIX obo:  <http://purl.obolibrary.org/obo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -10,9 +10,9 @@ PREFIX ex:   <https://w3id.org/tasteo/data/>
 # this answerable across sessions and joinable with the wider food ecosystem.
 SELECT ?foodon ?qualityLabel (COUNT(DISTINCT ?person) AS ?tasters)
 WHERE {
-  ?event rdf:type hto:0000001 ; hto:0000051 ?sample ; hto:0000050 ?person ;
-         hto:0000063 ?assertion .
-  ?sample hto:0000059 ?foodon .
-  ?assertion hto:0000052 ?quality .
+  ?event rdf:type tasteo:0000001 ; tasteo:0000051 ?sample ; tasteo:0000050 ?person ;
+         tasteo:0000063 ?assertion .
+  ?sample tasteo:0000059 ?foodon .
+  ?assertion tasteo:0000052 ?quality .
   OPTIONAL { ?quality rdfs:label ?qualityLabel }
 } GROUP BY ?foodon ?qualityLabel ORDER BY ?foodon ?qualityLabel

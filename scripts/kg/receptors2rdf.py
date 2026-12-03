@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """GtoPdb (+ ChEMBL, Task 7) -> kg/tastant-receptors.ttl (CC BY-SA 4.0).
 
-One HTO:0000433/434/435 receptor ligand claim per source row: compound node per
+One TASTEO:0000433/434/435 receptor ligand claim per source row: compound node per
 D-K4 (fallback: PubChem IRI from the ligands file), `claim receptor` = the HGNC
 gene IRI plan 1 imported, `ligand action` = the source's own word, potency as
 value + type when the source gives one. Evidence type is database record (D-K3);
@@ -90,7 +90,7 @@ def convert_gtopdb(interactions: pathlib.Path, ligands: pathlib.Path, ids: dict,
             errors.append(f"ligand {r['Ligand ID']} at {r['Target Gene Symbol']}: unknown action {action!r}; add it to receptor_actions.tsv"); continue
         gene = genes.get(r["Target Gene Symbol"])
         if gene is None:
-            errors.append(f"{r['Target Gene Symbol']} is not an HTO receptor gene"); continue
+            errors.append(f"{r['Target Gene Symbol']} is not an TasteO receptor gene"); continue
         key = f"gtopdb:{r['Ligand ID']}"; l = lig.get(r["Ligand ID"], {})
         node = compound_node(key, ids, fallback_cid=l.get("PubChem CID", ""))
         cid = (l.get("PubChem CID") or "").strip()

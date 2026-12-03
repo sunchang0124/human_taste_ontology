@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run the FOOPS! FAIR assessment (https://foops.linkeddata.es) and write docs/qa/foops.md.
 
-Two modes. `--file` uploads hto.owl and works before the w3id redirect exists;
+Two modes. `--file` uploads tasteo.owl and works before the w3id redirect exists;
 tests that need the ontology to be online then fail by construction. `--uri`
 asks FOOPS! to fetch the published IRI and is the run to quote once the IRI
 resolves. Network step, not part of `make test`; raw responses are kept under
@@ -34,7 +34,7 @@ def assess_file(owl: pathlib.Path) -> dict:
     tmp.parent.mkdir(parents=True, exist_ok=True)
     tmp.write_text(without_personal_details(owl.read_text()))
     r = subprocess.run(["curl", "-sS", "-m", "300", "-X", "POST", f"{API}/assessOntologyFile", "-H", "accept: application/json",
-                        "-F", f"file=@{tmp};type=application/rdf+xml;filename=hto.owl"], capture_output=True, text=True, check=True)
+                        "-F", f"file=@{tmp};type=application/rdf+xml;filename=tasteo.owl"], capture_output=True, text=True, check=True)
     return json.loads(r.stdout)
 
 
@@ -86,7 +86,7 @@ def main() -> int:
     ap.add_argument("--label"); ap.add_argument("--note", default="")
     ap.add_argument("--report-only", action="store_true")
     a = ap.parse_args()
-    owl = ROOT / "hto.owl"
+    owl = ROOT / "tasteo.owl"
     if not a.report_only:
         today = datetime.date.today().isoformat()
         result = assess_uri(a.uri) if a.uri else assess_file(owl)

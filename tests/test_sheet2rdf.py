@@ -3,7 +3,7 @@ import rdflib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
-HTO = "https://w3id.org/tasteo/HTO_"
+TasteO = "https://w3id.org/tasteo/TASTEO_"
 
 def consenting_rows():
     with open(ROOT / "data/raw/example_tasting.csv") as fh:
@@ -21,7 +21,7 @@ def convert_example(tmp_path):
 
 def test_emits_one_assertion_per_rated_quality(tmp_path):
     g = convert_example(tmp_path)
-    assertions = set(g.subjects(rdflib.RDF.type, rdflib.URIRef(HTO + "0000005")))
+    assertions = set(g.subjects(rdflib.RDF.type, rdflib.URIRef(TasteO + "0000005")))
     rows = consenting_rows()
     aftertastes = [r for r in rows
                    if (r.get("aftertaste_present") or "").strip().lower() == "yes"]
@@ -33,12 +33,12 @@ def test_emits_one_assertion_per_rated_quality(tmp_path):
 
 def test_aftertaste_is_emitted_as_a_presence_without_an_intensity_rating(tmp_path):
     """`aftertaste_present` is a yes/no column: it must produce an
-    HTO:0000152 aftertaste percept assertion, and that assertion must carry no
-    HTO:0000053 intensity rating, because no magnitude was collected."""
+    TASTEO:0000152 aftertaste percept assertion, and that assertion must carry no
+    TASTEO:0000053 intensity rating, because no magnitude was collected."""
     g = convert_example(tmp_path)
-    asserts_quality = rdflib.URIRef(HTO + "0000052")
-    has_intensity = rdflib.URIRef(HTO + "0000053")
-    aftertaste = rdflib.URIRef(HTO + "0000152")
+    asserts_quality = rdflib.URIRef(TasteO + "0000052")
+    has_intensity = rdflib.URIRef(TasteO + "0000053")
+    aftertaste = rdflib.URIRef(TasteO + "0000152")
     emitted = set(g.subjects(asserts_quality, aftertaste))
     expected = [r for r in consenting_rows()
                 if (r.get("aftertaste_present") or "").strip().lower() == "yes"]
@@ -49,7 +49,7 @@ def test_aftertaste_is_emitted_as_a_presence_without_an_intensity_rating(tmp_pat
 
 def test_ratings_round_trip(tmp_path):
     g = convert_example(tmp_path)
-    values = [float(o) for o in g.objects(None, rdflib.URIRef(HTO + "0000070"))]
+    values = [float(o) for o in g.objects(None, rdflib.URIRef(TasteO + "0000070"))]
     assert values and all(0 <= v <= 100 for v in values)
 
 def test_rows_without_consent_are_dropped(tmp_path):

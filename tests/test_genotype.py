@@ -1,10 +1,10 @@
 import pathlib, rdflib
 from rdflib.namespace import OWL, RDF, RDFS
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HTO = "https://w3id.org/tasteo/HTO_"
-def T(l): return rdflib.URIRef(HTO + l)
+TasteO = "https://w3id.org/tasteo/TASTEO_"
+def T(l): return rdflib.URIRef(TasteO + l)
 def graph():
-    g = rdflib.Graph(); g.parse(ROOT / "hto.owl", format="xml"); return g
+    g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl", format="xml"); return g
 
 def test_diplotype_hierarchy_and_individuals():
     g = graph()
