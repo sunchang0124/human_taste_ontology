@@ -1,18 +1,25 @@
 PREFIX tasteo:  <https://w3id.org/tasteo/TASTEO_>
-PREFIX obo:  <http://purl.obolibrary.org/obo/>
+PREFIX sulo: <https://w3id.org/sulo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX ex:   <https://w3id.org/tasteo/data/>
 
-# Which perceived qualities were reported for a given FoodOn food class, and by
-# how many distinct tasters? Grouping by the FoodOn class the sample was
-# prepared from, rather than by the opaque per-session sample URI, is what makes
-# this answerable across sessions and joinable with the wider food ecosystem.
+# Which qualities were reported for a given FoodOn food class, and by how
+# many distinct tasters? For the yes/no aftertaste question, count yes only.
 SELECT ?foodon ?qualityLabel (COUNT(DISTINCT ?person) AS ?tasters)
 WHERE {
-  ?event rdf:type tasteo:0000001 ; tasteo:0000051 ?sample ; tasteo:0000050 ?person ;
-         tasteo:0000063 ?assertion .
-  ?sample tasteo:0000059 ?foodon .
-  ?assertion tasteo:0000052 ?quality .
+  ?event a tasteo:0000001 ; (sulo:precedes/sulo:hasParticipant|tasteo:0000063) ?assertion .
+  { ?event sulo:hasParticipant [ a tasteo:0000002 ; sulo:isFeatureOf ?person ] . }
+  UNION { ?event tasteo:0000050 ?person . }
+  { ?event sulo:hasParticipant [ a tasteo:0000041 ; sulo:isFeatureOf ?sample ] . }
+  UNION { ?event tasteo:0000051 ?sample . }
+  {
+    ?sample a ?foodon .
+    FILTER(STRSTARTS(STR(?foodon), "http://purl.obolibrary.org/obo/FOODON_"))
+  }
+  UNION { ?sample (tasteo:0000099|tasteo:0000059) ?foodon . }
+  {
+    ?assertion sulo:refersTo ?quality . ?quality a tasteo:0000044 .
+    FILTER NOT EXISTS { ?assertion sulo:hasDirectPart/sulo:hasValue false }
+  }
+  UNION { ?assertion (tasteo:0000098|tasteo:0000052) ?quality . }
   OPTIONAL { ?quality rdfs:label ?qualityLabel }
 } GROUP BY ?foodon ?qualityLabel ORDER BY ?foodon ?qualityLabel
