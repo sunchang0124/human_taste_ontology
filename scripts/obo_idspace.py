@@ -10,16 +10,18 @@ import pathlib, re, sys
 NAMESPACE = "https://w3id.org/tasteo/"
 SEGMENT = NAMESPACE.rstrip("/").rsplit("/", 1)[1]
 LINE = f"idspace: TASTEO {NAMESPACE}TASTEO_ \"Human Taste Ontology\""
+DESCRIPTOR_REMARK = "remark: Taste descriptors are released as quality terms here. OWL retains their named-individual declarations."
 
 
 def add(path: pathlib.Path) -> None:
     # The OBO writer shortens a non-OBO IRI to <last path segment>:<local name>.
     lines = re.sub(rf"\b{SEGMENT}:TASTEO_(\d{{7}})\b", r"TASTEO:\1", path.read_text()).split("\n")
-    path.write_text("\n".join(lines))
-    if any(l.startswith("idspace: TASTEO ") for l in lines):
-        return
-    at = max((i for i, l in enumerate(lines) if l.startswith("idspace: ")), default=0)
-    lines.insert(at + 1, LINE)
+    if not any(l.startswith("idspace: TASTEO ") for l in lines):
+        at = max((i for i, l in enumerate(lines) if l.startswith("idspace: ")), default=0)
+        lines.insert(at + 1, LINE)
+    if DESCRIPTOR_REMARK not in lines:
+        at = lines.index("") if "" in lines else len(lines)
+        lines.insert(at, DESCRIPTOR_REMARK)
     path.write_text("\n".join(lines))
 
 

@@ -6,8 +6,8 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX ex:   <https://w3id.org/tasteo/data/>
 
 # Which TasteO qualities have no exact match in PATO? The PATO mappings live in
-# mappings/mappings.ttl; only TASTEO:0000114 bitterness has a skos:exactMatch, so
-# this returns 33 of the 34 quality-lexicon terms. TBox only.
+# mappings/mappings.ttl. Bitterness has a related match to PATO bitter.
+# The two classes describe distinct bearers.
 SELECT ?quality ?label WHERE {
   ?quality rdfs:subClassOf* tasteo:0000100 .
   OPTIONAL { ?quality rdfs:label ?label }

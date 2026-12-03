@@ -1,3 +1,23 @@
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
-# QC: no IRI is both a class and a named individual. Must return nothing.
-SELECT ?term WHERE { ?term a owl:Class , owl:NamedIndividual . FILTER(isIRI(?term)) }
+PREFIX tasteo: <https://w3id.org/tasteo/TASTEO_>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Exactly the active local lexicon classes below the root are descriptor codes.
+SELECT DISTINCT ?term WHERE {
+  {
+    ?term a owl:Class, owl:NamedIndividual .
+    FILTER(isIRI(?term))
+    FILTER NOT EXISTS {
+      ?term a tasteo:0000044 ; rdfs:subClassOf+ tasteo:0000100 .
+      FILTER(STRSTARTS(STR(?term), STR(tasteo:)))
+      FILTER NOT EXISTS { ?term owl:deprecated true }
+    }
+  }
+  UNION
+  {
+    ?term a owl:Class ; rdfs:subClassOf+ tasteo:0000100 .
+    FILTER(STRSTARTS(STR(?term), STR(tasteo:)))
+    FILTER NOT EXISTS { ?term owl:deprecated true }
+    FILTER NOT EXISTS { ?term a owl:NamedIndividual, tasteo:0000044 }
+  }
+}

@@ -1,16 +1,19 @@
 PREFIX tasteo:  <https://w3id.org/tasteo/TASTEO_>
-PREFIX obo:  <http://purl.obolibrary.org/obo/>
+PREFIX sulo: <https://w3id.org/sulo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX ex:   <https://w3id.org/tasteo/data/>
 
-# Retrieve every assertion of a temporal taste quality (anything under
-# TASTEO:0000150), with the sample it was made about and the minutes elapsed since
-# the stimulus was prepared. The example sheet's aftertaste column is the only
-# temporal quality currently collected.
-SELECT ?assertion ?sample ?qualityLabel ?minutes WHERE {
-  ?assertion rdf:type tasteo:0000005 ; tasteo:0000052 ?quality .
+# Retrieve reports of a temporal taste quality and the elapsed minutes since
+# the sample was opened. Explicit no-aftertaste answers are retained in the
+# graph and excluded from these positive results.
+SELECT DISTINCT ?assertion ?sample ?qualityLabel ?minutes WHERE {
+  ?assertion a tasteo:0000005 ; (sulo:refersTo|tasteo:0000098|tasteo:0000052) ?quality .
   ?quality rdfs:subClassOf* tasteo:0000150 .
-  ?event tasteo:0000063 ?assertion ; tasteo:0000051 ?sample ; tasteo:0000076 ?minutes .
+  FILTER NOT EXISTS { ?assertion sulo:hasDirectPart/sulo:hasValue false }
+  ?event (sulo:precedes/sulo:hasParticipant|tasteo:0000063) ?assertion .
+  { ?event sulo:hasParticipant [ a tasteo:0000041 ; sulo:isFeatureOf ?sample ] . }
+  UNION { ?event tasteo:0000051 ?sample . }
+  { ?duration a tasteo:0000047 ; sulo:refersTo ?event ; sulo:hasValue ?elapsed . }
+  UNION { ?event tasteo:0000076 ?elapsed . }
+  BIND(?elapsed + 0.0 AS ?minutes)
   OPTIONAL { ?quality rdfs:label ?qualityLabel }
 } ORDER BY ?minutes ?sample ?assertion

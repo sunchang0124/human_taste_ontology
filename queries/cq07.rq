@@ -1,11 +1,20 @@
 PREFIX tasteo:  <https://w3id.org/tasteo/TASTEO_>
-PREFIX obo:  <http://purl.obolibrary.org/obo/>
+PREFIX sulo: <https://w3id.org/sulo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX ex:   <https://w3id.org/tasteo/data/>
 
-SELECT ?person ?confounderLabel WHERE {
-  ?person rdf:type ?confounder .
-  ?confounder rdfs:subClassOf tasteo:0000021 .
+SELECT DISTINCT ?person ?confounderLabel WHERE {
+  {
+    ?session sulo:hasDirectPart ?event .
+    ?event sulo:hasParticipant [ a tasteo:0000002 ; sulo:isFeatureOf ?person ] .
+    ?record a ?confounder ; sulo:refersTo ?person, ?session .
+  }
+  UNION {
+    ?event tasteo:0000050 ?person .
+    # The earliest legacy format typed the person directly as a confounder.
+    ?person (tasteo:0000069/rdf:type|rdf:type) ?confounder .
+    FILTER NOT EXISTS { ?event sulo:precedes [ a tasteo:0000042 ] }
+  }
+  ?confounder rdfs:subClassOf+ tasteo:0000021 .
   OPTIONAL { ?confounder rdfs:label ?confounderLabel }
 }

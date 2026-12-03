@@ -11,25 +11,19 @@ stay in the CSV and neither reaches the RDF.
 """
 from __future__ import annotations
 import argparse, csv, pathlib, sys
-from rdflib import Graph, Literal, Namespace, RDF, RDFS, URIRef, XSD
+from decimal import Decimal, InvalidOperation
+from rdflib import Graph, Literal, RDF, RDFS, URIRef, XSD
 
-OBO = Namespace("http://purl.obolibrary.org/obo/")
-EX = Namespace("https://w3id.org/tasteo/data/")
-HTO_NS = "https://w3id.org/tasteo/TASTEO_"
-TasteO = {n: URIRef(HTO_NS + n) for n in (
-    "0000001", "0000003", "0000005", "0000006", "0000007", "0000011", "0000012",
-    "0000013", "0000014", "0000017", "0000021", "0000022", "0000023", "0000050",
-    "0000051", "0000052", "0000053", "0000054", "0000055", "0000056", "0000057",
-    "0000059", "0000063", "0000070", "0000073", "0000076", "0000152", "0000300",
-    "0000302")}
+from hto_common import EX, HTO_NS, OBO, SULO, curie_to_iri, hto
 
 QUALITY_COLUMNS = {
-    "sweetness":   URIRef(HTO_NS + "0000111"),
-    "sourness":    URIRef(HTO_NS + "0000112"),
-    "bitterness":  URIRef(HTO_NS + "0000114"),
-    "astringency": URIRef(HTO_NS + "0000141"),
+    "sweetness": "0000111",
+    "sourness": "0000112",
+    "bitterness": "0000114",
+    "astringency": "0000141",
 }
-PROP_STATUS = {"none": TasteO["0000012"], "medium": TasteO["0000013"], "strong": TasteO["0000014"]}
+PROP_STATUS = {"none": "0000012", "medium": "0000013", "strong": "0000014"}
+CONFOUNDERS = {"current_smoker": "0000022", "recent_smell_loss": "0000049"}
 
 # Columns without which the sheet cannot be converted correctly. `consent` is
 # the critical one: if it is missing or misspelled, every row silently fails
@@ -73,32 +67,42 @@ def load_samples(path: pathlib.Path) -> dict:
                 continue
             if ":" not in curie:
                 raise SheetError(f"sample {sid}: foodon_id {curie!r} is not a CURIE")
-            prefix, local = curie.split(":", 1)
-            samples[sid] = (URIRef(HTO_NS + local) if prefix == "TASTEO" else OBO[f"{prefix}_{local}"], (row.get("label") or "").strip())
+            samples[sid] = (curie_to_iri(curie), (row.get("label") or "").strip())
     return samples
 
 
-def check_range(row: dict, col: str, lo: float, hi: float) -> float:
+def check_range(row: dict, col: str, lo: int, hi: int) -> Decimal:
     raw = (row.get(col) or "").strip()
     try:
-        val = float(raw)
-    except ValueError as exc:
+        val = Decimal(raw)
+    except InvalidOperation as exc:
         raise SheetError(f"row {row['participant_id']}/{row['sample_id']}: "
                          f"{col} is {raw!r}, expected a number") from exc
-    if not lo <= val <= hi:
+    if not val.is_finite() or not lo <= val <= hi:
         raise SheetError(f"row {row['participant_id']}/{row['sample_id']}: "
                          f"{col} is {val:g}, outside the permitted range {lo:g}-{hi:g}")
     return val
+
+
+def add_rating(graph: Graph, rating: URIRef, rating_class: URIRef, value: Decimal, scale: URIRef) -> None:
+    graph.add((rating, RDF.type, rating_class))
+    graph.add((rating, SULO.hasValue, Literal(value, datatype=XSD.decimal)))
+    graph.add((rating, SULO.refersTo, scale))
 
 
 def convert(csv_path: pathlib.Path, out_path: pathlib.Path, session_id: str,
             samples_path: pathlib.Path | None = None) -> int:
     samples = load_samples(samples_path or default_samples_path(csv_path))
     g = Graph()
-    g.bind("hto", OBO)
+    g.bind("tasteo", HTO_NS)
+    g.bind("obo", OBO)
     g.bind("ex", EX)
+    g.bind("sulo", SULO)
     session = EX[f"session/{session_id}"]
-    g.add((session, RDF.type, TasteO["0000017"]))
+    g.add((session, RDF.type, hto("0000017")))
+    intensity_scale = EX[f"scale/{session_id}/glms"]
+    hedonic_scale = EX[f"scale/{session_id}/hedonic"]
+    minute = EX["unit/minute"]
 
     written = 0
     with open(csv_path) as fh:
@@ -124,60 +128,103 @@ def convert(csv_path: pathlib.Path, out_path: pathlib.Path, session_id: str,
                 continue
             person = EX[f"participant/{session_id}/{pid}"]
             event = EX[f"event/{session_id}/{pid}/{sid}"]
+            reporting = EX[f"reporting/{session_id}/{pid}/{sid}"]
             sample = EX[f"sample/{session_id}/{sid}"]
+            experience = EX[f"experience/{session_id}/{pid}/{sid}"]
+            taster_role = EX[f"event/{session_id}/{pid}/{sid}/role/taster"]
+            stimulus_role = EX[f"event/{session_id}/{pid}/{sid}/role/stimulus"]
 
-            g.add((event, RDF.type, TasteO["0000001"]))
-            g.add((sample, RDF.type, TasteO["0000003"]))
+            g.add((event, RDF.type, hto("0000001")))
+            g.add((reporting, RDF.type, hto("0000042")))
+            g.add((sample, RDF.type, hto("0000003")))
+            g.add((person, RDF.type, SULO.SpatialObject))
+            g.add((experience, RDF.type, hto("0000040")))
+            g.add((intensity_scale, RDF.type, hto("0000300")))
+            g.add((hedonic_scale, RDF.type, hto("0000302")))
             food = samples.get(sid)
             if food is not None:
-                g.add((sample, TasteO["0000059"], food[0]))
+                g.add((sample, RDF.type, food[0]))
                 if food[1]:
                     g.add((sample, RDFS.label, Literal(food[1])))
-            g.add((event, TasteO["0000050"], person))
-            g.add((event, TasteO["0000051"], sample))
-            g.add((event, TasteO["0000056"], session))
-            g.add((event, TasteO["0000073"],
-                   Literal(int(check_range(row, "sample_order", 1, 99)), datatype=XSD.integer)))
-            g.add((event, TasteO["0000076"],
-                   Literal(check_range(row, "minutes_since_opening", 0, 10000), datatype=XSD.decimal)))
+            g.add((event, SULO.hasParticipant, taster_role))
+            g.add((event, SULO.hasParticipant, stimulus_role))
+            g.add((taster_role, RDF.type, hto("0000002")))
+            g.add((taster_role, SULO.isFeatureOf, person))
+            g.add((stimulus_role, RDF.type, hto("0000041")))
+            g.add((stimulus_role, SULO.isFeatureOf, sample))
+            g.add((session, SULO.hasDirectPart, event))
+            g.add((session, SULO.hasDirectPart, reporting))
+            g.add((event, SULO.precedes, reporting))
+            g.add((event, SULO.hasDirectPart, experience))
+
+            order = check_range(row, "sample_order", 1, 99)
+            if order != order.to_integral_value():
+                raise SheetError(f"row {pid}/{sid}: sample_order must be a whole number")
+            order_datum = EX[f"data/{session_id}/{pid}/{sid}/order"]
+            g.add((order_datum, RDF.type, hto("0000046")))
+            g.add((order_datum, SULO.refersTo, event))
+            g.add((order_datum, SULO.hasValue, Literal(int(order), datatype=XSD.positiveInteger)))
+
+            duration = EX[f"data/{session_id}/{pid}/{sid}/since-opening"]
+            g.add((duration, RDF.type, hto("0000047")))
+            g.add((duration, SULO.refersTo, event))
+            g.add((duration, SULO.hasValue, Literal(check_range(row, "minutes_since_opening", 0, 10000),
+                                                   datatype=XSD.decimal)))
+            g.add((duration, SULO.hasDirectPart, minute))
+            g.add((minute, RDF.type, OBO.UO_0000031))
+            g.add((minute, RDF.type, SULO.Unit))
 
             status = PROP_STATUS.get((row.get("prop_strip") or "").strip().lower())
             if status is not None:
-                g.add((person, TasteO["0000057"], status))
-            if (row.get("current_smoker") or "").strip().lower() == "yes":
-                g.add((person, RDF.type, TasteO["0000022"]))
-            if (row.get("recent_smell_loss") or "").strip().lower() == "yes":
-                g.add((person, RDF.type, TasteO["0000023"]))
+                status_record = EX[f"status/{session_id}/{pid}"]
+                value = Literal(str(hto(status)), datatype=XSD.anyURI)
+                previous = g.value(status_record, SULO.hasValue)
+                if previous is not None and previous != value:
+                    raise SheetError(f"row {pid}/{sid}: conflicting PROP status in this session")
+                g.add((status_record, RDF.type, hto("0000045")))
+                g.add((status_record, SULO.refersTo, person))
+                g.add((status_record, SULO.refersTo, session))
+                g.add((status_record, SULO.hasValue, value))
+            for col, confounder in CONFOUNDERS.items():
+                if (row.get(col) or "").strip().lower() == "yes":
+                    record = EX[f"confounder/{session_id}/{pid}/{confounder}"]
+                    g.add((record, RDF.type, hto(confounder)))
+                    g.add((record, SULO.refersTo, person))
+                    g.add((record, SULO.refersTo, session))
 
             for col, quality in QUALITY_COLUMNS.items():
                 value = check_range(row, col, 0, 100)
                 assertion = EX[f"assertion/{session_id}/{pid}/{sid}/{col}"]
                 rating = EX[f"rating/{session_id}/{pid}/{sid}/{col}"]
-                g.add((assertion, RDF.type, TasteO["0000005"]))
-                g.add((assertion, TasteO["0000052"], quality))
-                g.add((assertion, TasteO["0000053"], rating))
-                g.add((rating, RDF.type, TasteO["0000006"]))
-                g.add((rating, TasteO["0000070"], Literal(value, datatype=XSD.decimal)))
-                g.add((rating, TasteO["0000054"], TasteO["0000300"]))
-                g.add((event, TasteO["0000063"], assertion))
+                g.add((assertion, RDF.type, hto("0000005")))
+                g.add((assertion, SULO.refersTo, experience))
+                g.add((assertion, SULO.refersTo, hto(quality)))
+                g.add((assertion, SULO.hasDirectPart, rating))
+                add_rating(g, rating, hto("0000006"), value, intensity_scale)
+                g.add((reporting, SULO.hasParticipant, assertion))
                 written += 1
 
-            # Aftertaste is collected as a yes/no presence, not a magnitude,
-            # so it gets a percept assertion with no intensity rating hung off
-            # it. Emitting it with a rating would invent a number nobody gave.
-            if (row.get("aftertaste_present") or "").strip().lower() == "yes":
+            aftertaste = (row.get("aftertaste_present") or "").strip().lower()
+            if aftertaste in ("yes", "no"):
                 assertion = EX[f"assertion/{session_id}/{pid}/{sid}/aftertaste"]
-                g.add((assertion, RDF.type, TasteO["0000005"]))
-                g.add((assertion, TasteO["0000052"], TasteO["0000152"]))
-                g.add((event, TasteO["0000063"], assertion))
+                presence = EX[f"data/{session_id}/{pid}/{sid}/aftertaste"]
+                g.add((assertion, RDF.type, hto("0000005")))
+                g.add((assertion, SULO.refersTo, experience))
+                g.add((assertion, SULO.refersTo, hto("0000213")))
+                g.add((assertion, SULO.refersTo, hto("0000152")))
+                g.add((assertion, SULO.hasDirectPart, presence))
+                g.add((presence, RDF.type, hto("0000048")))
+                g.add((presence, SULO.hasValue, Literal(aftertaste == "yes")))
+                g.add((reporting, SULO.hasParticipant, assertion))
                 written += 1
 
             liking = EX[f"liking/{session_id}/{pid}/{sid}"]
-            g.add((liking, RDF.type, TasteO["0000007"]))
-            g.add((liking, TasteO["0000070"],
-                   Literal(check_range(row, "liking", 1, 9), datatype=XSD.decimal)))
-            g.add((liking, TasteO["0000054"], TasteO["0000302"]))
-            g.add((event, TasteO["0000055"], liking))
+            liking_report = EX[f"assertion/{session_id}/{pid}/{sid}/liking"]
+            g.add((liking_report, RDF.type, hto("0000043")))
+            g.add((liking_report, SULO.refersTo, event))
+            g.add((liking_report, SULO.hasDirectPart, liking))
+            g.add((reporting, SULO.hasParticipant, liking_report))
+            add_rating(g, liking, hto("0000007"), check_range(row, "liking", 1, 9), hedonic_scale)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     g.serialize(destination=out_path, format="turtle")

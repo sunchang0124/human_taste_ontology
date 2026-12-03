@@ -1,0 +1,12 @@
+PREFIX tasteo: <https://w3id.org/tasteo/TASTEO_>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Derive one descriptor individual for each active local lexicon class below
+# the root. The class and individual use the same IRI under OWL 2 punning.
+CONSTRUCT { ?quality a owl:NamedIndividual, tasteo:0000044 . }
+WHERE {
+  ?quality a owl:Class ; rdfs:subClassOf+ tasteo:0000100 .
+  FILTER(STRSTARTS(STR(?quality), STR(tasteo:)))
+  FILTER NOT EXISTS { ?quality owl:deprecated true }
+}

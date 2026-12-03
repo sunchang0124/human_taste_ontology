@@ -31,8 +31,6 @@ classDiagram
     class EvidenceType["TASTEO:0000240 evidence type"]
     class ECO["ECO evidence (imported)"]
     class Source["PMID / DOI IRI"]
-    class PerceptAssertion["TASTEO:0000005 taste percept assertion"]
-    class TastingEvent["TASTEO:0000001 tasting event"]
 
     HGNC_gene --|> TasteReceptorGene : subClassOf
     Quality --> TasteReceptorGene : detected by receptor (cited axiom)
@@ -73,8 +71,6 @@ classDiagram
     TasteClaim --> EvidenceType : has evidence type
     EvidenceType ..> ECO : skos mapping
     TasteClaim ..> Source : prov:wasDerivedFrom
-    TastingEvent --> PerceptAssertion : has output assertion
-    PerceptAssertion --> Quality : asserts quality
 ```
 
 The chain the paper argues for runs right to left along the top: a food
@@ -97,3 +93,53 @@ A study group that a paper defines by a TAS2R38 diplotype points at that
 diplotype with `has diplotype`, which is how `queries/cq21.rq` gets from a
 TAS2R38 agonist in the Tastant KG to the ratings published for PAV/PAV,
 PAV/AVI and AVI/AVI groups.
+
+## Upper ontology
+
+The OWL build incorporates a [checksummed copy of SULO 0.2.14](../src/imports/sulo-0.2.14.ttl),
+licensed CC0. HermiT classifies the combined ontology offline. Active TasteO
+classes reach `sulo:Object` or `sulo:Process`.
+
+A taste stimulus is a spatial object and a tasting and its oral sensory
+episode are processes. A perceptual taste quality is a feature of that
+sensory episode. A report of zero intensity can name the corresponding descriptor
+individual. Reference elicitor annotations support retrieval
+of candidate tastants for an assay. The evidence-bearing claims model
+observations about specific substances and preparations.
+
+## One tasting
+
+```mermaid
+flowchart TD
+    session["Tasting session"] -->|hasDirectPart| tasting["Tasting event"]
+    session -->|hasDirectPart| reporting["Taste reporting event"]
+    tasting -->|precedes| reporting
+    tasting -->|hasDirectPart| episode["Oral sensory experience"]
+    reporting -->|hasParticipant| percept["Taste percept assertion"]
+    reporting -->|hasParticipant| liking["Liking report"]
+    percept -->|refersTo| episode
+    percept -->|refersTo| descriptor["Taste descriptor"]
+    percept -->|hasDirectPart| intensity["Intensity rating"]
+    liking -->|refersTo| tasting
+    liking -->|hasDirectPart| hedonic["Hedonic rating"]
+```
+
+SULO's PRO property chain infers participation by the person and the sample
+from their roles. Each role is a participant in the tasting event and points
+to its bearer through `sulo:isFeatureOf`. Each scalar rating `sulo:refersTo`
+its scale and carries one literal through `sulo:hasValue`. The FoodOn class
+from the manifest types the sample. A reported PROP status is a datum about
+the taster in the session. Explicit yes and no answers about aftertaste are
+boolean values in a finish-phase report. A blank answer yields no report.
+
+Every active local subclass of the perceptual taste quality root is generated
+as a descriptor individual with the same IRI. OWL 2 punning keeps the quality
+class and its descriptor individual semantically independent. A report can
+refer to the Bitterness descriptor and carry a zero score without entailing
+that the episode had a bitterness quality. The OBO export keeps the quality
+term. OBO Graphs JSON records the descriptor type edge on the class node.
+
+SHACL enforces one reporting event per tasting in the exported sheet graph.
+The tasting queries read both the canonical SULO paths and earlier paths.
+`make release-check` checks the current tasting data together with `tasteo.owl`
+under OWL 2 DL. The claim graphs are validated as RDF.

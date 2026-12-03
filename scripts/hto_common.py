@@ -9,6 +9,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OBO = Namespace("http://purl.obolibrary.org/obo/")
 HTO_NS = "https://w3id.org/tasteo/TASTEO_"
 EX = Namespace("https://w3id.org/tasteo/data/")
+SULO = Namespace("https://w3id.org/sulo/")
 PROV = Namespace("http://www.w3.org/ns/prov#")
 DCTERMS = Namespace("http://purl.org/dc/terms/")
 IDENTIFIERS = "https://identifiers.org/"

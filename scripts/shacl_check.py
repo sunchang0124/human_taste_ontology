@@ -2,8 +2,8 @@
 """Validate every instance graph against shapes/claims.shacl.ttl.
 
 Shapes target TasteO classes. Instance data is typed with the most specific class
-(a rule class, TASTEO:0000434, ...), so before validating we add the superclasses
-up to TASTEO:0000440 from tasteo.owl (D-K7) instead of running a reasoner. Exit 1 on
+(a rule class, TASTEO:0000434, ...), so before validating we add its TasteO
+superclasses from tasteo.owl instead of running a reasoner. Exit 1 on
 any violation; the report names the focus node, path and message."""
 from __future__ import annotations
 import argparse, pathlib, sys
@@ -37,11 +37,11 @@ def add_superclass_types(data: rdflib.Graph, ontology: rdflib.Graph) -> int:
         if not isinstance(cls, rdflib.URIRef):
             continue
         anc = ancestors(cls)
-        if ROOT_CLASS in anc or cls == ROOT_CLASS:
-            for x in list(data.subjects(RDF.type, cls)):
-                for p in anc:
-                    if str(p).startswith(str(TasteO)):
-                        data.add((x, RDF.type, p))
+        for x in list(data.subjects(RDF.type, cls)):
+            for p in anc:
+                if str(p).startswith(str(TasteO)):
+                    data.add((x, RDF.type, p))
+            if ROOT_CLASS in anc or cls == ROOT_CLASS:
                 typed.add(x)
     return len(typed)
 
@@ -53,6 +53,15 @@ def check(graphs: list[pathlib.Path], ontology: pathlib.Path, shapes: pathlib.Pa
         data.parse(g, format="turtle")
     typed = add_superclass_types(data, onto)
     shacl = rdflib.Graph(); shacl.parse(shapes, format="turtle")
+    # Include the named taxonomy for class-aware shapes and descriptor lookup.
+    for sub, parent in onto.subject_objects(RDFS.subClassOf):
+        if isinstance(sub, rdflib.URIRef) and isinstance(parent, rdflib.URIRef):
+            data.add((sub, RDFS.subClassOf, parent))
+    # Descriptor typing is declared in the ontology and consumed by the report
+    # shapes. Copy just these declarations rather than the whole ontology.
+    descriptor_class = TasteO["0000044"]
+    for descriptor in onto.subjects(RDF.type, descriptor_class):
+        data.add((descriptor, RDF.type, descriptor_class))
     conforms, report_graph, _ = validate(data, shacl_graph=shacl, inference="none", abort_on_first=False, meta_shacl=False)
     lines = []
     for r in report_graph.subjects(RDF.type, SH.ValidationResult):

@@ -72,3 +72,4 @@ TASTEO:0000626	mixture condition	owl:DataProperty	TASTEO:0000438	xsd:string	The 
 TASTEO:0000627	claim taster status	owl:ObjectProperty	TASTEO:0000439		Relates a taster status distribution claim to the taster status whose frequency it states.	TASTEO:0000000	
 TASTEO:0000628	threshold kind	owl:DataProperty	TASTEO:0000437	xsd:string	Whether a group threshold claim concerns a detection threshold, a recognition threshold, or a threshold the source does not specify.	TASTEO:0000000	
 TASTEO:0000629	supports rule	owl:ObjectProperty	TASTEO:0000438		Relates a group intensity claim about a target rated in a mixture to the taste interaction rule the result bears on.	TASTEO:0000000	
+TASTEO:0000078	reference elicitor	owl:AnnotationProperty			Names a chemical class used as a reference stimulus for a sensory quality.	TASTEO:0000000	

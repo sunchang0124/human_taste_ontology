@@ -1,12 +1,12 @@
 ID	LABEL	TYPE	SC %	group defined by status	group defined by diplotype	level rank	definition	definition source	deprecated	term replaced by
-ID	LABEL	TYPE	SC %	AI TASTEO:0000096	I TASTEO:0000097	AT TASTEO:0000092^^xsd:integer	A IAO:0000115	A IAO:0000119	AT owl:deprecated^^xsd:boolean	AI IAO:0100001
-TASTEO:0000200	taste intensity level	owl:Class	IAO:0000030				An ordinal degree at which a perceptual taste quality is reported to be present in a kind of food or drink.	TASTEO:0000000		
-TASTEO:0000210	tasting phase	owl:Class	IAO:0000030				A stage of a single tasting, from the first contact of the sample with the tongue to the sensation remaining after swallowing.	TASTEO:0000000		
-TASTEO:0000220	taster group	owl:Class	OBI:0000181				A group of human tasters sharing a characteristic relevant to how they perceive taste.	TASTEO:0000000		
+ID	LABEL	TYPE	SC % SPLIT=|	AI TASTEO:0000096	I TASTEO:0000097	AT TASTEO:0000092^^xsd:integer	A IAO:0000115	A IAO:0000119	AT owl:deprecated^^xsd:boolean	AI IAO:0100001
+TASTEO:0000200	taste intensity level	owl:Class	IAO:0000030|SULO:InformationObject				An ordinal degree at which a perceptual taste quality is reported to be present in a kind of food or drink.	TASTEO:0000000		
+TASTEO:0000210	tasting phase	owl:Class	IAO:0000030|SULO:InformationObject				A stage of a single tasting, from the first contact of the sample with the tongue to the sensation remaining after swallowing.	TASTEO:0000000		
+TASTEO:0000220	taster group	owl:Class	OBI:0000181|SULO:Object				A group of human tasters sharing a characteristic relevant to how they perceive taste.	TASTEO:0000000		
 TASTEO:0000222	genotype-defined taster group	owl:Class	TASTEO:0000220				A taster group whose membership is defined by a genotype at a taste receptor locus.	TASTEO:0000000		
 TASTEO:0000223	phenotype-defined taster group	owl:Class	TASTEO:0000220				A taster group whose membership is defined by a measured taste phenotype rather than by genotype.	TASTEO:0000000		
 TASTEO:0000230	obsolete taste interaction effect	owl:Class					OBSOLETE. Replaced by the classes TASTEO:0000420 suppression interaction and TASTEO:0000421 enhancement interaction.	TASTEO:0000000	true	
-TASTEO:0000240	evidence type	owl:Class	IAO:0000030				The kind of evidence on which a taste profile entry's claim rests.	TASTEO:0000000		
+TASTEO:0000240	evidence type	owl:Class	IAO:0000030|SULO:InformationObject				The kind of evidence on which a taste profile entry's claim rests.	TASTEO:0000000		
 TASTEO:0000400	taste profile entry	owl:Class	TASTEO:0000440				One line of the taste profile of a kind of food or drink: a single quality, at a single ordinal level, at a single phase of the tasting, holding for a single group of tasters, from a single source.	TASTEO:0000000		
 TASTEO:0000410	taste interaction observation	owl:Class	TASTEO:0000440				An observation, from a cited study using named chemical stimuli, that the presence of one perceptual taste quality altered the perceived intensity of another. Each rule (e.g. sweetness suppresses bitterness) is a subclass naming its agent and target; its instances are the individual observations. Labelled 'taste interaction' in v1.	TASTEO:0000000		
 TASTEO:0000201	absent	TASTEO:0000200				0	The intensity level at which a quality is reported not to be perceptible at all.	TASTEO:0000000		
@@ -33,7 +33,7 @@ TASTEO:0000228	PROP medium-taster group	TASTEO:0000223		TASTEO:0000013			The phe
 TASTEO:0000229	PROP super-taster group	TASTEO:0000223		TASTEO:0000014			The phenotype-defined taster group whose members report intense bitterness from a propylthiouracil filter-paper strip.	TASTEO:0000000		
 TASTEO:0000420	suppression interaction	owl:Class	TASTEO:0000410				A taste interaction in which the presence of the agent quality lowers the perceived intensity of the target quality.	TASTEO:0000000		
 TASTEO:0000421	enhancement interaction	owl:Class	TASTEO:0000410				A taste interaction in which the presence of the agent quality raises the perceived intensity of the target quality.	TASTEO:0000000		
-TASTEO:0000440	taste claim	owl:Class	IAO:0000030				An information content entity asserting something about taste — a food's profile, a compound's taste, or a food's composition — that carries its own evidence type and source.	TASTEO:0000000		
+TASTEO:0000440	taste claim	owl:Class	IAO:0000030|SULO:InformationObject				An information content entity asserting something about taste — a food's profile, a compound's taste, or a food's composition — that carries its own evidence type and source.	TASTEO:0000000		
 TASTEO:0000430	tastant taste claim	owl:Class	TASTEO:0000440				A taste claim that a chemical entity elicits a perceptual taste quality, optionally at a stated concentration and for a stated taster group.	TASTEO:0000000		
 TASTEO:0000431	food composition claim	owl:Class	TASTEO:0000440				A taste claim that a kind of food or drink contains a chemical entity capable of eliciting a taste quality.	TASTEO:0000000		
 TASTEO:0000245	database record	TASTEO:0000240					Evidence consisting of a record in a curated third-party database, re-stated by TasteO without re-reading the primary source the database cites.	TASTEO:0000000		
@@ -45,4 +45,4 @@ TASTEO:0000436	group result claim	owl:Class	TASTEO:0000440				A taste claim that
 TASTEO:0000437	group threshold claim	owl:Class	TASTEO:0000436				A group result claim stating a summary of the taste thresholds measured for a chemical entity in a group of tasters.	TASTEO:0000000		
 TASTEO:0000438	group intensity claim	owl:Class	TASTEO:0000436				A group result claim stating a summary of the intensity ratings a group of tasters gave to a perceptual taste quality of a chemical stimulus, alone or in a mixture with a named agent.	TASTEO:0000000		
 TASTEO:0000439	taster status distribution claim	owl:Class	TASTEO:0000436				A group result claim stating how many, or what share, of a group of tasters were assigned a given taster status.	TASTEO:0000000		
-TASTEO:0000441	published study report	owl:Class	IAO:0000030				An information content entity that reports the methods and results of a study of human taste perception, identified by its publication; group result claims are read from it.	TASTEO:0000000		
+TASTEO:0000441	published study report	owl:Class	IAO:0000030|SULO:InformationObject				An information content entity that reports the methods and results of a study of human taste perception, identified by its publication; group result claims are read from it.	TASTEO:0000000		

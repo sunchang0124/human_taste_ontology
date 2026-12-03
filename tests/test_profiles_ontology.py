@@ -163,25 +163,16 @@ ELICITATION = {
 }
 
 
-def test_qualities_are_linked_to_the_tastants_that_elicit_them():
-    """Each link is an existential restriction, not an annotation: cq13 walks it
-    to find foods containing a tastant whose quality nobody has annotated. Every
-    CHEBI term listed for a quality must have its own restriction - a quality
-    with two elicitors (thiourea bitterness) is missing the point if only one
-    of them made it into the built ontology."""
+def test_qualities_identify_reference_stimuli():
+    """CQ13 uses reference stimuli to suggest candidate tasting observations."""
     g = graph()
-    elicited_by = term("0000085")
+    property_iri = term("0000078")
+    assert (property_iri, RDF.type, OWL.AnnotationProperty) in g
     for quality, chebis in ELICITATION.items():
-        found = set()
-        for restriction in g.objects(term(quality), RDFS.subClassOf):
-            if (restriction, OWL.onProperty, elicited_by) not in g:
-                continue
-            for value in g.objects(restriction, OWL.someValuesFrom):
-                local = str(value).replace("http://purl.obolibrary.org/obo/", "")
-                if local in chebis:
-                    found.add(local)
-        missing = chebis - found
-        assert not missing, f"TASTEO:{quality} is not linked to {sorted(missing)}"
+        expected = {rdflib.URIRef("http://purl.obolibrary.org/obo/" + chebi) for chebi in chebis}
+        assert set(g.objects(term(quality), property_iri)) == expected
+        assert not any((restriction, OWL.onProperty, term("0000085")) in g
+                       for restriction in g.objects(term(quality), RDFS.subClassOf))
 
 
 def test_the_two_precoordinated_temporal_terms_name_their_preferred_form():

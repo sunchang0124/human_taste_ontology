@@ -1,8 +1,8 @@
 key	value	source_file	pattern
-classes	113	docs/qa/metrics.md	\| +TasteO classes \(active\) \| (\d+)
+classes	123	docs/qa/metrics.md	\| +TasteO classes \(active\) \| (\d+)
 object-properties	44	docs/qa/metrics.md	\| +object properties \| (\d+)
 data-properties	24	docs/qa/metrics.md	\| +data properties \| (\d+)
-individuals	31	docs/qa/metrics.md	\| +named individuals \| (\d+)
+individuals	67	docs/qa/metrics.md	\| +named individuals \| (\d+)
 rule-classes	12	docs/qa/metrics.md	\| +interaction rule classes \| (\d+)
 receptor-genes	39	docs/qa/metrics.md	\| +receptor genes imported \| (\d+)
 compounds	4699	docs/qa/metrics.md	\| +compounds \(distinct nodes\) \| (\d+)
@@ -28,8 +28,8 @@ countries	13	docs/qa/metrics.md	\| +countries \| (\d+)
 tas2r38-claims	15	docs/qa/metrics.md	\| +TAS2R38 \| (\d+)
 tas2r14-claims	214	docs/qa/metrics.md	\| +TAS2R14 \| (\d+)
 tas2r8-claims	378	docs/qa/metrics.md	\| +TAS2R8 \| (\d+)
-logical-axioms	428	docs/qa/reasoning.md	\((\d+) logical axioms\)
-reason-median	1.01	docs/qa/reasoning.md	^\| (\d+\.\d+) \| \d+\.\d+ \| \d+\.\d+ \|
+logical-axioms	579	docs/qa/reasoning.md	\((\d+) logical axioms\)
+reason-median	1.61	docs/qa/reasoning.md	^\| (\d+\.\d+) \| \d+\.\d+ \| \d+\.\d+ \|
 foops-before	37%	docs/qa/foops.md	\| first \| [\d-]+ \| [^|]+\| (\d+%)
 foops-after	80%	docs/qa/foops.md	\| after metadata \| [\d-]+ \| [^|]+\| (\d+%)
 cov-papers	30	docs/evaluation/coverage.md	^(\d+) papers, \d+ descriptor rows
@@ -48,7 +48,7 @@ cov-label	49	docs/evaluation/coverage.md	(\d+) of the \d+ exact matches hold on 
 cov-label-share	26.6%	docs/evaluation/coverage.md	labels alone \(([\d.]+%) of in-scope rows\)
 quality-classes	36	docs/evaluation/comparison.md	(\d+) classes under perceptual taste quality
 receptor-claims	931	docs/evaluation/comparison.md	(\d+) receptor claims in the tastant graph
-percept-assertions	70	docs/evaluation/comparison.md	(\d+) taste percept assertions
+percept-assertions	75	docs/evaluation/comparison.md	(\d+) taste percept assertions
 claims-total	5765	docs/evaluation/comparison.md	\d+ of (\d+) claims carry
 competency-questions	24	glob:queries/cq*.rq	count
 cq21-rows	19	docs/evaluation/cq21.md	^(\d+) rows: group results

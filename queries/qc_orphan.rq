@@ -1,16 +1,14 @@
 PREFIX tasteo:  <https://w3id.org/tasteo/TASTEO_>
-PREFIX obo:  <http://purl.obolibrary.org/obo/>
+PREFIX sulo: <https://w3id.org/sulo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 
-# Every TasteO class must reach one of the imported parents TasteO builds on, or one
-# of the three deliberate TasteO roots. Reachability, not merely 'has a parent'.
+# Every active TasteO class must reach one of SULO's two upper classes.
 SELECT ?term WHERE {
   ?term a owl:Class . FILTER(STRSTARTS(STR(?term), "https://w3id.org/tasteo/TASTEO_"))
   FILTER NOT EXISTS { ?term owl:deprecated true }
   FILTER NOT EXISTS {
     ?term rdfs:subClassOf* ?root .
-    FILTER(?root IN (obo:PATO_0001241, obo:IAO_0000030, obo:IAO_0000032, obo:OBI_0000070,
-                     obo:OBA_VT0001986, obo:OBI_0000181, obo:SO_0000704, tasteo:0000002, tasteo:0000003, tasteo:0000018))
+    FILTER(?root IN (sulo:Object, sulo:Process))
   }
 }
