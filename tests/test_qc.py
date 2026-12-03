@@ -1,15 +1,33 @@
-import pathlib, subprocess, sys, rdflib
-from rdflib.namespace import OWL, RDF
+import json, pathlib, subprocess, sys, rdflib
+from rdflib.namespace import OWL, RDF, RDFS
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TasteO = "https://w3id.org/tasteo/TASTEO_"
 
-def test_no_class_individual_punning():
-    """Review focus 5. No IRI in the release is both a class and an individual."""
+def test_class_individual_punning_is_limited_to_generated_descriptors():
     g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl", format="xml")
     classes = set(g.subjects(RDF.type, OWL.Class))
     individuals = set(g.subjects(RDF.type, OWL.NamedIndividual))
-    both = {str(x) for x in classes & individuals if isinstance(x, rdflib.URIRef)}
-    assert not both, f"punned: {sorted(both)}"
+    root = rdflib.URIRef(TasteO + "0000100")
+    lexicon = {x for x in g.transitive_subjects(RDFS.subClassOf, root)
+               if str(x).startswith(TasteO) and x != root and x in classes
+               and (x, OWL.deprecated, rdflib.Literal(True)) not in g}
+    descriptors = set(g.subjects(RDF.type, rdflib.URIRef(TasteO + "0000044")))
+    assert lexicon and lexicon == descriptors == classes & individuals
+
+
+def test_descriptor_exports_retain_the_documented_representations():
+    graph, = json.loads((ROOT / "tasteo.json").read_text())["graphs"]
+    descriptor_type = TasteO + "0000044"
+    descriptors = {edge["sub"] for edge in graph["edges"]
+                   if edge["pred"] == "type" and edge["obj"] == descriptor_type}
+    owl = rdflib.Graph().parse(ROOT / "tasteo.owl", format="xml")
+    expected = {str(term) for term in owl.subjects(RDF.type, rdflib.URIRef(descriptor_type))}
+    assert descriptors and descriptors == expected
+    assert descriptors <= {node["id"] for node in graph["nodes"] if node.get("type") == "CLASS"}
+    obo = (ROOT / "tasteo.obo").read_text()
+    assert "[Term]\nid: TASTEO:0000114\n" in obo
+    assert "[Instance]\nid: TASTEO:0000114\n" not in obo
+    assert "Taste descriptors are released as quality terms here" in obo
 
 def test_qc_queries_are_empty_and_metrics_match_the_build(tmp_path):
     r = subprocess.run([sys.executable, "scripts/validate.py"], cwd=ROOT, capture_output=True, text=True)

@@ -59,4 +59,7 @@ def test_every_new_term_has_label_definition_and_source(g):
 
 
 def test_published_study_report_is_an_information_entity_not_an_assay(g):
-    assert set(g.objects(T("0000441"), RDFS.subClassOf)) == {rdflib.URIRef(OBO + "IAO_0000030")}
+    assert set(g.objects(T("0000441"), RDFS.subClassOf)) == {
+        rdflib.URIRef(OBO + "IAO_0000030"),
+        rdflib.URIRef("https://w3id.org/sulo/InformationObject"),
+    }

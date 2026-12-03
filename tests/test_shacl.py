@@ -74,3 +74,38 @@ def test_threshold_claim_needs_kind_compound_and_quality(tmp_path):
 def test_distribution_claim_needs_a_status(tmp_path):
     r = run(tmp_path, GROUP.replace('tasteo:0000627 tasteo:0000012 ;', ''))
     assert r.returncode == 1 and "0000627" in r.stdout
+
+
+def test_tasting_report_cannot_describe_another_events_experience(tmp_path):
+    graph = rdflib.Graph().parse(ROOT / "data/rdf/example.ttl")
+    hto = rdflib.Namespace(TasteO)
+    sulo = rdflib.Namespace("https://w3id.org/sulo/")
+    experiences = sorted(graph.subjects(rdflib.RDF.type, hto["0000040"]))
+    report = next(graph.subjects(sulo.refersTo, experiences[0]))
+    graph.remove((report, sulo.refersTo, experiences[0]))
+    graph.add((report, sulo.refersTo, experiences[1]))
+    result = run(tmp_path, graph.serialize(format="turtle"))
+    assert result.returncode == 1
+    assert "must describe the experience of the tasting event that preceded reporting" in result.stdout
+
+
+def test_unknown_taste_descriptor_is_rejected(tmp_path):
+    graph = rdflib.Graph().parse(ROOT / "data/rdf/example.ttl")
+    hto = rdflib.Namespace(TasteO)
+    sulo = rdflib.Namespace("https://w3id.org/sulo/")
+    report = next(graph.subjects(sulo.refersTo, hto["0000114"]))
+    graph.remove((report, sulo.refersTo, hto["0000114"]))
+    graph.add((report, sulo.refersTo, hto["0000199"]))
+    result = run(tmp_path, graph.serialize(format="turtle"))
+    assert result.returncode == 1
+    assert "must refer to one declared taste descriptor" in result.stdout
+
+
+def test_tasting_event_requires_exactly_one_reporting_event(tmp_path):
+    graph = rdflib.Graph().parse(ROOT / "data/rdf/example.ttl")
+    sulo = rdflib.Namespace("https://w3id.org/sulo/")
+    (first, _), (_, other), *_ = sorted(graph.subject_objects(sulo.precedes))
+    graph.add((first, sulo.precedes, other))
+    result = run(tmp_path, graph.serialize(format="turtle"))
+    assert result.returncode == 1
+    assert "must precede exactly one taste reporting event" in result.stdout

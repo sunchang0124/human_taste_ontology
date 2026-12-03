@@ -14,10 +14,10 @@ def test_all_mapping_files_have_sssom_columns():
         for col in REQUIRED:
             assert col in header, f"{f.name} lacks {col}"
 
-def test_bitterness_maps_to_pato_bitter():
+def test_perceived_bitterness_is_related_to_material_pato_bitter():
     hits = [r for r in rows("tasteo-pato.sssom.tsv")
             if r["subject_id"] == "TASTEO:0000114" and r["object_id"] == "PATO:0002474"]
-    assert hits and hits[0]["predicate_id"] == "skos:exactMatch"
+    assert hits and hits[0]["predicate_id"] == "skos:relatedMatch"
 
 def test_gap_report_lists_the_four_missing_basic_tastes(tmp_path):
     out = tmp_path / "pato-gap-report.md"
