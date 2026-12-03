@@ -47,8 +47,9 @@ def main(out: pathlib.Path = OUT) -> int:
         "",
         f"**{len(absent)} of {len(rows)} TasteO quality terms have no PATO equivalent.**",
         "",
-        "The four basic tastes among them (sweetness, sourness, saltiness, umami) are",
-        "submitted to PATO as new-term requests; see `docs/term-requests/`.",
+        "TasteO's bitterness is a quality of an oral sensory experience. PATO's bitter",
+        "quality has a material bearer, so the two have a related match. See the draft",
+        "upstream term requests in `docs/term-requests/`.",
     ]
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(lines) + "\n")
