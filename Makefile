@@ -1,13 +1,14 @@
 JAVA ?= java
 PYTHON ?= python3
 ROBOT = $(JAVA) -jar bin/robot.jar
-# Release version: the date in the version IRI. Fixed per release so a rebuild
-# on another day yields the same ontology.
+# Fixed release version so an offline rebuild keeps the same ontology IRI.
 VERSION ?= 2.0.0
-PREFIX = --prefix "TASTEO: https://w3id.org/tasteo/TASTEO_" --prefix "HGNC: https://identifiers.org/hgnc/"
+PREFIX = --prefix "TASTEO: https://w3id.org/tasteo/TASTEO_" --prefix "HGNC: https://identifiers.org/hgnc/" \
+         --prefix "SULO: https://w3id.org/sulo/"
 TEMPLATES = $(wildcard src/templates/*.tsv)
+SULO_SOURCE = src/imports/sulo-0.2.14.ttl
 
-.PHONY: all build reason report test clean imports interactions-doc verify-citations verify-published profiles metrics kg docs-site qa-external coverage
+.PHONY: all build reason report test release-check clean imports interactions-doc verify-citations verify-published profiles metrics kg docs-site qa-external coverage
 
 all: build
 
@@ -29,6 +30,9 @@ tmp/%.owl: src/templates/%.tsv | tmp
 tmp/qualities.owl: src/templates/qualities.tsv tmp/properties.owl | tmp
 	$(ROBOT) template --input tmp/properties.owl --template $< $(PREFIX) --output $@
 
+tmp/taste-descriptors.ttl: tmp/qualities.owl src/taste-descriptors.rq
+	$(ROBOT) query --input $< --query src/taste-descriptors.rq $@
+
 # profiles.tsv (I TASTEO:0000096 / I TASTEO:0000097, AT TASTEO:0000092) and
 # interactions.tsv (I TASTEO:0000087 - I TASTEO:0000090) assert properties on named
 # individuals, and both rules used to claim that templating them in isolation
@@ -38,7 +42,7 @@ tmp/qualities.owl: src/templates/qualities.tsv tmp/properties.owl | tmp
 # from the `I ` and `A ` column prefixes and needs no external declaration.
 # The qualities.tsv rule above is the real case precisely because its
 # `SC TASTEO:0000061 some %` column carries no such prefix: built without --input
-# it emits TASTEO:0000061 and TASTEO:0000085 as owl:DatatypeProperty.
+# it can emit TASTEO:0000061 as owl:DatatypeProperty.
 #
 # The --input is kept on both rules as a guard against a future column that
 # would need the typing, not because either template needs it today. A build
@@ -61,15 +65,23 @@ tmp/interactions.owl: src/templates/interactions.tsv tmp/properties.owl | tmp
 
 MODULES = $(patsubst src/templates/%.tsv,tmp/%.owl,$(TEMPLATES))
 
-build: $(MODULES) | tmp
+# Bundle the pinned SULO axioms so the release can be reasoned over offline.
+# Strip the dependency's ontology-level metadata before merging into TasteO.
+tmp/sulo.owl: $(SULO_SOURCE) $(SULO_SOURCE).sha256 | tmp
+	shasum -a 256 -c $(SULO_SOURCE).sha256
+	$(ROBOT) annotate --input $< --remove-annotations --output $@
+
+build: $(MODULES) tmp/sulo.owl tmp/taste-descriptors.ttl | tmp
 	$(ROBOT) merge --input src/metadata.ttl \
 	    $(foreach m,$(MODULES),--input $(m)) \
 	    $(if $(wildcard src/imports/hto_imports.ttl),--input src/imports/hto_imports.ttl,) \
-	  reason --reasoner ELK --equivalent-classes-allowed none \
+	    --input tmp/sulo.owl --input src/sulo-relations.ttl --input tmp/taste-descriptors.ttl \
+	  reason --reasoner HermiT --equivalent-classes-allowed none \
 	  annotate --ontology-iri "https://w3id.org/tasteo/" \
 	           --version-iri "https://w3id.org/tasteo/$(VERSION)" \
 	  --output tasteo.owl
-	$(ROBOT) convert --input tasteo.owl --format obo --output tasteo.obo
+	$(ROBOT) query --input tasteo.owl --update src/obo-export.ru --output tmp/obo-export.owl
+	$(ROBOT) convert --input tmp/obo-export.owl --format obo --output tasteo.obo
 	$(PYTHON) scripts/obo_idspace.py tasteo.obo
 	$(ROBOT) convert --input tasteo.owl --format json --output tasteo.json
 
@@ -91,6 +103,15 @@ metrics: validate kg
 
 test: report validate metrics
 	$(PYTHON) -m pytest tests/ -q
+
+# The claim KGs use an RDF/SPARQL contract. The formal OWL checks cover
+# tasteo.owl and the rebuilt tasting example, which uses declared TasteO properties.
+release-check: test
+	$(ROBOT) validate-profile --input tasteo.owl --profile DL --output tmp/release-dl.txt
+	$(ROBOT) reason --input tasteo.owl --reasoner HermiT --equivalent-classes-allowed none --output tmp/release-reasoned.owl
+	$(PYTHON) scripts/qa/check_release.py --output tmp/release-with-tasting.owl
+	$(ROBOT) validate-profile --input tmp/release-with-tasting.owl --profile DL --output tmp/release-with-tasting-dl.txt
+	$(ROBOT) reason --input tmp/release-with-tasting.owl --reasoner HermiT --equivalent-classes-allowed none --output tmp/release-with-tasting-reasoned.owl
 
 clean:
 	rm -rf tmp tasteo.owl tasteo.obo tasteo.json

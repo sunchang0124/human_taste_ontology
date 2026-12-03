@@ -42,6 +42,9 @@
         "pred" : "http://purl.org/dc/terms/source",
         "val" : "https://github.com/sunchang0124/human_taste_ontology"
       }, {
+        "pred" : "http://purl.org/dc/terms/source",
+        "val" : "https://w3id.org/sulo/"
+      }, {
         "pred" : "http://purl.org/dc/terms/title",
         "val" : "Human Taste Ontology"
       }, {
@@ -665,6 +668,10 @@
         }
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/UO_0000031",
+      "lbl" : "minute",
+      "type" : "CLASS"
+    }, {
       "id" : "http://purl.obolibrary.org/obo/UO_0000063",
       "lbl" : "millimolar",
       "type" : "CLASS",
@@ -1034,12 +1041,159 @@
         }
       }
     }, {
+      "id" : "https://w3id.org/sulo/Capability",
+      "lbl" : "capability",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "A capability is a feature that describes what an entity is able to do, under some set of circumstances." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "the capability to fly, the capabilty to reduce the activation energy of a chemical reaction, the capability to reason"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/Collection",
+      "lbl" : "collection",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "A collection is an information object for which there may be zero or more items." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "a stamp collection, a murder of crows, the arm of a clinical trial"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/Duration",
+      "lbl" : "duration",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "Duration is a temporal quantity that represents the extent or (non-negative) amount of time that elapses between two temporal points, typically the start and end of a time interval." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/EndTime",
+      "lbl" : "end time",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "an end time is a time instant at the end of a process/time interval." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/Feature",
+      "lbl" : "feature",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "A feature is any characteristic that stems from the intrisinc structure and/or context" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "the capability to fly, a collection of cards, a measured height of 170cm."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/InformationObject",
+      "lbl" : "information object",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "an information object is a feature that represents, is about, or encodes some information." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/Object",
+      "lbl" : "object",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "An object is an entity that maintains its identity through time, and does not have processes as its parts." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "a heart, the function to pump blood, the role of a doctor"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/Process",
+      "lbl" : "process",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "a process is a entity that unfolds in time, has temporal parts, and has objects that participate in the process." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "the process of diagnosing a problem condition, the process of walking down the street, the process of teaching a class"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/Quality",
+      "lbl" : "quality",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "A quality is a feature that is intrinsically associated with its bearer (or its parts).", "the color of an apple, the smoothness of skin, the brightness of a star, the speed of an event" ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/Quantity",
+      "lbl" : "quantity",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "A quantity is an information object that represents the magnitude (and unit) of an object or process." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/Role",
+      "lbl" : "role",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "A role is a feature that describes a context-dependent behaviour." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "a teacher, a student, a catalyst, a substrate, a product, a patient"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/SpatialObject",
+      "lbl" : "spatial object",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "A spatial object is an object that occupies space" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "a mountain, a planet, a photon, the lining of the stomach, the cavity of the stomach, the space between mars and earth"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/StartTime",
+      "lbl" : "start time",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "a start time is a time instant at the beginning of a process/time interval." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/Time",
+      "lbl" : "time",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "time is a quantity pertaining to the duration of some interval of time or a particular instant of time (against some frame of reference)." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/TimeInstant",
+      "lbl" : "time instant",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "time instant is a quantity of time a particular moment in time." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/TimeInterval",
+      "lbl" : "time interval",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "A time interval is a quantity for a continuous and bounded extent of time, characterized by a start time and an end time." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/Unit",
+      "lbl" : "unit",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "a unit is a standardized quantity that is used as a reference for a particular quantity." ]
+      }
+    }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000001",
       "lbl" : "tasting event",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A planned process in which a human taster orally samples a stimulus and reports one or more perceived taste qualities."
+          "val" : "A planned process in which a human taster orally samples a stimulus."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1091,7 +1245,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "An information content entity recording that one taster perceived one perceptual taste quality in one stimulus on one occasion."
+          "val" : "A report recording one taster's response about a taste-related sensory attribute during one tasting, including a zero intensity score."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1247,7 +1401,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A planned process comprising the tasting events performed by one or more tasters on one occasion under one protocol."
+          "val" : "A planned process comprising tasting and reporting events on one occasion under one protocol."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1398,12 +1552,142 @@
         } ]
       }
     }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000040",
+      "lbl" : "oral sensory experience",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A biological sensory episode in which a taster experiences an oral stimulus during a tasting, including gustation and oral chemesthesis."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000041",
+      "lbl" : "tasting stimulus role",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A role borne by a material sample when it is presented to a taster in a tasting event."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000042",
+      "lbl" : "taste reporting event",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A process in which one or more responses about a preceding tasting event are recorded."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000043",
+      "lbl" : "liking report",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A report recording how much a taster liked the stimulus in one tasting."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000044",
+      "lbl" : "taste descriptor code",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A code that identifies a class from the perceptual taste lexicon in a taste percept assertion."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000045",
+      "lbl" : "reported PROP status datum",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A datum recording the PROP status category assigned to a taster in one session."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000046",
+      "lbl" : "sample order datum",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A datum giving the ordinal position of a sample in the sequence presented to a taster."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000047",
+      "lbl" : "opening to tasting duration",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "The elapsed time between opening a sample and tasting it."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000048",
+      "lbl" : "aftertaste presence datum",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A datum recording whether the taster reported an aftertaste."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000049",
+      "lbl" : "recent smell loss confounder",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A taste confounder recording that the taster reported a recent loss of smell."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000100",
       "lbl" : "perceptual taste quality",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A quality of a material entity that is realised when a human perceiver tastes that entity."
+          "val" : "A sensory quality of an oral sensory experience that may be described in a tasting report."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1442,6 +1726,9 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_17992"
         } ]
       }
     }, {
@@ -1475,6 +1762,9 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_30769"
         } ]
       }
     }, {
@@ -1499,6 +1789,9 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_26710"
         } ]
       }
     }, {
@@ -1509,7 +1802,7 @@
         "definition" : {
           "val" : "The basic taste quality typically elicited by quinine and by many plant alkaloids and glycosides, transduced by the TAS2R receptor family."
         },
-        "comments" : [ "Mapped to PATO:0002474 by skos:exactMatch in mappings/tasteo-pato.sssom.tsv." ],
+        "comments" : [ "Related to PATO:0002474, which describes a quality borne by a physical entity." ],
         "synonyms" : [ {
           "pred" : "hasExactSynonym",
           "val" : "bitter"
@@ -1544,6 +1837,9 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_16015"
         } ]
       }
     }, {
@@ -1645,6 +1941,9 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "ISO 5492:2008"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_32139"
         } ]
       }
     }, {
@@ -1672,6 +1971,12 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "PMID:12595690"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_46261"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_8502"
         } ]
       }
     }, {
@@ -1686,6 +1991,9 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "PMID:25615579"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_16226"
         } ]
       }
     }, {
@@ -1699,6 +2007,9 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "PMID:9250119"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_28819"
         } ]
       }
     }, {
@@ -1712,6 +2023,9 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_27732"
         } ]
       }
     }, {
@@ -1974,6 +2288,12 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_16236"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_3374"
         } ]
       }
     }, {
@@ -1995,6 +2315,12 @@
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_172306"
+        }, {
+          "pred" : "https://w3id.org/tasteo/TASTEO_0000078",
+          "val" : "http://purl.obolibrary.org/obo/CHEBI_4917"
         } ]
       }
     }, {
@@ -2640,6 +2966,154 @@
         } ]
       }
     }, {
+      "id" : "https://w3id.org/sulo/atTime",
+      "lbl" : "at time",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "a relation between any thing and the time in which it occurs at." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/alternative",
+          "val" : "existsAt"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/contains",
+      "lbl" : "contains",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "A binary relation where the subject entity includes the object entity within its spatial, temporal, structural, or conceptual extent." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/hasDirectPart",
+      "lbl" : "has direct part",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "has direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a whole and its parts." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/hasFeature",
+      "lbl" : "has feature",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "has feature is a relation between a thing and an internal, contextual, or externally attributed characteristic." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/hasItem",
+      "lbl" : "has item",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "has item is a relation between a collection and an item contained therein." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/hasPart",
+      "lbl" : "has part",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "has part is a transitive, reflexive and antisymmetric relation between a whole and itself or a whole and its part." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/hasParticipant",
+      "lbl" : "has participant",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "has participant is a relation that describes the participation of a (non-process) thing in a process." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/isDirectPartOf",
+      "lbl" : "is direct part of",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "is direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a part and its whole." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/isFeatureOf",
+      "lbl" : "is feature of",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "is feature of is a relation between an internal, contextual, or externally attributed characteristic and some Thing." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/isIn",
+      "lbl" : "is in",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "A binary relation where the object entity includes the subject entity within its spatial, temporal, structural, or conceptual extent." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/isItemIn",
+      "lbl" : "is item in",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "has item is a relation between an item and the collection in which it contained." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/isPartOf",
+      "lbl" : "is part of",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "is part of is a transitive, reflexive and antisymmetric relation between a part and itself or a part and a whole." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/isParticipantIn",
+      "lbl" : "is participant in",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "is participant in is a relation to relate an object and the process in which it participates." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/isPrecededBy",
+      "lbl" : "is preceded by",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "A relation in which one process occurs after to another process." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/isReferredToIn",
+      "lbl" : "is referred to in",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "is referred to in is relation between an object that is the subject of an information object." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/isTimeOf",
+      "lbl" : "is time of",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "a relation between a time and an object that occurs within it." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/precedes",
+      "lbl" : "precedes",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "A relation in which one process occurs prior to another process." ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/refersTo",
+      "lbl" : "refers to",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "refers to is a binary relation between an information object and any other object that it mentions, describes, represents, encodes, or otherwise provides information about." ]
+      }
+    }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000050",
       "lbl" : "has taster",
       "type" : "PROPERTY",
@@ -3255,6 +3729,14 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
         } ]
+      }
+    }, {
+      "id" : "https://w3id.org/sulo/hasValue",
+      "lbl" : "has value",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "comments" : [ "has value is the (only) data type attribute to store the values of information objects." ]
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000070",
@@ -4072,7 +4554,15 @@
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
+      "id" : "http://purl.org/dc/terms/alternative",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
       "id" : "http://purl.org/dc/terms/bibliographicCitation",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/contributor",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
@@ -4089,6 +4579,10 @@
       "propertyType" : "ANNOTATION"
     }, {
       "id" : "http://purl.org/dc/terms/issued",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/language",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
@@ -4112,6 +4606,10 @@
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
+      "id" : "http://purl.org/pav/authoredBy",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
       "id" : "http://purl.org/vocab/vann/preferredNamespacePrefix",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
@@ -4128,6 +4626,46 @@
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
+      "id" : "http://www.w3.org/2004/02/skos/core#example",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://www.w3.org/ns/dcat#accessURL",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://xmlns.com/foaf/0.1/homepage",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "https://schema.org/funding",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "https://schema.org/includedInDataCatalog",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "https://w3id.org/mod#definitionProperty",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "https://w3id.org/mod#hasRepresentationLanguage",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "https://w3id.org/mod#hasSyntax",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "https://w3id.org/mod#prefLabelProperty",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "https://w3id.org/mod#status",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000000",
       "lbl" : "TasteO editors",
       "type" : "PROPERTY",
@@ -4135,6 +4673,20 @@
       "meta" : {
         "definition" : {
           "val" : "Definition source denoting a term authored by the TasteO editors for this release rather than taken from a cited publication."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000078",
+      "lbl" : "reference elicitor",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION",
+      "meta" : {
+        "definition" : {
+          "val" : "Names a chemical class used as a reference stimulus for a sensory quality."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -4482,6 +5034,10 @@
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/UO_0000031",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/UO_0000063",
       "pred" : "is_a",
       "obj" : "http://www.w3.org/2002/07/owl#Thing"
@@ -4646,17 +5202,105 @@
       "pred" : "is_a",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000501"
     }, {
+      "sub" : "https://w3id.org/sulo/Capability",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Feature"
+    }, {
+      "sub" : "https://w3id.org/sulo/Collection",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
+      "sub" : "https://w3id.org/sulo/Duration",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Time"
+    }, {
+      "sub" : "https://w3id.org/sulo/EndTime",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/TimeInstant"
+    }, {
+      "sub" : "https://w3id.org/sulo/Feature",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Object"
+    }, {
+      "sub" : "https://w3id.org/sulo/InformationObject",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Feature"
+    }, {
+      "sub" : "https://w3id.org/sulo/Object",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
+      "sub" : "https://w3id.org/sulo/Process",
+      "pred" : "is_a",
+      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+    }, {
+      "sub" : "https://w3id.org/sulo/Quality",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Feature"
+    }, {
+      "sub" : "https://w3id.org/sulo/Quantity",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
+      "sub" : "https://w3id.org/sulo/Quantity",
+      "pred" : "https://w3id.org/sulo/hasPart",
+      "obj" : "https://w3id.org/sulo/Unit"
+    }, {
+      "sub" : "https://w3id.org/sulo/Role",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Feature"
+    }, {
+      "sub" : "https://w3id.org/sulo/SpatialObject",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Object"
+    }, {
+      "sub" : "https://w3id.org/sulo/StartTime",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/TimeInstant"
+    }, {
+      "sub" : "https://w3id.org/sulo/Time",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Quantity"
+    }, {
+      "sub" : "https://w3id.org/sulo/TimeInstant",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Time"
+    }, {
+      "sub" : "https://w3id.org/sulo/TimeInterval",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Time"
+    }, {
+      "sub" : "https://w3id.org/sulo/TimeInterval",
+      "pred" : "https://w3id.org/sulo/hasDirectPart",
+      "obj" : "https://w3id.org/sulo/EndTime"
+    }, {
+      "sub" : "https://w3id.org/sulo/TimeInterval",
+      "pred" : "https://w3id.org/sulo/hasDirectPart",
+      "obj" : "https://w3id.org/sulo/StartTime"
+    }, {
+      "sub" : "https://w3id.org/sulo/TimeInterval",
+      "pred" : "https://w3id.org/sulo/hasPart",
+      "obj" : "https://w3id.org/sulo/Duration"
+    }, {
+      "sub" : "https://w3id.org/sulo/TimeInterval",
+      "pred" : "https://w3id.org/sulo/hasPart",
+      "obj" : "https://w3id.org/sulo/Unit"
+    }, {
+      "sub" : "https://w3id.org/sulo/Unit",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Quantity"
+    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000001",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/OBI_0000070"
+      "obj" : "https://w3id.org/sulo/Process"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000002",
       "pred" : "is_a",
-      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+      "obj" : "https://w3id.org/sulo/Role"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000003",
       "pred" : "is_a",
-      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+      "obj" : "https://w3id.org/sulo/SpatialObject"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000004",
       "pred" : "is_a",
@@ -4664,7 +5308,7 @@
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000005",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
+      "obj" : "https://w3id.org/sulo/InformationObject"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000006",
       "pred" : "is_a",
@@ -4678,17 +5322,33 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000008",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000009",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000032"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000009",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000010",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000032"
     }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000010",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000011",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/OBA_VT0001986"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000011",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Quality"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000012",
       "pred" : "is_a",
@@ -4723,25 +5383,41 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000016",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000017",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/OBI_0000070"
+      "obj" : "https://w3id.org/sulo/Process"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000018",
       "pred" : "is_a",
-      "obj" : "http://www.w3.org/2002/07/owl#Thing"
+      "obj" : "https://w3id.org/sulo/Process"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000019",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000019",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000020",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000032"
     }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000020",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000021",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000021",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000022",
       "pred" : "is_a",
@@ -4763,17 +5439,73 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000032"
     }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000026",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000027",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000027",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000028",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000028",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000040",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/GO_0008150"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000040",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Process"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000041",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Role"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000042",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Process"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000043",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000044",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000045",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000046",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000047",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Duration"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000048",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000049",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000021"
+    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000100",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/PATO_0001241"
+      "obj" : "https://w3id.org/sulo/Quality"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000110",
       "pred" : "is_a",
@@ -4813,10 +5545,6 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000111",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_17992"
-    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000112",
       "pred" : "is_a",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000110"
@@ -4838,10 +5566,6 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000112",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_30769"
-    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000113",
       "pred" : "is_a",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000110"
@@ -4862,10 +5586,6 @@
           "val" : "Mouse evidence for ENaC in sodium taste; the human role is contested (see TASTEO:0000113's definition)."
         } ]
       }
-    }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000113",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_26710"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000114",
       "pred" : "is_a",
@@ -4922,10 +5642,6 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000115",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_16015"
-    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000120",
       "pred" : "is_a",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000100"
@@ -4980,10 +5696,6 @@
       "pred" : "is_a",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000120"
     }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000126",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_32139"
-    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000130",
       "pred" : "is_a",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000114"
@@ -5005,37 +5717,17 @@
         } ]
       }
     }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000131",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_46261"
-    }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000131",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_8502"
-    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000132",
       "pred" : "is_a",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000130"
-    }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000132",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_16226"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000133",
       "pred" : "is_a",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000130"
     }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000133",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_28819"
-    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000134",
       "pred" : "is_a",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000130"
-    }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000134",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_27732"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000135",
       "pred" : "is_a",
@@ -5157,37 +5849,33 @@
       "pred" : "is_a",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000140"
     }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000163",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_16236"
-    }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000163",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_3374"
-    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000164",
       "pred" : "is_a",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000140"
-    }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000164",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_172306"
-    }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000164",
-      "pred" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "obj" : "http://purl.obolibrary.org/obo/CHEBI_4917"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000200",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000200",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000210",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000210",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000220",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/OBI_0000181"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000220",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Object"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000222",
       "pred" : "is_a",
@@ -5204,6 +5892,10 @@
       "sub" : "https://w3id.org/tasteo/TASTEO_0000240",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000240",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000300",
       "pred" : "is_a",
@@ -5228,6 +5920,10 @@
       "sub" : "https://w3id.org/tasteo/TASTEO_0000305",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/OBI_0000070"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000305",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Process"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000306",
       "pred" : "is_a",
@@ -5437,13 +6133,25 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000440",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000441",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
     }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000441",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000500",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/SO_0000704"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000500",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/Object"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000501",
       "pred" : "is_a",
@@ -5500,6 +6208,150 @@
       "sub" : "https://w3id.org/tasteo/TASTEO_0000039",
       "pred" : "type",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000015"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000110",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000111",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000112",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000113",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000114",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000115",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000120",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000121",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000122",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000123",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000124",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000125",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000126",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000130",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000131",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000132",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000133",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000134",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000135",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000140",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000141",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000142",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000143",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000144",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000145",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000150",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000151",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000152",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000153",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000154",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000155",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000160",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000161",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000162",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000163",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000164",
+      "pred" : "type",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000044"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000201",
       "pred" : "type",
@@ -5620,8 +6472,168 @@
       "sub" : "https://w3id.org/tasteo/TASTEO_0000226",
       "pred" : "https://w3id.org/tasteo/TASTEO_0000097",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000039"
+    }, {
+      "sub" : "https://w3id.org/sulo/hasDirectPart",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/sulo/hasPart"
+    }, {
+      "sub" : "https://w3id.org/sulo/hasPart",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/sulo/contains"
+    }, {
+      "sub" : "https://w3id.org/sulo/isDirectPartOf",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/sulo/isPartOf"
+    }, {
+      "sub" : "https://w3id.org/sulo/isIn",
+      "pred" : "subPropertyOf",
+      "obj" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+    }, {
+      "sub" : "https://w3id.org/sulo/isItemIn",
+      "pred" : "subPropertyOf",
+      "obj" : "http://www.w3.org/2002/07/owl#topObjectProperty"
+    }, {
+      "sub" : "https://w3id.org/sulo/isPartOf",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/sulo/isIn"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000050",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/sulo/hasParticipant"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000051",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/sulo/hasParticipant"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000053",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/sulo/hasDirectPart"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000054",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/sulo/refersTo"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000056",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/sulo/isDirectPartOf"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000057",
+      "pred" : "subPropertyOf",
+      "obj" : "https://w3id.org/sulo/hasFeature"
+    }, {
+      "sub" : "https://w3id.org/sulo/atTime",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/sulo/isTimeOf"
+    }, {
+      "sub" : "https://w3id.org/sulo/contains",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/sulo/isIn"
+    }, {
+      "sub" : "https://w3id.org/sulo/hasDirectPart",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/sulo/isDirectPartOf"
+    }, {
+      "sub" : "https://w3id.org/sulo/hasFeature",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/sulo/isFeatureOf"
+    }, {
+      "sub" : "https://w3id.org/sulo/hasItem",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/sulo/isItemIn"
+    }, {
+      "sub" : "https://w3id.org/sulo/hasPart",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/sulo/isPartOf"
+    }, {
+      "sub" : "https://w3id.org/sulo/hasParticipant",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/sulo/isParticipantIn"
+    }, {
+      "sub" : "https://w3id.org/sulo/isPrecededBy",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/sulo/precedes"
+    }, {
+      "sub" : "https://w3id.org/sulo/isReferredToIn",
+      "pred" : "inverseOf",
+      "obj" : "https://w3id.org/sulo/refersTo"
     } ],
     "domainRangeAxioms" : [ {
+      "predicateId" : "https://w3id.org/sulo/hasItem",
+      "domainClassIds" : [ "https://w3id.org/sulo/Collection" ],
+      "rangeClassIds" : [ "http://www.w3.org/2002/07/owl#Thing" ],
+      "allValuesFromEdges" : [ {
+        "sub" : "https://w3id.org/sulo/Collection",
+        "pred" : "https://w3id.org/sulo/hasItem",
+        "obj" : "http://www.w3.org/2002/07/owl#Thing"
+      } ]
+    }, {
+      "predicateId" : "https://w3id.org/sulo/hasPart",
+      "allValuesFromEdges" : [ {
+        "sub" : "https://w3id.org/sulo/Feature",
+        "pred" : "https://w3id.org/sulo/hasPart",
+        "obj" : "https://w3id.org/sulo/Feature"
+      }, {
+        "sub" : "https://w3id.org/sulo/InformationObject",
+        "pred" : "https://w3id.org/sulo/hasPart",
+        "obj" : "https://w3id.org/sulo/InformationObject"
+      }, {
+        "sub" : "https://w3id.org/sulo/Object",
+        "pred" : "https://w3id.org/sulo/hasPart",
+        "obj" : "https://w3id.org/sulo/Object"
+      }, {
+        "sub" : "https://w3id.org/sulo/Process",
+        "pred" : "https://w3id.org/sulo/hasPart",
+        "obj" : "https://w3id.org/sulo/Process"
+      }, {
+        "sub" : "https://w3id.org/sulo/SpatialObject",
+        "pred" : "https://w3id.org/sulo/hasPart",
+        "obj" : "https://w3id.org/sulo/SpatialObject"
+      } ]
+    }, {
+      "predicateId" : "https://w3id.org/sulo/isFeatureOf",
+      "domainClassIds" : [ "https://w3id.org/sulo/Feature" ],
+      "allValuesFromEdges" : [ {
+        "sub" : "https://w3id.org/tasteo/TASTEO_0000100",
+        "pred" : "https://w3id.org/sulo/isFeatureOf",
+        "obj" : "https://w3id.org/tasteo/TASTEO_0000040"
+      } ]
+    }, {
+      "predicateId" : "https://w3id.org/sulo/atTime",
+      "domainClassIds" : [ "http://www.w3.org/2002/07/owl#Thing" ],
+      "rangeClassIds" : [ "https://w3id.org/sulo/Time" ]
+    }, {
+      "predicateId" : "https://w3id.org/sulo/hasParticipant",
+      "domainClassIds" : [ "https://w3id.org/sulo/Process" ],
+      "rangeClassIds" : [ "https://w3id.org/sulo/Object" ]
+    }, {
+      "predicateId" : "https://w3id.org/sulo/isItemIn",
+      "domainClassIds" : [ "http://www.w3.org/2002/07/owl#Thing" ],
+      "rangeClassIds" : [ "https://w3id.org/sulo/Collection" ]
+    }, {
+      "predicateId" : "https://w3id.org/sulo/isParticipantIn",
+      "domainClassIds" : [ "https://w3id.org/sulo/Object" ],
+      "rangeClassIds" : [ "https://w3id.org/sulo/Process" ]
+    }, {
+      "predicateId" : "https://w3id.org/sulo/isPrecededBy",
+      "domainClassIds" : [ "https://w3id.org/sulo/Process" ],
+      "rangeClassIds" : [ "https://w3id.org/sulo/Process" ]
+    }, {
+      "predicateId" : "https://w3id.org/sulo/isReferredToIn",
+      "domainClassIds" : [ "http://www.w3.org/2002/07/owl#Thing" ],
+      "rangeClassIds" : [ "https://w3id.org/sulo/InformationObject" ]
+    }, {
+      "predicateId" : "https://w3id.org/sulo/isTimeOf",
+      "domainClassIds" : [ "https://w3id.org/sulo/Time" ],
+      "rangeClassIds" : [ "http://www.w3.org/2002/07/owl#Thing" ]
+    }, {
+      "predicateId" : "https://w3id.org/sulo/precedes",
+      "domainClassIds" : [ "https://w3id.org/sulo/Process" ],
+      "rangeClassIds" : [ "https://w3id.org/sulo/Process" ]
+    }, {
+      "predicateId" : "https://w3id.org/sulo/refersTo",
+      "domainClassIds" : [ "https://w3id.org/sulo/InformationObject" ],
+      "rangeClassIds" : [ "http://www.w3.org/2002/07/owl#Thing" ]
+    }, {
       "predicateId" : "https://w3id.org/tasteo/TASTEO_0000050",
       "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000001" ]
     }, {
@@ -5762,6 +6774,9 @@
     }, {
       "predicateId" : "https://w3id.org/tasteo/TASTEO_0000629",
       "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000438" ]
+    }, {
+      "predicateId" : "https://w3id.org/sulo/hasFeature",
+      "rangeClassIds" : [ "https://w3id.org/sulo/Feature" ]
     }, {
       "predicateId" : "https://w3id.org/tasteo/TASTEO_0000057",
       "rangeClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000011" ]

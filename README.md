@@ -27,7 +27,8 @@ full prior-art search.
 
 **Version 2 (October 2026)** adds a receptor and genotype layer, turns the
 interaction rules into classes backed by cited observations, reifies every
-claim with its evidence, and removes all class/individual punning. The decisions
+claim with its evidence, and limits class/individual punning to taste
+descriptors. The decisions
 taken while building it are in `docs/findings.md` §9.
 
 ## One example, end to end
@@ -92,6 +93,7 @@ requirements.txt`; rdflib 7 and pytest 7 or newer).
 bash scripts/setup.sh   # downloads the pinned ROBOT 1.9.10 jar
 make build               # templates -> reasoned tasteo.owl, tasteo.obo, tasteo.json
 make test                 # report (QC) + validate (competency questions) + pytest
+make release-check        # test + OWL 2 DL profile and HermiT on ontology and tasting example
 make validate             # build the instance data, run the twenty-four competency questions and the SHACL shapes
 make kg                   # rebuild the knowledge graphs (kg/tastant-*.ttl, kg/perception.ttl) offline from committed files
 ```
@@ -119,10 +121,9 @@ declared for the bridge layer and are not yet referenced by any TasteO axiom.
 
 ## Five-layer structure
 
-Counts are generated into `docs/qa/metrics.md` by `make metrics`; the numbers
-below are copied from it for this release (103 active TasteO classes, 37 object,
-9 data and 5 annotation properties, 31 named individuals, 12 interaction rule
-classes, 39 receptor genes, 52 existential restrictions, 29 axiom annotations).
+SULO 0.2.14 supplies the upper ontology. TasteO retains domain classes from
+sources including OBI, IAO and SO where they describe the same entity.
+`make metrics` regenerates the [release counts](docs/qa/metrics.md).
 
 - **Layer 0 — Receptors and genotype** (`src/templates/receptors.tsv`,
   `src/templates/receptor_axioms.tsv`, and the haplotype rows of
@@ -136,10 +137,11 @@ classes, 39 receptor genes, 52 existential restrictions, 29 axiom annotations).
   `TASTEO:0000015 TAS2R38 diplotype`, the five haplotypes of PMID:12595690 (PAV, AVI,
   AAV, PVI, AAI) and the three common diplotypes are named individuals, and genotype
   taster groups point at those individuals.
-- **Layer 1 — Percept core** (`src/templates/core.tsv`). Reifies a perception
-  so it can carry a rater, a scale, a value and provenance: tasting event,
-  taster role, taste stimulus, taste percept assertion, intensity/hedonic/
-  threshold ratings, taster status, tasting session, confounders.
+- **Layer 1 — Percept core** (`src/templates/core.tsv`). Tasting and reporting
+  are ordered processes within the same session. SULO's PRO pattern represents
+  the taster and stimulus roles in the tasting event. Percept and liking reports
+  participate in the reporting event. Each scalar rating links to its scale and
+  carries a value through `sulo:hasValue`.
 - **Layer 2 — Quality lexicon** (`src/templates/qualities.tsv`, 37 classes).
   Rooted at `TASTEO:0000100 perceptual taste quality`. Basic tastes, candidate
   tastes (now including `alkaline taste`), bitterness subtypes, chemesthetic
@@ -177,6 +179,18 @@ The sheet has a `consent` column, and `sheet2rdf.py` refuses to emit any row
 for a participant unless that column reads `yes`: `data/raw/example_tasting.csv`
 includes one participant (`P99`) who declined consent precisely to exercise
 this gate, and no assertions are produced for them.
+
+The tasting converter gives each tasting event one reporting event. Percept
+reports refer to the oral sensory experience and a lexicon descriptor. The
+liking report refers to the tasting and contains its hedonic rating. A reported
+PROP status is a datum about the taster in that session. An explicit yes or no
+aftertaste answer is a boolean datum about the finish phase. A zero intensity
+is a recorded response. The competency queries also read the older RDF exports.
+
+`make release-check` runs the offline checks and classifies both `tasteo.owl`
+and its union with the rebuilt tasting example using HermiT after an OWL 2 DL
+profile check. The claim KGs are validated and queried as RDF using SHACL and
+SPARQL. See [the schema](docs/schema.md#one-tasting) for the tasting pattern.
 
 ## Taste profiles
 
@@ -377,18 +391,20 @@ results published for groups defined by a TAS2R38 diplotype.
   without punning it. `TASTEO:0000097` now points at diplotype individuals.
 - `TASTEO:0000082`, `TASTEO:0000093` and `TASTEO:0000094` have domain `TASTEO:0000440`.
 - The seed profile rows for the PROP strip now name `thiourea bitterness`.
-- Zero class/individual punning, enforced by `queries/qc_punning.rq` and
-  `tests/test_qc.py`; `queries/qc_orphan.rq` now checks reachability from the
-  imported roots, which found and fixed five orphan classes v1 had missed.
+- `queries/qc_punning.rq` limits class/individual punning to the descriptors
+  generated from the active quality lexicon. `queries/qc_orphan.rq` checks
+  reachability from SULO for every active TasteO class.
 
 ## Design decisions and deviations
 
-- **`skos:exactMatch` rather than `owl:equivalentClass` to PATO.** Only
-  `TASTEO:0000114 bitterness` gets `skos:exactMatch PATO:0002474`, because that
-  is the one case where the definitions genuinely coincide. Every other TasteO
-  quality gets a weaker predicate (`skos:relatedMatch`, `skos:closeMatch`,
-  `skos:broadMatch`) rather than a false claim of logical equivalence to a
-  PATO term that does not exist.
+- **SULO and PATO.** TasteO sensory qualities belong to oral experiences.
+  The mapping from TasteO bitterness to PATO bitter uses `skos:relatedMatch`
+  to reflect their different bearers. Reference chemical stimuli are
+  annotations on the lexicon class and support candidate retrieval in CQ13.
+  Individual food and compound claims carry their own evidence.
+- **Offline reasoning.** The build merges the pinned SULO axioms into
+  `tasteo.owl` and classifies with HermiT. The OBO export keeps one comment
+  per SULO entity where upstream has multiple comments.
 - **Imports built from the OLS4 API rather than `robot extract`.** The
   source ontologies (ChEBI, FoodOn, GO, ...) exceed a gigabyte on disk and
   TasteO needs only 56 terms out of them; `scripts/build_imports.py` resolves
@@ -417,13 +433,11 @@ results published for groups defined by a TAS2R38 diplotype.
   property `rating value` (`TASTEO:0000070`) has one domain that legitimately
   covers both, instead of being declared twice or given a domain wider than
   it should have.
-- **No punning.** v1 declared 17 IRIs as both class and individual because
-  interaction rules were individuals pointing at quality classes and
-  compounds. v2 makes rules classes (restrictions over qualities), moves the
-  cited observations into instance data, and makes the one remaining
-  class-valued link an annotation property. Property punning (one IRI as two
-  property kinds) was never legal and the Makefile's `tmp/qualities.owl` rule
-  still prevents it.
+- **Taste descriptors.** In OWL a lexicon IRI can be a quality class and a
+  descriptor individual. The independent individual typing lets a report name
+  the descriptor even for a zero score. The OBO export keeps the quality term.
+  OBO Graphs JSON records the descriptor type edge on the class node. Use OWL
+  when both declarations are needed.
 - **Receptors are HGNC genes, imported by identifier.** OLS resolves the Protein
   Ontology's "TAS2R38 (human)" entry to an HGNC gene IRI, and the databases TasteO will
   be populated from (BitterDB, Guide to Pharmacology, ChemTastesDB) key on
