@@ -2,6 +2,9 @@
 @prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
 @prefix tasteo:  <https://w3id.org/tasteo/TASTEO_> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sulo: <https://w3id.org/sulo/> .
+@prefix obo:  <http://purl.obolibrary.org/obo/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix shp:  <https://w3id.org/tasteo/shapes/> .
 
 # Every taste claim (TASTEO:0000440 and, via scripts/shacl_check.py's superclass
@@ -82,3 +85,135 @@ shp:GroupIntensityShape a sh:NodeShape ; sh:targetClass tasteo:0000438 ;
 
 shp:StatusDistributionShape a sh:NodeShape ; sh:targetClass tasteo:0000439 ;
   sh:property [ sh:path tasteo:0000627 ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ; sh:message "TASTEO:0000627 claim taster status: exactly one IRI" ] .
+
+# The tasting shapes validate explicit assertions, before OWL reasoning adds
+# the participant objects inferred by SULO's role chain.
+shp:TastingEventShape a sh:NodeShape ; sh:targetClass tasteo:0000001 ;
+  sh:property [ sh:path sulo:precedes ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000042 ;
+                sh:message "a tasting event must precede exactly one taste reporting event" ] ;
+  sh:property [ sh:path [ sh:inversePath sulo:hasDirectPart ] ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000017 ] ;
+  sh:property [ sh:path sulo:hasDirectPart ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000040 ] ;
+  sh:property [ sh:path sulo:hasParticipant ; sh:minCount 2 ; sh:maxCount 2 ] ;
+  sh:property [ sh:path sulo:hasParticipant ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+                sh:qualifiedValueShape [ sh:class tasteo:0000002 ] ] ;
+  sh:property [ sh:path sulo:hasParticipant ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+                sh:qualifiedValueShape [ sh:class tasteo:0000041 ] ] ;
+  sh:property [ sh:path [ sh:inversePath sulo:refersTo ] ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+                sh:qualifiedValueShape [ sh:class tasteo:0000046 ] ] ;
+  sh:property [ sh:path [ sh:inversePath sulo:refersTo ] ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+                sh:qualifiedValueShape [ sh:class tasteo:0000047 ] ] .
+
+shp:TasterRoleShape a sh:NodeShape ; sh:targetClass tasteo:0000002 ;
+  sh:property [ sh:path sulo:isFeatureOf ; sh:minCount 1 ; sh:maxCount 1 ; sh:class sulo:SpatialObject ] .
+
+shp:StimulusRoleShape a sh:NodeShape ; sh:targetClass tasteo:0000041 ;
+  sh:property [ sh:path sulo:isFeatureOf ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000003 ] .
+
+shp:SensoryExperienceShape a sh:NodeShape ; sh:targetClass tasteo:0000040 ;
+  sh:property [ sh:path [ sh:inversePath sulo:hasDirectPart ] ;
+                sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000001 ] .
+
+shp:TasteReportingEventShape a sh:NodeShape ; sh:targetClass tasteo:0000042 ;
+  sh:property [ sh:path [ sh:inversePath sulo:precedes ] ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000001 ] ;
+  sh:property [ sh:path [ sh:inversePath sulo:hasDirectPart ] ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000017 ] ;
+  sh:property [ sh:path sulo:hasParticipant ; sh:or ( [ sh:class tasteo:0000005 ] [ sh:class tasteo:0000043 ] ) ] ;
+  sh:property [ sh:path sulo:hasParticipant ; sh:qualifiedMinCount 1 ;
+                sh:qualifiedValueShape [ sh:class tasteo:0000005 ] ] ;
+  sh:property [ sh:path sulo:hasParticipant ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+                sh:qualifiedValueShape [ sh:class tasteo:0000043 ] ] ;
+  sh:sparql [
+    sh:message "the tasting and its reporting event must be direct parts of the same session" ;
+    sh:select """
+      PREFIX sulo: <https://w3id.org/sulo/>
+      SELECT $this WHERE {
+        ?tasting sulo:precedes $this .
+        FILTER NOT EXISTS { ?session sulo:hasDirectPart ?tasting, $this }
+      }
+    """
+  ] .
+
+shp:TastingReportShape a sh:NodeShape ; sh:targetClass tasteo:0000005 ;
+  sh:property [ sh:path [ sh:inversePath sulo:hasParticipant ] ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000042 ] ;
+  sh:property [ sh:path sulo:refersTo ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+                sh:qualifiedValueShape [ sh:class tasteo:0000040 ] ] ;
+  sh:property [ sh:path sulo:refersTo ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+                sh:qualifiedValueShape shp:TasteDescriptorShape ;
+                sh:message "a taste percept assertion must refer to one declared taste descriptor" ] ;
+  sh:property [ sh:path sulo:refersTo ; sh:or ( [ sh:class tasteo:0000040 ] shp:TasteDescriptorShape
+                                               [ sh:in ( tasteo:0000213 ) ] ) ] ;
+  sh:property [ sh:path sulo:hasDirectPart ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:or ( [ sh:class tasteo:0000006 ] [ sh:class tasteo:0000048 ] ) ] ;
+  sh:sparql [
+    sh:message "a report with an aftertaste presence datum must name the aftertaste descriptor and finish phase" ;
+    sh:select """
+      PREFIX tasteo: <https://w3id.org/tasteo/TASTEO_>
+      PREFIX sulo: <https://w3id.org/sulo/>
+      SELECT $this WHERE {
+        $this sulo:hasDirectPart [ a tasteo:0000048 ] .
+        FILTER NOT EXISTS { $this sulo:refersTo tasteo:0000152, tasteo:0000213 }
+      }
+    """
+  ] ;
+  sh:sparql [
+    sh:message "a tasting report must describe the experience of the tasting event that preceded reporting" ;
+    sh:select """
+      PREFIX tasteo: <https://w3id.org/tasteo/TASTEO_>
+      PREFIX sulo: <https://w3id.org/sulo/>
+      SELECT $this WHERE {
+        $this sulo:refersTo ?experience . ?experience a tasteo:0000040 .
+        FILTER NOT EXISTS {
+          ?reporting sulo:hasParticipant $this .
+          ?tasting sulo:precedes ?reporting ; sulo:hasDirectPart ?experience .
+        }
+      }
+    """
+  ] .
+
+shp:TasteDescriptorShape a sh:NodeShape ;
+  sh:nodeKind sh:IRI ; sh:class tasteo:0000044 ;
+  sh:property [ sh:path [ sh:oneOrMorePath rdfs:subClassOf ] ; sh:hasValue tasteo:0000100 ] .
+
+shp:LikingReportShape a sh:NodeShape ; sh:targetClass tasteo:0000043 ;
+  sh:property [ sh:path [ sh:inversePath sulo:hasParticipant ] ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000042 ] ;
+  sh:property [ sh:path sulo:refersTo ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000001 ] ;
+  sh:property [ sh:path sulo:hasDirectPart ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000007 ] ;
+  sh:sparql [
+    sh:message "a liking report must refer to the tasting event that preceded reporting" ;
+    sh:select """
+      PREFIX sulo: <https://w3id.org/sulo/>
+      SELECT $this WHERE {
+        $this sulo:refersTo ?tasting .
+        FILTER NOT EXISTS { ?tasting sulo:precedes/sulo:hasParticipant $this }
+      }
+    """
+  ] .
+
+shp:TasteRatingShape a sh:NodeShape ; sh:targetClass tasteo:0000006, tasteo:0000007 ;
+  sh:property [ sh:path sulo:hasValue ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ] ;
+  sh:property [ sh:path sulo:refersTo ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000008 ] .
+
+shp:IntensityRatingShape a sh:NodeShape ; sh:targetClass tasteo:0000006 ;
+  sh:property [ sh:path sulo:hasValue ; sh:minInclusive 0 ; sh:maxInclusive 100 ] .
+
+shp:HedonicRatingShape a sh:NodeShape ; sh:targetClass tasteo:0000007 ;
+  sh:property [ sh:path sulo:hasValue ; sh:minInclusive 1 ; sh:maxInclusive 9 ] .
+
+shp:ReportedPROPStatusShape a sh:NodeShape ; sh:targetClass tasteo:0000045 ;
+  sh:property [ sh:path sulo:hasValue ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:anyURI ] ;
+  sh:property [ sh:path sulo:refersTo ; sh:minCount 2 ; sh:maxCount 2 ] ;
+  sh:property [ sh:path sulo:refersTo ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+                sh:qualifiedValueShape [ sh:class tasteo:0000017 ] ] ;
+  sh:property [ sh:path sulo:refersTo ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+                sh:qualifiedValueShape [ sh:class sulo:SpatialObject ] ] .
+
+shp:SampleOrderShape a sh:NodeShape ; sh:targetClass tasteo:0000046 ;
+  sh:property [ sh:path sulo:refersTo ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000001 ] ;
+  sh:property [ sh:path sulo:hasValue ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:positiveInteger ] .
+
+shp:OpeningToTastingShape a sh:NodeShape ; sh:targetClass tasteo:0000047 ;
+  sh:property [ sh:path sulo:refersTo ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000001 ] ;
+  sh:property [ sh:path sulo:hasValue ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ; sh:minInclusive 0 ] ;
+  sh:property [ sh:path sulo:hasDirectPart ; sh:minCount 1 ; sh:maxCount 1 ; sh:class obo:UO_0000031 ] .
+
+shp:AftertastePresenceShape a sh:NodeShape ; sh:targetClass tasteo:0000048 ;
+  sh:property [ sh:path sulo:hasValue ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
