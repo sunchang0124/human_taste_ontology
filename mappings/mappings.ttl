@@ -3,7 +3,7 @@
 
 <https://w3id.org/tasteo/TASTEO_0000011> skos:broadMatch obo:OBA_VT0001986 .
 
-<https://w3id.org/tasteo/TASTEO_0000100> skos:broadMatch obo:PATO_0001241 .
+<https://w3id.org/tasteo/TASTEO_0000100> skos:relatedMatch obo:PATO_0001241 .
 
 <https://w3id.org/tasteo/TASTEO_0000111> skos:closeMatch obo:NCIT_C62182 ;
     skos:relatedMatch obo:CHEBI_17992,
@@ -21,10 +21,10 @@
         obo:OBA_VT0004212 .
 
 <https://w3id.org/tasteo/TASTEO_0000114> skos:closeMatch obo:NCIT_C150481 ;
-    skos:exactMatch obo:PATO_0002474 ;
     skos:relatedMatch obo:CHEBI_15854,
         obo:GO_0050913,
-        obo:OBA_VT0004210 .
+        obo:OBA_VT0004210,
+        obo:PATO_0002474 .
 
 <https://w3id.org/tasteo/TASTEO_0000115> skos:closeMatch obo:NCIT_C150484 ;
     skos:relatedMatch obo:CHEBI_16015,
