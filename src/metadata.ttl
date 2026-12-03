@@ -24,7 +24,7 @@
   vann:preferredNamespacePrefix "tasteo" ;
   vann:preferredNamespaceUri "https://w3id.org/tasteo/" ;
   dcterms:bibliographicCitation "Sun, C. (2026). Human Taste Ontology (TasteO) and taste knowledge graphs, version 2.0.0. https://w3id.org/tasteo/" ;
-  dcterms:source <https://github.com/sunchang0124/human_taste_ontology> ;
+  dcterms:source <https://github.com/sunchang0124/human_taste_ontology>, <https://w3id.org/sulo/> ;
   rdfs:comment "Developed at BioHackathon 2026, Matsuyama, Japan. TasteO term IRIs are permanent identifiers under https://w3id.org/tasteo/ and keep OBO-style local names (TASTEO_0000111)." .
 
 <https://orcid.org/0000-0001-8325-8848> rdfs:label "Chang Sun" .
