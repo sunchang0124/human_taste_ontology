@@ -84,6 +84,8 @@ build: $(MODULES) tmp/sulo.owl tmp/taste-descriptors.ttl | tmp
 	$(ROBOT) convert --input tmp/obo-export.owl --format obo --output tasteo.obo
 	$(PYTHON) scripts/obo_idspace.py tasteo.obo
 	$(ROBOT) convert --input tasteo.owl --format json --output tasteo.json
+	# OntoStart publishes ontologies/tasteo/tasteo.ttl when it changes on main (see ontostart.yaml)
+	$(ROBOT) convert --input tasteo.owl --format ttl --output ontologies/tasteo/tasteo.ttl
 
 report: build
 	$(ROBOT) report --input tasteo.owl --profile src/report_profile.txt --base-iri "https://w3id.org/tasteo/TASTEO_" --output tmp/report.tsv --fail-on ERROR

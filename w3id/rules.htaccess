@@ -1,0 +1,24 @@
+# TasteO's own w3id.org rules for https://w3id.org/tasteo/: the IRIs that are not
+# the ontology (OntoStart serves /, /x.y.z, /TASTEO_..., /tasteo.<ttl|owl|jsonld|nt>).
+# Copied into apache/web/tasteo/.htaccess by `ontostart htaccess`, before OntoStart's rules.
+# Patterns are relative to https://w3id.org/tasteo/. Each rule must be [R=303,L].
+
+# OBO and OBO Graphs JSON files (OntoStart publishes Turtle, RDF/XML, JSON-LD, N-Triples).
+RewriteRule ^tasteo\.obo$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/tasteo.obo [R=303,L]
+RewriteRule ^tasteo\.json$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/tasteo.json [R=303,L]
+
+# Knowledge-graph datasets and the instance IRIs minted under data/.
+RewriteRule ^data/dataset/perception$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/perception.ttl [R=303,L]
+RewriteRule ^data/dataset/tastant-chemtastes$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/tastant-chemtastes.ttl [R=303,L]
+RewriteRule ^data/dataset/tastant-receptors$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/tastant-receptors.ttl [R=303,L]
+RewriteRule ^data/void$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/void.ttl [R=303,L]
+RewriteRule ^data/(study|activity/published).*$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/perception.ttl [R=303,L]
+RewriteRule ^data/(claim|compound|agent|activity)/chemtastes.*$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/tastant-chemtastes.ttl [R=303,L]
+RewriteRule ^data/(claim|compound|agent|activity)/(chembl|gtopdb|receptors).*$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/tastant-receptors.ttl [R=303,L]
+RewriteRule ^data/.*$ https://github.com/sunchang0124/human_taste_ontology/blob/main/kg/README.md [R=303,L]
+
+# SHACL shapes.
+RewriteRule ^shapes/.*$ https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/shapes/claims.shacl.ttl [R=303,L]
+
+# SSSOM mapping sets.
+RewriteRule ^mappings/.*$ https://github.com/sunchang0124/human_taste_ontology/tree/main/mappings [R=303,L]

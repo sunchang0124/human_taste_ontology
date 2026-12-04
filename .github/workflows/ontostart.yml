@@ -1,0 +1,61 @@
+# Builds, checks and publishes this collection's ontologies with the reusable
+# OntoStart build workflow, pinned to an exact release of the engine (@vX.Y below).
+# Dependabot proposes newer releases as pull requests; see .github/dependabot.yml.
+#
+# GIST_TOKEN (and W3ID_TOKEN for w3id-pr.yml) are secrets of the environment
+# "ontostart-secrets", limited to the main branch; they are not passed from here.
+# See README.md for how to set that environment up.
+name: ontostart
+
+on:
+  push:
+    branches-ignore:
+      - gh-pages
+    paths:
+      - "ontologies/**"
+      - "ontostart.yaml"
+      - ".github/workflows/ontostart.yml"  # an engine upgrade rebuilds all, bumps none
+  pull_request:
+    paths:
+      - "ontologies/**"
+      - "ontostart.yaml"
+      - ".github/workflows/ontostart.yml"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Build only this path (e.g. "testo"); empty builds all'
+        type: string
+        required: false
+        default: ""
+      bump:
+        description: Bump the version and commit it back
+        type: boolean
+        required: false
+        default: false
+
+concurrency:
+  group: ontostart-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  ontostart:
+    # The template repository itself has no w3id name yet, so it
+    # does not build; repositories created from it do.
+    if: github.actor != 'github-actions[bot]' && !github.event.repository.is_template
+    uses: micheldumontier/ontostart/.github/workflows/build.yml@v1.17
+    with:
+      only: ${{ inputs.only || '' }}
+      bump: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.bump) || '' }}
+    # Tokens are passed by name so this works from any account; they live only
+    # in the ontostart-secrets environment.
+    secrets:
+      GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+      # Optional: register this collection's published ontologies in OntoExplorer.
+      # Unset => the engine's ontoexplorer job no-ops. See README.md.
+      ONTOEXPLORER_TOKEN: ${{ secrets.ONTOEXPLORER_TOKEN }}
+      # Optional: register ontologies listed under `ontoportal:` in ontostart.yaml with
+      # BioPortal and other OntoPortal instances. JSON: {"bioportal": "KEY"}. See README.md.
+      ONTOPORTAL_APIKEYS: ${{ secrets.ONTOPORTAL_APIKEYS }}
