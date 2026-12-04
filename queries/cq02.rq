@@ -1,29 +1,19 @@
 PREFIX tasteo:  <https://w3id.org/tasteo/TASTEO_>
 PREFIX sulo: <https://w3id.org/sulo/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 
+# Mean bitterness rating by reported PROP status. The status datum belongs to
+# a taster in one session, so ratings are joined through that session.
 SELECT ?statusLabel (AVG(?value) AS ?meanBitterness) (COUNT(?value) AS ?n)
 WHERE {
-  {
-    SELECT DISTINCT ?status ?rating ?value WHERE {
-      {
-        ?session sulo:hasDirectPart ?event .
-        ?event sulo:hasParticipant [ a tasteo:0000002 ; sulo:isFeatureOf ?person ] .
-        ?statusDatum a tasteo:0000045 ; sulo:refersTo ?person, ?session ; sulo:hasValue ?statusCode .
-        BIND(IRI(STR(?statusCode)) AS ?status)
-      }
-      UNION {
-        ?event tasteo:0000050 ?person .
-        ?person (tasteo:0000057/rdf:type|tasteo:0000057) ?status .
-      }
-      ?status rdfs:subClassOf+ tasteo:0000011 .
-      ?event (sulo:precedes/sulo:hasParticipant|tasteo:0000063) ?assertion .
-      ?assertion (sulo:refersTo|tasteo:0000098|tasteo:0000052) tasteo:0000114 ;
-                 (sulo:hasDirectPart|tasteo:0000053) ?rating .
-      ?rating (sulo:hasValue|tasteo:0000070) ?score .
-      BIND(?score + 0.0 AS ?value)
-    }
-  }
+  ?session sulo:hasDirectPart ?event .
+  ?event sulo:hasParticipant [ a tasteo:0000002 ; sulo:isFeatureOf ?person ] ;
+         sulo:precedes/sulo:hasParticipant ?assertion .
+  ?statusDatum a tasteo:0000045 ; sulo:refersTo ?person, ?session ; sulo:hasValue ?statusCode .
+  BIND(IRI(STR(?statusCode)) AS ?status)
+  ?status rdfs:subClassOf+ tasteo:0000011 .
+  ?assertion sulo:refersTo tasteo:0000114 ; sulo:hasDirectPart ?rating .
+  ?rating sulo:hasValue ?score .
+  BIND(?score + 0.0 AS ?value)
   OPTIONAL { ?status rdfs:label ?statusLabel }
 } GROUP BY ?statusLabel ORDER BY DESC(?meanBitterness)

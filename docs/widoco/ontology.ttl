@@ -395,78 +395,66 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://w3id.org/tasteo/TASTEO_0000050
 :TASTEO_0000050 rdf:type owl:ObjectProperty ;
-                rdfs:subPropertyOf <https://w3id.org/sulo/hasParticipant> ;
-                rdfs:domain :TASTEO_0000001 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a tasting event to the person who performed the tasting." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by a taster role (TASTEO:0000002) that is a participant of the tasting event and a feature of the person. Relates a tasting event to the person who performed the tasting." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "has taster" .
+                rdfs:label "obsolete has taster" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000051
 :TASTEO_0000051 rdf:type owl:ObjectProperty ;
-                rdfs:subPropertyOf <https://w3id.org/sulo/hasParticipant> ;
-                rdfs:domain :TASTEO_0000001 ;
-                rdfs:range :TASTEO_0000003 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a tasting event to the material that was tasted." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by a tasting stimulus role (TASTEO:0000041) that is a participant of the tasting event and a feature of the sample. Relates a tasting event to the material that was tasted." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "has stimulus" .
+                rdfs:label "obsolete has stimulus" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000052
 :TASTEO_0000052 rdf:type owl:ObjectProperty ;
-                rdfs:domain :TASTEO_0000005 ;
-                rdfs:range :TASTEO_0000100 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a taste percept assertion to the perceptual taste quality it reports." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by sulo:refersTo from the taste percept assertion to the taste descriptor code. Relates a taste percept assertion to the perceptual taste quality it reports." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "asserts quality" .
+                rdfs:label "obsolete asserts quality" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000053
 :TASTEO_0000053 rdf:type owl:ObjectProperty ;
-                rdfs:subPropertyOf <https://w3id.org/sulo/hasDirectPart> ;
-                rdfs:domain :TASTEO_0000005 ;
-                rdfs:range :TASTEO_0000006 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a taste percept assertion to the intensity value reported for it." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by sulo:hasDirectPart from the taste percept assertion to the intensity rating. Relates a taste percept assertion to the intensity value reported for it." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "has intensity rating" .
+                rdfs:label "obsolete has intensity rating" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000054
 :TASTEO_0000054 rdf:type owl:ObjectProperty ;
-                rdfs:subPropertyOf <https://w3id.org/sulo/refersTo> ;
-                rdfs:domain :TASTEO_0000026 ;
-                rdfs:range :TASTEO_0000008 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a rating to the scale on which it was recorded." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by sulo:refersTo from the rating to its scale. Relates a rating to the scale on which it was recorded." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "on scale" .
+                rdfs:label "obsolete on scale" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000055
 :TASTEO_0000055 rdf:type owl:ObjectProperty ;
-                rdfs:domain :TASTEO_0000001 ;
-                rdfs:range :TASTEO_0000007 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a tasting event to the liking score the taster gave the sample." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by a liking report (TASTEO:0000043) that has the hedonic rating as a direct part. Relates a tasting event to the liking score the taster gave the sample." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "has hedonic rating" .
+                rdfs:label "obsolete has hedonic rating" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000056
 :TASTEO_0000056 rdf:type owl:ObjectProperty ;
-                rdfs:subPropertyOf <https://w3id.org/sulo/isDirectPartOf> ;
-                rdfs:domain :TASTEO_0000001 ;
-                rdfs:range :TASTEO_0000017 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a tasting event to the session in which it took place." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by sulo:hasDirectPart from the tasting session to the tasting event. Relates a tasting event to the session in which it took place." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "part of session" .
+                rdfs:label "obsolete part of session" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000057
 :TASTEO_0000057 rdf:type owl:ObjectProperty ;
-                rdfs:subPropertyOf <https://w3id.org/sulo/hasFeature> ;
-                rdfs:range :TASTEO_0000011 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a person to their assessed taster status." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by a reported PROP status datum (TASTEO:0000045) that refers to the person and the session. Relates a person to their assessed taster status." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "has taster status" .
+                rdfs:label "obsolete has taster status" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000058
@@ -479,10 +467,10 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://w3id.org/tasteo/TASTEO_0000059
 :TASTEO_0000059 rdf:type owl:ObjectProperty ;
-                rdfs:domain :TASTEO_0000003 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a taste stimulus to the food or beverage class it was prepared from." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by typing the taste stimulus with the food or beverage class. Relates a taste stimulus to the food or beverage class it was prepared from." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "stimulus derived from" .
+                rdfs:label "obsolete stimulus derived from" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000060
@@ -512,11 +500,10 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://w3id.org/tasteo/TASTEO_0000063
 :TASTEO_0000063 rdf:type owl:ObjectProperty ;
-                rdfs:domain :TASTEO_0000001 ;
-                rdfs:range :TASTEO_0000005 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a tasting event to a taste percept assertion produced in it." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by a taste reporting event (TASTEO:0000042) that the tasting event precedes and in which the assertion participates. Relates a tasting event to a taste percept assertion produced in it." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "has output assertion" .
+                rdfs:label "obsolete has output assertion" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000064
@@ -591,11 +578,10 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://w3id.org/tasteo/TASTEO_0000085
 :TASTEO_0000085 rdf:type owl:ObjectProperty ;
-                rdfs:domain :TASTEO_0000100 ;
-                rdfs:range <http://purl.obolibrary.org/obo/CHEBI_24431> ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a perceptual taste quality to a chemical entity whose presence elicits it." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by the annotation property reference elicitor (TASTEO:0000078). Relates a perceptual taste quality to a chemical entity whose presence elicits it." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "elicited by tastant" .
+                rdfs:label "obsolete elicited by tastant" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000086
@@ -795,11 +781,10 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://w3id.org/tasteo/TASTEO_0000070
 :TASTEO_0000070 rdf:type owl:DatatypeProperty ;
-                rdfs:subPropertyOf <https://w3id.org/sulo/hasValue> ;
-                rdfs:domain :TASTEO_0000026 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "The numeric value of a rating on its stated scale." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by sulo:hasValue on the rating. The numeric value of a rating on its stated scale." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "rating value" .
+                rdfs:label "obsolete rating value" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000071
@@ -820,10 +805,10 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://w3id.org/tasteo/TASTEO_0000073
 :TASTEO_0000073 rdf:type owl:DatatypeProperty ;
-                rdfs:domain :TASTEO_0000001 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "The position of this sample in the order presented to the taster, counting from one." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by a sample order datum (TASTEO:0000046) that refers to the tasting event. The position of this sample in the order presented to the taster, counting from one." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "sample order" .
+                rdfs:label "obsolete sample order" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000074
@@ -844,10 +829,10 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://w3id.org/tasteo/TASTEO_0000076
 :TASTEO_0000076 rdf:type owl:DatatypeProperty ;
-                rdfs:domain :TASTEO_0000001 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by an opening to tasting duration (TASTEO:0000047) that refers to the tasting event. Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
-                rdfs:label "minutes since preparation" .
+                rdfs:label "obsolete minutes since preparation" ;
+                owl:deprecated "true"^^xsd:boolean .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000093

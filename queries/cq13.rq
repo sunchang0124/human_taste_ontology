@@ -11,10 +11,7 @@ SELECT DISTINCT ?foodLabel ?qualityLabel ?tastantLabel
 WHERE {
   ?food tasteo:0000086 ?tastant ; rdfs:label ?foodLabel .
   ?quality rdfs:label ?qualityLabel .
-  { ?quality tasteo:0000078 ?tastant }
-  UNION
-  { ?quality rdfs:subClassOf ?restriction .
-    ?restriction owl:onProperty tasteo:0000085 ; owl:someValuesFrom ?tastant }
+  ?quality tasteo:0000078 ?tastant .
   OPTIONAL { ?tastant rdfs:label ?tastantLabel }
   FILTER NOT EXISTS { ?food tasteo:0000080 ?entry . ?entry tasteo:0000081 ?quality }
 } ORDER BY ?foodLabel ?qualityLabel

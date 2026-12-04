@@ -6,14 +6,12 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 # the sample was opened. Explicit no-aftertaste answers are retained in the
 # graph and excluded from these positive results.
 SELECT DISTINCT ?assertion ?sample ?qualityLabel ?minutes WHERE {
-  ?assertion a tasteo:0000005 ; (sulo:refersTo|tasteo:0000098|tasteo:0000052) ?quality .
+  ?assertion a tasteo:0000005 ; sulo:refersTo ?quality .
   ?quality rdfs:subClassOf* tasteo:0000150 .
   FILTER NOT EXISTS { ?assertion sulo:hasDirectPart/sulo:hasValue false }
-  ?event (sulo:precedes/sulo:hasParticipant|tasteo:0000063) ?assertion .
-  { ?event sulo:hasParticipant [ a tasteo:0000041 ; sulo:isFeatureOf ?sample ] . }
-  UNION { ?event tasteo:0000051 ?sample . }
-  { ?duration a tasteo:0000047 ; sulo:refersTo ?event ; sulo:hasValue ?elapsed . }
-  UNION { ?event tasteo:0000076 ?elapsed . }
+  ?event sulo:precedes/sulo:hasParticipant ?assertion ;
+         sulo:hasParticipant [ a tasteo:0000041 ; sulo:isFeatureOf ?sample ] .
+  ?duration a tasteo:0000047 ; sulo:refersTo ?event ; sulo:hasValue ?elapsed .
   BIND(?elapsed + 0.0 AS ?minutes)
   OPTIONAL { ?quality rdfs:label ?qualityLabel }
 } ORDER BY ?minutes ?sample ?assertion
