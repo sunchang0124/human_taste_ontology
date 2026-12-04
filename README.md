@@ -479,7 +479,7 @@ TasteO is published by [OntoStart](https://github.com/micheldumontier/ontostart)
 - **Redirects.** `https://w3id.org/tasteo/` is served by `apache/web/tasteo/.htaccess`,
   generated from `ontostart.yaml` and TasteO's own rules in `w3id/rules.htaccess` (the
   knowledge graphs, shapes, mappings, OBO and JSON files). After changing either, run
-  `uvx --from git+https://github.com/micheldumontier/ontostart@v1.17 ontostart htaccess`,
+  `uvx --from git+https://github.com/micheldumontier/ontostart@v1.18 ontostart htaccess`,
   test with `bash apache/test-redirects.sh --htaccess apache/web/tasteo/.htaccess` (Docker;
   expected redirects in `apache/tests/redirects.tsv`), commit, and run the "Propose
   w3id.org redirects" workflow.
