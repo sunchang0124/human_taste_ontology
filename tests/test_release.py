@@ -3,7 +3,10 @@ import json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REPO = "sunchang0124/human_taste_ontology"
-HTACCESS = ROOT / "docs" / "release" / "w3id" / ".htaccess"
+# TasteO's own w3id.org rules; OntoStart copies them into the generated
+# apache/web/tasteo/.htaccess, before its rules for the ontology itself.
+HTACCESS = ROOT / "w3id" / "rules.htaccess"
+GENERATED = ROOT / "apache" / "web" / "tasteo" / ".htaccess"
 
 
 def test_citation_cff_is_valid_and_names_version_and_licences():
@@ -44,8 +47,8 @@ def _local_path(target: str):
     m = re.match(rf"https://raw\.githubusercontent\.com/{REPO}/[^/]+/(.*)$", target)
     if m:
         return ROOT / m.group(1)
-    m = re.match(r"https://sunchang0124\.github\.io/human_taste_ontology/(.*)$", target)
-    if m:
+    m = re.match(r"https://sunchang0124\.github\.io/human_taste_ontology/about/(.*)$", target)
+    if m:  # docs/ is published to about/ by .github/workflows/docs-pages.yml
         return ROOT / "docs" / (m.group(1) or "index.html")
     m = re.match(rf"https://github\.com/{REPO}/(?:blob|tree)/[^/]+/(.*)$", target)
     if m:
@@ -61,7 +64,7 @@ def test_every_htaccess_target_exists():
         assert path is not None, f"unrecognised redirect target {target}"
         assert path.exists(), f"{pattern} -> {target}: {path.relative_to(ROOT)} is not in the repository"
     targets = " ".join(t for _, t in rules)
-    for f in ("tasteo.owl", "tasteo.obo", "tasteo.json", "kg/perception.ttl", "kg/tastant-chemtastes.ttl",
+    for f in ("tasteo.obo", "tasteo.json", "kg/perception.ttl", "kg/tastant-chemtastes.ttl",
               "kg/tastant-receptors.ttl", "kg/void.ttl", "widoco/index-en.html"):
         assert f in targets, f
 
@@ -69,12 +72,23 @@ def test_every_htaccess_target_exists():
 def test_htaccess_sends_browsers_to_documentation_and_rdf_clients_to_files():
     text = HTACCESS.read_text()
     term = [l for l in text.splitlines() if "TASTEO_" in l and l.strip().startswith("RewriteRule")]
-    assert len(term) == 2
-    assert "widoco/index-en.html#$1 " in term[0] and "NE" in term[0]
-    assert term[1].split()[2].endswith("tasteo.owl")
-    before_first = text[:text.index(term[0])].rstrip().splitlines()[-1]
-    assert "HTTP_ACCEPT" in before_first and "text/html" in before_first
-    assert "^2\\.0\\.0$" in text and "v2.0.0" in text
+    assert len(term) == 1
+    assert "about/widoco/index-en.html#$1 " in term[0] and "NE" in term[0]
+    before = text[:text.index(term[0])].rstrip().splitlines()[-1]
+    assert before == "RewriteCond %{ENV:EXT} ^html$"
+    # Everything else about the ontology (/, /x.y.z, RDF for terms) is OntoStart's root ontology
+    generated = GENERATED.read_text()
+    assert "### Root ontology: https://w3id.org/tasteo/ is ontology tasteo" in generated
+    assert "TASTEO_[A-Za-z0-9_-]*)$" in generated and "\\d+\\.\\d+\\.\\d+" in generated
+
+
+def test_generated_htaccess_includes_the_current_rules():
+    """apache/web/tasteo/.htaccess is regenerated with `ontostart htaccess` after editing the rules."""
+    generated = GENERATED.read_text()
+    for line in HTACCESS.read_text().splitlines():
+        if line.startswith(("RewriteRule", "RewriteCond")):
+            assert line in generated, f"regenerate apache/web/tasteo/.htaccess: {line}"
+    assert generated.index("### Collection rules") < generated.index("### Root ontology")
 
 
 def test_sustainability_names_maintainer_cadence_and_issue_policy():

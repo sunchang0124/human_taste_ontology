@@ -15,7 +15,10 @@ released file from the committed sources with `make test`.
 - **Identifiers:** `https://w3id.org/tasteo/`, a permanent-identifier service
   independent of the hosting. If the repository moves, only the redirect rules
   in the w3id.org repository change; the IRIs stay the same.
-- **Source and releases:** GitHub, one Git tag per release.
+- **Source and releases:** GitHub. Every change to the published ontology is
+  released by OntoStart with its own version IRI and kept in
+  `ontologies/tasteo/versions/`; releases that are cited (at least each minor or
+  major version) also get a Git tag.
 - **Archive:** each tagged release is deposited in Zenodo and receives a DOI,
   so a release outlives the repository.
 
@@ -24,9 +27,10 @@ released file from the committed sources with `make test`.
 - A release whenever the ontology or a knowledge graph changes in content;
   at least one per year, which also refreshes the tastant graph against the
   current ChemTastesDB, Guide to PHARMACOLOGY and ChEMBL releases.
-- Versions are dated (`2026-12-01`) in the version IRI and numbered
-  (`2.0.0`) in the Git tag. A change that removes or redefines a term raises
-  the first number.
+- Versions are numbered (`2.0.0`) in the version IRI
+  (`https://w3id.org/tasteo/2.0.0`) and in the Git tag. A change that removes
+  or redefines a term raises the first number (`VERSION` in the Makefile);
+  otherwise OntoStart releases the next patch number.
 
 ## Term policy
 

@@ -13,34 +13,39 @@ affiliation and ORCID). Change anything you do not want to promise.
 - [ ] Merge the release branch into `main` and push (if fast-forward is refused, ask before forcing anything).
 - [ ] On GitHub: Settings → General → make the repository **public**.
 
-The redirect rules point at the `main` branch, so the files must be there.
+The rules for the knowledge graphs point at the `main` branch, so the files must be there.
 
-## 2. Turn on the documentation site (2 min)
+## 2. Publish with OntoStart (10 min, after merging the OntoStart pull request)
 
-- [ ] GitHub: Settings → Pages → Source "Deploy from a branch", branch `main`,
-      folder `/docs`. Save.
-- [ ] After a few minutes, open
-      https://sunchang0124.github.io/human_taste_ontology/ — you should see the
-      TasteO landing page, and "Documentation" should open the term list.
+Merging runs the `ontostart` workflow: it checks `ontologies/tasteo/tasteo.ttl` (OWL 2 DL,
+HermiT), releases 2.0.0 and publishes it to the `gh-pages` branch; `docs-pages` then copies
+`docs/` to `gh-pages/about/`.
 
-Note: Pages publishes everything under `docs/`, including the working notes in
-`docs/superpowers/` and `docs/findings.md`. They are public anyway once the
-repository is public.
+- [ ] GitHub: Settings → Pages → Source "Deploy from a branch", branch `gh-pages`,
+      folder `/`. Save.
+- [ ] After a few minutes, open https://sunchang0124.github.io/human_taste_ontology/tasteo/
+      (the ontology's page) and https://sunchang0124.github.io/human_taste_ontology/about/
+      (the landing page and WIDOCO documentation).
 
 ## 3. Ask for the permanent identifiers (15 min; then wait for a merge)
 
 File this early: a w3id.org maintainer has to merge it, which can take days.
 
-- [ ] Fork https://github.com/perma-id/w3id.org
-- [ ] In the fork, create the folder `ids/tasteo/` (the registry keeps all names under `ids/` since September 2026) and copy into it
-      `docs/release/w3id/.htaccess` and `docs/release/w3id/README.md`.
-- [ ] Open a pull request titled "Add /tasteo/ (Human Taste Ontology)".
-- [ ] When it is merged, check in a browser:
-      https://w3id.org/tasteo/TASTEO_0000111 → the documentation entry for sweetness;
-      and in a terminal: `curl -sIL https://w3id.org/tasteo/ | grep -i location`
-      → a `raw.githubusercontent.com/.../tasteo.owl` address.
-- [ ] Tell Claude it is merged, so the FOOPS! check can be re-run on the
-      resolving IRI (`make qa-external`).
+- [ ] GitHub: Settings → Environments → New environment `ontostart-secrets`; under
+      deployment branches allow only `main`. Add the secret `W3ID_TOKEN`: a classic
+      personal access token (https://github.com/settings/tokens) with the scopes
+      `public_repo` and `workflow`.
+- [ ] Fork https://github.com/perma-id/w3id.org (or sync your fork).
+- [ ] Actions → "Propose w3id.org redirects" → Run workflow. It tests
+      `apache/web/tasteo/.htaccess` in Apache and opens the pull request that adds `ids/tasteo/`.
+- [ ] When it is merged, check: `bash apache/test-redirects.sh --url https://w3id.org/tasteo`,
+      and in a browser https://w3id.org/tasteo/TASTEO_0000111 → the WIDOCO entry for sweetness.
+- [ ] Actions → ontostart → Run workflow (no bump): the FOOPS! report, which could not be
+      made before the IRI resolved, is made now.
+
+The rules for the knowledge graphs, shapes, mappings and the OBO/JSON files are in
+`w3id/rules.htaccess`; after changing them, run `ontostart htaccess` (see the README's
+"Publishing" section) and propose the redirects again.
 
 ## 4. Tag the release and get a DOI (15 min)
 
@@ -49,8 +54,6 @@ File this early: a w3id.org maintainer has to merge it, which can take days.
 - [ ] `git tag -a v2.0.0 -m "TasteO 2.0.0 (2026-12-01)" && git push origin v2.0.0`
 - [ ] On GitHub: Releases → Draft a new release → choose tag `v2.0.0` → Publish.
       Zenodo archives it automatically, using `.zenodo.json`.
-- [ ] Check the versioned address now works:
-      `curl -sIL https://w3id.org/tasteo/2.0.0 | grep -i location` (it needs the tag, so it fails before this step).
 - [ ] Copy the DOI Zenodo shows (use the "all versions" DOI) and give it to
       Claude: it goes into `CITATION.cff`, `README.md` and the paper.
 
@@ -77,9 +80,6 @@ File this early: a w3id.org maintainer has to merge it, which can take days.
 - [ ] `.zenodo.json` fixes version 2.0.0 and the date 2026-12-01; change both before any later release.
 - [ ] `SUSTAINABILITY.md` says the repository is public. It already is on GitHub (the `main` branch); the new work is not
       there until step 1.
-- [ ] Redirects send RDF clients to raw GitHub files (served as plain text). GitHub Pages could serve
-      `docs/widoco/ontology.owl` with a proper RDF media type instead; worth changing before the w3id pull request if
-      you want a better FAIR score.
 
 ## Still open from earlier
 

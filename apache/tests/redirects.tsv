@@ -1,0 +1,38 @@
+# Expected redirects for https://w3id.org/tasteo/, tested by apache/test-redirects.sh
+# (copied from OntoStart; the "Propose w3id.org redirects" workflow runs it before opening
+# the pull request). Run locally with Docker:
+#   bash apache/test-redirects.sh --htaccess apache/web/tasteo/.htaccess --folder tasteo
+#   bash apache/test-redirects.sh --url https://w3id.org/tasteo      # the live redirects
+#
+# Columns (tab-separated): Accept header, path, expected Location, target check
+#   {pages} = https://sunchang0124.github.io/human_taste_ontology; check "y" = must exist (--targets)
+#
+# --- the ontology (OntoStart's root ontology)
+text/html	/	{pages}/tasteo/	-
+text/turtle	/	{pages}/tasteo/versions/latest/tasteo.ttl	-
+application/rdf+xml	/	{pages}/tasteo/versions/latest/tasteo.owl	-
+text/turtle	/2.0.0	{pages}/tasteo/versions/2.0.0/tasteo.ttl	-
+text/html	/2.0.0	{pages}/tasteo/2.0.0/	-
+text/turtle	/TASTEO_0000111	{pages}/tasteo/versions/latest/tasteo.ttl	-
+text/html	/tasteo.owl	{pages}/tasteo/versions/latest/tasteo.owl	-
+text/html	/tasteo.obo	https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/tasteo.obo	-
+text/html	/tasteo.json	https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/tasteo.json	-
+text/html	/catalog/	{pages}/	-
+text/turtle	/catalog/	{pages}/catalog.ttl	-
+text/turtle	/data/dataset/perception	https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/perception.ttl	-
+text/turtle	/data/dataset/tastant-chemtastes	https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/tastant-chemtastes.ttl	-
+text/turtle	/data/dataset/tastant-receptors	https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/tastant-receptors.ttl	-
+text/turtle	/data/void	https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/void.ttl	-
+text/html	/data/study/pmid17662150	https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/perception.ttl	-
+text/turtle	/data/activity/published/x1	https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/perception.ttl	-
+text/turtle	/data/claim/chemtastes/42	https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/tastant-chemtastes.ttl	-
+text/turtle	/data/compound/chembl/CHEMBL25	https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/kg/tastant-receptors.ttl	-
+text/turtle	/data/other	https://github.com/sunchang0124/human_taste_ontology/blob/main/kg/README.md	-
+text/turtle	/shapes/claims	https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/shapes/claims.shacl.ttl	-
+text/html	/mappings/pato	https://github.com/sunchang0124/human_taste_ontology/tree/main/mappings	-
+# --- TasteO's own rules (w3id/rules.htaccess)
+text/html	/TASTEO_0000111	{pages}/about/widoco/index-en.html#TASTEO_0000111	-
+text/html	/data	https://github.com/sunchang0124/human_taste_ontology/blob/main/kg/README.md	-
+text/html	/data/	https://github.com/sunchang0124/human_taste_ontology/blob/main/kg/README.md	-
+text/turtle	/shapes	https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/main/shapes/claims.shacl.ttl	-
+text/html	/mappings	https://github.com/sunchang0124/human_taste_ontology/tree/main/mappings	-
