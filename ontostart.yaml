@@ -1,0 +1,24 @@
+# OntoStart (https://github.com/micheldumontier/ontostart) publishes TasteO:
+# every change to ontologies/tasteo/tasteo.ttl on main is checked (OWL 2 DL,
+# HermiT), released with a version IRI, documented and published on GitHub
+# Pages, and served at https://w3id.org/tasteo/ by the rules in apache/web/tasteo/.
+w3id: tasteo                                      # https://w3id.org/tasteo/
+pages: https://sunchang0124.github.io/human_taste_ontology
+gist_id: ""                                       # badges; empty disables them
+sandbox: false
+foops: true
+term_docs: site                                   # a browser asking for a term gets the ontology's page
+
+# TasteO owns the namespace root: https://w3id.org/tasteo/ is the ontology,
+# https://w3id.org/tasteo/2.0.0 a version, https://w3id.org/tasteo/TASTEO_0000111 a term.
+root_ontology:
+  target: tasteo
+  term_prefix: TASTEO_
+
+# The knowledge graphs, shapes, mappings and OBO/JSON files are not ontologies
+# OntoStart publishes; their IRIs are redirected by these rules, checked first.
+w3id_rules: w3id/rules.htaccess
+
+ontologies:
+  tasteo:
+    seed_release: true                            # the first release keeps 2.0.0

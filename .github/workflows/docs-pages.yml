@@ -1,0 +1,55 @@
+# Publishes the documentation site in docs/ (landing page, WIDOCO, walkthrough,
+# evaluation) to the about/ folder of the gh-pages branch, next to the ontology
+# pages that OntoStart publishes there. OntoStart leaves about/ alone.
+# Term IRIs (https://w3id.org/tasteo/TASTEO_...) send browsers to about/widoco/.
+name: docs-pages
+
+on:
+  push:
+    branches: [main]
+    paths: ["docs/**"]
+  # after each OntoStart run on main, so the first publish (which creates gh-pages) is followed
+  workflow_run:
+    workflows: [ontostart]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+# Its own group: sharing OntoStart's could replace a pending OntoStart run. Both
+# workflows retry their gh-pages push on a fresh copy, so they do not clash.
+concurrency:
+  group: docs-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Copy docs/ to gh-pages/about/
+        run: |
+          if ! git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
+            echo "::notice::no gh-pages branch yet; OntoStart's first publish creates it, and this runs again after it"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            rm -rf "$RUNNER_TEMP/pages"
+            git fetch --depth=1 origin gh-pages
+            git worktree add -f "$RUNNER_TEMP/pages" FETCH_HEAD
+            mkdir -p "$RUNNER_TEMP/pages/about"
+            rsync -a --delete --exclude=.nojekyll docs/ "$RUNNER_TEMP/pages/about/"
+            cd "$RUNNER_TEMP/pages"
+            git add -A about
+            if git diff --cached --quiet; then echo "about/ is up to date"; exit 0; fi
+            git commit -q -m "Publish docs/ to about/ ($GITHUB_SHA)"
+            if git push origin HEAD:gh-pages; then exit 0; fi
+            cd "$GITHUB_WORKSPACE"; git worktree remove -f "$RUNNER_TEMP/pages"; sleep $((attempt * 10))
+          done
+          echo "::error::could not push to gh-pages"; exit 1

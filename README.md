@@ -96,6 +96,7 @@ make test                 # report (QC) + validate (competency questions) + pyte
 make release-check        # test + OWL 2 DL profile and HermiT on ontology and tasting example
 make validate             # build the instance data, run the twenty-four competency questions and the SHACL shapes
 make kg                   # rebuild the knowledge graphs (kg/tastant-*.ttl, kg/perception.ttl) offline from committed files
+make publish              # build, then write ontologies/tasteo/tasteo.ttl: committing it on main makes a release
 ```
 
 `make build && make validate` and `make test` both currently succeed with zero
@@ -457,6 +458,32 @@ results published for groups defined by a TAS2R38 diplotype.
   was judged better than forcing a triple through a property whose domain
   or range it would contradict.
 
+## Publishing
+
+TasteO is published by [OntoStart](https://github.com/micheldumontier/ontostart)
+(`ontostart.yaml`, `.github/workflows/`):
+
+- **Releases.** `make publish` builds the ontology and writes `ontologies/tasteo/tasteo.ttl`.
+  Committing a change to that file on `main` makes a release: OntoStart checks it
+  (OWL 2 DL, HermiT), sets the version IRI, `owl:priorVersion`, the release dates and
+  `owl:backwardCompatibleWith` (or `owl:incompatibleWith` when a term was removed),
+  commits it back with a copy in `ontologies/tasteo/versions/x.y.z/`, and publishes
+  the ontology's page, four RDF syntaxes, the DCAT catalogue and a FOOPS! report to
+  GitHub Pages (`gh-pages`). Pull requests are checked without being published.
+- **Versions.** The version is `VERSION` in the `Makefile`. Left unchanged, each release
+  is the next patch (2.0.1, 2.0.2, ...); raise it (2.1.0, 3.0.0) and that version is
+  released as written. `make build` and `make test` never touch
+  `ontologies/tasteo/tasteo.ttl`; do not edit it by hand.
+- **Documentation.** `docs/` is copied to `about/` on GitHub Pages by
+  `.github/workflows/docs-pages.yml`; a browser following a term IRI reaches its WIDOCO entry there.
+- **Redirects.** `https://w3id.org/tasteo/` is served by `apache/web/tasteo/.htaccess`,
+  generated from `ontostart.yaml` and TasteO's own rules in `w3id/rules.htaccess` (the
+  knowledge graphs, shapes, mappings, OBO and JSON files). After changing either, run
+  `uvx --from git+https://github.com/micheldumontier/ontostart@v1.18 ontostart htaccess`,
+  test with `bash apache/test-redirects.sh --htaccess apache/web/tasteo/.htaccess` (Docker;
+  expected redirects in `apache/tests/redirects.tsv`), commit, and run the "Propose
+  w3id.org redirects" workflow.
+
 ## Licence
 
 - The ontology content (`src/templates/`, `src/imports/`, `src/metadata.ttl`,
@@ -473,8 +500,8 @@ results published for groups defined by a TAS2R38 diplotype.
   `https://w3id.org/tasteo/TASTEO_*` (OBO-style local names, w3id.org base). They moved
   there from `purl.obolibrary.org/obo/` on 2026-11-25 because TasteO is not an OBO
   Foundry ontology, so the OBO PURLs could never resolve. The redirect rules are
-  in `docs/release/w3id/`; until the pull request to w3id.org is merged the IRIs
-  return 404.
+  in `apache/web/tasteo/` (see "Publishing"); until the pull request to w3id.org is
+  merged the IRIs return 404.
 
 ## More
 

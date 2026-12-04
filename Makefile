@@ -8,7 +8,7 @@ PREFIX = --prefix "TASTEO: https://w3id.org/tasteo/TASTEO_" --prefix "HGNC: http
 TEMPLATES = $(wildcard src/templates/*.tsv)
 SULO_SOURCE = src/imports/sulo-0.2.14.ttl
 
-.PHONY: all build reason report test release-check clean imports interactions-doc verify-citations verify-published profiles metrics kg docs-site qa-external coverage
+.PHONY: all build publish reason report test release-check clean imports interactions-doc verify-citations verify-published profiles metrics kg docs-site qa-external coverage
 
 all: build
 
@@ -79,11 +79,20 @@ build: $(MODULES) tmp/sulo.owl tmp/taste-descriptors.ttl | tmp
 	  reason --reasoner HermiT --equivalent-classes-allowed none \
 	  annotate --ontology-iri "https://w3id.org/tasteo/" \
 	           --version-iri "https://w3id.org/tasteo/$(VERSION)" \
+	           --annotation owl:versionInfo "$(VERSION)" \
+	           --annotation http://purl.org/dc/terms/bibliographicCitation "Sun, C. (2026). Human Taste Ontology (TasteO) and taste knowledge graphs, version $(VERSION). https://w3id.org/tasteo/" \
 	  --output tasteo.owl
 	$(ROBOT) query --input tasteo.owl --update src/obo-export.ru --output tmp/obo-export.owl
 	$(ROBOT) convert --input tmp/obo-export.owl --format obo --output tasteo.obo
 	$(PYTHON) scripts/obo_idspace.py tasteo.obo
 	$(ROBOT) convert --input tasteo.owl --format json --output tasteo.json
+
+# Release: OntoStart releases ontologies/tasteo/tasteo.ttl whenever it changes on main
+# (see ontostart.yaml and the README's "Publishing" section). Only this target writes it,
+# so ordinary builds and tests never start a release. Raise VERSION first for a minor
+# or major release; otherwise OntoStart releases the next patch version.
+publish: build
+	$(ROBOT) convert --input tasteo.owl --format ttl --output ontologies/tasteo/tasteo.ttl
 
 report: build
 	$(ROBOT) report --input tasteo.owl --profile src/report_profile.txt --base-iri "https://w3id.org/tasteo/TASTEO_" --output tmp/report.tsv --fail-on ERROR
