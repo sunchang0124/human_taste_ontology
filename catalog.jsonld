@@ -1,0 +1,132 @@
+[
+  {
+    "@id": "_:dist-tasteo-jsonld",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/tasteo/tasteo.jsonld"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/ld+json"
+      }
+    ]
+  },
+  {
+    "@id": "_:dist-tasteo-nt",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/tasteo/tasteo.nt"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/n-triples"
+      }
+    ]
+  },
+  {
+    "@id": "_:dist-tasteo-owl",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/tasteo/tasteo.owl"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/application/rdf+xml"
+      }
+    ]
+  },
+  {
+    "@id": "_:dist-tasteo-ttl",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Distribution"
+    ],
+    "http://www.w3.org/ns/dcat#downloadURL": [
+      {
+        "@id": "https://w3id.org/tasteo/tasteo.ttl"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#mediaType": [
+      {
+        "@id": "https://www.iana.org/assignments/media-types/text/turtle"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/tasteo/",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Dataset"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@value": "An ontology of human taste perception: the qualities people perceive when they taste, the tasting events in which they report them, the receptors and genotypes involved, and the claim classes that carry sourced statements about tastants and about what groups of people perceive."
+      }
+    ],
+    "http://purl.org/dc/terms/license": [
+      {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "Human Taste Ontology"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "2.0.0"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#distribution": [
+      {
+        "@id": "_:dist-tasteo-ttl"
+      },
+      {
+        "@id": "_:dist-tasteo-jsonld"
+      },
+      {
+        "@id": "_:dist-tasteo-nt"
+      },
+      {
+        "@id": "_:dist-tasteo-owl"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#landingPage": [
+      {
+        "@id": "https://w3id.org/tasteo/"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#version": [
+      {
+        "@value": "2.0.0"
+      }
+    ]
+  },
+  {
+    "@id": "https://w3id.org/tasteo/catalog/",
+    "@type": [
+      "http://www.w3.org/ns/dcat#Catalog"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@value": "tasteo ontologies"
+      }
+    ],
+    "http://www.w3.org/ns/dcat#dataset": [
+      {
+        "@id": "https://w3id.org/tasteo/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "tasteo",
+  "path": "tasteo",
+  "status": "stable",
+  "title": "Human Taste Ontology",
+  "description": "An ontology of human taste perception: the qualities people perceive when they taste, the tasting events in which they report them, the receptors and genotypes involved, and the claim classes that carry sourced statements about tastants and about what groups of people perceive.",
+  "iri": "https://w3id.org/tasteo/",
+  "version": "2.0.0",
+  "versions": [
+    "2.0.0"
+  ],
+  "modified": "2026-12-04T14:26:52.229134+00:00",
+  "source": "https://github.com/sunchang0124/human_taste_ontology/tree/main/ontologies/tasteo",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}

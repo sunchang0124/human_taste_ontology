@@ -1,0 +1,28 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+<https://w3id.org/tasteo/catalog/> a dcat:Catalog ;
+    dcterms:title "tasteo ontologies" ;
+    dcat:dataset <https://w3id.org/tasteo/> .
+
+<https://w3id.org/tasteo/> a dcat:Dataset ;
+    dcterms:description "An ontology of human taste perception: the qualities people perceive when they taste, the tasting events in which they report them, the receptors and genotypes involved, and the claim classes that carry sourced statements about tastants and about what groups of people perceive." ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Human Taste Ontology" ;
+    owl:versionInfo "2.0.0" ;
+    dcat:distribution [ a dcat:Distribution ;
+            dcat:downloadURL <https://w3id.org/tasteo/tasteo.jsonld> ;
+            dcat:mediaType <https://www.iana.org/assignments/media-types/application/ld+json> ],
+        [ a dcat:Distribution ;
+            dcat:downloadURL <https://w3id.org/tasteo/tasteo.nt> ;
+            dcat:mediaType <https://www.iana.org/assignments/media-types/application/n-triples> ],
+        [ a dcat:Distribution ;
+            dcat:downloadURL <https://w3id.org/tasteo/tasteo.owl> ;
+            dcat:mediaType <https://www.iana.org/assignments/media-types/application/rdf+xml> ],
+        [ a dcat:Distribution ;
+            dcat:downloadURL <https://w3id.org/tasteo/tasteo.ttl> ;
+            dcat:mediaType <https://www.iana.org/assignments/media-types/text/turtle> ] ;
+    dcat:landingPage <https://w3id.org/tasteo/> ;
+    dcat:version "2.0.0" .
+

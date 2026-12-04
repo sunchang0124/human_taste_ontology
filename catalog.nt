@@ -1,0 +1,26 @@
+<https://w3id.org/tasteo/catalog/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Catalog> .
+<https://w3id.org/tasteo/catalog/> <http://purl.org/dc/terms/title> "tasteo ontologies" .
+<https://w3id.org/tasteo/catalog/> <http://www.w3.org/ns/dcat#dataset> <https://w3id.org/tasteo/> .
+<https://w3id.org/tasteo/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .
+<https://w3id.org/tasteo/> <http://purl.org/dc/terms/title> "Human Taste Ontology" .
+<https://w3id.org/tasteo/> <http://purl.org/dc/terms/description> "An ontology of human taste perception: the qualities people perceive when they taste, the tasting events in which they report them, the receptors and genotypes involved, and the claim classes that carry sourced statements about tastants and about what groups of people perceive." .
+<https://w3id.org/tasteo/> <http://www.w3.org/2002/07/owl#versionInfo> "2.0.0" .
+<https://w3id.org/tasteo/> <http://www.w3.org/ns/dcat#version> "2.0.0" .
+<https://w3id.org/tasteo/> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<https://w3id.org/tasteo/> <http://www.w3.org/ns/dcat#landingPage> <https://w3id.org/tasteo/> .
+<https://w3id.org/tasteo/> <http://www.w3.org/ns/dcat#distribution> _:dist-tasteo-ttl .
+<https://w3id.org/tasteo/> <http://www.w3.org/ns/dcat#distribution> _:dist-tasteo-jsonld .
+<https://w3id.org/tasteo/> <http://www.w3.org/ns/dcat#distribution> _:dist-tasteo-nt .
+<https://w3id.org/tasteo/> <http://www.w3.org/ns/dcat#distribution> _:dist-tasteo-owl .
+_:dist-tasteo-ttl <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:dist-tasteo-ttl <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/tasteo/tasteo.ttl> .
+_:dist-tasteo-ttl <http://www.w3.org/ns/dcat#mediaType> <https://www.iana.org/assignments/media-types/text/turtle> .
+_:dist-tasteo-jsonld <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:dist-tasteo-jsonld <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/tasteo/tasteo.jsonld> .
+_:dist-tasteo-jsonld <http://www.w3.org/ns/dcat#mediaType> <https://www.iana.org/assignments/media-types/application/ld+json> .
+_:dist-tasteo-nt <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:dist-tasteo-nt <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/tasteo/tasteo.nt> .
+_:dist-tasteo-nt <http://www.w3.org/ns/dcat#mediaType> <https://www.iana.org/assignments/media-types/application/n-triples> .
+_:dist-tasteo-owl <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Distribution> .
+_:dist-tasteo-owl <http://www.w3.org/ns/dcat#downloadURL> <https://w3id.org/tasteo/tasteo.owl> .
+_:dist-tasteo-owl <http://www.w3.org/ns/dcat#mediaType> <https://www.iana.org/assignments/media-types/application/rdf+xml> .
