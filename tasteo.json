@@ -3115,115 +3115,123 @@
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000050",
-      "lbl" : "has taster",
+      "lbl" : "obsolete has taster",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
       "meta" : {
         "definition" : {
-          "val" : "Relates a tasting event to the person who performed the tasting."
+          "val" : "OBSOLETE. Replaced by a taster role (TASTEO:0000002) that is a participant of the tasting event and a feature of the person. Relates a tasting event to the person who performed the tasting."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000051",
-      "lbl" : "has stimulus",
+      "lbl" : "obsolete has stimulus",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
       "meta" : {
         "definition" : {
-          "val" : "Relates a tasting event to the material that was tasted."
+          "val" : "OBSOLETE. Replaced by a tasting stimulus role (TASTEO:0000041) that is a participant of the tasting event and a feature of the sample. Relates a tasting event to the material that was tasted."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000052",
-      "lbl" : "asserts quality",
+      "lbl" : "obsolete asserts quality",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
       "meta" : {
         "definition" : {
-          "val" : "Relates a taste percept assertion to the perceptual taste quality it reports."
+          "val" : "OBSOLETE. Replaced by sulo:refersTo from the taste percept assertion to the taste descriptor code. Relates a taste percept assertion to the perceptual taste quality it reports."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000053",
-      "lbl" : "has intensity rating",
+      "lbl" : "obsolete has intensity rating",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
       "meta" : {
         "definition" : {
-          "val" : "Relates a taste percept assertion to the intensity value reported for it."
+          "val" : "OBSOLETE. Replaced by sulo:hasDirectPart from the taste percept assertion to the intensity rating. Relates a taste percept assertion to the intensity value reported for it."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000054",
-      "lbl" : "on scale",
+      "lbl" : "obsolete on scale",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
       "meta" : {
         "definition" : {
-          "val" : "Relates a rating to the scale on which it was recorded."
+          "val" : "OBSOLETE. Replaced by sulo:refersTo from the rating to its scale. Relates a rating to the scale on which it was recorded."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000055",
-      "lbl" : "has hedonic rating",
+      "lbl" : "obsolete has hedonic rating",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
       "meta" : {
         "definition" : {
-          "val" : "Relates a tasting event to the liking score the taster gave the sample."
+          "val" : "OBSOLETE. Replaced by a liking report (TASTEO:0000043) that has the hedonic rating as a direct part. Relates a tasting event to the liking score the taster gave the sample."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000056",
-      "lbl" : "part of session",
+      "lbl" : "obsolete part of session",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
       "meta" : {
         "definition" : {
-          "val" : "Relates a tasting event to the session in which it took place."
+          "val" : "OBSOLETE. Replaced by sulo:hasDirectPart from the tasting session to the tasting event. Relates a tasting event to the session in which it took place."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000057",
-      "lbl" : "has taster status",
+      "lbl" : "obsolete has taster status",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
       "meta" : {
         "definition" : {
-          "val" : "Relates a person to their assessed taster status."
+          "val" : "OBSOLETE. Replaced by a reported PROP status datum (TASTEO:0000045) that refers to the person and the session. Relates a person to their assessed taster status."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000058",
@@ -3241,17 +3249,18 @@
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000059",
-      "lbl" : "stimulus derived from",
+      "lbl" : "obsolete stimulus derived from",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
       "meta" : {
         "definition" : {
-          "val" : "Relates a taste stimulus to the food or beverage class it was prepared from."
+          "val" : "OBSOLETE. Replaced by typing the taste stimulus with the food or beverage class. Relates a taste stimulus to the food or beverage class it was prepared from."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000060",
@@ -3297,17 +3306,18 @@
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000063",
-      "lbl" : "has output assertion",
+      "lbl" : "obsolete has output assertion",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
       "meta" : {
         "definition" : {
-          "val" : "Relates a tasting event to a taste percept assertion produced in it."
+          "val" : "OBSOLETE. Replaced by a taste reporting event (TASTEO:0000042) that the tasting event precedes and in which the assertion participates. Relates a tasting event to a taste percept assertion produced in it."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000064",
@@ -3423,17 +3433,18 @@
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "lbl" : "elicited by tastant",
+      "lbl" : "obsolete elicited by tastant",
       "type" : "PROPERTY",
       "propertyType" : "OBJECT",
       "meta" : {
         "definition" : {
-          "val" : "Relates a perceptual taste quality to a chemical entity whose presence elicits it."
+          "val" : "OBSOLETE. Replaced by the annotation property reference elicitor (TASTEO:0000078). Relates a perceptual taste quality to a chemical entity whose presence elicits it."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000086",
@@ -3740,17 +3751,18 @@
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000070",
-      "lbl" : "rating value",
+      "lbl" : "obsolete rating value",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
       "meta" : {
         "definition" : {
-          "val" : "The numeric value of a rating on its stated scale."
+          "val" : "OBSOLETE. Replaced by sulo:hasValue on the rating. The numeric value of a rating on its stated scale."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000071",
@@ -3782,17 +3794,18 @@
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000073",
-      "lbl" : "sample order",
+      "lbl" : "obsolete sample order",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
       "meta" : {
         "definition" : {
-          "val" : "The position of this sample in the order presented to the taster, counting from one."
+          "val" : "OBSOLETE. Replaced by a sample order datum (TASTEO:0000046) that refers to the tasting event. The position of this sample in the order presented to the taster, counting from one."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000074",
@@ -3824,17 +3837,18 @@
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000076",
-      "lbl" : "minutes since preparation",
+      "lbl" : "obsolete minutes since preparation",
       "type" : "PROPERTY",
       "propertyType" : "DATA",
       "meta" : {
         "definition" : {
-          "val" : "Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice."
+          "val" : "OBSOLETE. Replaced by an opening to tasting duration (TASTEO:0000047) that refers to the tasting event. Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
           "val" : "TASTEO:0000000"
-        } ]
+        } ],
+        "deprecated" : true
       }
     }, {
       "id" : "https://w3id.org/tasteo/TASTEO_0000093",
@@ -6497,30 +6511,6 @@
       "pred" : "subPropertyOf",
       "obj" : "https://w3id.org/sulo/isIn"
     }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000050",
-      "pred" : "subPropertyOf",
-      "obj" : "https://w3id.org/sulo/hasParticipant"
-    }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000051",
-      "pred" : "subPropertyOf",
-      "obj" : "https://w3id.org/sulo/hasParticipant"
-    }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000053",
-      "pred" : "subPropertyOf",
-      "obj" : "https://w3id.org/sulo/hasDirectPart"
-    }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000054",
-      "pred" : "subPropertyOf",
-      "obj" : "https://w3id.org/sulo/refersTo"
-    }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000056",
-      "pred" : "subPropertyOf",
-      "obj" : "https://w3id.org/sulo/isDirectPartOf"
-    }, {
-      "sub" : "https://w3id.org/tasteo/TASTEO_0000057",
-      "pred" : "subPropertyOf",
-      "obj" : "https://w3id.org/sulo/hasFeature"
-    }, {
       "sub" : "https://w3id.org/sulo/atTime",
       "pred" : "inverseOf",
       "obj" : "https://w3id.org/sulo/isTimeOf"
@@ -6634,36 +6624,6 @@
       "domainClassIds" : [ "https://w3id.org/sulo/InformationObject" ],
       "rangeClassIds" : [ "http://www.w3.org/2002/07/owl#Thing" ]
     }, {
-      "predicateId" : "https://w3id.org/tasteo/TASTEO_0000050",
-      "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000001" ]
-    }, {
-      "predicateId" : "https://w3id.org/tasteo/TASTEO_0000051",
-      "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000001" ],
-      "rangeClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000003" ]
-    }, {
-      "predicateId" : "https://w3id.org/tasteo/TASTEO_0000052",
-      "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000005" ],
-      "rangeClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000100" ]
-    }, {
-      "predicateId" : "https://w3id.org/tasteo/TASTEO_0000053",
-      "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000005" ],
-      "rangeClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000006" ]
-    }, {
-      "predicateId" : "https://w3id.org/tasteo/TASTEO_0000054",
-      "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000026" ],
-      "rangeClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000008" ]
-    }, {
-      "predicateId" : "https://w3id.org/tasteo/TASTEO_0000055",
-      "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000001" ],
-      "rangeClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000007" ]
-    }, {
-      "predicateId" : "https://w3id.org/tasteo/TASTEO_0000056",
-      "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000001" ],
-      "rangeClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000017" ]
-    }, {
-      "predicateId" : "https://w3id.org/tasteo/TASTEO_0000059",
-      "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000003" ]
-    }, {
       "predicateId" : "https://w3id.org/tasteo/TASTEO_0000060",
       "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000003" ]
     }, {
@@ -6673,10 +6633,6 @@
     }, {
       "predicateId" : "https://w3id.org/tasteo/TASTEO_0000062",
       "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000100" ]
-    }, {
-      "predicateId" : "https://w3id.org/tasteo/TASTEO_0000063",
-      "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000001" ],
-      "rangeClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000005" ]
     }, {
       "predicateId" : "https://w3id.org/tasteo/TASTEO_0000064",
       "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000011" ],
@@ -6701,10 +6657,6 @@
       "predicateId" : "https://w3id.org/tasteo/TASTEO_0000084",
       "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000400" ],
       "rangeClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000220" ]
-    }, {
-      "predicateId" : "https://w3id.org/tasteo/TASTEO_0000085",
-      "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000100" ],
-      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/CHEBI_24431" ]
     }, {
       "predicateId" : "https://w3id.org/tasteo/TASTEO_0000087",
       "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000410" ],
@@ -6777,9 +6729,6 @@
     }, {
       "predicateId" : "https://w3id.org/sulo/hasFeature",
       "rangeClassIds" : [ "https://w3id.org/sulo/Feature" ]
-    }, {
-      "predicateId" : "https://w3id.org/tasteo/TASTEO_0000057",
-      "rangeClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000011" ]
     }, {
       "predicateId" : "https://w3id.org/tasteo/TASTEO_0000058",
       "rangeClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000016" ]

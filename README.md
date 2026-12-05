@@ -12,7 +12,7 @@ FAIR thing.
 
 | Concept | Exists today? | Where |
 |---|---|---|
-| bitter (as a quality) | yes | `PATO:0002474` |
+| bitter (as a quality of a physical entity) | yes | `PATO:0002474`; a related match to TasteO bitterness, which is a quality of the taster's experience |
 | sweet, sour, salty, umami (as qualities) | **no** | only `NCIT`, a cancer thesaurus, not OBO-style |
 | astringency (as a perceptual quality) | **no** | `CHEBI:74783` exists but is a *chemical role*, a category error |
 | kokumi, oleogustus, mouthfeel | **no** | nowhere in OLS |
