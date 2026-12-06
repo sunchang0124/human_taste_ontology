@@ -6,14 +6,18 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 # a taster in one session, so ratings are joined through that session.
 SELECT ?statusLabel (AVG(?value) AS ?meanBitterness) (COUNT(?value) AS ?n)
 WHERE {
-  ?session sulo:hasDirectPart ?event .
-  ?event sulo:hasParticipant [ a tasteo:0000002 ; sulo:isFeatureOf ?person ] ;
-         sulo:precedes/sulo:hasParticipant ?assertion .
-  ?statusDatum a tasteo:0000045 ; sulo:refersTo ?person, ?session ; sulo:hasValue ?statusCode .
-  BIND(IRI(STR(?statusCode)) AS ?status)
-  ?status rdfs:subClassOf+ tasteo:0000011 .
-  ?assertion sulo:refersTo tasteo:0000114 ; sulo:hasDirectPart ?rating .
-  ?rating sulo:hasValue ?score .
-  BIND(?score + 0.0 AS ?value)
+  # DISTINCT: a status recorded twice for the same taster and session must not
+  # count that taster's ratings twice.
+  { SELECT DISTINCT ?status ?rating ?value WHERE {
+      ?session sulo:hasDirectPart ?event .
+      ?event sulo:hasParticipant [ a tasteo:0000002 ; sulo:isFeatureOf ?person ] ;
+             sulo:precedes/sulo:hasParticipant ?assertion .
+      ?statusDatum a tasteo:0000045 ; sulo:refersTo ?person, ?session ; sulo:hasValue ?statusCode .
+      BIND(IRI(STR(?statusCode)) AS ?status)
+      ?status rdfs:subClassOf+ tasteo:0000011 .
+      ?assertion sulo:refersTo tasteo:0000114 ; sulo:hasDirectPart ?rating .
+      ?rating sulo:hasValue ?score .
+      BIND(?score + 0.0 AS ?value)
+  } }
   OPTIONAL { ?status rdfs:label ?statusLabel }
 } GROUP BY ?statusLabel ORDER BY DESC(?meanBitterness)

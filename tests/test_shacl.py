@@ -137,3 +137,27 @@ def test_reported_prop_status_must_be_a_prop_status_class(tmp_path):
     assert result.returncode == 1
     assert "must be one of the three PROP status classes" in result.stdout
 
+
+
+def test_duplicate_report_is_caught_when_the_descriptor_is_typed_through_a_subclass(tmp_path):
+    """The report shape accepts a descriptor typed by a subclass of taste descriptor
+    code, so the duplicate rule must follow the subclass too. The copy is a blank
+    node: report identity must not depend on comparing IRIs as strings."""
+    graph = rdflib.Graph().parse(ROOT / "data/rdf/example.ttl")
+    hto = rdflib.Namespace(TasteO)
+    sulo = rdflib.Namespace("https://w3id.org/sulo/")
+    ex = rdflib.Namespace("https://example.org/")
+    graph.add((ex.LocalDescriptorCode, rdflib.RDFS.subClassOf, hto["0000044"]))
+    graph.add((ex.localBitterness, rdflib.RDF.type, ex.LocalDescriptorCode))
+    graph.add((ex.localBitterness, rdflib.RDFS.subClassOf, hto["0000114"]))
+    report = sorted(graph.subjects(sulo.refersTo, hto["0000114"]))[0]
+    reporting = next(graph.subjects(sulo.hasParticipant, report))
+    graph.remove((report, sulo.refersTo, hto["0000114"]))
+    graph.add((report, sulo.refersTo, ex.localBitterness))
+    copy = rdflib.BNode()
+    for predicate, obj in list(graph.predicate_objects(report)):
+        graph.add((copy, predicate, obj))
+    graph.add((reporting, sulo.hasParticipant, copy))
+    result = run(tmp_path, graph.serialize(format="turtle"))
+    assert result.returncode == 1
+    assert "must not hold two reports of the same taste descriptor" in result.stdout

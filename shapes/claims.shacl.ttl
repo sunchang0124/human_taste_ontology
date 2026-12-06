@@ -136,11 +136,13 @@ shp:TasteReportingEventShape a sh:NodeShape ; sh:targetClass tasteo:0000042 ;
     sh:select """
       PREFIX tasteo: <https://w3id.org/tasteo/TASTEO_>
       PREFIX sulo: <https://w3id.org/sulo/>
+      PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+      PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
       SELECT DISTINCT $this WHERE {
         $this sulo:hasParticipant ?first, ?second .
-        FILTER(STR(?first) < STR(?second))
+        FILTER(!sameTerm(?first, ?second))
         ?first sulo:refersTo ?descriptor . ?second sulo:refersTo ?descriptor .
-        ?descriptor a tasteo:0000044 .
+        ?descriptor rdf:type/rdfs:subClassOf* tasteo:0000044 .
       }
     """
   ] .

@@ -47,3 +47,25 @@ def test_cq16_walks_group_to_diplotype_to_haplotype():
     assert rows
     labels = {str(v) for row in rows for v in row if v is not None}
     assert {"PAV", "AVI"} <= labels, f"haplotype labels missing from cq16 rows: {labels}"
+
+
+def test_cq02_does_not_count_a_rating_twice_when_a_status_datum_is_duplicated():
+    """A second, identical PROP status datum for one taster and session conforms to
+    the shapes; it must not change the group means or the number of ratings."""
+    import rdflib
+    sulo = rdflib.Namespace("https://w3id.org/sulo/")
+    status = rdflib.URIRef("https://w3id.org/tasteo/TASTEO_0000045")
+    query = (ROOT / "queries" / "cq02.rq").read_text()
+
+    def rows(graph):
+        return sorted((str(r[0]), float(r[1]), int(r[2])) for r in graph.query(query))
+
+    g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl", format="xml")
+    g.parse(ROOT / "data" / "rdf" / "example.ttl", format="turtle")
+    before = rows(g)
+    assert before
+    for datum in sorted(g.subjects(rdflib.RDF.type, status)):
+        copy = rdflib.URIRef(str(datum) + "-copy")
+        for predicate, obj in list(g.predicate_objects(datum)):
+            g.add((copy, predicate, obj))
+    assert rows(g) == before
