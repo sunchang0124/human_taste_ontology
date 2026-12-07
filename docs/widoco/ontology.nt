@@ -1,16 +1,16 @@
 <https://w3id.org/tasteo/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://w3id.org/tasteo/> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/tasteo/2.0.0> .
+<https://w3id.org/tasteo/> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/tasteo/2.1.0> .
 <https://w3id.org/tasteo/> <http://purl.org/dc/elements/1.1/creator> "Chang Sun" .
 <https://w3id.org/tasteo/> <http://purl.org/dc/elements/1.1/description> "An ontology of human taste perception: the qualities people perceive when they taste, and the tasting events in which they report them." .
 <https://w3id.org/tasteo/> <http://purl.org/dc/elements/1.1/license> <https://creativecommons.org/licenses/by/4.0/> .
 <https://w3id.org/tasteo/> <http://purl.org/dc/elements/1.1/title> "Human Taste Ontology" .
-<https://w3id.org/tasteo/> <http://purl.org/dc/terms/bibliographicCitation> "Sun, C. (2026). Human Taste Ontology (TasteO) and taste knowledge graphs, version 2.0.0. https://w3id.org/tasteo/" .
+<https://w3id.org/tasteo/> <http://purl.org/dc/terms/bibliographicCitation> "Sun, C. (2026). Human Taste Ontology (TasteO) and taste knowledge graphs, version 2.1.0. https://w3id.org/tasteo/" .
 <https://w3id.org/tasteo/> <http://purl.org/dc/terms/created> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://w3id.org/tasteo/> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0001-8325-8848> .
 <https://w3id.org/tasteo/> <http://purl.org/dc/terms/description> "An ontology of human taste perception: the qualities people perceive when they taste, the tasting events in which they report them, the receptors and genotypes involved, and the claim classes that carry sourced statements about tastants and about what groups of people perceive."@en .
 <https://w3id.org/tasteo/> <http://purl.org/dc/terms/issued> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://w3id.org/tasteo/> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
-<https://w3id.org/tasteo/> <http://purl.org/dc/terms/modified> "2026-12-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/tasteo/> <http://purl.org/dc/terms/modified> "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://w3id.org/tasteo/> <http://purl.org/dc/terms/publisher> <https://orcid.org/0000-0001-8325-8848> .
 <https://w3id.org/tasteo/> <http://purl.org/dc/terms/source> <https://github.com/sunchang0124/human_taste_ontology> .
 <https://w3id.org/tasteo/> <http://purl.org/dc/terms/source> <https://w3id.org/sulo/> .
@@ -18,7 +18,7 @@
 <https://w3id.org/tasteo/> <http://purl.org/vocab/vann/preferredNamespacePrefix> "tasteo" .
 <https://w3id.org/tasteo/> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/tasteo/" .
 <https://w3id.org/tasteo/> <http://www.w3.org/2000/01/rdf-schema#comment> "Developed at BioHackathon 2026, Matsuyama, Japan. TasteO term IRIs are permanent identifiers under https://w3id.org/tasteo/ and keep OBO-style local names (TASTEO_0000111)." .
-<https://w3id.org/tasteo/> <http://www.w3.org/2002/07/owl#versionInfo> "2.0.0" .
+<https://w3id.org/tasteo/> <http://www.w3.org/2002/07/owl#versionInfo> "2.1.0" .
 # 
 # 
 # #################################################################

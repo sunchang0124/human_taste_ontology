@@ -2,7 +2,7 @@ JAVA ?= java
 PYTHON ?= python3
 ROBOT = $(JAVA) -jar bin/robot.jar
 # Fixed release version so an offline rebuild keeps the same ontology IRI.
-VERSION ?= 2.0.0
+VERSION ?= 2.1.0
 PREFIX = --prefix "TASTEO: https://w3id.org/tasteo/TASTEO_" --prefix "HGNC: https://identifiers.org/hgnc/" \
          --prefix "SULO: https://w3id.org/sulo/"
 TEMPLATES = $(wildcard src/templates/*.tsv)

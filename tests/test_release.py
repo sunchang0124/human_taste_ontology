@@ -11,7 +11,7 @@ GENERATED = ROOT / "apache" / "web" / "tasteo" / ".htaccess"
 
 def test_citation_cff_is_valid_and_names_version_and_licences():
     text = (ROOT / "CITATION.cff").read_text()
-    for needle in ("cff-version: 1.2.0", 'version: "2.0.0"', 'date-released: "2026-12-01"',
+    for needle in ("cff-version: 1.2.0", 'version: "2.1.0"', 'date-released: "2026-12-07"',
                    "CC-BY-4.0", "MIT ", "CC-BY-SA-4.0", "orcid: \"https://orcid.org/0000-0001-8325-8848\"",
                    f"repository-code: \"https://github.com/{REPO}\"", "url: \"https://w3id.org/tasteo/\""):
         assert needle in text, needle
@@ -21,7 +21,7 @@ def test_citation_cff_is_valid_and_names_version_and_licences():
 
 def test_zenodo_json_lists_every_released_file_licence():
     z = json.loads((ROOT / ".zenodo.json").read_text())
-    assert z["version"] == "2.0.0" and z["publication_date"] == "2026-12-01"
+    assert z["version"] == "2.1.0" and z["publication_date"] == "2026-12-07"
     assert z["license"] == "cc-by-4.0" and z["upload_type"] == "dataset"
     assert z["creators"][0]["orcid"] == "0000-0001-8325-8848"
     notes = z["notes"]

@@ -32,7 +32,7 @@ def test_ontology_and_version_iri():
     g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl")
     onto = rdflib.URIRef("https://w3id.org/tasteo/")
     assert (onto, RDF.type, OWL.Ontology) in g
-    assert (onto, OWL.versionIRI, rdflib.URIRef("https://w3id.org/tasteo/2.0.0")) in g
+    assert (onto, OWL.versionIRI, rdflib.URIRef("https://w3id.org/tasteo/2.1.0")) in g
 
 
 def test_imported_terms_keep_their_iris():
@@ -63,10 +63,10 @@ def test_ontology_header_carries_the_metadata_a_fair_checker_reads():
     assert g.value(onto, DCT.license) == rdflib.URIRef("https://creativecommons.org/licenses/by/4.0/")
     assert str(g.value(onto, VANN.preferredNamespaceUri)) == "https://w3id.org/tasteo/"
     assert str(g.value(onto, VANN.preferredNamespacePrefix)) == "tasteo"
-    assert str(g.value(onto, OWL.versionInfo)) == "2.0.0"
+    assert str(g.value(onto, OWL.versionInfo)) == "2.1.0"
     assert str(g.value(onto, DCT.created)) == "2026-09-17"
     assert str(g.value(onto, DCT.issued)) == "2026-12-01"
-    assert str(g.value(onto, DCT.modified)) == "2026-12-01"
+    assert str(g.value(onto, DCT.modified)) == "2026-12-07"
     assert g.value(onto, DCT.creator) == rdflib.URIRef("https://orcid.org/0000-0001-8325-8848")
     assert "Human Taste Ontology" in str(g.value(onto, DCT.title))
     assert g.value(onto, DCT.description) is not None

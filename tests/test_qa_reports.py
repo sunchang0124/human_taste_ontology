@@ -5,7 +5,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts" / "qa"))
 import oops, foops, reasoning
 
-VERSION = "https://w3id.org/tasteo/2.0.0"
+VERSION = "https://w3id.org/tasteo/2.1.0"
 RESPONSE = """<?xml version="1.0"?>
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:oops="http://oops.linkeddata.es/def#">
   <rdf:Description rdf:about="http://oops.linkeddata.es/data/a">

@@ -23,7 +23,7 @@ def test_widoco_index_names_every_hto_class():
 
 def test_widoco_documents_the_current_version():
     html = (DOCS / "widoco" / "index-en.html").read_text()
-    assert "https://w3id.org/tasteo/2.0.0" in html
+    assert "https://w3id.org/tasteo/2.1.0" in html
 
 
 def test_landing_page_links_resolve_locally():

@@ -16,7 +16,7 @@
         "val" : "Human Taste Ontology"
       }, {
         "pred" : "http://purl.org/dc/terms/bibliographicCitation",
-        "val" : "Sun, C. (2026). Human Taste Ontology (TasteO) and taste knowledge graphs, version 2.0.0. https://w3id.org/tasteo/"
+        "val" : "Sun, C. (2026). Human Taste Ontology (TasteO) and taste knowledge graphs, version 2.1.0. https://w3id.org/tasteo/"
       }, {
         "pred" : "http://purl.org/dc/terms/created",
         "val" : "2026-09-17"
@@ -34,7 +34,7 @@
         "val" : "https://creativecommons.org/licenses/by/4.0/"
       }, {
         "pred" : "http://purl.org/dc/terms/modified",
-        "val" : "2026-12-01"
+        "val" : "2026-12-07"
       }, {
         "pred" : "http://purl.org/dc/terms/publisher",
         "val" : "https://orcid.org/0000-0001-8325-8848"
@@ -58,9 +58,9 @@
         "val" : "Developed at BioHackathon 2026, Matsuyama, Japan. TasteO term IRIs are permanent identifiers under https://w3id.org/tasteo/ and keep OBO-style local names (TASTEO_0000111)."
       }, {
         "pred" : "http://www.w3.org/2002/07/owl#versionInfo",
-        "val" : "2.0.0"
+        "val" : "2.1.0"
       } ],
-      "version" : "https://w3id.org/tasteo/2.0.0"
+      "version" : "https://w3id.org/tasteo/2.1.0"
     },
     "nodes" : [ {
       "id" : "http://purl.obolibrary.org/obo/CHEBI_15854",

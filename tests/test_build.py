@@ -22,7 +22,7 @@ def test_report_has_no_errors():
 
 def test_ontology_has_required_metadata():
     text = (ROOT / "tasteo.owl").read_text()
-    for needle in ("Human Taste Ontology", "creativecommons.org/licenses/by/4.0", "https://w3id.org/tasteo/2.0.0"):
+    for needle in ("Human Taste Ontology", "creativecommons.org/licenses/by/4.0", "https://w3id.org/tasteo/2.1.0"):
         assert needle in text, f"missing {needle}"
 
 def test_properties_present():

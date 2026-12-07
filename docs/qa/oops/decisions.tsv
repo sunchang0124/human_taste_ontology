@@ -1,0 +1,3 @@
+code	decision
+P11	Not changed in this release. Seven of the 27 are SULO relations (contains, hasDirectPart, hasPart, hasValue, isDirectPartOf, isIn, isPartOf), imported unchanged. The other 20 are TasteO properties that declare a domain or a range but not both. They were left as they are and are to be reviewed for a later release.
+P24	Not a TasteO definition. The five classes (Feature, InformationObject, Object, Process, SpatialObject) are SULO upper classes, imported unchanged; their axioms refer to each other in SULO.

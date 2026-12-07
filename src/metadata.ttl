@@ -21,7 +21,7 @@
   dcterms:publisher <https://orcid.org/0000-0001-8325-8848> ;
   dcterms:created "2026-09-17"^^xsd:date ;
   dcterms:issued "2026-12-01"^^xsd:date ;
-  dcterms:modified "2026-12-01"^^xsd:date ;
+  dcterms:modified "2026-12-07"^^xsd:date ;
   vann:preferredNamespacePrefix "tasteo" ;
   vann:preferredNamespaceUri "https://w3id.org/tasteo/" ;
   dcterms:source <https://github.com/sunchang0124/human_taste_ontology>, <https://w3id.org/sulo/> ;

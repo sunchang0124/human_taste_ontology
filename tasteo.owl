@@ -19,18 +19,18 @@
      xmlns:dcterms="http://purl.org/dc/terms/"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="https://w3id.org/tasteo/">
-        <owl:versionIRI rdf:resource="https://w3id.org/tasteo/2.0.0"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/tasteo/2.1.0"/>
         <dc:creator>Chang Sun</dc:creator>
         <dc:description>An ontology of human taste perception: the qualities people perceive when they taste, and the tasting events in which they report them.</dc:description>
         <dc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <dc:title>Human Taste Ontology</dc:title>
-        <dcterms:bibliographicCitation>Sun, C. (2026). Human Taste Ontology (TasteO) and taste knowledge graphs, version 2.0.0. https://w3id.org/tasteo/</dcterms:bibliographicCitation>
+        <dcterms:bibliographicCitation>Sun, C. (2026). Human Taste Ontology (TasteO) and taste knowledge graphs, version 2.1.0. https://w3id.org/tasteo/</dcterms:bibliographicCitation>
         <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</dcterms:created>
         <dcterms:creator rdf:resource="https://orcid.org/0000-0001-8325-8848"/>
         <dcterms:description xml:lang="en">An ontology of human taste perception: the qualities people perceive when they taste, the tasting events in which they report them, the receptors and genotypes involved, and the claim classes that carry sourced statements about tastants and about what groups of people perceive.</dcterms:description>
         <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dcterms:issued>
         <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-01</dcterms:modified>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-07</dcterms:modified>
         <dcterms:publisher rdf:resource="https://orcid.org/0000-0001-8325-8848"/>
         <dcterms:source rdf:resource="https://github.com/sunchang0124/human_taste_ontology"/>
         <dcterms:source rdf:resource="https://w3id.org/sulo/"/>
@@ -38,7 +38,7 @@
         <vann:preferredNamespacePrefix>tasteo</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://w3id.org/tasteo/</vann:preferredNamespaceUri>
         <rdfs:comment>Developed at BioHackathon 2026, Matsuyama, Japan. TasteO term IRIs are permanent identifiers under https://w3id.org/tasteo/ and keep OBO-style local names (TASTEO_0000111).</rdfs:comment>
-        <owl:versionInfo>2.0.0</owl:versionInfo>
+        <owl:versionInfo>2.1.0</owl:versionInfo>
     </owl:Ontology>
     
 
