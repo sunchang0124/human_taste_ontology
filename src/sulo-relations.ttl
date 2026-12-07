@@ -4,20 +4,6 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
 
-# Bridges for legacy tasting exports. The current exporter uses SULO directly.
-tasteo:0000050 a owl:ObjectProperty ; rdfs:subPropertyOf sulo:hasParticipant .
-tasteo:0000051 a owl:ObjectProperty ; rdfs:subPropertyOf sulo:hasParticipant .
-
-tasteo:0000053 a owl:ObjectProperty ; rdfs:subPropertyOf sulo:hasDirectPart .
-tasteo:0000056 a owl:ObjectProperty ; rdfs:subPropertyOf sulo:isDirectPartOf .
-tasteo:0000057 a owl:ObjectProperty ; rdfs:subPropertyOf sulo:hasFeature .
-
-tasteo:0000054 a owl:ObjectProperty ; rdfs:subPropertyOf sulo:refersTo .
-
-# Only the scalar rating has one literal value. Concentration, dispersion
-# and other independent fields on aggregate claim nodes retain their own paths.
-tasteo:0000070 a owl:DatatypeProperty ; rdfs:subPropertyOf sulo:hasValue .
-
 obo:UO_0000031 a owl:Class ; rdfs:label "minute" .
 
 # A sensory quality bears on an oral experience. In a report the same IRI

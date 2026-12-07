@@ -35,7 +35,7 @@ NEW_PROPERTIES = {
     "0000082": ("entry level", OWL.ObjectProperty, "TASTEO:0000440", "TASTEO:0000200"),
     "0000083": ("entry phase", OWL.ObjectProperty, "TASTEO:0000400", "TASTEO:0000210"),
     "0000084": ("holds for group", OWL.ObjectProperty, "TASTEO:0000400", "TASTEO:0000220"),
-    "0000085": ("elicited by tastant", OWL.ObjectProperty, "TASTEO:0000100", "CHEBI:24431"),
+    "0000085": ("obsolete elicited by tastant", OWL.ObjectProperty, None, None),
     "0000086": ("contains tastant", OWL.ObjectProperty, None, "CHEBI:24431"),
     "0000087": ("interaction agent", OWL.ObjectProperty, "TASTEO:0000410", "TASTEO:0000100"),
     "0000088": ("interaction target", OWL.ObjectProperty, "TASTEO:0000410", "TASTEO:0000100"),

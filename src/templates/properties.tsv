@@ -1,35 +1,35 @@
 ID	LABEL	TYPE	DOMAIN	RANGE	A IAO:0000115	A IAO:0000119	deprecated
 ID	LABEL	TYPE	DOMAIN	RANGE	A IAO:0000115	A IAO:0000119	AT owl:deprecated^^xsd:boolean
-TASTEO:0000050	has taster	owl:ObjectProperty	TASTEO:0000001		Relates a tasting event to the person who performed the tasting.	TASTEO:0000000	
-TASTEO:0000051	has stimulus	owl:ObjectProperty	TASTEO:0000001	TASTEO:0000003	Relates a tasting event to the material that was tasted.	TASTEO:0000000	
-TASTEO:0000052	asserts quality	owl:ObjectProperty	TASTEO:0000005	TASTEO:0000100	Relates a taste percept assertion to the perceptual taste quality it reports.	TASTEO:0000000	
-TASTEO:0000053	has intensity rating	owl:ObjectProperty	TASTEO:0000005	TASTEO:0000006	Relates a taste percept assertion to the intensity value reported for it.	TASTEO:0000000	
-TASTEO:0000054	on scale	owl:ObjectProperty	TASTEO:0000026	TASTEO:0000008	Relates a rating to the scale on which it was recorded.	TASTEO:0000000	
-TASTEO:0000055	has hedonic rating	owl:ObjectProperty	TASTEO:0000001	TASTEO:0000007	Relates a tasting event to the liking score the taster gave the sample.	TASTEO:0000000	
-TASTEO:0000056	part of session	owl:ObjectProperty	TASTEO:0000001	TASTEO:0000017	Relates a tasting event to the session in which it took place.	TASTEO:0000000	
-TASTEO:0000057	has taster status	owl:ObjectProperty		TASTEO:0000011	Relates a person to their assessed taster status.	TASTEO:0000000	
+TASTEO:0000050	obsolete has taster	owl:ObjectProperty			OBSOLETE. Replaced by a taster role (TASTEO:0000002) that is a participant of the tasting event and a feature of the person. Relates a tasting event to the person who performed the tasting.	TASTEO:0000000	true
+TASTEO:0000051	obsolete has stimulus	owl:ObjectProperty			OBSOLETE. Replaced by a tasting stimulus role (TASTEO:0000041) that is a participant of the tasting event and a feature of the sample. Relates a tasting event to the material that was tasted.	TASTEO:0000000	true
+TASTEO:0000052	obsolete asserts quality	owl:ObjectProperty			OBSOLETE. Replaced by sulo:refersTo from the taste percept assertion to the taste descriptor code. Relates a taste percept assertion to the perceptual taste quality it reports.	TASTEO:0000000	true
+TASTEO:0000053	obsolete has intensity rating	owl:ObjectProperty			OBSOLETE. Replaced by sulo:hasDirectPart from the taste percept assertion to the intensity rating. Relates a taste percept assertion to the intensity value reported for it.	TASTEO:0000000	true
+TASTEO:0000054	obsolete on scale	owl:ObjectProperty			OBSOLETE. Replaced by sulo:refersTo from the rating to its scale. Relates a rating to the scale on which it was recorded.	TASTEO:0000000	true
+TASTEO:0000055	obsolete has hedonic rating	owl:ObjectProperty			OBSOLETE. Replaced by a liking report (TASTEO:0000043) that has the hedonic rating as a direct part. Relates a tasting event to the liking score the taster gave the sample.	TASTEO:0000000	true
+TASTEO:0000056	obsolete part of session	owl:ObjectProperty			OBSOLETE. Replaced by sulo:hasDirectPart from the tasting session to the tasting event. Relates a tasting event to the session in which it took place.	TASTEO:0000000	true
+TASTEO:0000057	obsolete has taster status	owl:ObjectProperty			OBSOLETE. Replaced by a reported PROP status datum (TASTEO:0000045) that refers to the person and the session. Relates a person to their assessed taster status.	TASTEO:0000000	true
 TASTEO:0000058	has genotype assertion	owl:ObjectProperty		TASTEO:0000016	Relates a person to a recorded assertion about their taste-related genotype.	TASTEO:0000000	
-TASTEO:0000059	stimulus derived from	owl:ObjectProperty	TASTEO:0000003		Relates a taste stimulus to the food or beverage class it was prepared from.	TASTEO:0000000	
+TASTEO:0000059	obsolete stimulus derived from	owl:ObjectProperty			OBSOLETE. Replaced by typing the taste stimulus with the food or beverage class. Relates a taste stimulus to the food or beverage class it was prepared from.	TASTEO:0000000	true
 TASTEO:0000060	stimulus contains tastant	owl:ObjectProperty	TASTEO:0000003		Relates a taste stimulus to a chemical entity present in it that bears a taste quality.	TASTEO:0000000	
 TASTEO:0000061	perceived via	owl:ObjectProperty	TASTEO:0000100	GO:0008150	Relates a perceptual taste quality to the biological process by which it is perceived.	TASTEO:0000000	
 TASTEO:0000062	detected by receptor	owl:ObjectProperty	TASTEO:0000100		Relates a perceptual taste quality to a gene (or a grouping class of genes) whose product is a receptor or channel whose activation is established to contribute to perceiving it. The organism in which the cited evidence was obtained is not asserted per axiom in this release; see the comment on each axiom and on TASTEO:0000500.	TASTEO:0000000	
-TASTEO:0000063	has output assertion	owl:ObjectProperty	TASTEO:0000001	TASTEO:0000005	Relates a tasting event to a taste percept assertion produced in it.	TASTEO:0000000	
+TASTEO:0000063	obsolete has output assertion	owl:ObjectProperty			OBSOLETE. Replaced by a taste reporting event (TASTEO:0000042) that the tasting event precedes and in which the assertion participates. Relates a tasting event to a taste percept assertion produced in it.	TASTEO:0000000	true
 TASTEO:0000064	typically associated with diplotype	owl:ObjectProperty	TASTEO:0000011	TASTEO:0000015	Relates a taster status to a diplotype that commonly but not invariably produces it. This is a statistical association and deliberately not an equivalence.	TASTEO:0000000	
 TASTEO:0000065	has diplotype	owl:ObjectProperty		TASTEO:0000015	Relates a person or a study group to the diplotype they carry, or that characterises them.	TASTEO:0000000	
 TASTEO:0000066	threshold for quality	owl:ObjectProperty	TASTEO:0000009	TASTEO:0000100	Relates a threshold datum to the perceptual taste quality whose detection or recognition it measures.	TASTEO:0000000	
-TASTEO:0000070	rating value	owl:DataProperty	TASTEO:0000026		The numeric value of a rating on its stated scale.	TASTEO:0000000	
+TASTEO:0000070	obsolete rating value	owl:DataProperty			OBSOLETE. Replaced by sulo:hasValue on the rating. The numeric value of a rating on its stated scale.	TASTEO:0000000	true
 TASTEO:0000071	scale minimum	owl:DataProperty	TASTEO:0000008		The lowest value the scale admits.	TASTEO:0000000	
 TASTEO:0000072	scale maximum	owl:DataProperty	TASTEO:0000008		The highest value the scale admits.	TASTEO:0000000	
-TASTEO:0000073	sample order	owl:DataProperty	TASTEO:0000001		The position of this sample in the order presented to the taster, counting from one.	TASTEO:0000000	
+TASTEO:0000073	obsolete sample order	owl:DataProperty			OBSOLETE. Replaced by a sample order datum (TASTEO:0000046) that refers to the tasting event. The position of this sample in the order presented to the taster, counting from one.	TASTEO:0000000	true
 TASTEO:0000074	is blinded	owl:DataProperty	TASTEO:0000001		True when the taster could not identify the sample at the time of tasting.	TASTEO:0000000	
 TASTEO:0000075	collection date	owl:DataProperty	TASTEO:0000017		The date on which a tasting session was held.	TASTEO:0000000	
-TASTEO:0000076	minutes since preparation	owl:DataProperty	TASTEO:0000001		Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice.	TASTEO:0000000	
+TASTEO:0000076	obsolete minutes since preparation	owl:DataProperty			OBSOLETE. Replaced by an opening to tasting duration (TASTEO:0000047) that refers to the tasting event. Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice.	TASTEO:0000000	true
 TASTEO:0000080	has profile entry	owl:ObjectProperty		TASTEO:0000400	Relates a kind of food or drink to one line of its taste profile.	TASTEO:0000000	
 TASTEO:0000081	entry quality	owl:ObjectProperty	TASTEO:0000400	TASTEO:0000100	Relates a taste profile entry to the perceptual taste quality it reports.	TASTEO:0000000	
 TASTEO:0000082	entry level	owl:ObjectProperty	TASTEO:0000440	TASTEO:0000200	Relates a taste profile entry to the ordinal intensity level at which the quality is reported.	TASTEO:0000000	
 TASTEO:0000083	entry phase	owl:ObjectProperty	TASTEO:0000400	TASTEO:0000210	Relates a taste profile entry to the phase of the tasting at which the quality is reported.	TASTEO:0000000	
 TASTEO:0000084	holds for group	owl:ObjectProperty	TASTEO:0000400	TASTEO:0000220	Relates a taste profile entry to the group of tasters for whom it is asserted to hold.	TASTEO:0000000	
-TASTEO:0000085	elicited by tastant	owl:ObjectProperty	TASTEO:0000100	CHEBI:24431	Relates a perceptual taste quality to a chemical entity whose presence elicits it.	TASTEO:0000000	
+TASTEO:0000085	obsolete elicited by tastant	owl:ObjectProperty			OBSOLETE. Replaced by the annotation property reference elicitor (TASTEO:0000078). Relates a perceptual taste quality to a chemical entity whose presence elicits it.	TASTEO:0000000	true
 TASTEO:0000086	contains tastant	owl:ObjectProperty		CHEBI:24431	Relates a kind of food or drink to a chemical entity it contains that is capable of eliciting a taste quality.	TASTEO:0000000	
 TASTEO:0000087	interaction agent	owl:ObjectProperty	TASTEO:0000410	TASTEO:0000100	Relates a taste interaction to the quality whose presence produces the effect.	TASTEO:0000000	
 TASTEO:0000088	interaction target	owl:ObjectProperty	TASTEO:0000410	TASTEO:0000100	Relates a taste interaction to the quality whose perceived intensity is altered.	TASTEO:0000000	

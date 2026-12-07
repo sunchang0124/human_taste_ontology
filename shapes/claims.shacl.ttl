@@ -130,6 +130,21 @@ shp:TasteReportingEventShape a sh:NodeShape ; sh:targetClass tasteo:0000042 ;
         FILTER NOT EXISTS { ?session sulo:hasDirectPart ?tasting, $this }
       }
     """
+  ] ;
+  sh:sparql [
+    sh:message "a taste reporting event must not hold two reports of the same taste descriptor" ;
+    sh:select """
+      PREFIX tasteo: <https://w3id.org/tasteo/TASTEO_>
+      PREFIX sulo: <https://w3id.org/sulo/>
+      PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+      PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+      SELECT DISTINCT $this WHERE {
+        $this sulo:hasParticipant ?first, ?second .
+        FILTER(!sameTerm(?first, ?second))
+        ?first sulo:refersTo ?descriptor . ?second sulo:refersTo ?descriptor .
+        ?descriptor rdf:type/rdfs:subClassOf* tasteo:0000044 .
+      }
+    """
   ] .
 
 shp:TastingReportShape a sh:NodeShape ; sh:targetClass tasteo:0000005 ;
@@ -199,7 +214,11 @@ shp:HedonicRatingShape a sh:NodeShape ; sh:targetClass tasteo:0000007 ;
   sh:property [ sh:path sulo:hasValue ; sh:minInclusive 1 ; sh:maxInclusive 9 ] .
 
 shp:ReportedPROPStatusShape a sh:NodeShape ; sh:targetClass tasteo:0000045 ;
-  sh:property [ sh:path sulo:hasValue ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:anyURI ] ;
+  sh:property [ sh:path sulo:hasValue ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:anyURI ;
+                sh:in ( "https://w3id.org/tasteo/TASTEO_0000012"^^xsd:anyURI
+                        "https://w3id.org/tasteo/TASTEO_0000013"^^xsd:anyURI
+                        "https://w3id.org/tasteo/TASTEO_0000014"^^xsd:anyURI ) ;
+                sh:message "a reported PROP status must be one of the three PROP status classes" ] ;
   sh:property [ sh:path sulo:refersTo ; sh:minCount 2 ; sh:maxCount 2 ] ;
   sh:property [ sh:path sulo:refersTo ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
                 sh:qualifiedValueShape [ sh:class tasteo:0000017 ] ] ;
