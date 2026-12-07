@@ -4,8 +4,8 @@
 <https://w3id.org/tasteo/> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/dcat#Dataset> .
 <https://w3id.org/tasteo/> <http://purl.org/dc/terms/title> "Human Taste Ontology" .
 <https://w3id.org/tasteo/> <http://purl.org/dc/terms/description> "An ontology of human taste perception: the qualities people perceive when they taste, the tasting events in which they report them, the receptors and genotypes involved, and the claim classes that carry sourced statements about tastants and about what groups of people perceive." .
-<https://w3id.org/tasteo/> <http://www.w3.org/2002/07/owl#versionInfo> "2.0.0" .
-<https://w3id.org/tasteo/> <http://www.w3.org/ns/dcat#version> "2.0.0" .
+<https://w3id.org/tasteo/> <http://www.w3.org/2002/07/owl#versionInfo> "2.1.0" .
+<https://w3id.org/tasteo/> <http://www.w3.org/ns/dcat#version> "2.1.0" .
 <https://w3id.org/tasteo/> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
 <https://w3id.org/tasteo/> <http://www.w3.org/ns/dcat#landingPage> <https://w3id.org/tasteo/> .
 <https://w3id.org/tasteo/> <http://www.w3.org/ns/dcat#distribution> _:dist-tasteo-ttl .

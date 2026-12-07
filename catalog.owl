@@ -14,8 +14,8 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
     <dcterms:title>Human Taste Ontology</dcterms:title>
     <dcterms:description>An ontology of human taste perception: the qualities people perceive when they taste, the tasting events in which they report them, the receptors and genotypes involved, and the claim classes that carry sourced statements about tastants and about what groups of people perceive.</dcterms:description>
-    <owl:versionInfo>2.0.0</owl:versionInfo>
-    <dcat:version>2.0.0</dcat:version>
+    <owl:versionInfo>2.1.0</owl:versionInfo>
+    <dcat:version>2.1.0</dcat:version>
     <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dcat:landingPage rdf:resource="https://w3id.org/tasteo/"/>
     <dcat:distribution rdf:nodeID="dist-tasteo-ttl"/>

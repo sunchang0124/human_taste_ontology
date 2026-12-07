@@ -304,13 +304,13 @@ td {
     "https://schema.org/dateIssued": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-04"
+        "@value": "2026-12-07"
       }
     ],
     "https://schema.org/dateModified": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#dateTime",
-        "@value": "2026-12-04T14:26:52.229134+00:00"
+        "@value": "2026-12-07T14:17:12.529923+00:00"
       }
     ],
     "https://schema.org/description": [
@@ -408,13 +408,13 @@ td {
             <dt>
               <a class="hover_property" href="http://purl.org/dc/terms/modified" title="Date on which the resource was changed. Defined in DCMI Metadata Terms">Date Modified</a>
             </dt>
-            <dd><p>2026-12-04T14:26:52.229134+00:00</p></dd>
+            <dd><p>2026-12-07T14:17:12.529923+00:00</p></dd>
           </div>
           <div>
             <dt>
               <a class="hover_property" href="http://purl.org/dc/terms/issued" title="Date of formal issuance of the resource. Defined in DCMI Metadata Terms">Date Issued</a>
             </dt>
-            <dd><p>2026-12-04</p></dd>
+            <dd><p>2026-12-07</p></dd>
           </div>
           <div>
             <dt>
@@ -429,14 +429,22 @@ td {
               <a class="hover_property" href="http://www.w3.org/2002/07/owl#versionIRI" title="The property that identifies the version IRI of an ontology. Defined in The OWL 2 Schema vocabulary (OWL 2)">Version Iri</a>
             </dt>
             <dd>
-              <a href="#2.0.0">tasteo:2.0.0</a>
+              <a href="#2.1.0">tasteo:2.1.0</a>
             </dd>
           </div>
           <div>
             <dt>
               <a class="hover_property" href="http://www.w3.org/2002/07/owl#versionInfo" title="The annotation property that provides version information for an ontology or another OWL construct. Defined in The OWL 2 Schema vocabulary (OWL 2)">Version Info</a>
             </dt>
-            <dd><p>2.0.0</p></dd>
+            <dd><p>2.1.0</p></dd>
+          </div>
+          <div>
+            <dt>
+              <a class="hover_property" href="http://www.w3.org/2002/07/owl#priorVersion" title="The annotation property that indicates the predecessor ontology of a given ontology. Defined in The OWL 2 Schema vocabulary (OWL 2)">Prior Version</a>
+            </dt>
+            <dd>
+              <a href="#2.0.0">tasteo:2.0.0</a>
+            </dd>
           </div>
           <div>
             <dt>
@@ -2277,6 +2285,78 @@ td {
               <td>
                 <span>
                   <a href="#TASTEO_0000003">taste stimulus</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="tasteperceptassertion">
+          <h3>taste percept assertion
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/tasteo/TASTEO_0000005</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="https://w3id.org/sulo/InformationObject">information object</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="intensityrating">
+          <h3>intensity rating
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/tasteo/TASTEO_0000006</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#TASTEO_0000026">rating</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="hedonicrating">
+          <h3>hedonic rating
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/tasteo/TASTEO_0000007</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#TASTEO_0000026">rating</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -4857,15 +4937,15 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="intensityrating">
-          <h3>intensity rating
+        <div class="property entity" id="tastingevent">
+          <h3>tasting event
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
           </h3>
           <table>
             <tr>
               <th>IRI</th>
               <td>
-                <code>https://w3id.org/tasteo/TASTEO_0000006</code>
+                <code>https://w3id.org/tasteo/TASTEO_0000001</code>
               </td>
             </tr>
             <tr>
@@ -4874,54 +4954,19 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="#TASTEO_0000026">rating</a>
+                  <a href="https://w3id.org/sulo/Process">process</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
                 <span>
-                  <a href="#TASTEO_0000053">has intensity rating</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-          </table>
-        </div>
-        <div class="property entity" id="hedonicrating">
-          <h3>hedonic rating
-            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>https://w3id.org/tasteo/TASTEO_0000007</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000026">rating</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000055">has hedonic rating</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
+                  <a href="#TASTEO_0000074">is blinded</a>
+                  <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
                 </span>
               </td>
             </tr>
@@ -5084,6 +5129,41 @@ td {
                 <span>
                   <a href="#TASTEO_0000058">has genotype assertion</a>
                   <sup class="sup-op" title="OWL Object Property">op</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="tastingsession">
+          <h3>tasting session
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/tasteo/TASTEO_0000017</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="https://w3id.org/sulo/Process">process</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="#TASTEO_0000075">collection date</a>
+                  <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
                 </span>
               </td>
             </tr>
@@ -6130,15 +6210,15 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="tastingsession">
-          <h3>tasting session
+        <div class="property entity" id="TASTEO_0000003">
+          <h3>taste stimulus
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
           </h3>
           <table>
             <tr>
               <th>IRI</th>
               <td>
-                <code>https://w3id.org/tasteo/TASTEO_0000017</code>
+                <code>https://w3id.org/tasteo/TASTEO_0000003</code>
               </td>
             </tr>
             <tr>
@@ -6147,7 +6227,7 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="https://w3id.org/sulo/Process">process</a>
+                  <a href="https://w3id.org/sulo/SpatialObject">spatial object</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -6158,20 +6238,75 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="#TASTEO_0000075">collection date</a>
-                  <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                  <a href="#TASTEO_0000060">stimulus contains tastant</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
               </th>
               <td>
                 <span>
-                  <a href="#TASTEO_0000056">part of session</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
+                  <a href="#referencetastant">reference tastant</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="TASTEO_0000026">
+          <h3>rating
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/tasteo/TASTEO_0000026</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <ul>
+                  <li>
+                    <span>
+                      <a href="http://purl.obolibrary.org/obo/IAO_0000032">scalar measurement datum</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="https://w3id.org/sulo/InformationObject">information object</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
+              </th>
+              <td>
+                <ul>
+                  <li>
+                    <span>
+                      <a href="#intensityrating">intensity rating</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#hedonicrating">hedonic rating</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                </ul>
               </td>
             </tr>
           </table>
@@ -6686,62 +6821,6 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="tasteperceptassertion">
-          <h3>taste percept assertion
-            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>https://w3id.org/tasteo/TASTEO_0000005</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/InformationObject">information object</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
-              </th>
-              <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000052">asserts quality</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000053">has intensity rating</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                </ul>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000063">has output assertion</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-          </table>
-        </div>
         <div class="property entity" id="umami">
           <h3>umami
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
@@ -7090,6 +7169,63 @@ td {
             </tr>
           </table>
         </div>
+        <div class="property entity" id="chemicalentity">
+          <h3>chemical entity
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>http://purl.obolibrary.org/obo/CHEBI_24431</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="http://www.w3.org/2002/07/owl#Thing">Thing</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+              </th>
+              <td>
+                <ul>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000086">contains tastant</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000090">demonstrated with</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000601">claim compound</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000625">mixture agent</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </div>
         <div class="property entity" id="scalarmeasurementdatum">
           <h3>scalar measurement datum
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
@@ -7190,7 +7326,7 @@ td {
                       <span class="cardinality">some</span>
                       <span>
                         <span>
-                          <a href="n4f1b523d904c49e287f3ebaba51270b1b51">n4f1b523d904c49e287f3ebaba51270b1b51</a>
+                          <a href="nfaa8b4e2d7f04b7d96bc5000b68f4628b51">nfaa8b4e2d7f04b7d96bc5000b68f4628b51</a>
                           <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                         </span>
                       </span>
@@ -7370,7 +7506,7 @@ td {
                       <span class="cardinality">only</span>
                       <span>
                         <span>
-                          <a href="n4f1b523d904c49e287f3ebaba51270b1b55">n4f1b523d904c49e287f3ebaba51270b1b55</a>
+                          <a href="nfaa8b4e2d7f04b7d96bc5000b68f4628b55">nfaa8b4e2d7f04b7d96bc5000b68f4628b55</a>
                           <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                         </span>
                       </span>
@@ -7402,15 +7538,15 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000003">
-          <h3>taste stimulus
+        <div class="property entity" id="TASTEO_0000011">
+          <h3>taster status
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
           </h3>
           <table>
             <tr>
               <th>IRI</th>
               <td>
-                <code>https://w3id.org/tasteo/TASTEO_0000003</code>
+                <code>https://w3id.org/tasteo/TASTEO_0000011</code>
               </td>
             </tr>
             <tr>
@@ -7418,28 +7554,17 @@ td {
                 <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
               </th>
               <td>
-                <span>
-                  <a href="https://w3id.org/sulo/SpatialObject">spatial object</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
-              </th>
-              <td>
                 <ul>
                   <li>
                     <span>
-                      <a href="#TASTEO_0000059">stimulus derived from</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                      <a href="http://purl.obolibrary.org/obo/OBA_VT0001986">taste sensitivity trait</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
                   <li>
                     <span>
-                      <a href="#TASTEO_0000060">stimulus contains tastant</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                      <a href="https://w3id.org/sulo/Quality">quality</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
                 </ul>
@@ -7447,11 +7572,11 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
               </th>
               <td>
                 <span>
-                  <a href="#TASTEO_0000051">has stimulus</a>
+                  <a href="#TASTEO_0000064">typically associated with diplotype</a>
                   <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
@@ -7461,82 +7586,22 @@ td {
                 <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
               </th>
               <td>
-                <span>
-                  <a href="#referencetastant">reference tastant</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-          </table>
-        </div>
-        <div class="property entity" id="TASTEO_0000026">
-          <h3>rating
-            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>https://w3id.org/tasteo/TASTEO_0000026</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
-              </th>
-              <td>
                 <ul>
                   <li>
                     <span>
-                      <a href="http://purl.obolibrary.org/obo/IAO_0000032">scalar measurement datum</a>
+                      <a href="#PROPnon-taster">PROP non-taster</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
                   <li>
                     <span>
-                      <a href="https://w3id.org/sulo/InformationObject">information object</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                </ul>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
-              </th>
-              <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000054">on scale</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000070">rating value</a>
-                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
-                    </span>
-                  </li>
-                </ul>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
-              </th>
-              <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="#intensityrating">intensity rating</a>
+                      <a href="#PROPmediumtaster">PROP medium taster</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
                   <li>
                     <span>
-                      <a href="#hedonicrating">hedonic rating</a>
+                      <a href="#PROPsuper-taster">PROP super-taster</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
@@ -7754,69 +7819,6 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="chemicalentity">
-          <h3>chemical entity
-            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>http://purl.obolibrary.org/obo/CHEBI_24431</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="http://www.w3.org/2002/07/owl#Thing">Thing</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
-              </th>
-              <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000085">elicited by tastant</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000086">contains tastant</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000090">demonstrated with</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000601">claim compound</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000625">mixture agent</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                </ul>
-              </td>
-            </tr>
-          </table>
-        </div>
         <div class="property entity" id="time">
           <h3>time
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
@@ -7888,89 +7890,6 @@ td {
                   <li>
                     <span>
                       <a href="https://w3id.org/sulo/TimeInstant">time instant</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                </ul>
-              </td>
-            </tr>
-          </table>
-        </div>
-        <div class="property entity" id="TASTEO_0000011">
-          <h3>taster status
-            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>https://w3id.org/tasteo/TASTEO_0000011</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
-              </th>
-              <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="http://purl.obolibrary.org/obo/OBA_VT0001986">taste sensitivity trait</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="https://w3id.org/sulo/Quality">quality</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                </ul>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000064">typically associated with diplotype</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000057">has taster status</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
-              </th>
-              <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="#PROPnon-taster">PROP non-taster</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#PROPmediumtaster">PROP medium taster</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#PROPsuper-taster">PROP super-taster</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
@@ -8989,7 +8908,7 @@ td {
                           <span class="cardinality">some</span>
                           <span>
                             <span>
-                              <a href="n4f1b523d904c49e287f3ebaba51270b1b69">n4f1b523d904c49e287f3ebaba51270b1b69</a>
+                              <a href="nfaa8b4e2d7f04b7d96bc5000b68f4628b69">nfaa8b4e2d7f04b7d96bc5000b68f4628b69</a>
                               <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                             </span>
                           </span>
@@ -9222,15 +9141,15 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="tastingevent">
-          <h3>tasting event
+        <div class="property entity" id="TASTEO_0000008">
+          <h3>rating scale
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
           </h3>
           <table>
             <tr>
               <th>IRI</th>
               <td>
-                <code>https://w3id.org/tasteo/TASTEO_0000001</code>
+                <code>https://w3id.org/tasteo/TASTEO_0000008</code>
               </td>
             </tr>
             <tr>
@@ -9238,10 +9157,20 @@ td {
                 <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
               </th>
               <td>
-                <span>
-                  <a href="https://w3id.org/sulo/Process">process</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
+                <ul>
+                  <li>
+                    <span>
+                      <a href="http://purl.obolibrary.org/obo/IAO_0000030">information content entity</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="https://w3id.org/sulo/InformationObject">information object</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                </ul>
               </td>
             </tr>
             <tr>
@@ -9252,50 +9181,59 @@ td {
                 <ul>
                   <li>
                     <span>
-                      <a href="#TASTEO_0000050">has taster</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000051">has stimulus</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000055">has hedonic rating</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000056">part of session</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000063">has output assertion</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000073">sample order</a>
+                      <a href="#TASTEO_0000071">scale minimum</a>
                       <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
                     </span>
                   </li>
                   <li>
                     <span>
-                      <a href="#TASTEO_0000074">is blinded</a>
+                      <a href="#TASTEO_0000072">scale maximum</a>
                       <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                    </span>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
+              </th>
+              <td>
+                <ul>
+                  <li>
+                    <span>
+                      <a href="#generalLabelledMagnitudeScale">general Labelled Magnitude Scale</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
                   <li>
                     <span>
-                      <a href="#TASTEO_0000076">minutes since preparation</a>
-                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
+                      <a href="#LabelledMagnitudeScale">Labelled Magnitude Scale</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#nine-pointhedonicscale">nine-point hedonic scale</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#visualanaloguescale">visual analogue scale</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#just-about-rightscale">just-about-right scale</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#categoryintensityscale">category intensity scale</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
                 </ul>
@@ -9462,117 +9400,6 @@ td {
                   <li>
                     <span>
                       <a href="#pungency">pungency</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                </ul>
-              </td>
-            </tr>
-          </table>
-        </div>
-        <div class="property entity" id="TASTEO_0000008">
-          <h3>rating scale
-            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>https://w3id.org/tasteo/TASTEO_0000008</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
-              </th>
-              <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="http://purl.obolibrary.org/obo/IAO_0000030">information content entity</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="https://w3id.org/sulo/InformationObject">information object</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                </ul>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
-              </th>
-              <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000071">scale minimum</a>
-                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000072">scale maximum</a>
-                      <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
-                    </span>
-                  </li>
-                </ul>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000054">on scale</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
-              </th>
-              <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="#generalLabelledMagnitudeScale">general Labelled Magnitude Scale</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#LabelledMagnitudeScale">Labelled Magnitude Scale</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#nine-pointhedonicscale">nine-point hedonic scale</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#visualanaloguescale">visual analogue scale</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#just-about-rightscale">just-about-right scale</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#categoryintensityscale">category intensity scale</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
@@ -9891,6 +9718,153 @@ td {
                           </span>
                         </span><br>
                       </span>
+                    </span>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="TASTEO_0000100">
+          <h3>perceptual taste quality
+            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/tasteo/TASTEO_0000100</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="https://w3id.org/sulo/Quality">quality</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
+              </th>
+              <td>
+                <ul>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000061">perceived via</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000062">detected by receptor</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
+              </th>
+              <td>
+                <ul>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000066">threshold for quality</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000081">entry quality</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000602">claim quality</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000087">interaction agent</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000088">interaction target</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/restriction" title="Convenience property for things that subclass owl:Restriction. Defined in Ontology Documentation Profile">Restriction</a>
+              </th>
+              <td>
+                <span>
+                  <span>
+                    <span>
+                      <a href="https://w3id.org/sulo/isFeatureOf">is feature of</a>
+                      <sup class="sup-op" title="OWL Object Property">op</sup>
+                    </span>
+                    <span>
+                      <span class="cardinality">only</span>
+                      <span>
+                        <span>
+                          <a href="#oralsensoryexperience">oral sensory experience</a>
+                          <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                        </span>
+                      </span>
+                    </span><br>
+                  </span>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
+              </th>
+              <td>
+                <ul>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000160">hedonic taste quality</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000150">temporal taste quality</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000110">basic taste quality</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000120">candidate taste quality</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
+                      <a href="#TASTEO_0000140">chemesthetic quality</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
                 </ul>
@@ -10247,165 +10221,6 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000100">
-          <h3>perceptual taste quality
-            <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>https://w3id.org/tasteo/TASTEO_0000100</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subClassOf" title="The subject is a subclass of a class. Defined in The RDF Schema vocabulary (RDFS)">Sub Class Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/Quality">quality</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inDomainOf" title="Inverse of rdfs:domain. Defined in Ontology Documentation Profile">In Domain Of</a>
-              </th>
-              <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000085">elicited by tastant</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000061">perceived via</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000062">detected by receptor</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                </ul>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/inRangeOf" title="Inverse of rdfs:range. Defined in Ontology Documentation Profile">In Range Of</a>
-              </th>
-              <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000052">asserts quality</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000066">threshold for quality</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000081">entry quality</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000602">claim quality</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000087">interaction agent</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000088">interaction target</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                </ul>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/restriction" title="Convenience property for things that subclass owl:Restriction. Defined in Ontology Documentation Profile">Restriction</a>
-              </th>
-              <td>
-                <span>
-                  <span>
-                    <span>
-                      <a href="https://w3id.org/sulo/isFeatureOf">is feature of</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                    <span>
-                      <span class="cardinality">only</span>
-                      <span>
-                        <span>
-                          <a href="#oralsensoryexperience">oral sensory experience</a>
-                          <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                        </span>
-                      </span>
-                    </span><br>
-                  </span>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superClassOf" title="Inverse of RDFS' subClassOf. Defined in Ontology Documentation Profile">Super Class Of</a>
-              </th>
-              <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000160">hedonic taste quality</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000150">temporal taste quality</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000110">basic taste quality</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000120">candidate taste quality</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000140">chemesthetic quality</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                </ul>
-              </td>
-            </tr>
-          </table>
-        </div>
         <div class="property entity" id="process">
           <h3>process
             <sup class="sup-c" title="OWL/RDFS Class">c</sup>
@@ -10456,13 +10271,13 @@ td {
                   </li>
                   <li>
                     <span>
-                      <a href="https://w3id.org/sulo/precedes">precedes</a>
+                      <a href="https://w3id.org/sulo/hasParticipant">has participant</a>
                       <sup class="sup-op" title="OWL Object Property">op</sup>
                     </span>
                   </li>
                   <li>
                     <span>
-                      <a href="https://w3id.org/sulo/hasParticipant">has participant</a>
+                      <a href="https://w3id.org/sulo/precedes">precedes</a>
                       <sup class="sup-op" title="OWL Object Property">op</sup>
                     </span>
                   </li>
@@ -10546,7 +10361,7 @@ td {
                   </li>
                   <li>
                     <span>
-                      <a href="#oralsensoryexperience">oral sensory experience</a>
+                      <a href="#tastingevent">tasting event</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
@@ -10558,7 +10373,7 @@ td {
                   </li>
                   <li>
                     <span>
-                      <a href="#tastingevent">tasting event</a>
+                      <a href="#oralsensoryexperience">oral sensory experience</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
@@ -10871,6 +10686,12 @@ td {
                 <ul>
                   <li>
                     <span>
+                      <a href="#tasteperceptassertion">taste percept assertion</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
                       <a href="#recognitionthresholddatum">recognition threshold datum</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
@@ -10937,6 +10758,12 @@ td {
                   </li>
                   <li>
                     <span>
+                      <a href="#TASTEO_0000026">rating</a>
+                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                    </span>
+                  </li>
+                  <li>
+                    <span>
                       <a href="#tastereceptordiplotype">taste receptor diplotype</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
@@ -10944,18 +10771,6 @@ td {
                   <li>
                     <span>
                       <a href="https://w3id.org/sulo/Quantity">quantity</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#tasteperceptassertion">taste percept assertion</a>
-                      <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000026">rating</a>
                       <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                     </span>
                   </li>
@@ -11163,8 +10978,8 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000050">
-          <h3>has taster
+        <div class="property entity" id="obsoletehastaster">
+          <h3>obsolete has taster
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -11174,32 +10989,10 @@ td {
                 <code>https://w3id.org/tasteo/TASTEO_0000050</code>
               </td>
             </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">Sub Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/hasParticipant">has participant</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#tastingevent">tasting event</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000051">
-          <h3>has stimulus
+        <div class="property entity" id="obsoletehasstimulus">
+          <h3>obsolete has stimulus
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -11209,43 +11002,10 @@ td {
                 <code>https://w3id.org/tasteo/TASTEO_0000051</code>
               </td>
             </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">Sub Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/hasParticipant">has participant</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#tastingevent">tasting event</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000003">taste stimulus</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000052">
-          <h3>asserts quality
+        <div class="property entity" id="obsoleteassertsquality">
+          <h3>obsolete asserts quality
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -11255,32 +11015,10 @@ td {
                 <code>https://w3id.org/tasteo/TASTEO_0000052</code>
               </td>
             </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#tasteperceptassertion">taste percept assertion</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000100">perceptual taste quality</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000053">
-          <h3>has intensity rating
+        <div class="property entity" id="obsoletehasintensityrating">
+          <h3>obsolete has intensity rating
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -11290,43 +11028,10 @@ td {
                 <code>https://w3id.org/tasteo/TASTEO_0000053</code>
               </td>
             </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">Sub Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/hasDirectPart">has direct part</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#tasteperceptassertion">taste percept assertion</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#intensityrating">intensity rating</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000054">
-          <h3>on scale
+        <div class="property entity" id="obsoleteonscale">
+          <h3>obsolete on scale
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -11336,43 +11041,10 @@ td {
                 <code>https://w3id.org/tasteo/TASTEO_0000054</code>
               </td>
             </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">Sub Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/refersTo">refers to</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000026">rating</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000008">rating scale</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000055">
-          <h3>has hedonic rating
+        <div class="property entity" id="obsoletehashedonicrating">
+          <h3>obsolete has hedonic rating
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -11382,32 +11054,10 @@ td {
                 <code>https://w3id.org/tasteo/TASTEO_0000055</code>
               </td>
             </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#tastingevent">tasting event</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#hedonicrating">hedonic rating</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000056">
-          <h3>part of session
+        <div class="property entity" id="obsoletepartofsession">
+          <h3>obsolete part of session
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -11417,43 +11067,10 @@ td {
                 <code>https://w3id.org/tasteo/TASTEO_0000056</code>
               </td>
             </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">Sub Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/isDirectPartOf">is direct part of</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#tastingevent">tasting event</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#tastingsession">tasting session</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000057">
-          <h3>has taster status
+        <div class="property entity" id="obsoletehastasterstatus">
+          <h3>obsolete has taster status
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -11461,28 +11078,6 @@ td {
               <th>IRI</th>
               <td>
                 <code>https://w3id.org/tasteo/TASTEO_0000057</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">Sub Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/hasFeature">has feature</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000011">taster status</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
               </td>
             </tr>
           </table>
@@ -11511,8 +11106,8 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000059">
-          <h3>stimulus derived from
+        <div class="property entity" id="obsoletestimulusderivedfrom">
+          <h3>obsolete stimulus derived from
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -11520,17 +11115,6 @@ td {
               <th>IRI</th>
               <td>
                 <code>https://w3id.org/tasteo/TASTEO_0000059</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000003">taste stimulus</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
               </td>
             </tr>
           </table>
@@ -11559,8 +11143,8 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000063">
-          <h3>has output assertion
+        <div class="property entity" id="obsoletehasoutputassertion">
+          <h3>obsolete has output assertion
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -11568,28 +11152,6 @@ td {
               <th>IRI</th>
               <td>
                 <code>https://w3id.org/tasteo/TASTEO_0000063</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#tastingevent">tasting event</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#tasteperceptassertion">taste percept assertion</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
               </td>
             </tr>
           </table>
@@ -11852,8 +11414,8 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000085">
-          <h3>elicited by tastant
+        <div class="property entity" id="obsoleteelicitedbytastant">
+          <h3>obsolete elicited by tastant
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
@@ -11861,28 +11423,6 @@ td {
               <th>IRI</th>
               <td>
                 <code>https://w3id.org/tasteo/TASTEO_0000085</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000100">perceptual taste quality</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
-              </th>
-              <td>
-                <span>
-                  <a href="http://purl.obolibrary.org/obo/CHEBI_24431">chemical entity</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
               </td>
             </tr>
           </table>
@@ -12470,6 +12010,52 @@ td {
             </tr>
           </table>
         </div>
+        <div class="property entity" id="hasfeature">
+          <h3>has feature
+            <sup class="sup-op" title="OWL Object Property">op</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/sulo/hasFeature</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>has feature is a relation between a thing and an internal, contextual, or externally attributed characteristic.</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
+              </th>
+              <td>
+                <span>
+                  <a href="https://w3id.org/sulo/Object">object</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+                <span class="cardinality">or</span>
+                <span>
+                  <a href="https://w3id.org/sulo/Process">process</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
+              </th>
+              <td>
+                <span>
+                  <a href="https://w3id.org/sulo/Feature">feature</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
         <div class="property entity" id="hasitem">
           <h3>has item
             <sup class="sup-op" title="OWL Object Property">op</sup>
@@ -12506,6 +12092,77 @@ td {
                 <span>
                   <a href="http://www.w3.org/2002/07/owl#Thing">Thing</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="hasparticipant">
+          <h3>has participant
+            <sup class="sup-op" title="OWL Object Property">op</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/sulo/hasParticipant</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>has participant is a relation that describes the participation of a (non-process) thing in a process.</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
+              </th>
+              <td>
+                <span>
+                  <a href="https://w3id.org/sulo/Process">process</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
+              </th>
+              <td>
+                <span>
+                  <a href="https://w3id.org/sulo/Object">object</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="property entity" id="isdirectpartof">
+          <h3>is direct part of
+            <sup class="sup-op" title="OWL Object Property">op</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/sulo/isDirectPartOf</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>is direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a part and its whole.</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">Sub Property Of</a>
+              </th>
+              <td>
+                <span>
+                  <a href="https://w3id.org/sulo/isPartOf">is part of</a>
+                  <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
             </tr>
@@ -12686,6 +12343,47 @@ td {
             </tr>
           </table>
         </div>
+        <div class="property entity" id="refersto">
+          <h3>refers to
+            <sup class="sup-op" title="OWL Object Property">op</sup>
+          </h3>
+          <table>
+            <tr>
+              <th>IRI</th>
+              <td>
+                <code>https://w3id.org/sulo/refersTo</code>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
+              </th>
+              <td><p>refers to is a binary relation between an information object and any other object that it mentions, describes, represents, encodes, or otherwise provides information about.</p></td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
+              </th>
+              <td>
+                <span>
+                  <a href="https://w3id.org/sulo/InformationObject">information object</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+            <tr>
+              <th>
+                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
+              </th>
+              <td>
+                <span>
+                  <a href="http://www.w3.org/2002/07/owl#Thing">Thing</a>
+                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
+                </span>
+              </td>
+            </tr>
+          </table>
+        </div>
         <div class="property entity" id="TASTEO_0000613">
           <h3>diplotype of gene
             <sup class="sup-op" title="OWL Object Property">op</sup>
@@ -12721,79 +12419,22 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="hasfeature">
-          <h3>has feature
+        <div class="property entity" id="hasdirectpart">
+          <h3>has direct part
             <sup class="sup-op" title="OWL Object Property">op</sup>
           </h3>
           <table>
             <tr>
               <th>IRI</th>
               <td>
-                <code>https://w3id.org/sulo/hasFeature</code>
+                <code>https://w3id.org/sulo/hasDirectPart</code>
               </td>
             </tr>
             <tr>
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>has feature is a relation between a thing and an internal, contextual, or externally attributed characteristic.</p></td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000057">has taster status</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/Process">process</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-                <span class="cardinality">or</span>
-                <span>
-                  <a href="https://w3id.org/sulo/Object">object</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/Feature">feature</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-          </table>
-        </div>
-        <div class="property entity" id="isdirectpartof">
-          <h3>is direct part of
-            <sup class="sup-op" title="OWL Object Property">op</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>https://w3id.org/sulo/isDirectPartOf</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
-              </th>
-              <td><p>is direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a part and its whole.</p></td>
+              <td><p>has direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a whole and its parts.</p></td>
             </tr>
             <tr>
               <th>
@@ -12801,18 +12442,7 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="https://w3id.org/sulo/isPartOf">is part of</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000056">part of session</a>
+                  <a href="https://w3id.org/sulo/hasPart">has part</a>
                   <sup class="sup-op" title="OWL Object Property">op</sup>
                 </span>
               </td>
@@ -12901,161 +12531,6 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="refersto">
-          <h3>refers to
-            <sup class="sup-op" title="OWL Object Property">op</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>https://w3id.org/sulo/refersTo</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
-              </th>
-              <td><p>refers to is a binary relation between an information object and any other object that it mentions, describes, represents, encodes, or otherwise provides information about.</p></td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000054">on scale</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/InformationObject">information object</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
-              </th>
-              <td>
-                <span>
-                  <a href="http://www.w3.org/2002/07/owl#Thing">Thing</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-          </table>
-        </div>
-        <div class="property entity" id="hasdirectpart">
-          <h3>has direct part
-            <sup class="sup-op" title="OWL Object Property">op</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>https://w3id.org/sulo/hasDirectPart</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
-              </th>
-              <td><p>has direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a whole and its parts.</p></td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">Sub Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/hasPart">has part</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000053">has intensity rating</a>
-                  <sup class="sup-op" title="OWL Object Property">op</sup>
-                </span>
-              </td>
-            </tr>
-          </table>
-        </div>
-        <div class="property entity" id="hasparticipant">
-          <h3>has participant
-            <sup class="sup-op" title="OWL Object Property">op</sup>
-          </h3>
-          <table>
-            <tr>
-              <th>IRI</th>
-              <td>
-                <code>https://w3id.org/sulo/hasParticipant</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
-              </th>
-              <td><p>has participant is a relation that describes the participation of a (non-process) thing in a process.</p></td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
-              </th>
-              <td>
-                <ul>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000050">has taster</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                  <li>
-                    <span>
-                      <a href="#TASTEO_0000051">has stimulus</a>
-                      <sup class="sup-op" title="OWL Object Property">op</sup>
-                    </span>
-                  </li>
-                </ul>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/Process">process</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#range" title="A range of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Range</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/Object">object</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-              </td>
-            </tr>
-          </table>
-        </div>
         <div class="property entity" id="isfeatureof">
           <h3>is feature of
             <sup class="sup-op" title="OWL Object Property">op</sup>
@@ -13090,12 +12565,12 @@ td {
               </th>
               <td>
                 <span>
-                  <a href="https://w3id.org/sulo/Object">object</a>
+                  <a href="https://w3id.org/sulo/Process">process</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
                 <span class="cardinality">or</span>
                 <span>
-                  <a href="https://w3id.org/sulo/Process">process</a>
+                  <a href="https://w3id.org/sulo/Object">object</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
               </td>
@@ -13275,8 +12750,8 @@ td {
       </div>
       <div class="section" id="datatypeproperties">
         <h2>Datatype Properties</h2>
-        <div class="property entity" id="TASTEO_0000070">
-          <h3>rating value
+        <div class="property entity" id="obsoleteratingvalue">
+          <h3>obsolete rating value
             <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
           </h3>
           <table>
@@ -13284,28 +12759,6 @@ td {
               <th>IRI</th>
               <td>
                 <code>https://w3id.org/tasteo/TASTEO_0000070</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#subPropertyOf" title="The subject is a subproperty of a property. Defined in The RDF Schema vocabulary (RDFS)">Sub Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="https://w3id.org/sulo/hasValue">has value</a>
-                  <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000026">rating</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
               </td>
             </tr>
           </table>
@@ -13358,8 +12811,8 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000073">
-          <h3>sample order
+        <div class="property entity" id="obsoletesampleorder">
+          <h3>obsolete sample order
             <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
           </h3>
           <table>
@@ -13367,17 +12820,6 @@ td {
               <th>IRI</th>
               <td>
                 <code>https://w3id.org/tasteo/TASTEO_0000073</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#tastingevent">tasting event</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
               </td>
             </tr>
           </table>
@@ -13430,8 +12872,8 @@ td {
             </tr>
           </table>
         </div>
-        <div class="property entity" id="TASTEO_0000076">
-          <h3>minutes since preparation
+        <div class="property entity" id="obsoleteminutessincepreparation">
+          <h3>obsolete minutes since preparation
             <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
           </h3>
           <table>
@@ -13439,17 +12881,6 @@ td {
               <th>IRI</th>
               <td>
                 <code>https://w3id.org/tasteo/TASTEO_0000076</code>
-              </td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#tastingevent">tasting event</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
               </td>
             </tr>
           </table>
@@ -13955,17 +13386,6 @@ td {
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
               <td><p>has value is the (only) data type attribute to store the values of information objects.</p></td>
-            </tr>
-            <tr>
-              <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000070">rating value</a>
-                  <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
-                </span>
-              </td>
             </tr>
             <tr>
               <th>
@@ -14538,17 +13958,6 @@ td {
             </tr>
             <tr>
               <th>
-                <a class="hover_property" href="https://w3id.org/profile/ontdoc/superPropertyOf" title="Inverse of RDFS' subPropertyOf. Defined in Ontology Documentation Profile">Super Property Of</a>
-              </th>
-              <td>
-                <span>
-                  <a href="#TASTEO_0000070">rating value</a>
-                  <sup class="sup-dp" title="OWL Datatype Property">dp</sup>
-                </span>
-              </td>
-            </tr>
-            <tr>
-              <th>
                 <a class="hover_property" href="http://www.w3.org/2000/01/rdf-schema#domain" title="A domain of the subject property. Defined in The RDF Schema vocabulary (RDFS)">Domain</a>
               </th>
               <td>
@@ -14918,6 +14327,15 @@ td {
               <a href="#referencetastant">reference tastant</a>
             </li>
             <li>
+              <a href="#tasteperceptassertion">taste percept assertion</a>
+            </li>
+            <li>
+              <a href="#intensityrating">intensity rating</a>
+            </li>
+            <li>
+              <a href="#hedonicrating">hedonic rating</a>
+            </li>
+            <li>
               <a href="#recognitionthresholddatum">recognition threshold datum</a>
             </li>
             <li>
@@ -15158,10 +14576,7 @@ td {
               <a href="#endtime">end time</a>
             </li>
             <li>
-              <a href="#intensityrating">intensity rating</a>
-            </li>
-            <li>
-              <a href="#hedonicrating">hedonic rating</a>
+              <a href="#tastingevent">tasting event</a>
             </li>
             <li>
               <a href="#detectionthresholddatum">detection threshold datum</a>
@@ -15177,6 +14592,9 @@ td {
             </li>
             <li>
               <a href="#tastegenotypeassertion">taste genotype assertion</a>
+            </li>
+            <li>
+              <a href="#tastingsession">tasting session</a>
             </li>
             <li>
               <a href="#oralsensoryexperience">oral sensory experience</a>
@@ -15257,7 +14675,10 @@ td {
               <a href="#timeinterval">time interval</a>
             </li>
             <li>
-              <a href="#tastingsession">tasting session</a>
+              <a href="#TASTEO_0000003">taste stimulus</a>
+            </li>
+            <li>
+              <a href="#TASTEO_0000026">rating</a>
             </li>
             <li>
               <a href="#tastereceptordiplotype">taste receptor diplotype</a>
@@ -15290,9 +14711,6 @@ td {
               <a href="#Unit">unit</a>
             </li>
             <li>
-              <a href="#tasteperceptassertion">taste percept assertion</a>
-            </li>
-            <li>
               <a href="#umami">umami</a>
             </li>
             <li>
@@ -15314,6 +14732,9 @@ td {
               <a href="#TASTEO_0000505">candidate taste receptor gene</a>
             </li>
             <li>
+              <a href="#chemicalentity">chemical entity</a>
+            </li>
+            <li>
               <a href="#scalarmeasurementdatum">scalar measurement datum</a>
             </li>
             <li>
@@ -15329,10 +14750,7 @@ td {
               <a href="#timeinstant">time instant</a>
             </li>
             <li>
-              <a href="#TASTEO_0000003">taste stimulus</a>
-            </li>
-            <li>
-              <a href="#TASTEO_0000026">rating</a>
+              <a href="#TASTEO_0000011">taster status</a>
             </li>
             <li>
               <a href="#TASTEO_0000131">thiourea bitterness</a>
@@ -15347,13 +14765,7 @@ td {
               <a href="#TASTEO_0000506">chemesthetic sensor gene</a>
             </li>
             <li>
-              <a href="#chemicalentity">chemical entity</a>
-            </li>
-            <li>
               <a href="#time">time</a>
-            </li>
-            <li>
-              <a href="#TASTEO_0000011">taster status</a>
             </li>
             <li>
               <a href="#TASTEO_0000021">taste confounder</a>
@@ -15407,16 +14819,13 @@ td {
               <a href="#TASTEO_0000220">taster group</a>
             </li>
             <li>
-              <a href="#tastingevent">tasting event</a>
+              <a href="#TASTEO_0000008">rating scale</a>
             </li>
             <li>
               <a href="#TASTEO_0000015">TAS2R38 diplotype</a>
             </li>
             <li>
               <a href="#TASTEO_0000140">chemesthetic quality</a>
-            </li>
-            <li>
-              <a href="#TASTEO_0000008">rating scale</a>
             </li>
             <li>
               <a href="#object">object</a>
@@ -15428,6 +14837,9 @@ td {
               <a href="#TASTEO_0000111">sweetness</a>
             </li>
             <li>
+              <a href="#TASTEO_0000100">perceptual taste quality</a>
+            </li>
+            <li>
               <a href="#TASTEO_0000420">suppression interaction</a>
             </li>
             <li>
@@ -15435,9 +14847,6 @@ td {
             </li>
             <li>
               <a href="#TASTEO_0000440">taste claim</a>
-            </li>
-            <li>
-              <a href="#TASTEO_0000100">perceptual taste quality</a>
             </li>
             <li>
               <a href="#process">process</a>
@@ -15468,40 +14877,40 @@ td {
               <a href="#isreferredtoin">is referred to in</a>
             </li>
             <li>
-              <a href="#TASTEO_0000050">has taster</a>
+              <a href="#obsoletehastaster">obsolete has taster</a>
             </li>
             <li>
-              <a href="#TASTEO_0000051">has stimulus</a>
+              <a href="#obsoletehasstimulus">obsolete has stimulus</a>
             </li>
             <li>
-              <a href="#TASTEO_0000052">asserts quality</a>
+              <a href="#obsoleteassertsquality">obsolete asserts quality</a>
             </li>
             <li>
-              <a href="#TASTEO_0000053">has intensity rating</a>
+              <a href="#obsoletehasintensityrating">obsolete has intensity rating</a>
             </li>
             <li>
-              <a href="#TASTEO_0000054">on scale</a>
+              <a href="#obsoleteonscale">obsolete on scale</a>
             </li>
             <li>
-              <a href="#TASTEO_0000055">has hedonic rating</a>
+              <a href="#obsoletehashedonicrating">obsolete has hedonic rating</a>
             </li>
             <li>
-              <a href="#TASTEO_0000056">part of session</a>
+              <a href="#obsoletepartofsession">obsolete part of session</a>
             </li>
             <li>
-              <a href="#TASTEO_0000057">has taster status</a>
+              <a href="#obsoletehastasterstatus">obsolete has taster status</a>
             </li>
             <li>
               <a href="#TASTEO_0000058">has genotype assertion</a>
             </li>
             <li>
-              <a href="#TASTEO_0000059">stimulus derived from</a>
+              <a href="#obsoletestimulusderivedfrom">obsolete stimulus derived from</a>
             </li>
             <li>
               <a href="#TASTEO_0000060">stimulus contains tastant</a>
             </li>
             <li>
-              <a href="#TASTEO_0000063">has output assertion</a>
+              <a href="#obsoletehasoutputassertion">obsolete has output assertion</a>
             </li>
             <li>
               <a href="#TASTEO_0000064">typically associated with diplotype</a>
@@ -15528,7 +14937,7 @@ td {
               <a href="#TASTEO_0000084">holds for group</a>
             </li>
             <li>
-              <a href="#TASTEO_0000085">elicited by tastant</a>
+              <a href="#obsoleteelicitedbytastant">obsolete elicited by tastant</a>
             </li>
             <li>
               <a href="#TASTEO_0000086">contains tastant</a>
@@ -15588,7 +14997,16 @@ td {
               <a href="#contains">contains</a>
             </li>
             <li>
+              <a href="#hasfeature">has feature</a>
+            </li>
+            <li>
               <a href="#hasitem">has item</a>
+            </li>
+            <li>
+              <a href="#hasparticipant">has participant</a>
+            </li>
+            <li>
+              <a href="#isdirectpartof">is direct part of</a>
             </li>
             <li>
               <a href="#isitemin">is item in</a>
@@ -15603,28 +15021,19 @@ td {
               <a href="#precedes">precedes</a>
             </li>
             <li>
+              <a href="#refersto">refers to</a>
+            </li>
+            <li>
               <a href="#TASTEO_0000613">diplotype of gene</a>
             </li>
             <li>
-              <a href="#hasfeature">has feature</a>
-            </li>
-            <li>
-              <a href="#isdirectpartof">is direct part of</a>
+              <a href="#hasdirectpart">has direct part</a>
             </li>
             <li>
               <a href="#isin">is in</a>
             </li>
             <li>
               <a href="#ispartof">is part of</a>
-            </li>
-            <li>
-              <a href="#refersto">refers to</a>
-            </li>
-            <li>
-              <a href="#hasdirectpart">has direct part</a>
-            </li>
-            <li>
-              <a href="#hasparticipant">has participant</a>
             </li>
             <li>
               <a href="#isfeatureof">is feature of</a>
@@ -15652,7 +15061,7 @@ td {
           </h4>
           <ul class="second">
             <li>
-              <a href="#TASTEO_0000070">rating value</a>
+              <a href="#obsoleteratingvalue">obsolete rating value</a>
             </li>
             <li>
               <a href="#TASTEO_0000071">scale minimum</a>
@@ -15661,7 +15070,7 @@ td {
               <a href="#TASTEO_0000072">scale maximum</a>
             </li>
             <li>
-              <a href="#TASTEO_0000073">sample order</a>
+              <a href="#obsoletesampleorder">obsolete sample order</a>
             </li>
             <li>
               <a href="#TASTEO_0000074">is blinded</a>
@@ -15670,7 +15079,7 @@ td {
               <a href="#TASTEO_0000075">collection date</a>
             </li>
             <li>
-              <a href="#TASTEO_0000076">minutes since preparation</a>
+              <a href="#obsoleteminutessincepreparation">obsolete minutes since preparation</a>
             </li>
             <li>
               <a href="#TASTEO_0000093">source statement</a>

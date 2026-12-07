@@ -478,13 +478,13 @@ tasteo: a owl:Ontology ;
     dc:description "An ontology of human taste perception: the qualities people perceive when they taste, and the tasting events in which they report them." ;
     dc:license <https://creativecommons.org/licenses/by/4.0/> ;
     dc:title "Human Taste Ontology" ;
-    dcterms:bibliographicCitation "Sun, C. (2026). Human Taste Ontology (TasteO) and taste knowledge graphs, version 2.0.0. https://w3id.org/tasteo/" ;
+    dcterms:bibliographicCitation "Sun, C. (2026). Human Taste Ontology (TasteO) and taste knowledge graphs, version 2.1.0. https://w3id.org/tasteo/" ;
     dcterms:created "2026-09-17"^^xsd:date ;
     dcterms:creator <https://orcid.org/0000-0001-8325-8848> ;
     dcterms:description "An ontology of human taste perception: the qualities people perceive when they taste, the tasting events in which they report them, the receptors and genotypes involved, and the claim classes that carry sourced statements about tastants and about what groups of people perceive."@en ;
-    dcterms:issued "2026-12-04"^^xsd:date ;
+    dcterms:issued "2026-12-07"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-04T14:26:52.229134+00:00"^^xsd:dateTime ;
+    dcterms:modified "2026-12-07T14:17:12.529923+00:00"^^xsd:dateTime ;
     dcterms:publisher <https://orcid.org/0000-0001-8325-8848> ;
     dcterms:source <https://github.com/sunchang0124/human_taste_ontology>,
         <https://w3id.org/sulo/> ;
@@ -492,8 +492,10 @@ tasteo: a owl:Ontology ;
     vann:preferredNamespacePrefix "tasteo" ;
     vann:preferredNamespaceUri "https://w3id.org/tasteo/" ;
     rdfs:comment "Developed at BioHackathon 2026, Matsuyama, Japan. TasteO term IRIs are permanent identifiers under https://w3id.org/tasteo/ and keep OBO-style local names (TASTEO_0000111)." ;
-    owl:versionIRI tasteo:2.0.0 ;
-    owl:versionInfo "2.0.0"^^xsd:string .
+    owl:backwardCompatibleWith tasteo:2.0.0 ;
+    owl:priorVersion tasteo:2.0.0 ;
+    owl:versionIRI tasteo:2.1.0 ;
+    owl:versionInfo "2.1.0"^^xsd:string .
 
 tasteo:TASTEO_0000000 a owl:AnnotationProperty ;
     rdfs:label "TasteO editors" ;
@@ -511,6 +513,24 @@ tasteo:TASTEO_0000004 a owl:Class ;
     obo:IAO_0000115 "A taste stimulus consisting of a single chemical compound presented at a stated concentration in order to calibrate or classify a taster." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
     rdfs:subClassOf tasteo:TASTEO_0000003 .
+
+tasteo:TASTEO_0000005 a owl:Class ;
+    rdfs:label "taste percept assertion" ;
+    obo:IAO_0000115 "A report recording one taster's response about a taste-related sensory attribute during one tasting, including a zero intensity score." ;
+    obo:IAO_0000119 "TASTEO:0000000" ;
+    rdfs:subClassOf <https://w3id.org/sulo/InformationObject> .
+
+tasteo:TASTEO_0000006 a owl:Class ;
+    rdfs:label "intensity rating" ;
+    obo:IAO_0000115 "A scalar measurement datum recording how strong a perceived taste quality was, on a stated scale." ;
+    obo:IAO_0000119 "TASTEO:0000000" ;
+    rdfs:subClassOf tasteo:TASTEO_0000026 .
+
+tasteo:TASTEO_0000007 a owl:Class ;
+    rdfs:label "hedonic rating" ;
+    obo:IAO_0000115 "A scalar measurement datum recording how much a taster liked or disliked a stimulus, on a stated scale." ;
+    obo:IAO_0000119 "TASTEO:0000000" ;
+    rdfs:subClassOf tasteo:TASTEO_0000026 .
 
 tasteo:TASTEO_0000010 a owl:Class ;
     rdfs:label "recognition threshold datum" ;
@@ -633,64 +653,52 @@ tasteo:TASTEO_0000049 a owl:Class ;
     rdfs:subClassOf tasteo:TASTEO_0000021 .
 
 tasteo:TASTEO_0000050 a owl:ObjectProperty ;
-    rdfs:label "has taster" ;
-    obo:IAO_0000115 "Relates a tasting event to the person who performed the tasting." ;
+    rdfs:label "obsolete has taster" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by a taster role (TASTEO:0000002) that is a participant of the tasting event and a feature of the person. Relates a tasting event to the person who performed the tasting." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:domain tasteo:TASTEO_0000001 ;
-    rdfs:subPropertyOf <https://w3id.org/sulo/hasParticipant> .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000051 a owl:ObjectProperty ;
-    rdfs:label "has stimulus" ;
-    obo:IAO_0000115 "Relates a tasting event to the material that was tasted." ;
+    rdfs:label "obsolete has stimulus" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by a tasting stimulus role (TASTEO:0000041) that is a participant of the tasting event and a feature of the sample. Relates a tasting event to the material that was tasted." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:domain tasteo:TASTEO_0000001 ;
-    rdfs:range tasteo:TASTEO_0000003 ;
-    rdfs:subPropertyOf <https://w3id.org/sulo/hasParticipant> .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000052 a owl:ObjectProperty ;
-    rdfs:label "asserts quality" ;
-    obo:IAO_0000115 "Relates a taste percept assertion to the perceptual taste quality it reports." ;
+    rdfs:label "obsolete asserts quality" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by sulo:refersTo from the taste percept assertion to the taste descriptor code. Relates a taste percept assertion to the perceptual taste quality it reports." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:domain tasteo:TASTEO_0000005 ;
-    rdfs:range tasteo:TASTEO_0000100 .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000053 a owl:ObjectProperty ;
-    rdfs:label "has intensity rating" ;
-    obo:IAO_0000115 "Relates a taste percept assertion to the intensity value reported for it." ;
+    rdfs:label "obsolete has intensity rating" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by sulo:hasDirectPart from the taste percept assertion to the intensity rating. Relates a taste percept assertion to the intensity value reported for it." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:domain tasteo:TASTEO_0000005 ;
-    rdfs:range tasteo:TASTEO_0000006 ;
-    rdfs:subPropertyOf <https://w3id.org/sulo/hasDirectPart> .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000054 a owl:ObjectProperty ;
-    rdfs:label "on scale" ;
-    obo:IAO_0000115 "Relates a rating to the scale on which it was recorded." ;
+    rdfs:label "obsolete on scale" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by sulo:refersTo from the rating to its scale. Relates a rating to the scale on which it was recorded." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:domain tasteo:TASTEO_0000026 ;
-    rdfs:range tasteo:TASTEO_0000008 ;
-    rdfs:subPropertyOf <https://w3id.org/sulo/refersTo> .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000055 a owl:ObjectProperty ;
-    rdfs:label "has hedonic rating" ;
-    obo:IAO_0000115 "Relates a tasting event to the liking score the taster gave the sample." ;
+    rdfs:label "obsolete has hedonic rating" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by a liking report (TASTEO:0000043) that has the hedonic rating as a direct part. Relates a tasting event to the liking score the taster gave the sample." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:domain tasteo:TASTEO_0000001 ;
-    rdfs:range tasteo:TASTEO_0000007 .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000056 a owl:ObjectProperty ;
-    rdfs:label "part of session" ;
-    obo:IAO_0000115 "Relates a tasting event to the session in which it took place." ;
+    rdfs:label "obsolete part of session" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by sulo:hasDirectPart from the tasting session to the tasting event. Relates a tasting event to the session in which it took place." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:domain tasteo:TASTEO_0000001 ;
-    rdfs:range tasteo:TASTEO_0000017 ;
-    rdfs:subPropertyOf <https://w3id.org/sulo/isDirectPartOf> .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000057 a owl:ObjectProperty ;
-    rdfs:label "has taster status" ;
-    obo:IAO_0000115 "Relates a person to their assessed taster status." ;
+    rdfs:label "obsolete has taster status" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by a reported PROP status datum (TASTEO:0000045) that refers to the person and the session. Relates a person to their assessed taster status." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:range tasteo:TASTEO_0000011 ;
-    rdfs:subPropertyOf <https://w3id.org/sulo/hasFeature> .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000058 a owl:ObjectProperty ;
     rdfs:label "has genotype assertion" ;
@@ -699,10 +707,10 @@ tasteo:TASTEO_0000058 a owl:ObjectProperty ;
     rdfs:range tasteo:TASTEO_0000016 .
 
 tasteo:TASTEO_0000059 a owl:ObjectProperty ;
-    rdfs:label "stimulus derived from" ;
-    obo:IAO_0000115 "Relates a taste stimulus to the food or beverage class it was prepared from." ;
+    rdfs:label "obsolete stimulus derived from" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by typing the taste stimulus with the food or beverage class. Relates a taste stimulus to the food or beverage class it was prepared from." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:domain tasteo:TASTEO_0000003 .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000060 a owl:ObjectProperty ;
     rdfs:label "stimulus contains tastant" ;
@@ -711,11 +719,10 @@ tasteo:TASTEO_0000060 a owl:ObjectProperty ;
     rdfs:domain tasteo:TASTEO_0000003 .
 
 tasteo:TASTEO_0000063 a owl:ObjectProperty ;
-    rdfs:label "has output assertion" ;
-    obo:IAO_0000115 "Relates a tasting event to a taste percept assertion produced in it." ;
+    rdfs:label "obsolete has output assertion" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by a taste reporting event (TASTEO:0000042) that the tasting event precedes and in which the assertion participates. Relates a tasting event to a taste percept assertion produced in it." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:domain tasteo:TASTEO_0000001 ;
-    rdfs:range tasteo:TASTEO_0000005 .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000064 a owl:ObjectProperty ;
     rdfs:label "typically associated with diplotype" ;
@@ -738,11 +745,10 @@ tasteo:TASTEO_0000066 a owl:ObjectProperty ;
     rdfs:range tasteo:TASTEO_0000100 .
 
 tasteo:TASTEO_0000070 a owl:DatatypeProperty ;
-    rdfs:label "rating value" ;
-    obo:IAO_0000115 "The numeric value of a rating on its stated scale." ;
+    rdfs:label "obsolete rating value" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by sulo:hasValue on the rating. The numeric value of a rating on its stated scale." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:domain tasteo:TASTEO_0000026 ;
-    rdfs:subPropertyOf <https://w3id.org/sulo/hasValue> .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000071 a owl:DatatypeProperty ;
     rdfs:label "scale minimum" ;
@@ -757,10 +763,10 @@ tasteo:TASTEO_0000072 a owl:DatatypeProperty ;
     rdfs:domain tasteo:TASTEO_0000008 .
 
 tasteo:TASTEO_0000073 a owl:DatatypeProperty ;
-    rdfs:label "sample order" ;
-    obo:IAO_0000115 "The position of this sample in the order presented to the taster, counting from one." ;
+    rdfs:label "obsolete sample order" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by a sample order datum (TASTEO:0000046) that refers to the tasting event. The position of this sample in the order presented to the taster, counting from one." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:domain tasteo:TASTEO_0000001 .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000074 a owl:DatatypeProperty ;
     rdfs:label "is blinded" ;
@@ -775,10 +781,10 @@ tasteo:TASTEO_0000075 a owl:DatatypeProperty ;
     rdfs:domain tasteo:TASTEO_0000017 .
 
 tasteo:TASTEO_0000076 a owl:DatatypeProperty ;
-    rdfs:label "minutes since preparation" ;
-    obo:IAO_0000115 "Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice." ;
+    rdfs:label "obsolete minutes since preparation" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by an opening to tasting duration (TASTEO:0000047) that refers to the tasting event. Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:domain tasteo:TASTEO_0000001 .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000078 a owl:AnnotationProperty ;
     rdfs:label "reference elicitor" ;
@@ -820,11 +826,10 @@ tasteo:TASTEO_0000084 a owl:ObjectProperty ;
     rdfs:range tasteo:TASTEO_0000220 .
 
 tasteo:TASTEO_0000085 a owl:ObjectProperty ;
-    rdfs:label "elicited by tastant" ;
-    obo:IAO_0000115 "Relates a perceptual taste quality to a chemical entity whose presence elicits it." ;
+    rdfs:label "obsolete elicited by tastant" ;
+    obo:IAO_0000115 "OBSOLETE. Replaced by the annotation property reference elicitor (TASTEO:0000078). Relates a perceptual taste quality to a chemical entity whose presence elicits it." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:domain tasteo:TASTEO_0000100 ;
-    rdfs:range obo:CHEBI_24431 .
+    owl:deprecated true .
 
 tasteo:TASTEO_0000086 a owl:ObjectProperty ;
     rdfs:label "contains tastant" ;
@@ -1678,12 +1683,33 @@ obo:UO_0000000 a owl:Class ;
     rdfs:comment "A binary relation where the subject entity includes the object entity within its spatial, temporal, structural, or conceptual extent."@en ;
     owl:inverseOf <https://w3id.org/sulo/isIn> .
 
+<https://w3id.org/sulo/hasFeature> a owl:ObjectProperty ;
+    rdfs:label "has feature"@en ;
+    rdfs:comment "has feature is a relation between a thing and an internal, contextual, or externally attributed characteristic."@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( <https://w3id.org/sulo/Object> <https://w3id.org/sulo/Process> ) ] ;
+    rdfs:range <https://w3id.org/sulo/Feature> ;
+    owl:inverseOf <https://w3id.org/sulo/isFeatureOf> .
+
 <https://w3id.org/sulo/hasItem> a owl:ObjectProperty ;
     rdfs:label "has item"@en ;
     rdfs:comment "has item is a relation between a collection and an item contained therein."@en ;
     rdfs:domain <https://w3id.org/sulo/Collection> ;
     rdfs:range owl:Thing ;
     owl:inverseOf <https://w3id.org/sulo/isItemIn> .
+
+<https://w3id.org/sulo/hasParticipant> a owl:ObjectProperty ;
+    rdfs:label "has participant"@en ;
+    rdfs:comment "has participant is a relation that describes the participation of a (non-process) thing in a process."@en ;
+    rdfs:domain <https://w3id.org/sulo/Process> ;
+    rdfs:range <https://w3id.org/sulo/Object> ;
+    owl:inverseOf <https://w3id.org/sulo/isParticipantIn> ;
+    owl:propertyChainAxiom ( <https://w3id.org/sulo/hasParticipant> [ owl:inverseOf <https://w3id.org/sulo/hasFeature> ] ) .
+
+<https://w3id.org/sulo/isDirectPartOf> a owl:ObjectProperty ;
+    rdfs:label "is direct part of"@en ;
+    rdfs:comment "is direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a part and its whole."@en ;
+    rdfs:subPropertyOf <https://w3id.org/sulo/isPartOf> .
 
 <https://w3id.org/sulo/isItemIn> a owl:ObjectProperty ;
     rdfs:label "is item in"@en ;
@@ -1710,17 +1736,17 @@ obo:UO_0000000 a owl:Class ;
     rdfs:domain <https://w3id.org/sulo/Process> ;
     rdfs:range <https://w3id.org/sulo/Process> .
 
-tasteo:TASTEO_0000006 a owl:Class ;
-    rdfs:label "intensity rating" ;
-    obo:IAO_0000115 "A scalar measurement datum recording how strong a perceived taste quality was, on a stated scale." ;
-    obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf tasteo:TASTEO_0000026 .
+<https://w3id.org/sulo/refersTo> a owl:ObjectProperty ;
+    rdfs:label "refers to"@en ;
+    rdfs:comment "refers to is a binary relation between an information object and any other object that it mentions, describes, represents, encodes, or otherwise provides information about."@en ;
+    rdfs:domain <https://w3id.org/sulo/InformationObject> ;
+    rdfs:range owl:Thing .
 
-tasteo:TASTEO_0000007 a owl:Class ;
-    rdfs:label "hedonic rating" ;
-    obo:IAO_0000115 "A scalar measurement datum recording how much a taster liked or disliked a stimulus, on a stated scale." ;
+tasteo:TASTEO_0000001 a owl:Class ;
+    rdfs:label "tasting event" ;
+    obo:IAO_0000115 "A planned process in which a human taster orally samples a stimulus." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf tasteo:TASTEO_0000026 .
+    rdfs:subClassOf <https://w3id.org/sulo/Process> .
 
 tasteo:TASTEO_0000009 a owl:Class ;
     rdfs:label "detection threshold datum" ;
@@ -1753,6 +1779,12 @@ tasteo:TASTEO_0000016 a owl:Class ;
     obo:IAO_0000119 "TASTEO:0000000" ;
     rdfs:subClassOf obo:IAO_0000030,
         <https://w3id.org/sulo/InformationObject> .
+
+tasteo:TASTEO_0000017 a owl:Class ;
+    rdfs:label "tasting session" ;
+    obo:IAO_0000115 "A planned process comprising tasting and reporting events on one occasion under one protocol." ;
+    obo:IAO_0000119 "TASTEO:0000000" ;
+    rdfs:subClassOf <https://w3id.org/sulo/Process> .
 
 tasteo:TASTEO_0000037 a owl:NamedIndividual,
         tasteo:TASTEO_0000015 ;
@@ -1790,7 +1822,7 @@ tasteo:TASTEO_0000121 a owl:Class,
     obo:IAO_0000115 "The candidate taste quality elicited by non-esterified fatty acids, proposed under the name oleogustus and distinct from the texture of fat." ;
     obo:IAO_0000119 "PMID:26142421" ;
     oboInOwl:hasRelatedSynonym "fatty taste" ;
-    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab25,
+    rdfs:subClassOf _:nbf379f6898ac41e598ecec28ba07635bb31,
         tasteo:TASTEO_0000120 .
 
 tasteo:TASTEO_0000122 a owl:Class,
@@ -1799,7 +1831,7 @@ tasteo:TASTEO_0000122 a owl:Class,
     rdfs:label "kokumi" ;
     obo:IAO_0000115 "The candidate taste quality described as mouthfulness, continuity and thickness, elicited by certain gamma-glutamyl peptides acting on the calcium-sensing receptor." ;
     obo:IAO_0000119 "PMID:39890873" ;
-    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab26,
+    rdfs:subClassOf _:nbf379f6898ac41e598ecec28ba07635bb32,
         tasteo:TASTEO_0000120 .
 
 tasteo:TASTEO_0000126 a owl:Class,
@@ -1849,7 +1881,7 @@ tasteo:TASTEO_0000143 a owl:Class,
     obo:IAO_0000115 "The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
     oboInOwl:hasExactSynonym "cooling" ;
-    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab27,
+    rdfs:subClassOf _:nbf379f6898ac41e598ecec28ba07635bb33,
         tasteo:TASTEO_0000140 .
 
 tasteo:TASTEO_0000145 a owl:Class,
@@ -1858,7 +1890,7 @@ tasteo:TASTEO_0000145 a owl:Class,
     rdfs:label "carbonation bite" ;
     obo:IAO_0000115 "The chemesthetic quality elicited by dissolved carbon dioxide, arising from two distinct routes: conversion of carbon dioxide by carbonic anhydrase 4 on sour-sensing taste cells, and a separate trigeminal contribution." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab28,
+    rdfs:subClassOf _:nbf379f6898ac41e598ecec28ba07635bb34,
         tasteo:TASTEO_0000140 .
 
 tasteo:TASTEO_0000153 a owl:Class,
@@ -2003,18 +2035,11 @@ obo:GO_0008150 a owl:Class ;
             owl:someValuesFrom <https://w3id.org/sulo/Unit> ],
         <https://w3id.org/sulo/Time> .
 
-<https://w3id.org/sulo/hasFeature> a owl:ObjectProperty ;
-    rdfs:label "has feature"@en ;
-    rdfs:comment "has feature is a relation between a thing and an internal, contextual, or externally attributed characteristic."@en ;
-    rdfs:domain [ a owl:Class ;
-            owl:unionOf ( <https://w3id.org/sulo/Object> <https://w3id.org/sulo/Process> ) ] ;
-    rdfs:range <https://w3id.org/sulo/Feature> ;
-    owl:inverseOf <https://w3id.org/sulo/isFeatureOf> .
-
-<https://w3id.org/sulo/isDirectPartOf> a owl:ObjectProperty ;
-    rdfs:label "is direct part of"@en ;
-    rdfs:comment "is direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a part and its whole."@en ;
-    rdfs:subPropertyOf <https://w3id.org/sulo/isPartOf> .
+<https://w3id.org/sulo/hasDirectPart> a owl:ObjectProperty ;
+    rdfs:label "has direct part" ;
+    rdfs:comment "has direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a whole and its parts."@en ;
+    rdfs:subPropertyOf <https://w3id.org/sulo/hasPart> ;
+    owl:inverseOf <https://w3id.org/sulo/isDirectPartOf> .
 
 <https://w3id.org/sulo/isIn> a owl:ObjectProperty,
         owl:TransitiveProperty ;
@@ -2029,17 +2054,18 @@ obo:GO_0008150 a owl:Class ;
     rdfs:comment "is part of is a transitive, reflexive and antisymmetric relation between a part and itself or a part and a whole."@en ;
     rdfs:subPropertyOf <https://w3id.org/sulo/isIn> .
 
-<https://w3id.org/sulo/refersTo> a owl:ObjectProperty ;
-    rdfs:label "refers to"@en ;
-    rdfs:comment "refers to is a binary relation between an information object and any other object that it mentions, describes, represents, encodes, or otherwise provides information about."@en ;
-    rdfs:domain <https://w3id.org/sulo/InformationObject> ;
-    rdfs:range owl:Thing .
-
-tasteo:TASTEO_0000017 a owl:Class ;
-    rdfs:label "tasting session" ;
-    obo:IAO_0000115 "A planned process comprising tasting and reporting events on one occasion under one protocol." ;
+tasteo:TASTEO_0000003 a owl:Class ;
+    rdfs:label "taste stimulus" ;
+    obo:IAO_0000115 "A material entity presented to a taster to be tasted." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf <https://w3id.org/sulo/Process> .
+    rdfs:subClassOf <https://w3id.org/sulo/SpatialObject> .
+
+tasteo:TASTEO_0000026 a owl:Class ;
+    rdfs:label "rating" ;
+    obo:IAO_0000115 "A scalar measurement datum recording a value a taster reported on a stated scale, whether of a perceived quality's intensity or of liking." ;
+    obo:IAO_0000119 "TASTEO:0000000" ;
+    rdfs:subClassOf obo:IAO_0000032,
+        <https://w3id.org/sulo/InformationObject> .
 
 tasteo:TASTEO_0000027 a owl:Class ;
     rdfs:label "taste receptor diplotype" ;
@@ -2072,8 +2098,8 @@ tasteo:TASTEO_0000142 a owl:Class,
     oboInOwl:hasRelatedSynonym "hot",
         "spiciness",
         "spicy" ;
-    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab37,
-        _:n4a60196d6f36468882341ceaf3af02cab38,
+    rdfs:subClassOf _:nbf379f6898ac41e598ecec28ba07635bb40,
+        _:nbf379f6898ac41e598ecec28ba07635bb41,
         tasteo:TASTEO_0000140 .
 
 tasteo:TASTEO_0000152 a owl:Class,
@@ -2133,19 +2159,11 @@ obo:SO_0000704 a owl:Class ;
     rdfs:comment "a unit is a standardized quantity that is used as a reference for a particular quantity."@en ;
     rdfs:subClassOf <https://w3id.org/sulo/Quantity> .
 
-<https://w3id.org/sulo/hasDirectPart> a owl:ObjectProperty ;
-    rdfs:label "has direct part" ;
-    rdfs:comment "has direct part is a non-transitive parthood relation that can be used to specify cardinality constraints between a whole and its parts."@en ;
-    rdfs:subPropertyOf <https://w3id.org/sulo/hasPart> ;
-    owl:inverseOf <https://w3id.org/sulo/isDirectPartOf> .
-
-<https://w3id.org/sulo/hasParticipant> a owl:ObjectProperty ;
-    rdfs:label "has participant"@en ;
-    rdfs:comment "has participant is a relation that describes the participation of a (non-process) thing in a process."@en ;
-    rdfs:domain <https://w3id.org/sulo/Process> ;
-    rdfs:range <https://w3id.org/sulo/Object> ;
-    owl:inverseOf <https://w3id.org/sulo/isParticipantIn> ;
-    owl:propertyChainAxiom ( <https://w3id.org/sulo/hasParticipant> [ owl:inverseOf <https://w3id.org/sulo/hasFeature> ] ) .
+<https://w3id.org/sulo/hasValue> a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "has value"@en ;
+    rdfs:comment "has value is the (only) data type attribute to store the values of information objects."@en ;
+    rdfs:domain <https://w3id.org/sulo/InformationObject> .
 
 <https://w3id.org/sulo/isFeatureOf> a owl:ObjectProperty ;
     rdfs:label "is feature of"@en ;
@@ -2153,12 +2171,6 @@ obo:SO_0000704 a owl:Class ;
     rdfs:domain <https://w3id.org/sulo/Feature> ;
     rdfs:range [ a owl:Class ;
             owl:unionOf ( <https://w3id.org/sulo/Object> <https://w3id.org/sulo/Process> ) ] .
-
-tasteo:TASTEO_0000005 a owl:Class ;
-    rdfs:label "taste percept assertion" ;
-    obo:IAO_0000115 "A report recording one taster's response about a taste-related sensory attribute during one tasting, including a zero intensity score." ;
-    obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf <https://w3id.org/sulo/InformationObject> .
 
 tasteo:TASTEO_0000115 a owl:Class,
         owl:NamedIndividual,
@@ -2173,8 +2185,8 @@ tasteo:TASTEO_0000115 a owl:Class,
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty tasteo:TASTEO_0000061 ;
             owl:someValuesFrom obo:GO_0050917 ],
-        _:n4a60196d6f36468882341ceaf3af02cab48,
-        _:n4a60196d6f36468882341ceaf3af02cab49,
+        _:nbf379f6898ac41e598ecec28ba07635bb48,
+        _:nbf379f6898ac41e598ecec28ba07635bb49,
         tasteo:TASTEO_0000110 ;
     tasteo:TASTEO_0000078 obo:CHEBI_16015 .
 
@@ -2219,6 +2231,11 @@ tasteo:TASTEO_0000505 a owl:Class ;
     obo:IAO_0000119 "TASTEO:0000000" ;
     rdfs:subClassOf tasteo:TASTEO_0000500 .
 
+obo:CHEBI_24431 a owl:Class ;
+    rdfs:label "chemical entity" ;
+    obo:IAO_0000115 "A chemical entity is a physical entity of interest in chemistry including molecular entities, parts thereof, and chemical substances." ;
+    rdfs:subClassOf owl:Thing .
+
 obo:IAO_0000032 a owl:Class ;
     rdfs:label "scalar measurement datum" ;
     obo:IAO_0000115 "A scalar measurement datum is a measurement datum that is composed of two parts, numerals and a unit label." ;
@@ -2255,24 +2272,12 @@ obo:IAO_0000032 a owl:Class ;
             owl:onProperty <https://w3id.org/sulo/hasValue> ],
         <https://w3id.org/sulo/Time> .
 
-<https://w3id.org/sulo/hasValue> a owl:DatatypeProperty,
-        owl:FunctionalProperty ;
-    rdfs:label "has value"@en ;
-    rdfs:comment "has value is the (only) data type attribute to store the values of information objects."@en ;
-    rdfs:domain <https://w3id.org/sulo/InformationObject> .
-
-tasteo:TASTEO_0000003 a owl:Class ;
-    rdfs:label "taste stimulus" ;
-    obo:IAO_0000115 "A material entity presented to a taster to be tasted." ;
+tasteo:TASTEO_0000011 a owl:Class ;
+    rdfs:label "taster status" ;
+    obo:IAO_0000115 "An organism trait classifying a person by their sensitivity to a reference bitter tastant, conventionally propylthiouracil." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf <https://w3id.org/sulo/SpatialObject> .
-
-tasteo:TASTEO_0000026 a owl:Class ;
-    rdfs:label "rating" ;
-    obo:IAO_0000115 "A scalar measurement datum recording a value a taster reported on a stated scale, whether of a perceived quality's intensity or of liking." ;
-    obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf obo:IAO_0000032,
-        <https://w3id.org/sulo/InformationObject> .
+    rdfs:subClassOf obo:OBA_VT0001986,
+        <https://w3id.org/sulo/Quality> .
 
 tasteo:TASTEO_0000131 a owl:Class,
         owl:NamedIndividual,
@@ -2281,7 +2286,7 @@ tasteo:TASTEO_0000131 a owl:Class,
     obo:IAO_0000115 "The bitterness elicited by compounds bearing a thiourea group, notably phenylthiocarbamide and propylthiouracil, detected by TAS2R38." ;
     obo:IAO_0000119 "PMID:12595690" ;
     rdfs:comment "The quality whose perception varies most sharply between people." ;
-    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab58,
+    rdfs:subClassOf _:nbf379f6898ac41e598ecec28ba07635bb58,
         tasteo:TASTEO_0000130 ;
     tasteo:TASTEO_0000078 obo:CHEBI_46261,
         obo:CHEBI_8502 .
@@ -2306,24 +2311,12 @@ tasteo:TASTEO_0000506 a owl:Class ;
     rdfs:comment "CA4 is included: it converts CO2 on sour-sensing taste cells (PMID:19833970) and is not a trigeminal receptor." ;
     rdfs:subClassOf tasteo:TASTEO_0000500 .
 
-obo:CHEBI_24431 a owl:Class ;
-    rdfs:label "chemical entity" ;
-    obo:IAO_0000115 "A chemical entity is a physical entity of interest in chemistry including molecular entities, parts thereof, and chemical substances." ;
-    rdfs:subClassOf owl:Thing .
-
 <https://w3id.org/sulo/Time> a owl:Class ;
     rdfs:label "time"@en ;
     rdfs:comment "time is a quantity pertaining to the duration of some interval of time or a particular instant of time (against some frame of reference)."@en ;
     rdfs:subClassOf <https://w3id.org/sulo/Quantity> ;
     owl:disjointUnionOf ( <https://w3id.org/sulo/Duration> <https://w3id.org/sulo/TimeInstant> <https://w3id.org/sulo/TimeInterval> ) ;
     owl:disjointWith <https://w3id.org/sulo/Unit> .
-
-tasteo:TASTEO_0000011 a owl:Class ;
-    rdfs:label "taster status" ;
-    obo:IAO_0000115 "An organism trait classifying a person by their sensitivity to a reference bitter tastant, conventionally propylthiouracil." ;
-    obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf obo:OBA_VT0001986,
-        <https://w3id.org/sulo/Quality> .
 
 tasteo:TASTEO_0000021 a owl:Class ;
     rdfs:label "taste confounder" ;
@@ -2360,7 +2353,7 @@ tasteo:TASTEO_0000113 a owl:Class,
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty tasteo:TASTEO_0000061 ;
             owl:someValuesFrom obo:GO_0050914 ],
-        _:n4a60196d6f36468882341ceaf3af02cab63,
+        _:nbf379f6898ac41e598ecec28ba07635bb63,
         tasteo:TASTEO_0000110 ;
     tasteo:TASTEO_0000078 obo:CHEBI_26710 .
 
@@ -2408,7 +2401,7 @@ tasteo:TASTEO_0000112 a owl:Class,
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty tasteo:TASTEO_0000061 ;
             owl:someValuesFrom obo:GO_0050915 ],
-        _:n4a60196d6f36468882341ceaf3af02cab65,
+        _:nbf379f6898ac41e598ecec28ba07635bb65,
         tasteo:TASTEO_0000110 ;
     tasteo:TASTEO_0000078 obo:CHEBI_30769 .
 
@@ -2424,7 +2417,7 @@ tasteo:TASTEO_0000114 a owl:Class,
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty tasteo:TASTEO_0000061 ;
             owl:someValuesFrom obo:GO_0050913 ],
-        _:n4a60196d6f36468882341ceaf3af02cab67,
+        _:nbf379f6898ac41e598ecec28ba07635bb67,
         tasteo:TASTEO_0000110 .
 
 tasteo:TASTEO_0000200 a owl:Class ;
@@ -2492,17 +2485,18 @@ tasteo:TASTEO_0000220 a owl:Class ;
     rdfs:subClassOf obo:OBI_0000181,
         <https://w3id.org/sulo/Object> .
 
-tasteo:TASTEO_0000001 a owl:Class ;
-    rdfs:label "tasting event" ;
-    obo:IAO_0000115 "A planned process in which a human taster orally samples a stimulus." ;
+tasteo:TASTEO_0000008 a owl:Class ;
+    rdfs:label "rating scale" ;
+    obo:IAO_0000115 "An information content entity specifying the permitted values and anchors used to record a rating." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf <https://w3id.org/sulo/Process> .
+    rdfs:subClassOf obo:IAO_0000030,
+        <https://w3id.org/sulo/InformationObject> .
 
 tasteo:TASTEO_0000015 a owl:Class ;
     rdfs:label "TAS2R38 diplotype" ;
     obo:IAO_0000115 "An information content entity recording the pair of TAS2R38 haplotypes carried by a person, each haplotype being the combination of the amino acid states at positions 49, 262 and 296." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab77,
+    rdfs:subClassOf _:nbf379f6898ac41e598ecec28ba07635bb77,
         tasteo:TASTEO_0000027 .
 
 tasteo:TASTEO_0000140 a owl:Class,
@@ -2513,13 +2507,6 @@ tasteo:TASTEO_0000140 a owl:Class,
     obo:IAO_0000119 "TASTEO:0000000" ;
     rdfs:comment "Not a taste sensu stricto. Included because panels record it and because astringency is central to citrus assessment." ;
     rdfs:subClassOf tasteo:TASTEO_0000100 .
-
-tasteo:TASTEO_0000008 a owl:Class ;
-    rdfs:label "rating scale" ;
-    obo:IAO_0000115 "An information content entity specifying the permitted values and anchors used to record a rating." ;
-    obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf obo:IAO_0000030,
-        <https://w3id.org/sulo/InformationObject> .
 
 <https://w3id.org/sulo/Object> a owl:Class ;
     rdfs:label "object"@en ;
@@ -2560,8 +2547,8 @@ tasteo:TASTEO_0000111 a owl:Class,
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty tasteo:TASTEO_0000061 ;
             owl:someValuesFrom obo:GO_0050916 ],
-        _:n4a60196d6f36468882341ceaf3af02cab82,
-        _:n4a60196d6f36468882341ceaf3af02cab83,
+        _:nbf379f6898ac41e598ecec28ba07635bb82,
+        _:nbf379f6898ac41e598ecec28ba07635bb83,
         tasteo:TASTEO_0000110 ;
     tasteo:TASTEO_0000078 obo:CHEBI_17992 .
 
@@ -2578,6 +2565,15 @@ tasteo:TASTEO_0000088 a owl:ObjectProperty ;
     obo:IAO_0000119 "TASTEO:0000000" ;
     rdfs:domain tasteo:TASTEO_0000410 ;
     rdfs:range tasteo:TASTEO_0000100 .
+
+tasteo:TASTEO_0000100 a owl:Class ;
+    rdfs:label "perceptual taste quality" ;
+    obo:IAO_0000115 "A sensory quality of an oral sensory experience that may be described in a tasting report." ;
+    obo:IAO_0000119 "TASTEO:0000000" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom tasteo:TASTEO_0000040 ;
+            owl:onProperty <https://w3id.org/sulo/isFeatureOf> ],
+        <https://w3id.org/sulo/Quality> .
 
 tasteo:TASTEO_0000420 a owl:Class ;
     rdfs:label "suppression interaction" ;
@@ -2603,15 +2599,6 @@ tasteo:TASTEO_0000062 a owl:ObjectProperty ;
     obo:IAO_0000115 "Relates a perceptual taste quality to a gene (or a grouping class of genes) whose product is a receptor or channel whose activation is established to contribute to perceiving it. The organism in which the cited evidence was obtained is not asserted per axiom in this release; see the comment on each axiom and on TASTEO:0000500." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
     rdfs:domain tasteo:TASTEO_0000100 .
-
-tasteo:TASTEO_0000100 a owl:Class ;
-    rdfs:label "perceptual taste quality" ;
-    obo:IAO_0000115 "A sensory quality of an oral sensory experience that may be described in a tasting report." ;
-    obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom tasteo:TASTEO_0000040 ;
-            owl:onProperty <https://w3id.org/sulo/isFeatureOf> ],
-        <https://w3id.org/sulo/Quality> .
 
 <https://w3id.org/sulo/Process> a owl:Class ;
     rdfs:label "process"@en ;
@@ -2675,105 +2662,105 @@ tasteo:TASTEO_0000044 a owl:Class ;
     rdfs:comment "The TAS2R38 diplotype records two TAS2R38 haplotypes; this axiom lets a query walk from a receptor to the genotype groups defined on it." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000015 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab77 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb77 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:11509186" ;
     rdfs:comment "TAS1R2 with TAS1R3 forms the sweet receptor." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000111 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab82 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb82 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:11509186" ;
     rdfs:comment "Shared subunit of the sweet and umami receptors." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000111 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab83 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb83 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:29371428" ;
     rdfs:comment "OTOP1 is the proton channel of sour taste cells; PMID:31543453 shows sour responses require it." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000112 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab65 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb65 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:20107438" ;
     rdfs:comment "Mouse evidence for ENaC in sodium taste; the human role is contested (see TASTEO:0000113's definition)." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000113 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab63 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb63 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:10761935" ;
     rdfs:comment "Bitterness is detected by the TAS2R family as a whole; which TAS2R detects which compound is a claim about the compound, not the quality, and lives in the tastant KG (PMID:20022913)." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000114 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab67 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb67 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:11894099" ;
     rdfs:comment "TAS1R1 with TAS1R3 forms the umami (L-amino-acid) receptor." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000115 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab48 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb48 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:11894099" ;
     rdfs:comment "Shared subunit of the sweet and umami receptors." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000115 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab49 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb49 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:22210925" ;
     rdfs:comment "CD36 variation affects oral fat sensitivity; fattiness remains a candidate taste." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000121 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab25 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb31 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:19892707" ;
     rdfs:comment "Gamma-glutamyl peptides act on CaSR; kokumi remains a candidate taste." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000122 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab26 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb32 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:12595690" ;
     rdfs:comment "TAS2R38 is the locus for phenylthiocarbamide and propylthiouracil sensitivity." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000131 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab58 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb58 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:9349813" ;
     rdfs:comment "Capsaicin activates TRPV1." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000142 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab37 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb40 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:14712238" ;
     rdfs:comment "Allyl isothiocyanate (mustard oil) activates TRPA1." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000142 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab38 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb41 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:11882888" ;
     rdfs:comment "Menthol and cold activate TRPM8 (also PMID:11893340)." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000143 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab27 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb33 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:19833970" ;
     rdfs:comment "Carbonic anhydrase 4 on sour cells converts CO2; the trigeminal route is separate." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000145 ;
-    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab28 .
+    owl:annotatedTarget _:nbf379f6898ac41e598ecec28ba07635bb34 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "TASTEO:0000000" ;
@@ -2847,63 +2834,63 @@ tasteo:TASTEO_0000044 a owl:Class ;
     owl:annotatedSource tasteo:TASTEO_0000153 ;
     owl:annotatedTarget "Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity and is accepted by scripts/profile2rdf.py, which normalises it to that form." .
 
-_:n4a60196d6f36468882341ceaf3af02cab25 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb31 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/1663> .
 
-_:n4a60196d6f36468882341ceaf3af02cab26 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb32 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/1514> .
 
-_:n4a60196d6f36468882341ceaf3af02cab27 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb33 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/17961> .
 
-_:n4a60196d6f36468882341ceaf3af02cab28 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb34 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/1375> .
 
-_:n4a60196d6f36468882341ceaf3af02cab37 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb40 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/12716> .
 
-_:n4a60196d6f36468882341ceaf3af02cab38 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb41 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/497> .
 
-_:n4a60196d6f36468882341ceaf3af02cab48 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb48 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/14448> .
 
-_:n4a60196d6f36468882341ceaf3af02cab49 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb49 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/15661> .
 
-_:n4a60196d6f36468882341ceaf3af02cab58 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb58 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/9584> .
 
-_:n4a60196d6f36468882341ceaf3af02cab63 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb63 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom tasteo:TASTEO_0000504 .
 
-_:n4a60196d6f36468882341ceaf3af02cab65 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb65 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/19656> .
 
-_:n4a60196d6f36468882341ceaf3af02cab67 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb67 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom tasteo:TASTEO_0000501 .
 
-_:n4a60196d6f36468882341ceaf3af02cab77 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb77 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000613 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/9584> .
 
-_:n4a60196d6f36468882341ceaf3af02cab82 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb82 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/14905> .
 
-_:n4a60196d6f36468882341ceaf3af02cab83 a owl:Restriction ;
+_:nbf379f6898ac41e598ecec28ba07635bb83 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/15661> .
 

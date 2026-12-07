@@ -1241,7 +1241,7 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
                         <li><a href="entities-tree-properties.html">rdf:Property</a>
 
                           <ul>
-                            <li><a style="font-weight: bold;" title="'has output assertion'">tasteo:TASTEO_0000063</a>
+                            <li><a style="font-weight: bold;" title="'obsolete has output assertion'">tasteo:TASTEO_0000063</a>
 
                             
                               </li>
@@ -1280,7 +1280,7 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
              </div>
              <div class="panel-body">
 
-                 has output assertion
+                 obsolete has output assertion
              </div>
            </div>
             </div></div>
@@ -1312,12 +1312,7 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
                <tr>
                    <td>
                      
-                         
-                         
-                              <a href="class-tasteoTASTEO_0000001.html" title="https://w3id.org/tasteo/TASTEO_0000001">tasteo:TASTEO_0000001</a>
-                           
-                           
-                         
+                         <a>owl:Thing</a> (inferred)
                      
                    </td>
 
@@ -1327,12 +1322,7 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
 
                     <td>
                       
-                          
-                          
-                               <a href="class-tasteoTASTEO_0000005.html" title="https://w3id.org/tasteo/TASTEO_0000005">tasteo:TASTEO_0000005</a>
-                            
-                            
-                          
+                          <a>owl:Thing</a> (inferred)
                       
                     </td>
             </table>
@@ -1355,13 +1345,13 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
 <span class="k">@prefix</span><span class="w"> </span><span class="nn">owl:</span><span class="w"> </span><span class="nv">&lt;http://www.w3.org/2002/07/owl#&gt;</span><span class="w"> </span><span class="p">.</span>
 <span class="k">@prefix</span><span class="w"> </span><span class="nn">rdfs:</span><span class="w"> </span><span class="nv">&lt;http://www.w3.org/2000/01/rdf-schema#&gt;</span><span class="w"> </span><span class="p">.</span>
 <span class="k">@prefix</span><span class="w"> </span><span class="nn">tasteo:</span><span class="w"> </span><span class="nv">&lt;https://w3id.org/tasteo/&gt;</span><span class="w"> </span><span class="p">.</span>
+<span class="k">@prefix</span><span class="w"> </span><span class="nn">xsd:</span><span class="w"> </span><span class="nv">&lt;http://www.w3.org/2001/XMLSchema#&gt;</span><span class="w"> </span><span class="p">.</span>
 
 <span class="nn">tasteo</span><span class="p">:</span><span class="nt">TASTEO_0000063</span> <span class="kt">a</span> <span class="nn">owl</span><span class="p">:</span><span class="nt">ObjectProperty</span> <span class="p">;</span>
-    <span class="nn">rdfs</span><span class="p">:</span><span class="nt">label</span> <span class="s">&quot;has output assertion&quot;</span> <span class="p">;</span>
-    <span class="nn">obo</span><span class="p">:</span><span class="nt">IAO_0000115</span> <span class="s">&quot;Relates a tasting event to a taste percept assertion produced in it.&quot;</span> <span class="p">;</span>
+    <span class="nn">rdfs</span><span class="p">:</span><span class="nt">label</span> <span class="s">&quot;obsolete has output assertion&quot;</span> <span class="p">;</span>
+    <span class="nn">obo</span><span class="p">:</span><span class="nt">IAO_0000115</span> <span class="s">&quot;OBSOLETE. Replaced by a taste reporting event (TASTEO:0000042) that the tasting event precedes and in which the assertion participates. Relates a tasting event to a taste percept assertion produced in it.&quot;</span> <span class="p">;</span>
     <span class="nn">obo</span><span class="p">:</span><span class="nt">IAO_0000119</span> <span class="s">&quot;TASTEO:0000000&quot;</span> <span class="p">;</span>
-    <span class="nn">rdfs</span><span class="p">:</span><span class="nt">domain</span> <span class="nn">tasteo</span><span class="p">:</span><span class="nt">TASTEO_0000001</span> <span class="p">;</span>
-    <span class="nn">rdfs</span><span class="p">:</span><span class="nt">range</span> <span class="nn">tasteo</span><span class="p">:</span><span class="nt">TASTEO_0000005</span> <span class="p">.</span>
+    <span class="nn">owl</span><span class="p">:</span><span class="nt">deprecated</span> <span class="l">true</span> <span class="p">.</span>
 </pre></div>
 
 
@@ -1400,7 +1390,7 @@ span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 
   <footer class="footer">
     <div class="container">
     
-      <p class="text-muted">Documentation automatically generated on Mon, 07 Dec 2026 09:26:27 with <a href="http://lambdamusic.github.io/Ontospy/">Ontospy</a> (v2.1.1)</p>
+      <p class="text-muted">Documentation automatically generated on Mon, 07 Dec 2026 14:17:28 with <a href="http://lambdamusic.github.io/Ontospy/">Ontospy</a> (v2.1.1)</p>
 
     
     </div>

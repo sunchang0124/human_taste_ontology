@@ -85,7 +85,7 @@
     ],
     "http://www.w3.org/2002/07/owl#versionInfo": [
       {
-        "@value": "2.0.0"
+        "@value": "2.1.0"
       }
     ],
     "http://www.w3.org/ns/dcat#distribution": [
@@ -109,7 +109,7 @@
     ],
     "http://www.w3.org/ns/dcat#version": [
       {
-        "@value": "2.0.0"
+        "@value": "2.1.0"
       }
     ]
   },
