@@ -353,71 +353,59 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://w3id.org/tasteo/TASTEO_0000050
 <https://w3id.org/tasteo/TASTEO_0000050> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/tasteo/TASTEO_0000050> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/sulo/hasParticipant> .
-<https://w3id.org/tasteo/TASTEO_0000050> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000001> .
-<https://w3id.org/tasteo/TASTEO_0000050> <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a tasting event to the person who performed the tasting." .
+<https://w3id.org/tasteo/TASTEO_0000050> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by a taster role (TASTEO:0000002) that is a participant of the tasting event and a feature of the person. Relates a tasting event to the person who performed the tasting." .
 <https://w3id.org/tasteo/TASTEO_0000050> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000050> <http://www.w3.org/2000/01/rdf-schema#label> "has taster" .
+<https://w3id.org/tasteo/TASTEO_0000050> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete has taster" .
+<https://w3id.org/tasteo/TASTEO_0000050> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000051
 <https://w3id.org/tasteo/TASTEO_0000051> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/tasteo/TASTEO_0000051> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/sulo/hasParticipant> .
-<https://w3id.org/tasteo/TASTEO_0000051> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000001> .
-<https://w3id.org/tasteo/TASTEO_0000051> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/tasteo/TASTEO_0000003> .
-<https://w3id.org/tasteo/TASTEO_0000051> <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a tasting event to the material that was tasted." .
+<https://w3id.org/tasteo/TASTEO_0000051> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by a tasting stimulus role (TASTEO:0000041) that is a participant of the tasting event and a feature of the sample. Relates a tasting event to the material that was tasted." .
 <https://w3id.org/tasteo/TASTEO_0000051> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000051> <http://www.w3.org/2000/01/rdf-schema#label> "has stimulus" .
+<https://w3id.org/tasteo/TASTEO_0000051> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete has stimulus" .
+<https://w3id.org/tasteo/TASTEO_0000051> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000052
 <https://w3id.org/tasteo/TASTEO_0000052> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/tasteo/TASTEO_0000052> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000005> .
-<https://w3id.org/tasteo/TASTEO_0000052> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/tasteo/TASTEO_0000100> .
-<https://w3id.org/tasteo/TASTEO_0000052> <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a taste percept assertion to the perceptual taste quality it reports." .
+<https://w3id.org/tasteo/TASTEO_0000052> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by sulo:refersTo from the taste percept assertion to the taste descriptor code. Relates a taste percept assertion to the perceptual taste quality it reports." .
 <https://w3id.org/tasteo/TASTEO_0000052> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000052> <http://www.w3.org/2000/01/rdf-schema#label> "asserts quality" .
+<https://w3id.org/tasteo/TASTEO_0000052> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete asserts quality" .
+<https://w3id.org/tasteo/TASTEO_0000052> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000053
 <https://w3id.org/tasteo/TASTEO_0000053> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/tasteo/TASTEO_0000053> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/sulo/hasDirectPart> .
-<https://w3id.org/tasteo/TASTEO_0000053> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000005> .
-<https://w3id.org/tasteo/TASTEO_0000053> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/tasteo/TASTEO_0000006> .
-<https://w3id.org/tasteo/TASTEO_0000053> <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a taste percept assertion to the intensity value reported for it." .
+<https://w3id.org/tasteo/TASTEO_0000053> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by sulo:hasDirectPart from the taste percept assertion to the intensity rating. Relates a taste percept assertion to the intensity value reported for it." .
 <https://w3id.org/tasteo/TASTEO_0000053> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000053> <http://www.w3.org/2000/01/rdf-schema#label> "has intensity rating" .
+<https://w3id.org/tasteo/TASTEO_0000053> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete has intensity rating" .
+<https://w3id.org/tasteo/TASTEO_0000053> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000054
 <https://w3id.org/tasteo/TASTEO_0000054> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/tasteo/TASTEO_0000054> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/sulo/refersTo> .
-<https://w3id.org/tasteo/TASTEO_0000054> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000026> .
-<https://w3id.org/tasteo/TASTEO_0000054> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/tasteo/TASTEO_0000008> .
-<https://w3id.org/tasteo/TASTEO_0000054> <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a rating to the scale on which it was recorded." .
+<https://w3id.org/tasteo/TASTEO_0000054> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by sulo:refersTo from the rating to its scale. Relates a rating to the scale on which it was recorded." .
 <https://w3id.org/tasteo/TASTEO_0000054> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000054> <http://www.w3.org/2000/01/rdf-schema#label> "on scale" .
+<https://w3id.org/tasteo/TASTEO_0000054> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete on scale" .
+<https://w3id.org/tasteo/TASTEO_0000054> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000055
 <https://w3id.org/tasteo/TASTEO_0000055> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/tasteo/TASTEO_0000055> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000001> .
-<https://w3id.org/tasteo/TASTEO_0000055> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/tasteo/TASTEO_0000007> .
-<https://w3id.org/tasteo/TASTEO_0000055> <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a tasting event to the liking score the taster gave the sample." .
+<https://w3id.org/tasteo/TASTEO_0000055> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by a liking report (TASTEO:0000043) that has the hedonic rating as a direct part. Relates a tasting event to the liking score the taster gave the sample." .
 <https://w3id.org/tasteo/TASTEO_0000055> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000055> <http://www.w3.org/2000/01/rdf-schema#label> "has hedonic rating" .
+<https://w3id.org/tasteo/TASTEO_0000055> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete has hedonic rating" .
+<https://w3id.org/tasteo/TASTEO_0000055> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000056
 <https://w3id.org/tasteo/TASTEO_0000056> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/tasteo/TASTEO_0000056> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/sulo/isDirectPartOf> .
-<https://w3id.org/tasteo/TASTEO_0000056> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000001> .
-<https://w3id.org/tasteo/TASTEO_0000056> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/tasteo/TASTEO_0000017> .
-<https://w3id.org/tasteo/TASTEO_0000056> <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a tasting event to the session in which it took place." .
+<https://w3id.org/tasteo/TASTEO_0000056> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by sulo:hasDirectPart from the tasting session to the tasting event. Relates a tasting event to the session in which it took place." .
 <https://w3id.org/tasteo/TASTEO_0000056> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000056> <http://www.w3.org/2000/01/rdf-schema#label> "part of session" .
+<https://w3id.org/tasteo/TASTEO_0000056> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete part of session" .
+<https://w3id.org/tasteo/TASTEO_0000056> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000057
 <https://w3id.org/tasteo/TASTEO_0000057> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/tasteo/TASTEO_0000057> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/sulo/hasFeature> .
-<https://w3id.org/tasteo/TASTEO_0000057> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/tasteo/TASTEO_0000011> .
-<https://w3id.org/tasteo/TASTEO_0000057> <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a person to their assessed taster status." .
+<https://w3id.org/tasteo/TASTEO_0000057> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by a reported PROP status datum (TASTEO:0000045) that refers to the person and the session. Relates a person to their assessed taster status." .
 <https://w3id.org/tasteo/TASTEO_0000057> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000057> <http://www.w3.org/2000/01/rdf-schema#label> "has taster status" .
+<https://w3id.org/tasteo/TASTEO_0000057> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete has taster status" .
+<https://w3id.org/tasteo/TASTEO_0000057> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000058
 <https://w3id.org/tasteo/TASTEO_0000058> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -428,10 +416,10 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://w3id.org/tasteo/TASTEO_0000059
 <https://w3id.org/tasteo/TASTEO_0000059> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/tasteo/TASTEO_0000059> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000003> .
-<https://w3id.org/tasteo/TASTEO_0000059> <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a taste stimulus to the food or beverage class it was prepared from." .
+<https://w3id.org/tasteo/TASTEO_0000059> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by typing the taste stimulus with the food or beverage class. Relates a taste stimulus to the food or beverage class it was prepared from." .
 <https://w3id.org/tasteo/TASTEO_0000059> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000059> <http://www.w3.org/2000/01/rdf-schema#label> "stimulus derived from" .
+<https://w3id.org/tasteo/TASTEO_0000059> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete stimulus derived from" .
+<https://w3id.org/tasteo/TASTEO_0000059> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000060
 <https://w3id.org/tasteo/TASTEO_0000060> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -457,11 +445,10 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://w3id.org/tasteo/TASTEO_0000063
 <https://w3id.org/tasteo/TASTEO_0000063> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/tasteo/TASTEO_0000063> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000001> .
-<https://w3id.org/tasteo/TASTEO_0000063> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/tasteo/TASTEO_0000005> .
-<https://w3id.org/tasteo/TASTEO_0000063> <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a tasting event to a taste percept assertion produced in it." .
+<https://w3id.org/tasteo/TASTEO_0000063> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by a taste reporting event (TASTEO:0000042) that the tasting event precedes and in which the assertion participates. Relates a tasting event to a taste percept assertion produced in it." .
 <https://w3id.org/tasteo/TASTEO_0000063> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000063> <http://www.w3.org/2000/01/rdf-schema#label> "has output assertion" .
+<https://w3id.org/tasteo/TASTEO_0000063> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete has output assertion" .
+<https://w3id.org/tasteo/TASTEO_0000063> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000064
 <https://w3id.org/tasteo/TASTEO_0000064> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -527,11 +514,10 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://w3id.org/tasteo/TASTEO_0000085
 <https://w3id.org/tasteo/TASTEO_0000085> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/tasteo/TASTEO_0000085> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000100> .
-<https://w3id.org/tasteo/TASTEO_0000085> <http://www.w3.org/2000/01/rdf-schema#range> <http://purl.obolibrary.org/obo/CHEBI_24431> .
-<https://w3id.org/tasteo/TASTEO_0000085> <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a perceptual taste quality to a chemical entity whose presence elicits it." .
+<https://w3id.org/tasteo/TASTEO_0000085> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by the annotation property reference elicitor (TASTEO:0000078). Relates a perceptual taste quality to a chemical entity whose presence elicits it." .
 <https://w3id.org/tasteo/TASTEO_0000085> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000085> <http://www.w3.org/2000/01/rdf-schema#label> "elicited by tastant" .
+<https://w3id.org/tasteo/TASTEO_0000085> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete elicited by tastant" .
+<https://w3id.org/tasteo/TASTEO_0000085> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000086
 <https://w3id.org/tasteo/TASTEO_0000086> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -713,11 +699,10 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://w3id.org/tasteo/TASTEO_0000070
 <https://w3id.org/tasteo/TASTEO_0000070> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://w3id.org/tasteo/TASTEO_0000070> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <https://w3id.org/sulo/hasValue> .
-<https://w3id.org/tasteo/TASTEO_0000070> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000026> .
-<https://w3id.org/tasteo/TASTEO_0000070> <http://purl.obolibrary.org/obo/IAO_0000115> "The numeric value of a rating on its stated scale." .
+<https://w3id.org/tasteo/TASTEO_0000070> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by sulo:hasValue on the rating. The numeric value of a rating on its stated scale." .
 <https://w3id.org/tasteo/TASTEO_0000070> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000070> <http://www.w3.org/2000/01/rdf-schema#label> "rating value" .
+<https://w3id.org/tasteo/TASTEO_0000070> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete rating value" .
+<https://w3id.org/tasteo/TASTEO_0000070> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000071
 <https://w3id.org/tasteo/TASTEO_0000071> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -735,10 +720,10 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://w3id.org/tasteo/TASTEO_0000073
 <https://w3id.org/tasteo/TASTEO_0000073> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://w3id.org/tasteo/TASTEO_0000073> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000001> .
-<https://w3id.org/tasteo/TASTEO_0000073> <http://purl.obolibrary.org/obo/IAO_0000115> "The position of this sample in the order presented to the taster, counting from one." .
+<https://w3id.org/tasteo/TASTEO_0000073> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by a sample order datum (TASTEO:0000046) that refers to the tasting event. The position of this sample in the order presented to the taster, counting from one." .
 <https://w3id.org/tasteo/TASTEO_0000073> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000073> <http://www.w3.org/2000/01/rdf-schema#label> "sample order" .
+<https://w3id.org/tasteo/TASTEO_0000073> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete sample order" .
+<https://w3id.org/tasteo/TASTEO_0000073> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000074
 <https://w3id.org/tasteo/TASTEO_0000074> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
@@ -756,10 +741,10 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # 
 # https://w3id.org/tasteo/TASTEO_0000076
 <https://w3id.org/tasteo/TASTEO_0000076> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://w3id.org/tasteo/TASTEO_0000076> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000001> .
-<https://w3id.org/tasteo/TASTEO_0000076> <http://purl.obolibrary.org/obo/IAO_0000115> "Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice." .
+<https://w3id.org/tasteo/TASTEO_0000076> <http://purl.obolibrary.org/obo/IAO_0000115> "OBSOLETE. Replaced by an opening to tasting duration (TASTEO:0000047) that refers to the tasting event. Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice." .
 <https://w3id.org/tasteo/TASTEO_0000076> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
-<https://w3id.org/tasteo/TASTEO_0000076> <http://www.w3.org/2000/01/rdf-schema#label> "minutes since preparation" .
+<https://w3id.org/tasteo/TASTEO_0000076> <http://www.w3.org/2000/01/rdf-schema#label> "obsolete minutes since preparation" .
+<https://w3id.org/tasteo/TASTEO_0000076> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 # 
 # https://w3id.org/tasteo/TASTEO_0000093
 <https://w3id.org/tasteo/TASTEO_0000093> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .

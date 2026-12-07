@@ -4071,157 +4071,129 @@
   "@id" : "https://w3id.org/tasteo/TASTEO_0000050",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "Relates a tasting event to the person who performed the tasting."
+    "@value" : "OBSOLETE. Replaced by a taster role (TASTEO:0000002) that is a participant of the tasting event and a feature of the person. Relates a tasting event to the person who performed the tasting."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000001"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "has taster"
+    "@value" : "obsolete has taster"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
-    "@id" : "https://w3id.org/sulo/hasParticipant"
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000051",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "Relates a tasting event to the material that was tasted."
+    "@value" : "OBSOLETE. Replaced by a tasting stimulus role (TASTEO:0000041) that is a participant of the tasting event and a feature of the sample. Relates a tasting event to the material that was tasted."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000001"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "has stimulus"
+    "@value" : "obsolete has stimulus"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000003"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
-    "@id" : "https://w3id.org/sulo/hasParticipant"
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000052",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "Relates a taste percept assertion to the perceptual taste quality it reports."
+    "@value" : "OBSOLETE. Replaced by sulo:refersTo from the taste percept assertion to the taste descriptor code. Relates a taste percept assertion to the perceptual taste quality it reports."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000005"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "asserts quality"
+    "@value" : "obsolete asserts quality"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000100"
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000053",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "Relates a taste percept assertion to the intensity value reported for it."
+    "@value" : "OBSOLETE. Replaced by sulo:hasDirectPart from the taste percept assertion to the intensity rating. Relates a taste percept assertion to the intensity value reported for it."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000005"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "has intensity rating"
+    "@value" : "obsolete has intensity rating"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000006"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
-    "@id" : "https://w3id.org/sulo/hasDirectPart"
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000054",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "Relates a rating to the scale on which it was recorded."
+    "@value" : "OBSOLETE. Replaced by sulo:refersTo from the rating to its scale. Relates a rating to the scale on which it was recorded."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000026"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "on scale"
+    "@value" : "obsolete on scale"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000008"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
-    "@id" : "https://w3id.org/sulo/refersTo"
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000055",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "Relates a tasting event to the liking score the taster gave the sample."
+    "@value" : "OBSOLETE. Replaced by a liking report (TASTEO:0000043) that has the hedonic rating as a direct part. Relates a tasting event to the liking score the taster gave the sample."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000001"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "has hedonic rating"
+    "@value" : "obsolete has hedonic rating"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000007"
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000056",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "Relates a tasting event to the session in which it took place."
+    "@value" : "OBSOLETE. Replaced by sulo:hasDirectPart from the tasting session to the tasting event. Relates a tasting event to the session in which it took place."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000001"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "part of session"
+    "@value" : "obsolete part of session"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000017"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
-    "@id" : "https://w3id.org/sulo/isDirectPartOf"
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000057",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "Relates a person to their assessed taster status."
+    "@value" : "OBSOLETE. Replaced by a reported PROP status datum (TASTEO:0000045) that refers to the person and the session. Relates a person to their assessed taster status."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "has taster status"
+    "@value" : "obsolete has taster status"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000011"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
-    "@id" : "https://w3id.org/sulo/hasFeature"
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000058",
@@ -4242,16 +4214,17 @@
   "@id" : "https://w3id.org/tasteo/TASTEO_0000059",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "Relates a taste stimulus to the food or beverage class it was prepared from."
+    "@value" : "OBSOLETE. Replaced by typing the taste stimulus with the food or beverage class. Relates a taste stimulus to the food or beverage class it was prepared from."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000003"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "stimulus derived from"
+    "@value" : "obsolete stimulus derived from"
+  } ],
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000060",
@@ -4305,19 +4278,17 @@
   "@id" : "https://w3id.org/tasteo/TASTEO_0000063",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "Relates a tasting event to a taste percept assertion produced in it."
+    "@value" : "OBSOLETE. Replaced by a taste reporting event (TASTEO:0000042) that the tasting event precedes and in which the assertion participates. Relates a tasting event to a taste percept assertion produced in it."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000001"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "has output assertion"
+    "@value" : "obsolete has output assertion"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000005"
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000064",
@@ -4374,19 +4345,17 @@
   "@id" : "https://w3id.org/tasteo/TASTEO_0000070",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "The numeric value of a rating on its stated scale."
+    "@value" : "OBSOLETE. Replaced by sulo:hasValue on the rating. The numeric value of a rating on its stated scale."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000026"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "rating value"
+    "@value" : "obsolete rating value"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#subPropertyOf" : [ {
-    "@id" : "https://w3id.org/sulo/hasValue"
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000071",
@@ -4422,16 +4391,17 @@
   "@id" : "https://w3id.org/tasteo/TASTEO_0000073",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "The position of this sample in the order presented to the taster, counting from one."
+    "@value" : "OBSOLETE. Replaced by a sample order datum (TASTEO:0000046) that refers to the tasting event. The position of this sample in the order presented to the taster, counting from one."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000001"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "sample order"
+    "@value" : "obsolete sample order"
+  } ],
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000074",
@@ -4467,16 +4437,17 @@
   "@id" : "https://w3id.org/tasteo/TASTEO_0000076",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice."
+    "@value" : "OBSOLETE. Replaced by an opening to tasting duration (TASTEO:0000047) that refers to the tasting event. Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000001"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "minutes since preparation"
+    "@value" : "obsolete minutes since preparation"
+  } ],
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000078",
@@ -4581,19 +4552,17 @@
   "@id" : "https://w3id.org/tasteo/TASTEO_0000085",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "Relates a perceptual taste quality to a chemical entity whose presence elicits it."
+    "@value" : "OBSOLETE. Replaced by the annotation property reference elicitor (TASTEO:0000078). Relates a perceptual taste quality to a chemical entity whose presence elicits it."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/tasteo/TASTEO_0000100"
-  } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@value" : "elicited by tastant"
+    "@value" : "obsolete elicited by tastant"
   } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://purl.obolibrary.org/obo/CHEBI_24431"
+  "http://www.w3.org/2002/07/owl#deprecated" : [ {
+    "@type" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "@value" : "true"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000086",
