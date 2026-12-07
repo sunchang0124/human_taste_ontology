@@ -1790,7 +1790,7 @@ tasteo:TASTEO_0000121 a owl:Class,
     obo:IAO_0000115 "The candidate taste quality elicited by non-esterified fatty acids, proposed under the name oleogustus and distinct from the texture of fat." ;
     obo:IAO_0000119 "PMID:26142421" ;
     oboInOwl:hasRelatedSynonym "fatty taste" ;
-    rdfs:subClassOf _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb25,
+    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab25,
         tasteo:TASTEO_0000120 .
 
 tasteo:TASTEO_0000122 a owl:Class,
@@ -1799,7 +1799,7 @@ tasteo:TASTEO_0000122 a owl:Class,
     rdfs:label "kokumi" ;
     obo:IAO_0000115 "The candidate taste quality described as mouthfulness, continuity and thickness, elicited by certain gamma-glutamyl peptides acting on the calcium-sensing receptor." ;
     obo:IAO_0000119 "PMID:39890873" ;
-    rdfs:subClassOf _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb26,
+    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab26,
         tasteo:TASTEO_0000120 .
 
 tasteo:TASTEO_0000126 a owl:Class,
@@ -1849,7 +1849,7 @@ tasteo:TASTEO_0000143 a owl:Class,
     obo:IAO_0000115 "The chemesthetic quality of coolness in the absence of a temperature change, elicited by menthol and related compounds." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
     oboInOwl:hasExactSynonym "cooling" ;
-    rdfs:subClassOf _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb27,
+    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab27,
         tasteo:TASTEO_0000140 .
 
 tasteo:TASTEO_0000145 a owl:Class,
@@ -1858,7 +1858,7 @@ tasteo:TASTEO_0000145 a owl:Class,
     rdfs:label "carbonation bite" ;
     obo:IAO_0000115 "The chemesthetic quality elicited by dissolved carbon dioxide, arising from two distinct routes: conversion of carbon dioxide by carbonic anhydrase 4 on sour-sensing taste cells, and a separate trigeminal contribution." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb28,
+    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab28,
         tasteo:TASTEO_0000140 .
 
 tasteo:TASTEO_0000153 a owl:Class,
@@ -2072,8 +2072,8 @@ tasteo:TASTEO_0000142 a owl:Class,
     oboInOwl:hasRelatedSynonym "hot",
         "spiciness",
         "spicy" ;
-    rdfs:subClassOf _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb37,
-        _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb38,
+    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab37,
+        _:n4a60196d6f36468882341ceaf3af02cab38,
         tasteo:TASTEO_0000140 .
 
 tasteo:TASTEO_0000152 a owl:Class,
@@ -2173,8 +2173,8 @@ tasteo:TASTEO_0000115 a owl:Class,
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty tasteo:TASTEO_0000061 ;
             owl:someValuesFrom obo:GO_0050917 ],
-        _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb48,
-        _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb49,
+        _:n4a60196d6f36468882341ceaf3af02cab48,
+        _:n4a60196d6f36468882341ceaf3af02cab49,
         tasteo:TASTEO_0000110 ;
     tasteo:TASTEO_0000078 obo:CHEBI_16015 .
 
@@ -2281,7 +2281,7 @@ tasteo:TASTEO_0000131 a owl:Class,
     obo:IAO_0000115 "The bitterness elicited by compounds bearing a thiourea group, notably phenylthiocarbamide and propylthiouracil, detected by TAS2R38." ;
     obo:IAO_0000119 "PMID:12595690" ;
     rdfs:comment "The quality whose perception varies most sharply between people." ;
-    rdfs:subClassOf _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb58,
+    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab58,
         tasteo:TASTEO_0000130 ;
     tasteo:TASTEO_0000078 obo:CHEBI_46261,
         obo:CHEBI_8502 .
@@ -2360,7 +2360,7 @@ tasteo:TASTEO_0000113 a owl:Class,
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty tasteo:TASTEO_0000061 ;
             owl:someValuesFrom obo:GO_0050914 ],
-        _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb63,
+        _:n4a60196d6f36468882341ceaf3af02cab63,
         tasteo:TASTEO_0000110 ;
     tasteo:TASTEO_0000078 obo:CHEBI_26710 .
 
@@ -2408,7 +2408,7 @@ tasteo:TASTEO_0000112 a owl:Class,
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty tasteo:TASTEO_0000061 ;
             owl:someValuesFrom obo:GO_0050915 ],
-        _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb65,
+        _:n4a60196d6f36468882341ceaf3af02cab65,
         tasteo:TASTEO_0000110 ;
     tasteo:TASTEO_0000078 obo:CHEBI_30769 .
 
@@ -2424,7 +2424,7 @@ tasteo:TASTEO_0000114 a owl:Class,
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty tasteo:TASTEO_0000061 ;
             owl:someValuesFrom obo:GO_0050913 ],
-        _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb67,
+        _:n4a60196d6f36468882341ceaf3af02cab67,
         tasteo:TASTEO_0000110 .
 
 tasteo:TASTEO_0000200 a owl:Class ;
@@ -2502,7 +2502,7 @@ tasteo:TASTEO_0000015 a owl:Class ;
     rdfs:label "TAS2R38 diplotype" ;
     obo:IAO_0000115 "An information content entity recording the pair of TAS2R38 haplotypes carried by a person, each haplotype being the combination of the amino acid states at positions 49, 262 and 296." ;
     obo:IAO_0000119 "TASTEO:0000000" ;
-    rdfs:subClassOf _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb77,
+    rdfs:subClassOf _:n4a60196d6f36468882341ceaf3af02cab77,
         tasteo:TASTEO_0000027 .
 
 tasteo:TASTEO_0000140 a owl:Class,
@@ -2560,8 +2560,8 @@ tasteo:TASTEO_0000111 a owl:Class,
     rdfs:subClassOf [ a owl:Restriction ;
             owl:onProperty tasteo:TASTEO_0000061 ;
             owl:someValuesFrom obo:GO_0050916 ],
-        _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb82,
-        _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb83,
+        _:n4a60196d6f36468882341ceaf3af02cab82,
+        _:n4a60196d6f36468882341ceaf3af02cab83,
         tasteo:TASTEO_0000110 ;
     tasteo:TASTEO_0000078 obo:CHEBI_17992 .
 
@@ -2675,105 +2675,105 @@ tasteo:TASTEO_0000044 a owl:Class ;
     rdfs:comment "The TAS2R38 diplotype records two TAS2R38 haplotypes; this axiom lets a query walk from a receptor to the genotype groups defined on it." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000015 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb77 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab77 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:11509186" ;
     rdfs:comment "TAS1R2 with TAS1R3 forms the sweet receptor." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000111 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb82 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab82 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:11509186" ;
     rdfs:comment "Shared subunit of the sweet and umami receptors." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000111 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb83 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab83 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:29371428" ;
     rdfs:comment "OTOP1 is the proton channel of sour taste cells; PMID:31543453 shows sour responses require it." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000112 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb65 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab65 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:20107438" ;
     rdfs:comment "Mouse evidence for ENaC in sodium taste; the human role is contested (see TASTEO:0000113's definition)." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000113 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb63 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab63 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:10761935" ;
     rdfs:comment "Bitterness is detected by the TAS2R family as a whole; which TAS2R detects which compound is a claim about the compound, not the quality, and lives in the tastant KG (PMID:20022913)." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000114 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb67 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab67 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:11894099" ;
     rdfs:comment "TAS1R1 with TAS1R3 forms the umami (L-amino-acid) receptor." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000115 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb48 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab48 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:11894099" ;
     rdfs:comment "Shared subunit of the sweet and umami receptors." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000115 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb49 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab49 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:22210925" ;
     rdfs:comment "CD36 variation affects oral fat sensitivity; fattiness remains a candidate taste." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000121 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb25 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab25 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:19892707" ;
     rdfs:comment "Gamma-glutamyl peptides act on CaSR; kokumi remains a candidate taste." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000122 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb26 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab26 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:12595690" ;
     rdfs:comment "TAS2R38 is the locus for phenylthiocarbamide and propylthiouracil sensitivity." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000131 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb58 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab58 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:9349813" ;
     rdfs:comment "Capsaicin activates TRPV1." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000142 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb37 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab37 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:14712238" ;
     rdfs:comment "Allyl isothiocyanate (mustard oil) activates TRPA1." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000142 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb38 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab38 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:11882888" ;
     rdfs:comment "Menthol and cold activate TRPM8 (also PMID:11893340)." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000143 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb27 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab27 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "PMID:19833970" ;
     rdfs:comment "Carbonic anhydrase 4 on sour cells converts CO2; the trigeminal route is separate." ;
     owl:annotatedProperty rdfs:subClassOf ;
     owl:annotatedSource tasteo:TASTEO_0000145 ;
-    owl:annotatedTarget _:n9e8c2aaee1a7447ca23d6d2d1e401f2cb28 .
+    owl:annotatedTarget _:n4a60196d6f36468882341ceaf3af02cab28 .
 
 [] a owl:Axiom ;
     obo:IAO_0000119 "TASTEO:0000000" ;
@@ -2847,63 +2847,63 @@ tasteo:TASTEO_0000044 a owl:Class ;
     owl:annotatedSource tasteo:TASTEO_0000153 ;
     owl:annotatedTarget "Prefer the post-coordinated form for new data: a taste profile entry with entry quality bitterness and entry phase finish. This term is retained for continuity and is accepted by scripts/profile2rdf.py, which normalises it to that form." .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb25 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab25 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/1663> .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb26 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab26 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/1514> .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb27 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab27 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/17961> .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb28 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab28 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/1375> .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb37 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab37 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/12716> .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb38 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab38 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/497> .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb48 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab48 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/14448> .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb49 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab49 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/15661> .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb58 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab58 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/9584> .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb63 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab63 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom tasteo:TASTEO_0000504 .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb65 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab65 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/19656> .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb67 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab67 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom tasteo:TASTEO_0000501 .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb77 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab77 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000613 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/9584> .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb82 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab82 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/14905> .
 
-_:n9e8c2aaee1a7447ca23d6d2d1e401f2cb83 a owl:Restriction ;
+_:n4a60196d6f36468882341ceaf3af02cab83 a owl:Restriction ;
     owl:onProperty tasteo:TASTEO_0000062 ;
     owl:someValuesFrom <https://identifiers.org/hgnc/15661> .
 
