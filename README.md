@@ -474,6 +474,15 @@ TasteO is published by [OntoStart](https://github.com/micheldumontier/ontostart)
   is the next patch (2.0.1, 2.0.2, ...); raise it (2.1.0, 3.0.0) and that version is
   released as written. `make build` and `make test` never touch
   `ontologies/tasteo/tasteo.ttl`; do not edit it by hand.
+- **OBO and OBO Graphs JSON of a release.** OntoStart publishes the RDF syntaxes of each version;
+  the OBO and JSON files are built in this repository, and `https://w3id.org/tasteo/tasteo.obo` and
+  `tasteo.json` follow `main`. The files of a released version are these, pinned to their commit:
+
+  | Version | OBO | OBO Graphs JSON |
+  |---|---|---|
+  | 2.1.0 | [tasteo.obo](https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/c030daa7b36cd3c16628df1979fa7676dd7b82a4/tasteo.obo) | [tasteo.json](https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/c030daa7b36cd3c16628df1979fa7676dd7b82a4/tasteo.json) |
+  | 2.0.0 | [tasteo.obo](https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/2994ea5f85a8411c08766920cf9d41d4eb0376e1/tasteo.obo) | [tasteo.json](https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/2994ea5f85a8411c08766920cf9d41d4eb0376e1/tasteo.json) |
+
 - **Documentation.** `docs/` is copied to `about/` on GitHub Pages by
   `.github/workflows/docs-pages.yml`; a browser following a term IRI reaches its WIDOCO entry there.
 - **Redirects.** `https://w3id.org/tasteo/` is served by `apache/web/tasteo/.htaccess`,

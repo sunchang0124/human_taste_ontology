@@ -6632,7 +6632,8 @@
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/GO_0008150" ]
     }, {
       "predicateId" : "https://w3id.org/tasteo/TASTEO_0000062",
-      "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000100" ]
+      "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000100" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/SO_0000704" ]
     }, {
       "predicateId" : "https://w3id.org/tasteo/TASTEO_0000064",
       "domainClassIds" : [ "https://w3id.org/tasteo/TASTEO_0000011" ],

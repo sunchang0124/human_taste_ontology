@@ -12,16 +12,16 @@ TASTEO:0000058	has genotype assertion	owl:ObjectProperty		TASTEO:0000016	Relates
 TASTEO:0000059	obsolete stimulus derived from	owl:ObjectProperty			OBSOLETE. Replaced by typing the taste stimulus with the food or beverage class. Relates a taste stimulus to the food or beverage class it was prepared from.	TASTEO:0000000	true
 TASTEO:0000060	stimulus contains tastant	owl:ObjectProperty	TASTEO:0000003		Relates a taste stimulus to a chemical entity present in it that bears a taste quality.	TASTEO:0000000	
 TASTEO:0000061	perceived via	owl:ObjectProperty	TASTEO:0000100	GO:0008150	Relates a perceptual taste quality to the biological process by which it is perceived.	TASTEO:0000000	
-TASTEO:0000062	detected by receptor	owl:ObjectProperty	TASTEO:0000100		Relates a perceptual taste quality to a gene (or a grouping class of genes) whose product is a receptor or channel whose activation is established to contribute to perceiving it. The organism in which the cited evidence was obtained is not asserted per axiom in this release; see the comment on each axiom and on TASTEO:0000500.	TASTEO:0000000	
+TASTEO:0000062	detected by receptor	owl:ObjectProperty	TASTEO:0000100	SO:0000704	Relates a perceptual taste quality to a gene (or a grouping class of genes) whose product is a receptor or channel whose activation is established to contribute to perceiving it. The organism in which the cited evidence was obtained is not asserted per axiom in this release; see the comment on each axiom and on TASTEO:0000500.	TASTEO:0000000	
 TASTEO:0000063	obsolete has output assertion	owl:ObjectProperty			OBSOLETE. Replaced by a taste reporting event (TASTEO:0000042) that the tasting event precedes and in which the assertion participates. Relates a tasting event to a taste percept assertion produced in it.	TASTEO:0000000	true
 TASTEO:0000064	typically associated with diplotype	owl:ObjectProperty	TASTEO:0000011	TASTEO:0000015	Relates a taster status to a diplotype that commonly but not invariably produces it. This is a statistical association and deliberately not an equivalence.	TASTEO:0000000	
 TASTEO:0000065	has diplotype	owl:ObjectProperty		TASTEO:0000015	Relates a person or a study group to the diplotype they carry, or that characterises them.	TASTEO:0000000	
 TASTEO:0000066	threshold for quality	owl:ObjectProperty	TASTEO:0000009	TASTEO:0000100	Relates a threshold datum to the perceptual taste quality whose detection or recognition it measures.	TASTEO:0000000	
 TASTEO:0000070	obsolete rating value	owl:DataProperty			OBSOLETE. Replaced by sulo:hasValue on the rating. The numeric value of a rating on its stated scale.	TASTEO:0000000	true
-TASTEO:0000071	scale minimum	owl:DataProperty	TASTEO:0000008		The lowest value the scale admits.	TASTEO:0000000	
-TASTEO:0000072	scale maximum	owl:DataProperty	TASTEO:0000008		The highest value the scale admits.	TASTEO:0000000	
+TASTEO:0000071	scale minimum	owl:DataProperty	TASTEO:0000008	xsd:decimal	The lowest value the scale admits.	TASTEO:0000000	
+TASTEO:0000072	scale maximum	owl:DataProperty	TASTEO:0000008	xsd:decimal	The highest value the scale admits.	TASTEO:0000000	
 TASTEO:0000073	obsolete sample order	owl:DataProperty			OBSOLETE. Replaced by a sample order datum (TASTEO:0000046) that refers to the tasting event. The position of this sample in the order presented to the taster, counting from one.	TASTEO:0000000	true
-TASTEO:0000074	is blinded	owl:DataProperty	TASTEO:0000001		True when the taster could not identify the sample at the time of tasting.	TASTEO:0000000	
+TASTEO:0000074	is blinded	owl:DataProperty	TASTEO:0000001	xsd:boolean	True when the taster could not identify the sample at the time of tasting.	TASTEO:0000000	
 TASTEO:0000075	collection date	owl:DataProperty	TASTEO:0000017		The date on which a tasting session was held.	TASTEO:0000000	
 TASTEO:0000076	obsolete minutes since preparation	owl:DataProperty			OBSOLETE. Replaced by an opening to tasting duration (TASTEO:0000047) that refers to the tasting event. Minutes elapsed between preparing the stimulus and tasting it. Relevant where a quality develops after preparation, as limonoid bitterness does in citrus juice.	TASTEO:0000000	true
 TASTEO:0000080	has profile entry	owl:ObjectProperty		TASTEO:0000400	Relates a kind of food or drink to one line of its taste profile.	TASTEO:0000000	
@@ -37,7 +37,7 @@ TASTEO:0000089	obsolete interaction effect	owl:ObjectProperty			OBSOLETE. The ef
 TASTEO:0000090	demonstrated with	owl:ObjectProperty	TASTEO:0000410	CHEBI:24431	Relates a taste interaction to a chemical entity used as a stimulus in the study that established it.	TASTEO:0000000	
 TASTEO:0000091	explained by interaction	owl:ObjectProperty	TASTEO:0000400	TASTEO:0000410	Relates a taste profile entry to a taste interaction that accounts for the level reported.	TASTEO:0000000	
 TASTEO:0000092	level rank	owl:AnnotationProperty			The position of an ordinal intensity level in the ordering from absent to intense, as an integer from zero to four.	TASTEO:0000000	
-TASTEO:0000093	source statement	owl:DataProperty	TASTEO:0000440		The free-text statement of where a taste profile entry's claim comes from.	TASTEO:0000000	
+TASTEO:0000093	source statement	owl:DataProperty	TASTEO:0000440	xsd:string	The free-text statement of where a taste profile entry's claim comes from.	TASTEO:0000000	
 TASTEO:0000094	has evidence type	owl:ObjectProperty	TASTEO:0000440	TASTEO:0000240	Relates a taste profile entry to the kind of evidence its claim rests on.	TASTEO:0000000	
 TASTEO:0000095	interaction condition	owl:AnnotationProperty			The concentrations, matched intensities or reversals under which a taste interaction was observed.	TASTEO:0000000	
 TASTEO:0000096	group defined by status	owl:AnnotationProperty			Names the taster status class that defines a phenotype-defined taster group's membership. An annotation property so that the status stays a class rather than being punned as an individual.	TASTEO:0000000	
@@ -48,13 +48,13 @@ TASTEO:0000601	claim compound	owl:ObjectProperty		CHEBI:24431	Relates a tastant 
 TASTEO:0000602	claim quality	owl:ObjectProperty	TASTEO:0000440	TASTEO:0000100	Relates a tastant taste claim or a tastant taste absence claim to the perceptual taste quality it is about.	TASTEO:0000000	
 TASTEO:0000603	claim food	owl:ObjectProperty	TASTEO:0000431		Relates a food composition claim to the kind of food or drink it is about.	TASTEO:0000000	
 TASTEO:0000604	claim taster group	owl:ObjectProperty	TASTEO:0000430	TASTEO:0000220	Relates a tastant taste claim to the group of tasters for whom it is asserted to hold.	TASTEO:0000000	
-TASTEO:0000606	concentration value	owl:DataProperty	TASTEO:0000440		The numeric concentration of the chemical entity at which a taste claim was observed.	TASTEO:0000000	
+TASTEO:0000606	concentration value	owl:DataProperty	TASTEO:0000440	xsd:decimal	The numeric concentration of the chemical entity at which a taste claim was observed.	TASTEO:0000000	
 TASTEO:0000607	concentration unit	owl:ObjectProperty	TASTEO:0000440	UO:0000000	Relates a taste claim's concentration value to its unit.	TASTEO:0000000	
-TASTEO:0000608	canonical SMILES	owl:DataProperty			The canonical SMILES string of a chemical entity as given by the source database.	TASTEO:0000000	
+TASTEO:0000608	canonical SMILES	owl:DataProperty		xsd:string	The canonical SMILES string of a chemical entity as given by the source database.	TASTEO:0000000	
 TASTEO:0000609	claim receptor	owl:ObjectProperty	TASTEO:0000433	SO:0000704	Relates a receptor ligand claim to the gene whose product the chemical entity acts on.	TASTEO:0000000	
-TASTEO:0000610	ligand action	owl:DataProperty	TASTEO:0000433		The action word for the ligand at the receptor, for example agonist, antagonist, activator, channel blocker, allosteric modulator. It is the word the source database assigns, or, where the source gives only a measurement, a word inferred from the measure type and marked with it, for example 'agonist (EC50)'.	TASTEO:0000000	
-TASTEO:0000611	potency value	owl:DataProperty	TASTEO:0000433		A negative log molar potency or affinity reported by the source, for example a pEC50 of 5.68.	TASTEO:0000000	
-TASTEO:0000612	potency type	owl:DataProperty	TASTEO:0000433		The measure the potency value expresses, for example pEC50, pIC50, pKi; suffixed (bound) when the source reports an inequality.	TASTEO:0000000	
+TASTEO:0000610	ligand action	owl:DataProperty	TASTEO:0000433	xsd:string	The action word for the ligand at the receptor, for example agonist, antagonist, activator, channel blocker, allosteric modulator. It is the word the source database assigns, or, where the source gives only a measurement, a word inferred from the measure type and marked with it, for example 'agonist (EC50)'.	TASTEO:0000000	
+TASTEO:0000611	potency value	owl:DataProperty	TASTEO:0000433	xsd:decimal	A negative log molar potency or affinity reported by the source, for example a pEC50 of 5.68.	TASTEO:0000000	
+TASTEO:0000612	potency type	owl:DataProperty	TASTEO:0000433	xsd:string	The measure the potency value expresses, for example pEC50, pIC50, pKi; suffixed (bound) when the source reports an inequality.	TASTEO:0000000	
 TASTEO:0000613	diplotype of gene	owl:ObjectProperty	TASTEO:0000027	SO:0000704	Relates a taste receptor diplotype to the gene whose two haplotypes it records.	TASTEO:0000000	
 TASTEO:0000614	reported for group	owl:ObjectProperty	TASTEO:0000436	TASTEO:0000220	Relates a group result claim to the group of tasters the result summarises.	TASTEO:0000000	
 TASTEO:0000615	reported in study	owl:ObjectProperty	TASTEO:0000436	TASTEO:0000441	Relates a group result claim to the published study report from which it was read.	TASTEO:0000000	
