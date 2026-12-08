@@ -795,6 +795,7 @@
 
     <owl:ObjectProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000062">
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000100"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/SO_0000704"/>
         <obo:IAO_0000115>Relates a perceptual taste quality to a gene (or a grouping class of genes) whose product is a receptor or channel whose activation is established to contribute to perceiving it. The organism in which the cited evidence was obtained is not asserted per axiom in this release; see the comment on each axiom and on TASTEO:0000500.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>detected by receptor</rdfs:label>
@@ -1236,6 +1237,7 @@
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000071">
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000008"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <obo:IAO_0000115>The lowest value the scale admits.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>scale minimum</rdfs:label>
@@ -1248,6 +1250,7 @@
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000072">
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000008"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <obo:IAO_0000115>The highest value the scale admits.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>scale maximum</rdfs:label>
@@ -1272,6 +1275,7 @@
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000074">
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000001"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
         <obo:IAO_0000115>True when the taster could not identify the sample at the time of tasting.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>is blinded</rdfs:label>
@@ -1308,6 +1312,7 @@
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000093">
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000440"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <obo:IAO_0000115>The free-text statement of where a taste profile entry&apos;s claim comes from.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>source statement</rdfs:label>
@@ -1320,6 +1325,7 @@
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000606">
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000440"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <obo:IAO_0000115>The numeric concentration of the chemical entity at which a taste claim was observed.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>concentration value</rdfs:label>
@@ -1331,6 +1337,7 @@
 
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000608">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <obo:IAO_0000115>The canonical SMILES string of a chemical entity as given by the source database.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>canonical SMILES</rdfs:label>
@@ -1343,6 +1350,7 @@
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000610">
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000433"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <obo:IAO_0000115>The action word for the ligand at the receptor, for example agonist, antagonist, activator, channel blocker, allosteric modulator. It is the word the source database assigns, or, where the source gives only a measurement, a word inferred from the measure type and marked with it, for example &apos;agonist (EC50)&apos;.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>ligand action</rdfs:label>
@@ -1355,6 +1363,7 @@
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000611">
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000433"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <obo:IAO_0000115>A negative log molar potency or affinity reported by the source, for example a pEC50 of 5.68.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>potency value</rdfs:label>
@@ -1367,6 +1376,7 @@
 
     <owl:DatatypeProperty rdf:about="https://w3id.org/tasteo/TASTEO_0000612">
         <rdfs:domain rdf:resource="https://w3id.org/tasteo/TASTEO_0000433"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <obo:IAO_0000115>The measure the potency value expresses, for example pEC50, pIC50, pKi; suffixed (bound) when the source reports an inequality.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>potency type</rdfs:label>

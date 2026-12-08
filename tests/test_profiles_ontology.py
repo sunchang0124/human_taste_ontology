@@ -23,6 +23,8 @@ def curie_iri(curie):
     prefix, local = curie.split(":", 1)
     if prefix == "TASTEO":
         return rdflib.URIRef(f"https://w3id.org/tasteo/TASTEO_{local}")
+    if prefix == "xsd":
+        return rdflib.URIRef(f"http://www.w3.org/2001/XMLSchema#{local}")
     return rdflib.URIRef(f"http://purl.obolibrary.org/obo/{prefix}_{local}")
 
 
@@ -50,7 +52,7 @@ NEW_PROPERTIES = {
     # bug: ROBOT does not recognise it as a keyword and instead CURIE-resolves
     # it, declaring the subject a named individual of it - illegal
     # property/individual punning that also drops the term from tasteo.obo.
-    "0000093": ("source statement", OWL.DatatypeProperty, "TASTEO:0000440", None),
+    "0000093": ("source statement", OWL.DatatypeProperty, "TASTEO:0000440", "xsd:string"),
     "0000094": ("has evidence type", OWL.ObjectProperty, "TASTEO:0000440", "TASTEO:0000240"),
     "0000095": ("interaction condition", OWL.AnnotationProperty, None, None),
     "0000096": ("group defined by status", OWL.AnnotationProperty, None, None),
@@ -223,3 +225,16 @@ def test_obsolete_classes_with_one_successor_name_it():
         assert (rdflib.URIRef("https://w3id.org/tasteo/TASTEO_" + old), replaced, rdflib.URIRef("https://w3id.org/tasteo/TASTEO_" + new)) in g
     assert (replaced, RDF.type, OWL.AnnotationProperty) in g
     assert (replaced, RDFS.label, None) in g
+
+
+def test_a_range_is_declared_where_the_type_holds_for_every_use():
+    """The properties that received a range after 2.1.0. The ones left open on
+    purpose are listed with their reason in docs/qa/oops/decisions.tsv."""
+    g = graph()
+    expected = {"0000062": "SO:0000704", "0000071": "xsd:decimal", "0000072": "xsd:decimal",
+                "0000074": "xsd:boolean", "0000093": "xsd:string", "0000606": "xsd:decimal",
+                "0000608": "xsd:string", "0000610": "xsd:string", "0000611": "xsd:decimal",
+                "0000612": "xsd:string"}
+    for local, range_ in expected.items():
+        assert set(g.objects(term(local), RDFS.range)) == {curie_iri(range_)}, local
+    assert not set(g.objects(term("0000075"), RDFS.range))  # xsd:date is outside the OWL 2 datatype map

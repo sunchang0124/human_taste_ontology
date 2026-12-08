@@ -439,6 +439,7 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # https://w3id.org/tasteo/TASTEO_0000062
 <https://w3id.org/tasteo/TASTEO_0000062> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://w3id.org/tasteo/TASTEO_0000062> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000100> .
+<https://w3id.org/tasteo/TASTEO_0000062> <http://www.w3.org/2000/01/rdf-schema#range> <http://purl.obolibrary.org/obo/SO_0000704> .
 <https://w3id.org/tasteo/TASTEO_0000062> <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a perceptual taste quality to a gene (or a grouping class of genes) whose product is a receptor or channel whose activation is established to contribute to perceiving it. The organism in which the cited evidence was obtained is not asserted per axiom in this release; see the comment on each axiom and on TASTEO:0000500." .
 <https://w3id.org/tasteo/TASTEO_0000062> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000062> <http://www.w3.org/2000/01/rdf-schema#label> "detected by receptor" .
@@ -707,6 +708,7 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # https://w3id.org/tasteo/TASTEO_0000071
 <https://w3id.org/tasteo/TASTEO_0000071> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/tasteo/TASTEO_0000071> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000008> .
+<https://w3id.org/tasteo/TASTEO_0000071> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/tasteo/TASTEO_0000071> <http://purl.obolibrary.org/obo/IAO_0000115> "The lowest value the scale admits." .
 <https://w3id.org/tasteo/TASTEO_0000071> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000071> <http://www.w3.org/2000/01/rdf-schema#label> "scale minimum" .
@@ -714,6 +716,7 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # https://w3id.org/tasteo/TASTEO_0000072
 <https://w3id.org/tasteo/TASTEO_0000072> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/tasteo/TASTEO_0000072> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000008> .
+<https://w3id.org/tasteo/TASTEO_0000072> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/tasteo/TASTEO_0000072> <http://purl.obolibrary.org/obo/IAO_0000115> "The highest value the scale admits." .
 <https://w3id.org/tasteo/TASTEO_0000072> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000072> <http://www.w3.org/2000/01/rdf-schema#label> "scale maximum" .
@@ -728,6 +731,7 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # https://w3id.org/tasteo/TASTEO_0000074
 <https://w3id.org/tasteo/TASTEO_0000074> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/tasteo/TASTEO_0000074> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000001> .
+<https://w3id.org/tasteo/TASTEO_0000074> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/tasteo/TASTEO_0000074> <http://purl.obolibrary.org/obo/IAO_0000115> "True when the taster could not identify the sample at the time of tasting." .
 <https://w3id.org/tasteo/TASTEO_0000074> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000074> <http://www.w3.org/2000/01/rdf-schema#label> "is blinded" .
@@ -749,6 +753,7 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # https://w3id.org/tasteo/TASTEO_0000093
 <https://w3id.org/tasteo/TASTEO_0000093> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/tasteo/TASTEO_0000093> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000440> .
+<https://w3id.org/tasteo/TASTEO_0000093> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://w3id.org/tasteo/TASTEO_0000093> <http://purl.obolibrary.org/obo/IAO_0000115> "The free-text statement of where a taste profile entry's claim comes from." .
 <https://w3id.org/tasteo/TASTEO_0000093> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000093> <http://www.w3.org/2000/01/rdf-schema#label> "source statement" .
@@ -756,12 +761,14 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # https://w3id.org/tasteo/TASTEO_0000606
 <https://w3id.org/tasteo/TASTEO_0000606> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/tasteo/TASTEO_0000606> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000440> .
+<https://w3id.org/tasteo/TASTEO_0000606> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/tasteo/TASTEO_0000606> <http://purl.obolibrary.org/obo/IAO_0000115> "The numeric concentration of the chemical entity at which a taste claim was observed." .
 <https://w3id.org/tasteo/TASTEO_0000606> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000606> <http://www.w3.org/2000/01/rdf-schema#label> "concentration value" .
 # 
 # https://w3id.org/tasteo/TASTEO_0000608
 <https://w3id.org/tasteo/TASTEO_0000608> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/tasteo/TASTEO_0000608> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://w3id.org/tasteo/TASTEO_0000608> <http://purl.obolibrary.org/obo/IAO_0000115> "The canonical SMILES string of a chemical entity as given by the source database." .
 <https://w3id.org/tasteo/TASTEO_0000608> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000608> <http://www.w3.org/2000/01/rdf-schema#label> "canonical SMILES" .
@@ -769,6 +776,7 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # https://w3id.org/tasteo/TASTEO_0000610
 <https://w3id.org/tasteo/TASTEO_0000610> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/tasteo/TASTEO_0000610> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000433> .
+<https://w3id.org/tasteo/TASTEO_0000610> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://w3id.org/tasteo/TASTEO_0000610> <http://purl.obolibrary.org/obo/IAO_0000115> "The action word for the ligand at the receptor, for example agonist, antagonist, activator, channel blocker, allosteric modulator. It is the word the source database assigns, or, where the source gives only a measurement, a word inferred from the measure type and marked with it, for example 'agonist (EC50)'." .
 <https://w3id.org/tasteo/TASTEO_0000610> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000610> <http://www.w3.org/2000/01/rdf-schema#label> "ligand action" .
@@ -776,6 +784,7 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # https://w3id.org/tasteo/TASTEO_0000611
 <https://w3id.org/tasteo/TASTEO_0000611> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/tasteo/TASTEO_0000611> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000433> .
+<https://w3id.org/tasteo/TASTEO_0000611> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
 <https://w3id.org/tasteo/TASTEO_0000611> <http://purl.obolibrary.org/obo/IAO_0000115> "A negative log molar potency or affinity reported by the source, for example a pEC50 of 5.68." .
 <https://w3id.org/tasteo/TASTEO_0000611> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000611> <http://www.w3.org/2000/01/rdf-schema#label> "potency value" .
@@ -783,6 +792,7 @@ _:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 # https://w3id.org/tasteo/TASTEO_0000612
 <https://w3id.org/tasteo/TASTEO_0000612> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
 <https://w3id.org/tasteo/TASTEO_0000612> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/tasteo/TASTEO_0000433> .
+<https://w3id.org/tasteo/TASTEO_0000612> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://w3id.org/tasteo/TASTEO_0000612> <http://purl.obolibrary.org/obo/IAO_0000115> "The measure the potency value expresses, for example pEC50, pIC50, pKi; suffixed (bound) when the source reports an inequality." .
 <https://w3id.org/tasteo/TASTEO_0000612> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000612> <http://www.w3.org/2000/01/rdf-schema#label> "potency type" .

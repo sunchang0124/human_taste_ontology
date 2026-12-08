@@ -14,9 +14,13 @@ Ontology version: `https://w3id.org/tasteo/2.1.0`
 |---|---|---|---|---|
 | P04 | Creating unconnected ontology elements | Minor | 64 |  |
 | P08 | Missing annotations | Minor | 269 |  |
-| P11 | Missing domain or range in properties | Important | 27 | Not changed in this release. Seven of the 27 are SULO relations (contains, hasDirectPart, hasPart, hasValue, isDirectPartOf, isIn, isPartOf), imported unchanged. The other 20 are TasteO properties that declare a domain or a range but not both. They were left as they are and are to be reviewed for a later release. |
+| P11 | Missing domain or range in properties | Important | 27 | A domain or range is declared only where that type holds for every use of the property; requirements on tasting records are in the SHACL shapes. After 2.1.0, a range was added to nine data properties and to detected by receptor (gene). Still flagged on purpose: seven SULO relations (contains, hasDirectPart, hasPart, hasValue, isDirectPartOf, isIn, isPartOf), imported unchanged; has genotype assertion and has diplotype, whose subject is a person or a study group; has profile entry, contains tastant, claim food and claim compound, whose food or compound is a class of another ontology or a data IRI; stimulus contains tastant, claim taster status and supports rule, whose object is a class; canonical SMILES, whose subject is a compound given as a class or as a data IRI; collection date, whose value is an xsd:date, a datatype outside the OWL 2 datatype map. |
 | P13 | Inverse relationships not explicitly declared | Minor | 32 |  |
 | P22 | Using different naming conventions in the ontology | Minor | 1 |  |
 | P24 | Using recursive definitions | Important | 5 | Not a TasteO definition. The five classes (Feature, InformationObject, Object, Process, SpatialObject) are SULO upper classes, imported unchanged; their axioms refer to each other in SULO. |
 | P33 | Creating a property chain with just one property | Minor | 1 |  |
+
+## scan (service date 2026-12-08)
+
+**Not run: the service did not answer (The read operation timed out).** No pitfall count is reported until the scan has run; `make qa-external` repeats the attempt.
 

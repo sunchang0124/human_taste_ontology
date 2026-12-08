@@ -28,8 +28,8 @@ countries	13	docs/qa/metrics.md	\| +countries \| (\d+)
 tas2r38-claims	15	docs/qa/metrics.md	\| +TAS2R38 \| (\d+)
 tas2r14-claims	214	docs/qa/metrics.md	\| +TAS2R14 \| (\d+)
 tas2r8-claims	378	docs/qa/metrics.md	\| +TAS2R8 \| (\d+)
-logical-axioms	550	docs/qa/reasoning.md	\((\d+) logical axioms\)
-reason-median	0.94	docs/qa/reasoning.md	^\| (\d+\.\d+) \| \d+\.\d+ \| \d+\.\d+ \|
+logical-axioms	560	docs/qa/reasoning.md	\((\d+) logical axioms\)
+reason-median	0.90	docs/qa/reasoning.md	^\| (\d+\.\d+) \| \d+\.\d+ \| \d+\.\d+ \|
 foops-before	37%	docs/qa/foops.md	\| first \| [\d-]+ \| [^|]+\| (\d+%)
 foops-after	80%	docs/qa/foops.md	\| after metadata \| [\d-]+ \| [^|]+\| (\d+%)
 cov-papers	30	docs/evaluation/coverage.md	^(\d+) papers, \d+ descriptor rows
