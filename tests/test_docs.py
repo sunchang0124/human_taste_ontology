@@ -37,7 +37,7 @@ def _metric(name):
 def test_readme_names_the_perception_graph_and_its_check_rule():
     readme = (ROOT / "README.md").read_text()
     assert "kg/perception.ttl" in readme and "make verify-published" in readme
-    assert "twenty-four competency questions" in readme and "twenty competency questions" not in readme
+    assert "twenty-six competency questions" in readme and "twenty competency questions" not in readme
     kg = (ROOT / "kg" / "README.md").read_text()
     assert "perception.ttl" in kg and "TASTEO:0000241" in kg and "ECO:0000269" in kg
     assert "machine:" in kg and "human:" in kg and "cq21" in kg and "docs/kg/perception-gaps.md" in kg

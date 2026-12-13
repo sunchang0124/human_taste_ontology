@@ -2965,7 +2965,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000012">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000011"/>
-        <obo:IAO_0000115>A taster status in which the person reports no bitterness from a propylthiouracil test strip.</obo:IAO_0000115>
+        <obo:IAO_0000115>A taster status in which the person reports no or weak bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>PROP non-taster</rdfs:label>
     </owl:Class>
@@ -2976,7 +2976,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000013">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000011"/>
-        <obo:IAO_0000115>A taster status in which the person reports moderate bitterness from a propylthiouracil test strip.</obo:IAO_0000115>
+        <obo:IAO_0000115>A taster status in which the person reports moderate bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>PROP medium taster</rdfs:label>
     </owl:Class>
@@ -2987,7 +2987,7 @@
 
     <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000014">
         <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000011"/>
-        <obo:IAO_0000115>A taster status in which the person reports intense bitterness from a propylthiouracil test strip.</obo:IAO_0000115>
+        <obo:IAO_0000115>A taster status in which the person reports intense bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>PROP super-taster</rdfs:label>
     </owl:Class>
@@ -3274,6 +3274,39 @@
         <obo:IAO_0000115>A taste confounder recording that the taster reported a recent loss of smell.</obo:IAO_0000115>
         <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
         <rdfs:label>recent smell loss confounder</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000067 -->
+
+    <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000067">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/sulo/InformationObject"/>
+        <obo:IAO_0000115>A datum giving the concentration of a tastant in a taste stimulus, as a value with a unit.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>stimulus concentration datum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000068 -->
+
+    <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000068">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000016"/>
+        <obo:IAO_0000115>A taste genotype assertion recording the two amino acid states, alanine or proline, that a person carries at TAS2R38 position 49 (dbSNP rs713598), when the other two haplotype-defining sites were not typed.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>TAS2R38 position 49 genotype assertion</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/tasteo/TASTEO_0000069 -->
+
+    <owl:Class rdf:about="https://w3id.org/tasteo/TASTEO_0000069">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/tasteo/TASTEO_0000009"/>
+        <obo:IAO_0000115>A detection threshold datum recording that the taster did not detect the tastant at the highest concentration presented. Its value is that highest concentration, and the threshold lies above it.</obo:IAO_0000115>
+        <obo:IAO_0000119>TASTEO:0000000</obo:IAO_0000119>
+        <rdfs:label>detection threshold above tested range datum</rdfs:label>
     </owl:Class>
     
 

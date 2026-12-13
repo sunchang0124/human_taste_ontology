@@ -9,6 +9,7 @@ from kg_common import (CC_BY, CC_BY_SA, CHEMBL_HOME, CHEMTASTES_DOI, EX, GTOPDB_
                        bind_kg, source_retrieved)
 
 PUBMED_HOME = URIRef("https://pubmed.ncbi.nlm.nih.gov/")
+CC0 = URIRef("https://creativecommons.org/publicdomain/zero/1.0/")
 RAW_URL = "https://github.com/sunchang0124/human_taste_ontology/raw/main/kg/"
 
 
@@ -39,6 +40,16 @@ def files() -> dict:
                            "Thresholds, intensity ratings and PROP taster-status counts read from the tables and text of published "
                            "studies, each value recorded as printed with its locator and checked against the source. "
                            "Extracted facts and TasteO's own curation; no source text.", None),
+        "tasting-yeomans2022.ttl": ("TasteO tasting records: Yeomans et al. 2022 (University of Sussex)", (CC_BY,),
+                                    [URIRef("https://doi.org/10.25377/sussex.14822634.v1")],
+                                    "Individual gLMS intensity ratings of three sodium chloride and three PROP solutions by 236 adults, "
+                                    "with the PROP taster status the authors assigned. Converted from the authors' open dataset "
+                                    "(CC BY 4.0); age, BMI, sex and questionnaire scores are not converted.", "2026-12-10"),
+        "tasting-mennella2014.ttl": ("TasteO tasting records: Mennella et al. 2014 (Monell Chemical Senses Center)", (CC0,),
+                                     [URIRef("https://doi.org/10.5061/dryad.1jb04")],
+                                     "PROP detection thresholds and TAS2R38 position 49 genotypes of mothers and children. "
+                                     "Converted from the authors' open dataset (CC0 1.0); the participant numbers are assigned "
+                                     "by the converter and are not the source identifiers.", "2026-12-10"),
     }
 
 
@@ -68,7 +79,12 @@ def main(out: pathlib.Path = KG / "void.ttl") -> int:
         v.add((ds, VOID.classes, Literal(len(set(d.objects(None, RDF.type))), datatype=XSD.integer)))
         v.add((ds, VOID.properties, Literal(len(set(d.predicates())), datatype=XSD.integer)))
         # the source retrieval date, so a rebuild without new sources leaves void.ttl unchanged
-        modified = latest_stamp() if source_file is None else source_retrieved(source_file)
+        if source_file is None:
+            modified = latest_stamp()
+        elif source_file[:4].isdigit():          # a tasting dataset: the date its source was retrieved
+            modified = source_file
+        else:
+            modified = source_retrieved(source_file)
         v.add((ds, DCTERMS.modified, Literal(modified or "unknown", datatype=XSD.date)))
         for s in sources:
             v.add((ds, DCTERMS.source, s))

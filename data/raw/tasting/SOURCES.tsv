@@ -1,0 +1,3 @@
+key	file	url	dataset_doi	paper_doi	licence	retrieved	sha256
+yeomans2022	yeomans2022.csv	https://ndownloader.figshare.com/files/32728388	10.25377/sussex.14822634.v1	10.1016/j.physbeh.2022.113702	CC BY 4.0	2026-12-10	1deef4947e3dbee653b9903f3e3f842bc919fd4be9910edd159a63bdfc193e7f
+mennella2014	mennella2014.xlsx	https://zenodo.org/records/4941530	10.5061/dryad.1jb04	10.1371/journal.pone.0103107	CC0 1.0	2026-12-10	5f7adff45b4e59af2278eb794bf8c5a33fa35eda1e88adb28fa0775d80fd833b

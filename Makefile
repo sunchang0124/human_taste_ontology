@@ -8,7 +8,7 @@ PREFIX = --prefix "TASTEO: https://w3id.org/tasteo/TASTEO_" --prefix "HGNC: http
 TEMPLATES = $(wildcard src/templates/*.tsv)
 SULO_SOURCE = src/imports/sulo-0.2.14.ttl
 
-.PHONY: all build publish reason report test release-check clean imports interactions-doc verify-citations verify-published profiles metrics kg docs-site qa-external coverage
+.PHONY: all build publish reason report test release-check clean imports interactions-doc verify-citations verify-published profiles metrics kg docs-site qa-external coverage tasting
 
 all: build
 
@@ -151,6 +151,14 @@ kg: build
 	$(PYTHON) scripts/kg/chemtastes2rdf.py
 	$(PYTHON) scripts/kg/receptors2rdf.py --chembl data/raw/kg/chembl_activities.json
 	$(PYTHON) scripts/kg/published2rdf.py
+	$(PYTHON) scripts/kg/void.py
+
+# Individual-level tasting records from two open datasets. Not part of `kg`: the
+# source files are not committed. Fetch them into tmp/tasting/ from the URLs in
+# data/raw/tasting/SOURCES.tsv; the converter checks each file's SHA-256.
+tasting: build
+	$(PYTHON) scripts/tasting/published_tastings.py yeomans2022 kg/tasting-yeomans2022.ttl
+	$(PYTHON) scripts/tasting/published_tastings.py mennella2014 kg/tasting-mennella2014.ttl
 	$(PYTHON) scripts/kg/void.py
 
 # HTML documentation published from docs/ by GitHub Pages. Not part of `test`:

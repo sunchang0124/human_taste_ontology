@@ -1,5 +1,5 @@
 key	value	source_file	pattern
-classes	123	docs/qa/metrics.md	\| +TasteO classes \(active\) \| (\d+)
+classes	126	docs/qa/metrics.md	\| +TasteO classes \(active\) \| (\d+)
 object-properties	44	docs/qa/metrics.md	\| +object properties \| (\d+)
 data-properties	24	docs/qa/metrics.md	\| +data properties \| (\d+)
 individuals	67	docs/qa/metrics.md	\| +named individuals \| (\d+)
@@ -50,7 +50,7 @@ quality-classes	36	docs/evaluation/comparison.md	(\d+) classes under perceptual 
 receptor-claims	931	docs/evaluation/comparison.md	(\d+) receptor claims in the tastant graph
 percept-assertions	75	docs/evaluation/comparison.md	(\d+) taste percept assertions
 claims-total	5765	docs/evaluation/comparison.md	\d+ of (\d+) claims carry
-competency-questions	24	glob:queries/cq*.rq	count
+competency-questions	26	glob:queries/cq*.rq	count
 cq21-rows	19	docs/evaluation/cq21.md	^(\d+) rows: group results
 compounds-tasted	4057	docs/qa/metrics.md	\|   with a taste or taste absence claim \| (\d+)
 compounds-acting	720	docs/qa/metrics.md	\|   with a receptor claim \| (\d+)

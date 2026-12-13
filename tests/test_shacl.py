@@ -98,7 +98,7 @@ def test_unknown_taste_descriptor_is_rejected(tmp_path):
     graph.add((report, sulo.refersTo, hto["0000199"]))
     result = run(tmp_path, graph.serialize(format="turtle"))
     assert result.returncode == 1
-    assert "must refer to one declared taste descriptor" in result.stdout
+    assert "a declared taste descriptor" in result.stdout
 
 
 def test_tasting_event_requires_exactly_one_reporting_event(tmp_path):

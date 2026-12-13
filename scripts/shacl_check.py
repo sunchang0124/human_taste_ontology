@@ -19,7 +19,7 @@ ROOT_CLASS = TasteO["0000440"]
 
 def default_graphs() -> list[pathlib.Path]:
     return sorted((ROOT / "data" / "rdf").glob("*.ttl")) + sorted((ROOT / "kg").glob("tastant-*.ttl")) \
-        + sorted((ROOT / "kg").glob("perception.ttl"))
+        + sorted((ROOT / "kg").glob("perception.ttl")) + sorted((ROOT / "kg").glob("tasting-*.ttl"))
 
 
 def add_superclass_types(data: rdflib.Graph, ontology: rdflib.Graph) -> int:

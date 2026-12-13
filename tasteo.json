@@ -1336,7 +1336,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taster status in which the person reports no bitterness from a propylthiouracil test strip."
+          "val" : "A taster status in which the person reports no or weak bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1349,7 +1349,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taster status in which the person reports moderate bitterness from a propylthiouracil test strip."
+          "val" : "A taster status in which the person reports moderate bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1362,7 +1362,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A taster status in which the person reports intense bitterness from a propylthiouracil test strip."
+          "val" : "A taster status in which the person reports intense bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -1675,6 +1675,45 @@
       "meta" : {
         "definition" : {
           "val" : "A taste confounder recording that the taster reported a recent loss of smell."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000067",
+      "lbl" : "stimulus concentration datum",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A datum giving the concentration of a tastant in a taste stimulus, as a value with a unit."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000068",
+      "lbl" : "TAS2R38 position 49 genotype assertion",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A taste genotype assertion recording the two amino acid states, alanine or proline, that a person carries at TAS2R38 position 49 (dbSNP rs713598), when the other two haplotype-defining sites were not typed."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
+          "val" : "TASTEO:0000000"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/tasteo/TASTEO_0000069",
+      "lbl" : "detection threshold above tested range datum",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A detection threshold datum recording that the taster did not detect the tastant at the highest concentration presented. Its value is that highest concentration, and the threshold lies above it."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
@@ -5516,6 +5555,18 @@
       "sub" : "https://w3id.org/tasteo/TASTEO_0000049",
       "pred" : "is_a",
       "obj" : "https://w3id.org/tasteo/TASTEO_0000021"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000067",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/sulo/InformationObject"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000068",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000016"
+    }, {
+      "sub" : "https://w3id.org/tasteo/TASTEO_0000069",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/tasteo/TASTEO_0000009"
     }, {
       "sub" : "https://w3id.org/tasteo/TASTEO_0000100",
       "pred" : "is_a",

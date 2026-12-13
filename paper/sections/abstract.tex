@@ -1,24 +1,24 @@
 \begin{abstract}
-What a person tastes depends on the compound, on the receptors it acts on, and on the person. Carriers of different
-\textit{TAS2R38} variants, for example, report different bitterness for the same solution. The data needed to follow
-this chain are spread over chemistry databases, receptor pharmacology resources and sensory papers, and none of the
-related ontologies we examined records a tasting by a person. We present the Human Taste Ontology (TasteO), an OWL
-ontology of \num{classes} classes, and two knowledge graphs that use it. The ontology models taste, chemesthetic and
-temporal qualities, tasting events, rating scales, taster status and genotype, interaction rules and typed evidence.
-The tastant graph holds taste claims for \num{compounds-tasted} compounds and \num{receptor-claims} receptor claims,
-derived from ChemTastesDB, the Guide to PHARMACOLOGY and ChEMBL. The perception graph holds \num{machine-checked}
-group results (thresholds, intensity ratings and taster-status counts) from \num{studies-in-graph} published human
-studies. A value enters this graph only when a program finds the printed number in the paper's full text or a person
-confirms it. Every claim in both graphs carries its source and an evidence type. We evaluate the resource with
-\num{competency-questions} competency questions run as SPARQL tests, SHACL validation, a FAIR assessment, a sourced
-comparison with eight related resources, and a coverage study against the descriptors of \num{cov-papers} recent
-sensory papers. One competency question follows the chain from a compound through \textit{TAS2R38} to the results
-published per genotype group. The resource is openly licensed and published under a permanent identifier.
+Taste decides what people eat and drink, and whether a patient takes a medicine. It also differs between people:
+variants of one receptor gene, \textit{TAS2R38}, strongly influence whether a person finds certain compounds
+intensely bitter or barely tastes them. Yet knowledge about taste is fragmented. What a compound tastes of is
+recorded in chemistry databases, which receptor it activates in pharmacology resources, and what people with a given
+genotype report in the tables of sensory papers. Until now, no semantic model connected the compound, the receptor,
+the person and the reported percept; none of the twelve related resources we examined does. We present the Human
+Taste Ontology (TasteO), a resource consisting of: (i) an ontology of taste qualities, tasting events, rating scales,
+genotypes and typed evidence, which reuses the SULO upper ontology and OBO terms; (ii) a tastant knowledge graph with
+taste claims for \num{compounds-tasted} compounds and \num{receptor-claims} receptor claims; and (iii) a perception
+knowledge graph of \num{machine-checked} group results from \num{studies-in-graph} human studies, each admitted only
+after a program found the printed number in the paper's full text. One query follows a compound through its receptor
+to what each genotype group reported. Applied to two open datasets, the same model links the \textit{TAS2R38}
+genotypes of 258 people to their bitter-taste thresholds. TasteO lets researchers in sensory, food and nutrition
+science integrate and compare taste data across studies. It is openly licensed and available at
+\url{https://w3id.org/tasteo/}.
 
 \keywords{Ontology \and Knowledge graph \and Taste perception \and Sensory science \and Taste receptors \and Evidence}
 \end{abstract}
 
 \noindent\textbf{Resource type}: Ontology and knowledge graphs\\
-\textbf{License}: CC BY 4.0 (ontology, perception graph, ChemTastesDB-derived graph); CC BY-SA 4.0 (receptor graph); MIT (code)\\
+\textbf{License}: CC BY 4.0 (ontology, perception graph, ChemTastesDB-derived graph, Sussex tasting records); CC BY-SA 4.0 (receptor graph); CC0 (Monell tasting records); MIT (code)\\
 \textbf{DOI}: \texttt{TODO-ZENODO-DOI}\\
 \textbf{URL}: \url{https://w3id.org/tasteo/} \quad Source: \url{https://github.com/sunchang0124/human_taste_ontology}

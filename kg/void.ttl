@@ -43,3 +43,29 @@
     void:triples 13849 ;
     void:vocabulary <https://w3id.org/tasteo/> .
 
+<https://w3id.org/tasteo/data/dataset/tasting-mennella2014> a void:Dataset ;
+    dcterms:description "PROP detection thresholds and TAS2R38 position 49 genotypes of mothers and children. Converted from the authors' open dataset (CC0 1.0); the participant numbers are assigned by the converter and are not the source identifiers." ;
+    dcterms:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dcterms:modified "2026-12-10"^^xsd:date ;
+    dcterms:source <https://doi.org/10.5061/dryad.1jb04> ;
+    dcterms:title "TasteO tasting records: Mennella et al. 2014 (Monell Chemical Senses Center)" ;
+    void:classes 8 ;
+    void:dataDump <https://github.com/sunchang0124/human_taste_ontology/raw/main/kg/tasting-mennella2014.ttl> ;
+    void:entities 803 ;
+    void:properties 13 ;
+    void:triples 3464 ;
+    void:vocabulary <https://w3id.org/tasteo/> .
+
+<https://w3id.org/tasteo/data/dataset/tasting-yeomans2022> a void:Dataset ;
+    dcterms:description "Individual gLMS intensity ratings of three sodium chloride and three PROP solutions by 236 adults, with the PROP taster status the authors assigned. Converted from the authors' open dataset (CC BY 4.0); age, BMI, sex and questionnaire scores are not converted." ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:modified "2026-12-10"^^xsd:date ;
+    dcterms:source <https://doi.org/10.25377/sussex.14822634.v1> ;
+    dcterms:title "TasteO tasting records: Yeomans et al. 2022 (University of Sussex)" ;
+    void:classes 16 ;
+    void:dataDump <https://github.com/sunchang0124/human_taste_ontology/raw/main/kg/tasting-yeomans2022.ttl> ;
+    void:entities 10635 ;
+    void:properties 14 ;
+    void:triples 30023 ;
+    void:vocabulary <https://w3id.org/tasteo/> .
+

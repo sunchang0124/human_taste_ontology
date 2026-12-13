@@ -1,0 +1,36 @@
+PREFIX tasteo: <https://w3id.org/tasteo/TASTEO_>
+PREFIX sulo: <https://w3id.org/sulo/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+# Tasting records of individual people: for each stimulus that contains a
+# compound recorded as activating TAS2R38, what is the mean intensity rating by
+# the PROP taster status recorded for the taster in that session, and on how
+# many ratings does the mean rest? The stimulus is joined to the receptor
+# through the compound; the ratings come from a published individual-level
+# dataset, the receptor claim from a pharmacology database.
+SELECT ?stimulusLabel ?concentration ?statusLabel (AVG(?value) AS ?meanIntensity) (COUNT(?value) AS ?n)
+WHERE {
+  # Written from the few stimuli outwards. The type checks on the many event
+  # nodes are filters: rdflib otherwise starts from them and builds a cross product.
+  ?stimulus tasteo:0000060 ?compound ; rdfs:label ?stimulusLabel .
+  ?c sulo:refersTo ?stimulus ; rdf:type tasteo:0000067 ; sulo:hasValue ?concentration .
+  ?stimulusRole sulo:isFeatureOf ?stimulus .
+  ?event sulo:hasParticipant ?stimulusRole ; sulo:precedes ?reporting .
+  ?reporting sulo:hasParticipant ?assertion .
+  ?assertion sulo:hasDirectPart ?rating .
+  ?rating sulo:hasValue ?score .
+  ?session sulo:hasDirectPart ?event .
+  ?statusDatum sulo:refersTo ?session ; sulo:hasValue ?statusCode ; sulo:refersTo ?person .
+  ?tasterRole sulo:isFeatureOf ?person .
+  ?event sulo:hasParticipant ?tasterRole .
+  FILTER EXISTS { ?activation tasteo:0000601 ?compound ; rdf:type tasteo:0000434 ;
+                              tasteo:0000609 <https://identifiers.org/hgnc/9584> . }
+  FILTER EXISTS { ?rating rdf:type tasteo:0000006 .
+                  ?statusDatum rdf:type tasteo:0000045 . ?tasterRole rdf:type tasteo:0000002 . }
+  BIND(?score + 0.0 AS ?value)
+  BIND(IRI(STR(?statusCode)) AS ?status)
+  ?status rdfs:label ?statusLabel .
+}
+GROUP BY ?stimulusLabel ?concentration ?statusLabel
+ORDER BY DESC(?concentration) ?statusLabel

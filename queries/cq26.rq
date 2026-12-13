@@ -1,0 +1,28 @@
+PREFIX tasteo: <https://w3id.org/tasteo/TASTEO_>
+PREFIX sulo: <https://w3id.org/sulo/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+# The chain for individual people: for a compound recorded as activating a
+# receptor, and people genotyped at that receptor's gene, how are their
+# detection thresholds for the compound distributed by genotype? One row per
+# genotype and threshold value, with the number of people. A "threshold above
+# tested range" row counts people who detected none of the concentrations: the
+# value is the highest one presented.
+SELECT ?compound ?geneLabel ?genotype ?kindLabel ?threshold ?unitLabel (COUNT(DISTINCT ?person) AS ?people)
+WHERE {
+  # Written from the few threshold data outwards: rdflib joins in the order given.
+  VALUES ?kind { tasteo:0000009 tasteo:0000069 }
+  ?datum rdf:type ?kind ; sulo:hasValue ?threshold ; sulo:hasDirectPart ?unit ; sulo:refersTo ?stimulus .
+  ?stimulus tasteo:0000060 ?compound .
+  ?datum sulo:refersTo ?person .
+  ?person tasteo:0000058 ?assertion .
+  ?assertion sulo:refersTo ?gene ; sulo:hasValue ?genotype .
+  FILTER EXISTS { ?activation tasteo:0000601 ?compound ; rdf:type tasteo:0000434 ; tasteo:0000609 ?gene . }
+  ?unit rdf:type ?unitClass . ?unitClass rdfs:label ?unitLabel .
+  FILTER(?unitClass != sulo:Unit)
+  ?kind rdfs:label ?kindLabel .
+  OPTIONAL { ?gene rdfs:label ?geneLabel }
+}
+GROUP BY ?compound ?geneLabel ?genotype ?kindLabel ?threshold ?unitLabel
+ORDER BY ?genotype ?threshold DESC(?kindLabel)

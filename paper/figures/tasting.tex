@@ -1,0 +1,29 @@
+% One tasting from data/rdf/example.ttl (participant P01, sample A). Box labels are TasteO class labels,
+% arrow labels are SULO relation labels, and the values are those of the example file.
+\begin{tikzpicture}[font=\scriptsize, box/.style={draw, rounded corners=2pt, minimum width=3.05cm, minimum height=0.78cm, inner sep=1pt, align=center}, lab/.style={font=\itshape\tiny, fill=white, inner sep=1pt}, >=stealth]
+\node[box, fill=blue!10] (session) at (11.25,0) {tasting session};
+\node[box, fill=gray!18] (person) at (0,-1.5) {participant P01\\[-1pt]{\tiny SULO spatial object}};
+\node[box, fill=blue!10] (trole) at (4.5,-1.5) {taster role};
+\node[box, fill=blue!10] (event) at (9.0,-1.5) {tasting event};
+\node[box, fill=blue!10] (report) at (13.5,-1.5) {taste reporting event};
+\node[box, fill=gray!18] (sample) at (0,-3.0) {taste stimulus\\[-1pt]{\tiny mandarin orange juice}};
+\node[box, fill=blue!10] (srole) at (4.5,-3.0) {tasting stimulus role};
+\node[box, fill=blue!10] (exp) at (9.0,-3.0) {oral sensory experience};
+\node[box, fill=orange!18] (assert) at (13.5,-3.0) {taste percept assertion};
+\node[box, fill=blue!10] (quality) at (4.5,-4.5) {bitterness\\[-1pt]{\tiny class, punned as individual}};
+\node[box, fill=blue!10] (scale) at (9.0,-4.5) {general Labelled\\[-1pt]Magnitude Scale};
+\node[box, fill=orange!18] (rating) at (13.5,-4.5) {intensity rating\\[-1pt]{\tiny has value 38.0}};
+\draw[->] (session) -- node[lab] {has direct part} (event);
+\draw[->] (session) -- node[lab] {has direct part} (report);
+\draw[->] (event) -- node[lab] {has participant} (trole);
+\draw[->] (trole) -- node[lab] {is feature of} (person);
+\draw[->] (event) -- node[lab, pos=0.55] {has participant} (srole);
+\draw[->] (srole) -- node[lab] {is feature of} (sample);
+\draw[->] (event) -- node[lab] {has direct part} (exp);
+\draw[->] (event) -- node[lab] {precedes} (report);
+\draw[->] (report) -- node[lab] {has participant} (assert);
+\draw[->] (assert) -- node[lab] {refers to} (exp);
+\draw[->] (assert) -- node[lab, pos=0.78] {refers to} (quality);
+\draw[->] (assert) -- node[lab] {has direct part} (rating);
+\draw[->] (rating) -- node[lab] {refers to} (scale);
+\end{tikzpicture}

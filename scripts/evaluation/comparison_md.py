@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render docs/evaluation/comparison.md from comparison.tsv.
 
-The eight related resources are read from the sheet, where every cell names the
+The twelve related resources are read from the sheet, where every cell names the
 page or file it was read from and the date. The TasteO row is not typed: it is
 computed from tasteo.owl and the graph files, each cell with the count it rests on."""
 from __future__ import annotations
@@ -19,7 +19,8 @@ DIMENSIONS = ["qualities", "tasting event", "receptors", "genotype", "evidence",
 HEAD = {"qualities": "Taste qualities as perceptions", "tasting event": "Tasting event", "receptors": "Receptors",
         "genotype": "Genotype or taster status", "evidence": "Typed evidence per claim", "licence": "Licence"}
 ORDER = ["W3C wine ontology", "Organoleptic and Sensory Ontology (Naravane & Lange 2017)", "FoodOn", "PATO", "NCIT",
-         "ChemTastesDB", "BitterDB", "FlavorDB2"]
+         "PO2/TransformON", "Gene Ontology and annotations", "ChemTastesDB", "BitterDB", "FlavorDB2",
+         "PlantMolecularTasteDB", "GWAS Catalog"]
 LICENCES = {"https://creativecommons.org/licenses/by/4.0/": "CC BY 4.0"}
 
 
@@ -102,7 +103,10 @@ SHORT = {"W3C wine ontology": "W3C wine ontology~\\cite{owlguide}",
          "Organoleptic and Sensory Ontology (Naravane & Lange 2017)": "Organoleptic and Sensory Ont.~\\cite{naravane2017}",
          "FoodOn": "FoodOn~\\cite{foodon}", "PATO": "PATO~\\cite{pato}", "NCIT": "NCI Thesaurus~\\cite{ncit}",
          "ChemTastesDB": "ChemTastesDB~\\cite{chemtastesdb}", "BitterDB": "BitterDB~\\cite{bitterdb2024}",
-         "FlavorDB2": "FlavorDB2~\\cite{flavordb2}"}
+         "FlavorDB2": "FlavorDB2~\\cite{flavordb2}",
+         "PO2/TransformON": "PO2/TransformON~\\cite{transformon}",
+         "Gene Ontology and annotations": "Gene Ontology and annotations~\\cite{go}",
+         "PlantMolecularTasteDB": "PlantMolecularTasteDB~\\cite{pmtdb}", "GWAS Catalog": "GWAS Catalog~\\cite{gwascatalog}"}
 
 
 def latex() -> str:

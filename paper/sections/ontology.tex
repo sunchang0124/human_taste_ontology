@@ -7,41 +7,66 @@ SULO 0.2.14 supplies the upper ontology and is bundled for offline classificatio
 Domain terms retain their source IRIs: ChEBI~\cite{chebi} for chemicals,
 FoodOn~\cite{foodon} for foods, GO for perception processes, ECO~\cite{eco} for evidence, and OBI, IAO, UO, UBERON,
 CL, HP, OBA, SO and PATO for the rest.
-Receptor genes use HGNC identifiers. SSSOM mappings~\cite{sssom} include a related match between perceived
-bitterness and PATO's \emph{bitter}, a quality of a physical entity~\cite{pato}.
+Receptor genes use HGNC identifiers.
+
+\paragraph{Choice of upper ontology.} TasteO needs four upper categories: processes (tasting and reporting), roles
+(taster and stimulus), qualities, and information objects (reports, ratings and claims). We considered three sources.
+BFO with the Relation Ontology, OBI and IAO is the upper level of the OBO ontologies from which TasteO takes its
+domain terms, and the most widely adopted choice. Its cost falls on the tasting record: a rating becomes a
+measurement datum with a value specification, taster and sample are tied to the event through realizable roles, and
+BFO has no data property for a literal value~\cite{sulo}. SOSA/SSN, which PO2/TransformON uses~\cite{transformon},
+suits a panel treated as an instrument, but has no category for a role or for an evidence-bearing claim. We chose
+SULO~\cite{sulo}, which has 17 classes, 18 object properties and one data property. In its Process--Role--Object
+pattern, a process has roles as participants and each role is a feature of the object that plays it; this gives the
+taster and the stimulus. In its SOLID pattern, a literal is the single value of an information object that refers to
+what it is about; this gives every rating, order and duration, so a query finds every value under one property. The
+tasting model uses only SULO relations, and TasteO's own properties serve the claims and the genotype.
+
+The choice has costs. SULO is young: version 0.2.14, described in a workshop paper of which one of the present authors
+is first author. The imported OBO terms are BFO-based. TasteO imports them without their BFO ancestors and does not
+place them under SULO classes, except that \emph{taste claim} is a subclass of both the IAO \emph{information content
+entity} and the SULO \emph{information object}. A user who needs BFO-level reasoning over the imported terms must add
+the source ontologies, and we have not tested TasteO against a BFO alignment.
 
 \paragraph{Qualities.} The hierarchy has \num{quality-classes} classes under \emph{perceptual taste quality},
-a SULO quality whose bearer is an oral sensory experience. Lexicon classes can have reference-elicitor annotations.
-For example, sucrose is a reference stimulus for sweetness. Evidence-bearing claims describe particular tastants
-and conditions.
+a SULO quality whose bearer is an oral sensory experience.
 \emph{Basic taste qualities} are sweetness, sourness, saltiness, bitterness and umami. \emph{Candidate taste
-qualities} (fattiness, kokumi, metallic, calcium, starchy and alkaline taste) are kept apart because their status as
-tastes is not settled. \emph{Chemesthetic qualities} (astringency, pungency, cooling, warming, tingling, numbing,
-carbonation bite) are sensed in the mouth but not by taste receptors. \emph{Temporal taste qualities} cover onset,
+qualities} (such as fattiness and kokumi) are kept apart because their status as tastes is not settled.
+\emph{Chemesthetic qualities} (such as astringency and pungency) are sensed in the mouth but not by taste receptors. \emph{Temporal taste qualities} cover onset,
 aftertaste and adaptation. Bitterness has subtypes named after the compound family that elicits them. Each basic
 taste is linked by an existential restriction to the GO process by which it is perceived and, where one is
 established, to the receptor gene or gene family that detects it. For example, \emph{thiourea bitterness}, the
 bitterness of PROP and PTC, is \emph{detected by receptor} \textit{TAS2R38}.
 
 \paragraph{Tasting events.} A \emph{tasting event} is a process with a taster role and a stimulus role in SULO's
-Process--Role--Object pattern. The role links identify the person and sample as participants. The oral sensory
-experience is a subprocess. The tasting precedes a reporting event in the same session. Percept and liking reports
-participate in that event. A percept report refers to the episode and to a descriptor individual that shares the IRI
-of its lexicon class through OWL~2 punning. Each rating has one literal value and a link to its scale, following
+Process--Role--Object pattern (Fig.~\ref{fig:tasting}). The role links identify the person and sample as participants. The oral sensory
+experience is a subprocess. The tasting precedes a reporting event in the same session. Taste percept assertions and
+liking reports participate in that event. A percept assertion refers to the experience and to a descriptor individual that shares the IRI
+of its lexicon class (OWL~2 punning: one IRI denotes both the class \emph{bitterness} and an individual that data can
+point to). Each rating has one literal value and a link to its scale, following
 SULO's SOLID pattern. An aftertaste report records a yes or no answer about the finish phase. A reported PROP status
-is a datum about the taster in that session. Confounder records capture tobacco use and recent smell loss; classes for a recent upper respiratory infection,
-xerostomia and medication associated with dysgeusia are also defined.
+is a datum about the taster in that session, and confounder records capture tobacco use and recent smell loss.
 This addresses requirement R1.
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{\input{figures/tasting}}
+\caption{One tasting from the synthetic example session: a participant rates the bitterness of a mandarin juice at 38
+on the general Labelled Magnitude Scale. Boxes are instances labelled with their TasteO class; every arrow is a SULO
+relation.}
+\label{fig:tasting}
+\end{figure}
 
 \paragraph{Claims.} Statements that TasteO takes from elsewhere are reified as claims (Fig.~\ref{fig:schema}). A
 \emph{taste claim} is an information content entity with a source statement and an evidence type. Its subclasses fix
 what is claimed. A \emph{tastant taste claim} states that a compound elicits a quality, and a \emph{tastant taste
 absence claim} states that it does not. A \emph{receptor activation claim} and a \emph{receptor inhibition claim}
-carry a potency value and its measure. A \emph{group result claim} records what a published study reports for a group
+carry a potency value and its measure (EC50 or IC50); a \emph{receptor ligand claim}, their superclass, is used when
+the source does not state the direction. A \emph{group result claim} records what a published study reports for a group
 of people, and has three subclasses: thresholds, intensity ratings and taster-status distributions. A group result
 names its group, the \emph{published study report} it comes from, the statistic and its dispersion as printed, the
 unit, the stimulus form and concentration, the method, and the locator of the table or paragraph. A group may be
-defined by taster status or by diplotype. Reification costs one node per statement. In return, two sources can
+defined by taster status or by diplotype. Reification costs one node and about 14 triples per statement. In return, two sources can
 disagree about a compound without a logical contradiction, and a statement of absence can be recorded
 (requirement R3).
 
@@ -58,3 +83,10 @@ suppresses bitterness'' and ``sourness enhances saltiness''~\cite{keast2003}. Ta
 as classes under \emph{suppression interaction} and \emph{enhancement interaction}. Each rule names the agent quality
 and the target quality. A group intensity claim measured in a mixture can be linked to the rule it bears on, so that
 a rule is accompanied by the published measurements that concern it.
+
+\paragraph{Mappings.} TasteO has 35 mappings to six vocabularies, published in SSSOM~\cite{sssom}: ten to ChEBI, six
+to OBA, five each to ECO, GO and the NCI Thesaurus, and four to PATO. None is an exact match, and this is deliberate.
+A perceived sweetness is not the chemical sucrose, the trait of being sensitive to sweet taste, or the process of
+perceiving it, and perceived bitterness is only related to PATO's \emph{bitter}, a quality of a physical
+entity~\cite{pato}. Nine mappings are close matches (the five basic tastes to the NCI Thesaurus, four evidence types
+to ECO), two are broad and 24 related, so merging TasteO with these vocabularies creates no unintended equivalence.

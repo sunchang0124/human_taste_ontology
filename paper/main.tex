@@ -16,14 +16,16 @@
 \newcommand{\hto}[1]{\texttt{TASTEO:#1}}
 \lstset{basicstyle=\ttfamily\scriptsize, breaklines=true, frame=single, columns=fullflexible, xleftmargin=2pt, xrightmargin=2pt}
 
+\emergencystretch=1.5em
 \begin{document}
 
-\title{The Human Taste Ontology: Linking Tastants, Receptors, Genotypes and Reported Percepts}
+\title{Structuring How People Taste:\\ The Human Taste Ontology Linking Compounds, Receptors, Genotypes, and Percepts}
 \titlerunning{The Human Taste Ontology}
 
-\author{Chang Sun\orcidID{0000-0001-8325-8848}}
-\authorrunning{C. Sun}
-\institute{Department of Advanced Computing Sciences, Maastricht University,\\ Maastricht, The Netherlands\contactemail}
+\author{Chang Sun\inst{1}\orcidID{0000-0001-8325-8848} \and Michel Dumontier\inst{2}\orcidID{0000-0003-4727-9435}}
+\authorrunning{C. Sun and M. Dumontier}
+\institute{Department of Advanced Computing Sciences, Maastricht University,\\ Maastricht, The Netherlands\contactemail
+\and Institute of Data Science, Maastricht University, Maastricht, The Netherlands}
 
 \maketitle
 
@@ -38,13 +40,11 @@
 \input{sections/availability}
 
 \section*{Use of Generative AI}
-Claude (Anthropic) was utilized to generate sections of this Work including: text of the paper; code (the build
-scripts, converters, checks and tests in the repository); data curation (first transcription of values from published
-tables into the curation sheets, extraction of descriptor lists for the coverage study, and the reading of related
-resources for Table~\ref{tab:comparison}); the schema figure; and literature search. Every citation was resolved against
-PubMed or Crossref by program, and every published value in the perception graph was checked against the fetched
-full text by program, as Sect.~\ref{sec:graphs} describes. The author reviewed the design and takes responsibility
-for the content.
+Claude (Anthropic) was used to generate text of the paper, code in the repository, the first transcription of
+published values and descriptor lists, the reading of related resources for Table~\ref{tab:comparison}, the schema
+figure and literature search. Every citation was resolved against PubMed or Crossref by program, and every published
+value in the perception graph was checked against the fetched full text by program (Sect.~\ref{sec:graphs}). The
+authors reviewed the design and take responsibility for the content.
 
 \bibliographystyle{splncs04}
 \bibliography{references}

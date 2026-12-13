@@ -38,16 +38,17 @@ def test_cq20_finds_receptor_evidence_without_a_taste_claim():
 def test_validate_loads_the_kg_and_passes_every_question():
     r = subprocess.run([sys.executable, "scripts/validate.py"], cwd=ROOT, capture_output=True, text=True)
     assert r.returncode == 0, r.stdout + r.stderr
-    for cq in ("cq17", "cq18", "cq19", "cq20", "cq21", "cq22", "cq23", "cq24"):
+    for cq in ("cq17", "cq18", "cq19", "cq20", "cq21", "cq22", "cq23", "cq24", "cq25", "cq26"):
         assert f"PASS  {cq}" in r.stdout, r.stdout
 
 def test_void_describes_both_files_with_licences():
     g = rdflib.Graph(); g.parse(ROOT / "kg" / "void.ttl", format="turtle")
     void = rdflib.Namespace("http://rdfs.org/ns/void#"); dct = rdflib.Namespace("http://purl.org/dc/terms/")
-    ds = list(g.subjects(rdflib.RDF.type, void.Dataset)); assert len(ds) == 3
+    ds = list(g.subjects(rdflib.RDF.type, void.Dataset)); assert len(ds) == 5
     lic = {str(o) for d in ds for o in g.objects(d, dct.license)}
     assert lic == {"https://creativecommons.org/licenses/by/4.0/", "https://creativecommons.org/licenses/by-sa/4.0/",
-                   "https://opendatacommons.org/licenses/odbl/1-0/"}      # ODbL: the Guide's database licence
+                   "https://opendatacommons.org/licenses/odbl/1-0/",      # ODbL: the Guide's database licence
+                   "https://creativecommons.org/publicdomain/zero/1.0/"}  # the Monell source is CC0
     assert all(int(next(g.objects(d, void.triples))) > 1000 for d in ds)
 
 def test_metrics_report_kg_rows():
@@ -124,3 +125,34 @@ def test_cq21_rows_say_what_was_measured():
     assert len(naciri) == 3 and {str(r.concentration) for r in naciri} == {"0.032", "0.32", "3.2"}
     assert all(str(r.kind) == "group intensity claim" and r.stimulus and r.concentrationUnit for r in naciri)
     assert len(rows) == len({(r.result) for r in rows})
+
+
+# --- Individual-level tasting records from published datasets (cq25, cq26) ---
+
+_TASTING = None
+
+def _tasting_rows(name):
+    """Ontology, receptor claims and the two tasting graphs: what cq25 and cq26 join."""
+    global _TASTING
+    if _TASTING is None:
+        g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl", format="xml")
+        for f in ("kg/tastant-receptors.ttl", "kg/tasting-yeomans2022.ttl", "kg/tasting-mennella2014.ttl"):
+            g.parse(ROOT / f, format="turtle")
+        _TASTING = g
+    return list(_TASTING.query((ROOT / "queries" / f"{name}.rq").read_text()))
+
+def test_cq25_mean_prop_intensity_rises_with_recorded_taster_status():
+    rows = _tasting_rows("cq25"); assert len(rows) == 9
+    by = {(float(r[1]), str(r[2])): (float(r[3]), int(r[4])) for r in rows}
+    assert {n for _, n in by.values()} == {55, 99, 82}          # 236 participants
+    for conc in (3.2, 0.32, 0.032):
+        assert by[(conc, "PROP non-taster")][0] < by[(conc, "PROP medium taster")][0] < by[(conc, "PROP super-taster")][0]
+
+def test_cq26_counts_people_by_genotype_and_prop_threshold():
+    rows = _tasting_rows("cq26")
+    D, ABOVE = "detection threshold datum", "detection threshold above tested range datum"
+    by = {(str(r[2]), str(r[3]), float(r[4])): int(r[6]) for r in rows}
+    assert by == {("A:A", D, 56.0): 9, ("A:A", D, 180.0): 12, ("A:A", D, 560.0): 18, ("A:A", ABOVE, 560.0): 32,
+                  ("A:P", D, 56.0): 64, ("A:P", D, 180.0): 56, ("A:P", D, 560.0): 9, ("A:P", ABOVE, 560.0): 3,
+                  ("P:P", D, 56.0): 44, ("P:P", D, 180.0): 10, ("P:P", D, 560.0): 1}
+    assert all(str(r[1]) == "TAS2R38" and str(r[5]) == "micromolar" for r in rows)

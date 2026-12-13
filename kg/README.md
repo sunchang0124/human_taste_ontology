@@ -228,7 +228,7 @@ a local diplotype individual carrying the printed label.
 | 2 | `make verify-published` | PMC BioC | stamps in the sheets |
 | 3 | `make kg` → `published2rdf.py` | no | `kg/perception.ttl`, `docs/kg/perception-gaps.md` |
 
-**Queries.** With these four, `scripts/validate.py` runs twenty-four competency questions.
+**Queries.** With these four, `scripts/validate.py` ran twenty-four competency questions (twenty-six with the tasting records below).
 
 - `cq21.rq`: for compounds with a TAS2R38 activation claim in the Tastant KG,
   the group results published for groups defined by a TAS2R38 diplotype. The
@@ -244,3 +244,55 @@ procedures differ, and several values are step scores or transformed ratings,
 which the unit says. The samples are those the papers happened to tabulate,
 not a representative sample of populations. `docs/findings.md` §11 gives the
 detail.
+
+## Tasting records of individual people
+
+`kg/tasting-yeomans2022.ttl` and `kg/tasting-mennella2014.ttl` are conversions
+of two open datasets in which one row is one person. They were made to
+exercise the tasting-event model on data the project did not collect.
+
+**Attribution.**
+
+| File | Source dataset | Paper | Licence |
+|---|---|---|---|
+| `tasting-yeomans2022.ttl` | Yeomans M, Vi CT, Mohammed N, Armitage R. Data from research article "Re-evaluating how sweet-liking and PROP-tasting are related". University of Sussex. [doi:10.25377/sussex.14822634.v1](https://doi.org/10.25377/sussex.14822634.v1) | Physiology & Behavior 246:113702 (2022), [doi:10.1016/j.physbeh.2022.113702](https://doi.org/10.1016/j.physbeh.2022.113702) | CC BY 4.0 |
+| `tasting-mennella2014.ttl` | Mennella JA, Reed DR, Roberts KM, Mathew PS, Mansfield CJ. Data from: Age-related differences in bitter taste and efficacy of bitter blockers. Dryad. [doi:10.5061/dryad.1jb04](https://doi.org/10.5061/dryad.1jb04) | PLoS ONE 9(7):e103107 (2014), [doi:10.1371/journal.pone.0103107](https://doi.org/10.1371/journal.pone.0103107) | CC0 1.0 |
+
+**What is converted.**
+
+- Yeomans 2022: each of 236 adults rated six solutions (sodium chloride 0.01,
+  0.1 and 1.0 M; PROP 0.032, 0.32 and 3.2 mM) on the gLMS. One tasting event
+  per person and solution (1,416), each with its roles, experience, reporting
+  event, percept assertion and intensity rating. The rating is of overall
+  intensity, so the assertion names no quality. The authors' PROP taster
+  status (from the rating of the strongest PROP solution) is a reported PROP
+  status datum.
+- Mennella 2014: for each of 271 people (118 mothers, 153 children), the
+  lowest of three PROP concentrations (56, 180, 560 µM) reported as bitter is
+  a `detection threshold datum`; a person who reported none as bitter gets a
+  `detection threshold above tested range datum` whose value is 560 µM. The
+  genotype at TAS2R38 position 49 (rs713598) is a `TAS2R38 position 49
+  genotype assertion` with the value `A:A`, `A:P` or `P:P`.
+
+**What is left out.** Age, sex, BMI and questionnaire scores (Yeomans);
+schooling, sibling grouping and the paired comparisons with bitter blockers
+(Mennella). The Monell participant numbers are assigned by the converter in
+file order and are not the source identifiers. The Monell records include
+children; the source released them without identifiers under CC0.
+
+**Build.** The source files are not committed. `data/raw/tasting/SOURCES.tsv`
+gives each file's URL, DOI, licence and SHA-256. Save them as
+`tmp/tasting/yeomans2022.csv` and `tmp/tasting/mennella2014.xlsx`, then run
+`make tasting`. The converter (`scripts/tasting/published_tastings.py`)
+refuses a file whose hash differs.
+
+**Queries.** `cq25.rq`: mean intensity of each PROP solution by recorded
+taster status. The status was assigned from the strongest solution's rating,
+so this tests the model and is not a finding. `cq26.rq`: for a compound with
+a receptor activation claim, people counted by genotype at that receptor's
+gene and by threshold for that compound. `scripts/validate.py` now runs
+twenty-six competency questions.
+
+**Limits.** The Monell measure is the first of three ascending concentrations
+reported as bitter, which is coarser than a forced-choice threshold. One
+typed site does not determine the TAS2R38 haplotype.

@@ -15,7 +15,7 @@ def rows():
 def test_every_comparison_cell_has_a_source():
     r = rows()
     resources = {x["resource"] for x in r}
-    assert len(resources) == 8 and len(r) == 48
+    assert len(resources) == 12 and len(r) == 72
     for x in r:
         assert x["dimension"] in cm.DIMENSIONS, x
         assert re.match(r"^(https?://|10\.\d{4,9}/)", x["source"]), x

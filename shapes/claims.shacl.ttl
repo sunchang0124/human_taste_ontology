@@ -98,9 +98,11 @@ shp:TastingEventShape a sh:NodeShape ; sh:targetClass tasteo:0000001 ;
                 sh:qualifiedValueShape [ sh:class tasteo:0000002 ] ] ;
   sh:property [ sh:path sulo:hasParticipant ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
                 sh:qualifiedValueShape [ sh:class tasteo:0000041 ] ] ;
-  sh:property [ sh:path [ sh:inversePath sulo:refersTo ] ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+  # Sample order and time since opening are recorded when the study recorded them:
+  # published datasets often give neither.
+  sh:property [ sh:path [ sh:inversePath sulo:refersTo ] ; sh:qualifiedMaxCount 1 ;
                 sh:qualifiedValueShape [ sh:class tasteo:0000046 ] ] ;
-  sh:property [ sh:path [ sh:inversePath sulo:refersTo ] ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+  sh:property [ sh:path [ sh:inversePath sulo:refersTo ] ; sh:qualifiedMaxCount 1 ;
                 sh:qualifiedValueShape [ sh:class tasteo:0000047 ] ] .
 
 shp:TasterRoleShape a sh:NodeShape ; sh:targetClass tasteo:0000002 ;
@@ -119,7 +121,8 @@ shp:TasteReportingEventShape a sh:NodeShape ; sh:targetClass tasteo:0000042 ;
   sh:property [ sh:path sulo:hasParticipant ; sh:or ( [ sh:class tasteo:0000005 ] [ sh:class tasteo:0000043 ] ) ] ;
   sh:property [ sh:path sulo:hasParticipant ; sh:qualifiedMinCount 1 ;
                 sh:qualifiedValueShape [ sh:class tasteo:0000005 ] ] ;
-  sh:property [ sh:path sulo:hasParticipant ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+  # At most one liking report: not every study asks for liking.
+  sh:property [ sh:path sulo:hasParticipant ; sh:qualifiedMaxCount 1 ;
                 sh:qualifiedValueShape [ sh:class tasteo:0000043 ] ] ;
   sh:sparql [
     sh:message "the tasting and its reporting event must be direct parts of the same session" ;
@@ -151,11 +154,14 @@ shp:TastingReportShape a sh:NodeShape ; sh:targetClass tasteo:0000005 ;
   sh:property [ sh:path [ sh:inversePath sulo:hasParticipant ] ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000042 ] ;
   sh:property [ sh:path sulo:refersTo ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
                 sh:qualifiedValueShape [ sh:class tasteo:0000040 ] ] ;
-  sh:property [ sh:path sulo:refersTo ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+  # No descriptor when the taster rated the overall intensity of the stimulus
+  # and the study did not ask for a named quality.
+  sh:property [ sh:path sulo:refersTo ; sh:qualifiedMaxCount 1 ;
                 sh:qualifiedValueShape shp:TasteDescriptorShape ;
-                sh:message "a taste percept assertion must refer to one declared taste descriptor" ] ;
+                sh:message "a taste percept assertion refers to at most one declared taste descriptor" ] ;
   sh:property [ sh:path sulo:refersTo ; sh:or ( [ sh:class tasteo:0000040 ] shp:TasteDescriptorShape
-                                               [ sh:in ( tasteo:0000213 ) ] ) ] ;
+                                               [ sh:in ( tasteo:0000213 ) ] ) ;
+                sh:message "a taste percept assertion may refer only to its experience, a declared taste descriptor and the finish phase" ] ;
   sh:property [ sh:path sulo:hasDirectPart ; sh:minCount 1 ; sh:maxCount 1 ;
                 sh:or ( [ sh:class tasteo:0000006 ] [ sh:class tasteo:0000048 ] ) ] ;
   sh:sparql [
@@ -236,3 +242,28 @@ shp:OpeningToTastingShape a sh:NodeShape ; sh:targetClass tasteo:0000047 ;
 
 shp:AftertastePresenceShape a sh:NodeShape ; sh:targetClass tasteo:0000048 ;
   sh:property [ sh:path sulo:hasValue ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] .
+
+shp:StimulusConcentrationShape a sh:NodeShape ; sh:targetClass tasteo:0000067 ;
+  sh:property [ sh:path sulo:refersTo ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000003 ] ;
+  sh:property [ sh:path sulo:hasValue ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ; sh:minExclusive 0 ] ;
+  sh:property [ sh:path sulo:hasDirectPart ; sh:minCount 1 ; sh:maxCount 1 ; sh:class sulo:Unit ] .
+
+shp:DetectionThresholdShape a sh:NodeShape ; sh:targetClass tasteo:0000009 ;
+  sh:property [ sh:path sulo:refersTo ; sh:minCount 2 ; sh:maxCount 2 ] ;
+  sh:property [ sh:path sulo:refersTo ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+                sh:qualifiedValueShape [ sh:class sulo:SpatialObject ; sh:not [ sh:class tasteo:0000003 ] ] ;
+                sh:message "a threshold datum refers to the one person it was measured for" ] ;
+  sh:property [ sh:path sulo:refersTo ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+                sh:qualifiedValueShape [ sh:class tasteo:0000003 ] ;
+                sh:message "a threshold datum refers to the one stimulus it was measured with" ] ;
+  sh:property [ sh:path sulo:hasValue ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ; sh:minExclusive 0 ] ;
+  sh:property [ sh:path sulo:hasDirectPart ; sh:minCount 1 ; sh:maxCount 1 ; sh:class sulo:Unit ] ;
+  sh:property [ sh:path tasteo:0000066 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] .
+
+shp:Position49GenotypeShape a sh:NodeShape ; sh:targetClass tasteo:0000068 ;
+  sh:property [ sh:path [ sh:inversePath tasteo:0000058 ] ; sh:minCount 1 ; sh:maxCount 1 ; sh:class sulo:SpatialObject ;
+                sh:message "a genotype assertion belongs to exactly one person" ] ;
+  sh:property [ sh:path sulo:refersTo ; sh:minCount 1 ; sh:maxCount 1 ;
+                sh:hasValue <https://identifiers.org/hgnc/9584> ] ;
+  sh:property [ sh:path sulo:hasValue ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ( "A:A" "A:P" "P:P" ) ;
+                sh:message "the genotype at TAS2R38 position 49 is A:A, A:P or P:P" ] .

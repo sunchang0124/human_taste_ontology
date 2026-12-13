@@ -94,7 +94,7 @@ bash scripts/setup.sh   # downloads the pinned ROBOT 1.9.10 jar
 make build               # templates -> reasoned tasteo.owl, tasteo.obo, tasteo.json
 make test                 # report (QC) + validate (competency questions) + pytest
 make release-check        # test + OWL 2 DL profile and HermiT on ontology and tasting example
-make validate             # build the instance data, run the twenty-four competency questions and the SHACL shapes
+make validate             # build the instance data, run the twenty-six competency questions and the SHACL shapes
 make kg                   # rebuild the knowledge graphs (kg/tastant-*.ttl, kg/perception.ttl) offline from committed files
 make publish              # build, then write ontologies/tasteo/tasteo.ttl: committing it on main makes a release
 ```
@@ -382,6 +382,33 @@ rows from papers it cannot fetch wait for a person's stamp and are listed in
 graphs: for the compounds a database records as activating TAS2R38, the
 results published for groups defined by a TAS2R38 diplotype.
 
+**Tasting records of individual people**, `kg/tasting-*.ttl`, are conversions
+of two open datasets, made to exercise the tasting-event model on data the
+project did not collect:
+
+- `kg/tasting-yeomans2022.ttl` (CC BY 4.0): 236 adults each rated the
+  intensity of three sodium chloride and three PROP solutions on the gLMS;
+  1,416 tasting events, with the PROP taster status the authors assigned.
+  Source: Yeomans, Vi, Mohammed and Armitage, University of Sussex,
+  [doi:10.25377/sussex.14822634.v1](https://doi.org/10.25377/sussex.14822634.v1);
+  paper [doi:10.1016/j.physbeh.2022.113702](https://doi.org/10.1016/j.physbeh.2022.113702).
+- `kg/tasting-mennella2014.ttl` (CC0 1.0): for 118 mothers and 153 children,
+  the lowest of three PROP concentrations reported as bitter and the genotype
+  at TAS2R38 position 49 (rs713598). Source: Mennella, Reed, Roberts, Mathew
+  and Mansfield, Monell Chemical Senses Center,
+  [doi:10.5061/dryad.1jb04](https://doi.org/10.5061/dryad.1jb04);
+  paper [doi:10.1371/journal.pone.0103107](https://doi.org/10.1371/journal.pone.0103107).
+
+Only what the tasting model needs is converted: age, sex, BMI, questionnaire
+scores, schooling and sibling grouping are left out, and the participant
+numbers in the Monell graph are assigned by the converter. The source files
+are not in this repository. `data/raw/tasting/SOURCES.tsv` records where each
+was retrieved and its SHA-256; put the files in `tmp/tasting/` and run
+`make tasting`, which refuses a file whose hash differs. `queries/cq25.rq`
+returns mean PROP intensity by recorded taster status, and `queries/cq26.rq`
+counts people by genotype and threshold for a compound that a database
+records as activating the receptor.
+
 ## Changes since v1
 
 - Obsoleted, never deleted: `TASTEO:0000230`–`TASTEO:0000232` (the effect
@@ -503,7 +530,9 @@ TasteO is published by [OntoStart](https://github.com/micheldumontier/ontostart)
 - The knowledge-graph files carry their sources' licences:
   `kg/tastant-chemtastes.ttl` is **CC BY 4.0** (ChemTastesDB) and
   `kg/tastant-receptors.ttl` is **CC BY-SA 4.0** (Guide to PHARMACOLOGY,
-  ChEMBL); see `kg/README.md` for attribution.
+  ChEMBL); `kg/tasting-yeomans2022.ttl` is **CC BY 4.0** and
+  `kg/tasting-mennella2014.ttl` is **CC0 1.0**, as their source datasets are;
+  see `kg/README.md` for attribution.
 - See `LICENSE` for the full text of both.
 - **TasteO term IRIs resolve only once the w3id redirect is merged.** Terms are
   `https://w3id.org/tasteo/TASTEO_*` (OBO-style local names, w3id.org base). They moved

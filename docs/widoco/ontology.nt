@@ -1871,21 +1871,21 @@ _:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # https://w3id.org/tasteo/TASTEO_0000012
 <https://w3id.org/tasteo/TASTEO_0000012> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/tasteo/TASTEO_0000012> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/tasteo/TASTEO_0000011> .
-<https://w3id.org/tasteo/TASTEO_0000012> <http://purl.obolibrary.org/obo/IAO_0000115> "A taster status in which the person reports no bitterness from a propylthiouracil test strip." .
+<https://w3id.org/tasteo/TASTEO_0000012> <http://purl.obolibrary.org/obo/IAO_0000115> "A taster status in which the person reports no or weak bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study." .
 <https://w3id.org/tasteo/TASTEO_0000012> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000012> <http://www.w3.org/2000/01/rdf-schema#label> "PROP non-taster" .
 # 
 # https://w3id.org/tasteo/TASTEO_0000013
 <https://w3id.org/tasteo/TASTEO_0000013> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/tasteo/TASTEO_0000013> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/tasteo/TASTEO_0000011> .
-<https://w3id.org/tasteo/TASTEO_0000013> <http://purl.obolibrary.org/obo/IAO_0000115> "A taster status in which the person reports moderate bitterness from a propylthiouracil test strip." .
+<https://w3id.org/tasteo/TASTEO_0000013> <http://purl.obolibrary.org/obo/IAO_0000115> "A taster status in which the person reports moderate bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study." .
 <https://w3id.org/tasteo/TASTEO_0000013> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000013> <http://www.w3.org/2000/01/rdf-schema#label> "PROP medium taster" .
 # 
 # https://w3id.org/tasteo/TASTEO_0000014
 <https://w3id.org/tasteo/TASTEO_0000014> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/tasteo/TASTEO_0000014> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/tasteo/TASTEO_0000011> .
-<https://w3id.org/tasteo/TASTEO_0000014> <http://purl.obolibrary.org/obo/IAO_0000115> "A taster status in which the person reports intense bitterness from a propylthiouracil test strip." .
+<https://w3id.org/tasteo/TASTEO_0000014> <http://purl.obolibrary.org/obo/IAO_0000115> "A taster status in which the person reports intense bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study." .
 <https://w3id.org/tasteo/TASTEO_0000014> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000014> <http://www.w3.org/2000/01/rdf-schema#label> "PROP super-taster" .
 # 
@@ -2074,6 +2074,27 @@ _:genid44 <http://www.w3.org/2000/01/rdf-schema#comment> "The TAS2R38 diplotype 
 <https://w3id.org/tasteo/TASTEO_0000049> <http://purl.obolibrary.org/obo/IAO_0000115> "A taste confounder recording that the taster reported a recent loss of smell." .
 <https://w3id.org/tasteo/TASTEO_0000049> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
 <https://w3id.org/tasteo/TASTEO_0000049> <http://www.w3.org/2000/01/rdf-schema#label> "recent smell loss confounder" .
+# 
+# https://w3id.org/tasteo/TASTEO_0000067
+<https://w3id.org/tasteo/TASTEO_0000067> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/tasteo/TASTEO_0000067> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/sulo/InformationObject> .
+<https://w3id.org/tasteo/TASTEO_0000067> <http://purl.obolibrary.org/obo/IAO_0000115> "A datum giving the concentration of a tastant in a taste stimulus, as a value with a unit." .
+<https://w3id.org/tasteo/TASTEO_0000067> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
+<https://w3id.org/tasteo/TASTEO_0000067> <http://www.w3.org/2000/01/rdf-schema#label> "stimulus concentration datum" .
+# 
+# https://w3id.org/tasteo/TASTEO_0000068
+<https://w3id.org/tasteo/TASTEO_0000068> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/tasteo/TASTEO_0000068> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/tasteo/TASTEO_0000016> .
+<https://w3id.org/tasteo/TASTEO_0000068> <http://purl.obolibrary.org/obo/IAO_0000115> "A taste genotype assertion recording the two amino acid states, alanine or proline, that a person carries at TAS2R38 position 49 (dbSNP rs713598), when the other two haplotype-defining sites were not typed." .
+<https://w3id.org/tasteo/TASTEO_0000068> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
+<https://w3id.org/tasteo/TASTEO_0000068> <http://www.w3.org/2000/01/rdf-schema#label> "TAS2R38 position 49 genotype assertion" .
+# 
+# https://w3id.org/tasteo/TASTEO_0000069
+<https://w3id.org/tasteo/TASTEO_0000069> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/tasteo/TASTEO_0000069> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/tasteo/TASTEO_0000009> .
+<https://w3id.org/tasteo/TASTEO_0000069> <http://purl.obolibrary.org/obo/IAO_0000115> "A detection threshold datum recording that the taster did not detect the tastant at the highest concentration presented. Its value is that highest concentration, and the threshold lies above it." .
+<https://w3id.org/tasteo/TASTEO_0000069> <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" .
+<https://w3id.org/tasteo/TASTEO_0000069> <http://www.w3.org/2000/01/rdf-schema#label> "detection threshold above tested range datum" .
 # 
 # https://w3id.org/tasteo/TASTEO_0000100
 <https://w3id.org/tasteo/TASTEO_0000100> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .

@@ -833,21 +833,21 @@ property_value: IAO:0000119 "TASTEO:0000000" xsd:string
 [Term]
 id: TASTEO:0000012
 name: PROP non-taster
-def: "A taster status in which the person reports no bitterness from a propylthiouracil test strip." []
+def: "A taster status in which the person reports no or weak bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study." []
 is_a: TASTEO:0000011 ! taster status
 property_value: IAO:0000119 "TASTEO:0000000" xsd:string
 
 [Term]
 id: TASTEO:0000013
 name: PROP medium taster
-def: "A taster status in which the person reports moderate bitterness from a propylthiouracil test strip." []
+def: "A taster status in which the person reports moderate bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study." []
 is_a: TASTEO:0000011 ! taster status
 property_value: IAO:0000119 "TASTEO:0000000" xsd:string
 
 [Term]
 id: TASTEO:0000014
 name: PROP super-taster
-def: "A taster status in which the person reports intense bitterness from a propylthiouracil test strip." []
+def: "A taster status in which the person reports intense bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study." []
 is_a: TASTEO:0000011 ! taster status
 property_value: IAO:0000119 "TASTEO:0000000" xsd:string
 
@@ -1026,6 +1026,27 @@ id: TASTEO:0000049
 name: recent smell loss confounder
 def: "A taste confounder recording that the taster reported a recent loss of smell." []
 is_a: TASTEO:0000021 ! taste confounder
+property_value: IAO:0000119 "TASTEO:0000000" xsd:string
+
+[Term]
+id: TASTEO:0000067
+name: stimulus concentration datum
+def: "A datum giving the concentration of a tastant in a taste stimulus, as a value with a unit." []
+is_a: https://w3id.org/sulo/InformationObject ! information object
+property_value: IAO:0000119 "TASTEO:0000000" xsd:string
+
+[Term]
+id: TASTEO:0000068
+name: TAS2R38 position 49 genotype assertion
+def: "A taste genotype assertion recording the two amino acid states, alanine or proline, that a person carries at TAS2R38 position 49 (dbSNP rs713598), when the other two haplotype-defining sites were not typed." []
+is_a: TASTEO:0000016 ! taste genotype assertion
+property_value: IAO:0000119 "TASTEO:0000000" xsd:string
+
+[Term]
+id: TASTEO:0000069
+name: detection threshold above tested range datum
+def: "A detection threshold datum recording that the taster did not detect the tastant at the highest concentration presented. Its value is that highest concentration, and the threshold lies above it." []
+is_a: TASTEO:0000009 ! detection threshold datum
 property_value: IAO:0000119 "TASTEO:0000000" xsd:string
 
 [Term]

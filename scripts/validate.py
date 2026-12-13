@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Run the competency questions against the ontology, the instance data and the
-kg/tastant-*.ttl and kg/perception.ttl knowledge-graph files.
+kg/tastant-*.ttl, kg/perception.ttl and kg/tasting-*.ttl knowledge-graph files.
 
 A competency question that returns nothing means the ontology cannot answer a
 question it was built to answer, so this exits non-zero. The two qc_*.rq
@@ -15,6 +15,8 @@ ONTOLOGY = ROOT / "tasteo.owl"
 DATA = ROOT / "data" / "rdf" / "example.ttl"
 MAPPINGS = ROOT / "mappings" / "mappings.ttl"
 
+
+TASTING_QUERIES = {"cq25.rq", "cq26.rq"}
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
@@ -62,8 +64,22 @@ def main() -> int:
     else:
         print(f"note: {MAPPINGS} absent; run scripts/mappings2rdf.py first")
 
+    # cq25 and cq26 are asked of the individual tasting records in kg/tasting-*.ttl.
+    # Those files are loaded after the other questions have run: none of the other
+    # questions can match them (they have no food class, named quality or opening
+    # time), and rdflib is slow on the earlier tasting questions with 1,416 more events.
+    tasting_files = sorted(args.kg.glob("tasting-*.ttl")) if args.kg.exists() else []
+    paths = sorted((ROOT / "queries").glob("*.rq"))
+    paths = [p for p in paths if p.name not in TASTING_QUERIES] + [p for p in paths if p.name in TASTING_QUERIES]
+    loaded_tasting = False
     failures = 0
-    for path in sorted((ROOT / "queries").glob("*.rq")):
+    for path in paths:
+        if path.name in TASTING_QUERIES and not loaded_tasting:
+            for f in tasting_files:
+                g.parse(f, format="turtle")
+            loaded_tasting = True
+            if not tasting_files:
+                print(f"note: no tasting-*.ttl in {args.kg}; cq25 and cq26 will be empty")
         rows = list(g.query(path.read_text()))
         must_be_empty = path.name.startswith("qc_")
         ok = (len(rows) == 0) if must_be_empty else (len(rows) > 0)
