@@ -493,6 +493,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://w3id.org/tasteo/TASTEO_0000062
 :TASTEO_0000062 rdf:type owl:ObjectProperty ;
                 rdfs:domain :TASTEO_0000100 ;
+                rdfs:range <http://purl.obolibrary.org/obo/SO_0000704> ;
                 <http://purl.obolibrary.org/obo/IAO_0000115> "Relates a perceptual taste quality to a gene (or a grouping class of genes) whose product is a receptor or channel whose activation is established to contribute to perceiving it. The organism in which the cited evidence was obtained is not asserted per axiom in this release; see the comment on each axiom and on TASTEO:0000500." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "detected by receptor" .
@@ -790,6 +791,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://w3id.org/tasteo/TASTEO_0000071
 :TASTEO_0000071 rdf:type owl:DatatypeProperty ;
                 rdfs:domain :TASTEO_0000008 ;
+                rdfs:range xsd:decimal ;
                 <http://purl.obolibrary.org/obo/IAO_0000115> "The lowest value the scale admits." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "scale minimum" .
@@ -798,6 +800,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://w3id.org/tasteo/TASTEO_0000072
 :TASTEO_0000072 rdf:type owl:DatatypeProperty ;
                 rdfs:domain :TASTEO_0000008 ;
+                rdfs:range xsd:decimal ;
                 <http://purl.obolibrary.org/obo/IAO_0000115> "The highest value the scale admits." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "scale maximum" .
@@ -814,6 +817,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://w3id.org/tasteo/TASTEO_0000074
 :TASTEO_0000074 rdf:type owl:DatatypeProperty ;
                 rdfs:domain :TASTEO_0000001 ;
+                rdfs:range xsd:boolean ;
                 <http://purl.obolibrary.org/obo/IAO_0000115> "True when the taster could not identify the sample at the time of tasting." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "is blinded" .
@@ -838,6 +842,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://w3id.org/tasteo/TASTEO_0000093
 :TASTEO_0000093 rdf:type owl:DatatypeProperty ;
                 rdfs:domain :TASTEO_0000440 ;
+                rdfs:range xsd:string ;
                 <http://purl.obolibrary.org/obo/IAO_0000115> "The free-text statement of where a taste profile entry's claim comes from." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "source statement" .
@@ -846,6 +851,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://w3id.org/tasteo/TASTEO_0000606
 :TASTEO_0000606 rdf:type owl:DatatypeProperty ;
                 rdfs:domain :TASTEO_0000440 ;
+                rdfs:range xsd:decimal ;
                 <http://purl.obolibrary.org/obo/IAO_0000115> "The numeric concentration of the chemical entity at which a taste claim was observed." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "concentration value" .
@@ -853,6 +859,7 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  https://w3id.org/tasteo/TASTEO_0000608
 :TASTEO_0000608 rdf:type owl:DatatypeProperty ;
+                rdfs:range xsd:string ;
                 <http://purl.obolibrary.org/obo/IAO_0000115> "The canonical SMILES string of a chemical entity as given by the source database." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "canonical SMILES" .
@@ -861,6 +868,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://w3id.org/tasteo/TASTEO_0000610
 :TASTEO_0000610 rdf:type owl:DatatypeProperty ;
                 rdfs:domain :TASTEO_0000433 ;
+                rdfs:range xsd:string ;
                 <http://purl.obolibrary.org/obo/IAO_0000115> "The action word for the ligand at the receptor, for example agonist, antagonist, activator, channel blocker, allosteric modulator. It is the word the source database assigns, or, where the source gives only a measurement, a word inferred from the measure type and marked with it, for example 'agonist (EC50)'." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "ligand action" .
@@ -869,6 +877,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://w3id.org/tasteo/TASTEO_0000611
 :TASTEO_0000611 rdf:type owl:DatatypeProperty ;
                 rdfs:domain :TASTEO_0000433 ;
+                rdfs:range xsd:decimal ;
                 <http://purl.obolibrary.org/obo/IAO_0000115> "A negative log molar potency or affinity reported by the source, for example a pEC50 of 5.68." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "potency value" .
@@ -877,6 +886,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://w3id.org/tasteo/TASTEO_0000612
 :TASTEO_0000612 rdf:type owl:DatatypeProperty ;
                 rdfs:domain :TASTEO_0000433 ;
+                rdfs:range xsd:string ;
                 <http://purl.obolibrary.org/obo/IAO_0000115> "The measure the potency value expresses, for example pEC50, pIC50, pKi; suffixed (bound) when the source reports an inequality." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "potency type" .
@@ -2078,7 +2088,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://w3id.org/tasteo/TASTEO_0000012
 :TASTEO_0000012 rdf:type owl:Class ;
                 rdfs:subClassOf :TASTEO_0000011 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "A taster status in which the person reports no bitterness from a propylthiouracil test strip." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "A taster status in which the person reports no or weak bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "PROP non-taster" .
 
@@ -2086,7 +2096,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://w3id.org/tasteo/TASTEO_0000013
 :TASTEO_0000013 rdf:type owl:Class ;
                 rdfs:subClassOf :TASTEO_0000011 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "A taster status in which the person reports moderate bitterness from a propylthiouracil test strip." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "A taster status in which the person reports moderate bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "PROP medium taster" .
 
@@ -2094,7 +2104,7 @@ xsd:date rdf:type rdfs:Datatype .
 ###  https://w3id.org/tasteo/TASTEO_0000014
 :TASTEO_0000014 rdf:type owl:Class ;
                 rdfs:subClassOf :TASTEO_0000011 ;
-                <http://purl.obolibrary.org/obo/IAO_0000115> "A taster status in which the person reports intense bitterness from a propylthiouracil test strip." ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "A taster status in which the person reports intense bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "PROP super-taster" .
 
@@ -2310,6 +2320,30 @@ _:genid43 rdf:type owl:Restriction ;
                 <http://purl.obolibrary.org/obo/IAO_0000115> "A taste confounder recording that the taster reported a recent loss of smell." ;
                 <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
                 rdfs:label "recent smell loss confounder" .
+
+
+###  https://w3id.org/tasteo/TASTEO_0000067
+:TASTEO_0000067 rdf:type owl:Class ;
+                rdfs:subClassOf <https://w3id.org/sulo/InformationObject> ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "A datum giving the concentration of a tastant in a taste stimulus, as a value with a unit." ;
+                <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
+                rdfs:label "stimulus concentration datum" .
+
+
+###  https://w3id.org/tasteo/TASTEO_0000068
+:TASTEO_0000068 rdf:type owl:Class ;
+                rdfs:subClassOf :TASTEO_0000016 ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "A taste genotype assertion recording the two amino acid states, alanine or proline, that a person carries at TAS2R38 position 49 (dbSNP rs713598), when the other two haplotype-defining sites were not typed." ;
+                <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
+                rdfs:label "TAS2R38 position 49 genotype assertion" .
+
+
+###  https://w3id.org/tasteo/TASTEO_0000069
+:TASTEO_0000069 rdf:type owl:Class ;
+                rdfs:subClassOf :TASTEO_0000009 ;
+                <http://purl.obolibrary.org/obo/IAO_0000115> "A detection threshold datum recording that the taster did not detect the tastant at the highest concentration presented. Its value is that highest concentration, and the threshold lies above it." ;
+                <http://purl.obolibrary.org/obo/IAO_0000119> "TASTEO:0000000" ;
+                rdfs:label "detection threshold above tested range datum" .
 
 
 ###  https://w3id.org/tasteo/TASTEO_0000100

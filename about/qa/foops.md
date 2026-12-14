@@ -9,6 +9,7 @@ Ontology version: `https://w3id.org/tasteo/2.1.0`
 | first | 2026-11-25 | uploaded file, creator removed | 37% | 9/31 |
 | after metadata | 2026-11-25 | uploaded file, creator removed | 80% | 222/393 |
 | file | 2026-12-07 | uploaded file, creator removed | 79% | 231/413 |
+| file | 2026-12-08 | uploaded file, creator removed | 79% | 231/413 |
 
 ## first (2026-11-25, uploaded file, creator removed)
 
@@ -55,6 +56,28 @@ After adding licence, version info, dates and preferred namespace to the ontolog
 | VER1 | F1 | 2/2 | ok | Version IRI defined, IRI is different from ontology URI. Version info found (2.0.0). |
 
 ## file (2026-12-07, uploaded file, creator removed)
+
+
+
+| Test | Principle | Passed | Result | What FOOPS! says |
+|---|---|---|---|---|
+| PURL1 | F1 | 1/1 | ok | Ontology URI follows a follows a persistent URI scheme (URI: https://w3id.org/tasteo/ ) |
+| RDF1 | I1 | 1/1 | ok | Ontology available in RDF |
+| OM1 | F2 | 5/6 | error | The following metadata was not found: author |
+| OM2 | R1 | 3/4 | error | The following metadata was not found: citation. Warning: The following OPTIONAL recommended metadata could not be found: contributor. Please consider adding them if appropriate. |
+| OM3 | R1 | 1/6 | error | The following metadata was not found: doi, publisher, logo, status, source. Warning: The following OPTIONAL detailed metadata could not be found: previous version, backwards compatibility. Please consider adding them if appropriate. |
+| OM4.1 | R1.1 | 1/1 | ok | A license was found https://creativecommons.org/licenses/by/4.0/ |
+| OM4.2 | R1.1 | 1/1 | ok | License could be resolved |
+| OM5.1 | R1.2 | 1/2 | error | The following provenance information was not found: author. Warning: The following OPTIONAL provenance metadata could not be found: contributor, previous version. Please consider adding them if appropriate. |
+| OM5.2 | R1.2 | 1/2 | error | The following provenance information was not found: publisher |
+| FIND1 | F3 | 1/1 | ok | Prefix declaration found in the ontology: tasteo |
+| VOC1 | I2 | 1/1 | ok | Ontology reuses existing vocabularies for declaring metadata. |
+| VOC2 | I2 | 1/1 | ok | The ontology reuses/extends existing vocabularies. |
+| VOC3 | R1 | 192/192 | ok | Labels found for all ontology terms (192 terms found) |
+| VOC4 | R1 | 19/192 | error | Descriptions found for 19 out of 192 terms. |
+| VER1 | F1 | 2/2 | ok | Version IRI defined, IRI is different from ontology URI. Version info found (2.1.0). |
+
+## file (2026-12-08, uploaded file, creator removed)
 
 
 

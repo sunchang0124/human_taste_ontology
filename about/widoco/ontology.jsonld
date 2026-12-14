@@ -3502,7 +3502,7 @@
   "@id" : "https://w3id.org/tasteo/TASTEO_0000012",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "A taster status in which the person reports no bitterness from a propylthiouracil test strip."
+    "@value" : "A taster status in which the person reports no or weak bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -3517,7 +3517,7 @@
   "@id" : "https://w3id.org/tasteo/TASTEO_0000013",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "A taster status in which the person reports moderate bitterness from a propylthiouracil test strip."
+    "@value" : "A taster status in which the person reports moderate bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -3532,7 +3532,7 @@
   "@id" : "https://w3id.org/tasteo/TASTEO_0000014",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
-    "@value" : "A taster status in which the person reports intense bitterness from a propylthiouracil test strip."
+    "@value" : "A taster status in which the person reports intense bitterness in a propylthiouracil test, whether a test strip or rated solutions, by the classification rule of the study."
   } ],
   "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
     "@value" : "TASTEO:0000000"
@@ -4273,6 +4273,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "detected by receptor"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/SO_0000704"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000063",
@@ -4342,6 +4345,51 @@
     "@id" : "https://w3id.org/tasteo/TASTEO_0000100"
   } ]
 }, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000067",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "A datum giving the concentration of a tastant in a taste stimulus, as a value with a unit."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "stimulus concentration datum"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/sulo/InformationObject"
+  } ]
+}, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000068",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "A taste genotype assertion recording the two amino acid states, alanine or proline, that a person carries at TAS2R38 position 49 (dbSNP rs713598), when the other two haplotype-defining sites were not typed."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "TAS2R38 position 49 genotype assertion"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000016"
+  } ]
+}, {
+  "@id" : "https://w3id.org/tasteo/TASTEO_0000069",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
+    "@value" : "A detection threshold datum recording that the taster did not detect the tastant at the highest concentration presented. Its value is that highest concentration, and the threshold lies above it."
+  } ],
+  "http://purl.obolibrary.org/obo/IAO_0000119" : [ {
+    "@value" : "TASTEO:0000000"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@value" : "detection threshold above tested range datum"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://w3id.org/tasteo/TASTEO_0000009"
+  } ]
+}, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000070",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://purl.obolibrary.org/obo/IAO_0000115" : [ {
@@ -4371,6 +4419,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "scale minimum"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000072",
@@ -4386,6 +4437,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "scale maximum"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000073",
@@ -4417,6 +4471,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "is blinded"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000075",
@@ -4693,6 +4750,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "source statement"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000094",
@@ -6941,6 +7001,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "concentration value"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000607",
@@ -6971,6 +7034,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "canonical SMILES"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000609",
@@ -7004,6 +7070,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "ligand action"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000611",
@@ -7019,6 +7088,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "potency value"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#decimal"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000612",
@@ -7034,6 +7106,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "potency type"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
   } ]
 }, {
   "@id" : "https://w3id.org/tasteo/TASTEO_0000613",
