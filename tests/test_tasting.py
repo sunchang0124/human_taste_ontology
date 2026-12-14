@@ -100,3 +100,58 @@ def test_converter_rejects_out_of_range_rating_unknown_status_and_repeated_id(tm
         pt.yeomans(p)
     _write(p, [_yeomans_row("1"), _yeomans_row("2", status="ST")])
     assert len(set(pt.yeomans(p).subjects(RDF.type, T["0000001"]))) == 12
+
+
+# --- cq25 and the shapes with repeated PROP status records for one taster and session
+
+STATUS = T["0000045"]
+XSD_URI = rdflib.URIRef("http://www.w3.org/2001/XMLSchema#anyURI")
+
+
+def _small_tasting_graph(tmp_path, statuses=("NT", "MT", "ST")):
+    p = tmp_path / "x.csv"
+    _write(p, [_yeomans_row(str(i + 1), status=s, rating=str(10 * (i + 1))) for i, s in enumerate(statuses)])
+    return pt.yeomans(p)
+
+
+def _cq25(data):
+    g = rdflib.Graph(); g.parse(ROOT / "tasteo.owl", format="xml"); g.parse(ROOT / "kg" / "tastant-receptors.ttl", format="turtle")
+    g += data
+    return sorted((float(r[1]), str(r[2]), float(r[3]), int(r[4])) for r in g.query((ROOT / "queries" / "cq25.rq").read_text()))
+
+
+def _copy_status(data, person_no, code=None):
+    datum = pt.EX[f"data/yeomans2022/{person_no}/prop-status"]
+    copy = rdflib.URIRef(str(datum) + "-second")
+    for predicate, obj in list(data.predicate_objects(datum)):
+        if predicate == SULO.hasValue and code:
+            obj = rdflib.Literal(str(T[code]), datatype=XSD_URI)
+        data.add((copy, predicate, obj))
+    return datum, copy
+
+
+def _shacl(tmp_path, data):
+    import subprocess
+    f = tmp_path / "g.ttl"; data.serialize(f, format="turtle")
+    return subprocess.run([sys.executable, "scripts/shacl_check.py", str(f)], cwd=ROOT, capture_output=True, text=True)
+
+
+def test_cq25_counts_an_identical_second_status_record_once(tmp_path):
+    data = _small_tasting_graph(tmp_path)
+    before = _cq25(data)
+    assert len(before) == 9 and all(n == 1 for *_, n in before)
+    _copy_status(data, "2")
+    assert _cq25(data) == before
+    assert _shacl(tmp_path, data).returncode == 0
+
+
+def test_conflicting_status_records_are_flagged_kept_and_left_out_of_the_means(tmp_path):
+    data = _small_tasting_graph(tmp_path)
+    before = _cq25(data)
+    datum, copy = _copy_status(data, "2", code="0000014")        # medium taster also recorded as super-taster
+    after = _cq25(data)
+    assert after == [r for r in before if r[1] != "PROP medium taster"]     # that taster is in no group
+    result = _shacl(tmp_path, data)
+    assert result.returncode == 1 and "conflicting PROP status records" in result.stdout
+    assert str(datum) in result.stdout and str(copy) in result.stdout      # both records are named
+    assert (datum, RDF.type, STATUS) in data and (copy, RDF.type, STATUS) in data   # and both are retained

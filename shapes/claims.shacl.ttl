@@ -229,7 +229,23 @@ shp:ReportedPROPStatusShape a sh:NodeShape ; sh:targetClass tasteo:0000045 ;
   sh:property [ sh:path sulo:refersTo ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
                 sh:qualifiedValueShape [ sh:class tasteo:0000017 ] ] ;
   sh:property [ sh:path sulo:refersTo ; sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
-                sh:qualifiedValueShape [ sh:class sulo:SpatialObject ] ] .
+                sh:qualifiedValueShape [ sh:class sulo:SpatialObject ] ] ;
+  # Two identical records conform. Records that disagree are both reported and
+  # both kept, so that a person can resolve them against the source.
+  sh:sparql [
+    sh:message "conflicting PROP status records for the same taster and session" ;
+    sh:select """
+      PREFIX tasteo: <https://w3id.org/tasteo/TASTEO_>
+      PREFIX sulo: <https://w3id.org/sulo/>
+      SELECT DISTINCT $this WHERE {
+        $this sulo:refersTo ?session ; sulo:refersTo ?person ; sulo:hasValue ?code .
+        ?session a tasteo:0000017 .
+        FILTER(!sameTerm(?session, ?person))
+        FILTER EXISTS { ?other sulo:refersTo ?session ; sulo:refersTo ?person ; sulo:hasValue ?otherCode ; a tasteo:0000045 .
+                        FILTER(?otherCode != ?code) }
+      }
+    """
+  ] .
 
 shp:SampleOrderShape a sh:NodeShape ; sh:targetClass tasteo:0000046 ;
   sh:property [ sh:path sulo:refersTo ; sh:minCount 1 ; sh:maxCount 1 ; sh:class tasteo:0000001 ] ;

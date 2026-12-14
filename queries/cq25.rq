@@ -11,25 +11,33 @@ PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 # dataset, the receptor claim from a pharmacology database.
 SELECT ?stimulusLabel ?concentration ?statusLabel (AVG(?value) AS ?meanIntensity) (COUNT(?value) AS ?n)
 WHERE {
-  # Written from the few stimuli outwards. The type checks on the many event
-  # nodes are filters: rdflib otherwise starts from them and builds a cross product.
-  ?stimulus tasteo:0000060 ?compound ; rdfs:label ?stimulusLabel .
-  ?c sulo:refersTo ?stimulus ; rdf:type tasteo:0000067 ; sulo:hasValue ?concentration .
-  ?stimulusRole sulo:isFeatureOf ?stimulus .
-  ?event sulo:hasParticipant ?stimulusRole ; sulo:precedes ?reporting .
-  ?reporting sulo:hasParticipant ?assertion .
-  ?assertion sulo:hasDirectPart ?rating .
-  ?rating sulo:hasValue ?score .
-  ?session sulo:hasDirectPart ?event .
-  ?statusDatum sulo:refersTo ?session ; sulo:hasValue ?statusCode ; sulo:refersTo ?person .
-  ?tasterRole sulo:isFeatureOf ?person .
-  ?event sulo:hasParticipant ?tasterRole .
-  FILTER EXISTS { ?activation tasteo:0000601 ?compound ; rdf:type tasteo:0000434 ;
-                              tasteo:0000609 <https://identifiers.org/hgnc/9584> . }
-  FILTER EXISTS { ?rating rdf:type tasteo:0000006 .
-                  ?statusDatum rdf:type tasteo:0000045 . ?tasterRole rdf:type tasteo:0000002 . }
-  BIND(?score + 0.0 AS ?value)
-  BIND(IRI(STR(?statusCode)) AS ?status)
+  # DISTINCT: a status recorded twice for the same taster and session must not
+  # count that taster's ratings twice. A taster whose records for one session
+  # give different statuses is left out of the means; the SHACL shapes flag
+  # those records, and both stay in the graph.
+  { SELECT DISTINCT ?stimulusLabel ?concentration ?status ?rating ?value WHERE {
+      # Written from the few stimuli outwards. The type checks on the many event
+      # nodes are filters: rdflib otherwise starts from them and builds a cross product.
+      ?stimulus tasteo:0000060 ?compound ; rdfs:label ?stimulusLabel .
+      ?c sulo:refersTo ?stimulus ; rdf:type tasteo:0000067 ; sulo:hasValue ?concentration .
+      ?stimulusRole sulo:isFeatureOf ?stimulus .
+      ?event sulo:hasParticipant ?stimulusRole ; sulo:precedes ?reporting .
+      ?reporting sulo:hasParticipant ?assertion .
+      ?assertion sulo:hasDirectPart ?rating .
+      ?rating sulo:hasValue ?score .
+      ?session sulo:hasDirectPart ?event .
+      ?statusDatum sulo:refersTo ?session ; sulo:hasValue ?statusCode ; sulo:refersTo ?person .
+      ?tasterRole sulo:isFeatureOf ?person .
+      ?event sulo:hasParticipant ?tasterRole .
+      FILTER EXISTS { ?activation tasteo:0000601 ?compound ; rdf:type tasteo:0000434 ;
+                                  tasteo:0000609 <https://identifiers.org/hgnc/9584> . }
+      FILTER EXISTS { ?rating rdf:type tasteo:0000006 .
+                      ?statusDatum rdf:type tasteo:0000045 . ?tasterRole rdf:type tasteo:0000002 . }
+      FILTER NOT EXISTS { ?other sulo:refersTo ?session ; sulo:refersTo ?person ; rdf:type tasteo:0000045 ;
+                                 sulo:hasValue ?otherCode . FILTER(?otherCode != ?statusCode) }
+      BIND(?score + 0.0 AS ?value)
+      BIND(IRI(STR(?statusCode)) AS ?status)
+  } }
   ?status rdfs:label ?statusLabel .
 }
 GROUP BY ?stimulusLabel ?concentration ?statusLabel
