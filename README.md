@@ -507,8 +507,12 @@ TasteO is published by [OntoStart](https://github.com/micheldumontier/ontostart)
 
   | Version | OBO | OBO Graphs JSON |
   |---|---|---|
+  | 2.2.0 | [tasteo.obo](https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/bc694a0f9a2c4e6b9a70083388586b8ef55128e0/tasteo.obo) | [tasteo.json](https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/bc694a0f9a2c4e6b9a70083388586b8ef55128e0/tasteo.json) |
   | 2.1.0 | [tasteo.obo](https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/c030daa7b36cd3c16628df1979fa7676dd7b82a4/tasteo.obo) | [tasteo.json](https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/c030daa7b36cd3c16628df1979fa7676dd7b82a4/tasteo.json) |
   | 2.0.0 | [tasteo.obo](https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/2994ea5f85a8411c08766920cf9d41d4eb0376e1/tasteo.obo) | [tasteo.json](https://raw.githubusercontent.com/sunchang0124/human_taste_ontology/2994ea5f85a8411c08766920cf9d41d4eb0376e1/tasteo.json) |
+
+  Release 2.2.0 is archived at Zenodo: https://doi.org/10.5281/zenodo.25218119
+  (all versions: https://doi.org/10.5281/zenodo.25218118).
 
 - **Documentation.** `docs/` is copied to `about/` on GitHub Pages by
   `.github/workflows/docs-pages.yml`; a browser following a term IRI reaches its WIDOCO entry there.
