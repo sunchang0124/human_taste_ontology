@@ -13,7 +13,7 @@ pattern that finds it there. `check_numbers.py` verifies every row, writes `numb
 ## Before submitting — for Chang
 
 - [ ] Read the whole draft. It was written by Claude from the repository; the voice and the emphasis should be yours.
-- [ ] Replace `TODO-ZENODO-DOI` in `sections/abstract.tex` with the Zenodo DOI (see `docs/release/checklist.md`).
+- [x] Replace `TODO-ZENODO-DOI` in `sections/abstract.tex` with the Zenodo DOI (see `docs/release/checklist.md`).
 - [ ] The paper says the IRIs resolve and the release is archived. That is true only after steps 1–4 of the checklist.
 - [ ] Read the section "Use of Generative AI" and make sure it says what you want; the venue requires the disclosure.
 - [ ] Table 1 (related resources) rests on a reading done by a language-model agent on 2026-11-25. Skim

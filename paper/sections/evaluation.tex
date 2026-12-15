@@ -80,9 +80,9 @@ checks verify OWL 2 DL conformance, consistency and class satisfiability with He
 \paragraph{FAIR assessment and pitfall scan.} FOOPS!~\cite{foops} scores an ontology against tests grouped by the
 FAIR principles~\cite{fair}. The first run scored \num{foops-before}. After we added a licence in the form the tool
 reads, version information, dates and a preferred namespace, the score rose to \num{foops-after}; the file of
-release 2.1.0 scores 79\%. The remaining failures are a header without DOI, logo or status, and the tool's rule that
+release 2.2.0 scores 79\%. The remaining failures are a header without DOI, logo or status, and the tool's rule that
 a term is described only by \texttt{rdfs:comment} or \texttt{skos:definition}, whereas TasteO follows the OBO
-convention and uses \texttt{IAO:0000115}. The OOPS! scan~\cite{oops} of release 2.1.0 reports no critical pitfall.
+convention and uses \texttt{IAO:0000115}. The OOPS! scan~\cite{oops} of release 2.1.0, the latest the service answered for, reports no critical pitfall.
 Missing domain or range is reported for 27 properties, seven of them SULO relations: we declare a domain or range
 only where the type holds for every use of a property, and state the requirements on tasting records in SHACL.
 Recursive definition is reported for five SULO upper classes whose axioms refer to each other, and the minor
