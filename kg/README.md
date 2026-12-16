@@ -4,7 +4,9 @@ RDF files that instantiate the Human Taste Ontology's claim classes. Sections
 1 to 7 describe the **Tastant KG**: two files of published database content,
 built 2026-11-02. Section 8 describes the **Perception-evidence KG**: one file
 of group results read from published human studies, built 2026-11-25. All are
-produced by the scripts under `scripts/kg/` and rebuilt offline with `make kg`.
+produced by the scripts under `scripts/kg/` and rebuilt offline with `make kg`. The two
+tasting-record files (last section) are built by `make tasting` from two open
+datasets that are downloaded, not committed.
 
 ## 1. What is here
 
@@ -13,7 +15,7 @@ produced by the scripts under `scripts/kg/` and rebuilt offline with `make kg`.
 | `tastant-chemtastes.ttl` | ChemTastesDB v2.1 taste descriptors as `TASTEO:0000430 tastant taste claim` and `TASTEO:0000432 tastant taste absence claim`, one per compound and quality | 3,895 present, 770 absent |
 | `tastant-receptors.ttl` | Ligand–receptor rows of the IUPHAR/BPS Guide to PHARMACOLOGY and EC50/IC50 potency rows of ChEMBL as `TASTEO:0000434 receptor activation claim`, `TASTEO:0000435 receptor inhibition claim` or their parent `TASTEO:0000433 receptor ligand claim` | 286 activation, 616 inhibition, 29 direction unstated |
 | `perception.ttl` | Group results of published human taste studies (section 8) | see section 8 |
-| `void.ttl` | VoID description of the three files: triples, entities, licence, sources | |
+| `void.ttl` | VoID description of the graph files (five datasets): triples, entities, licence, sources | |
 
 The files are separate because their licences differ (CC BY 4.0 versus
 ODbL / CC BY-SA 4.0); nothing derived from one source is written into the
@@ -140,7 +142,7 @@ taster groups. Five of its fourteen rows:
   list as a screen to check by hand.
 
 ```bash
-.venv/bin/python scripts/validate.py       # all twenty-four competency questions over ontology + data + KG
+.venv/bin/python scripts/validate.py       # all twenty-six competency questions over ontology + data + KG
 .venv/bin/python scripts/shacl_check.py    # shapes/claims.shacl.ttl over every instance graph
 ```
 

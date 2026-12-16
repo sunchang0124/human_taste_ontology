@@ -20,6 +20,26 @@ You are free to:
 
 ---
 
+Licence by directory:
+
+  tasteo.owl, tasteo.obo, tasteo.json, src/, ontologies/   CC BY 4.0
+  mappings/, queries/, shapes/, docs/                       CC BY 4.0
+  kg/perception.ttl, kg/void.ttl                            CC BY 4.0
+  kg/tastant-chemtastes.ttl                                 CC BY 4.0 (derived from ChemTastesDB v2.1)
+  kg/tastant-receptors.ttl                                  CC BY-SA 4.0 (derived from the IUPHAR/BPS Guide to
+                                                            PHARMACOLOGY, whose database is ODbL 1.0 and contents
+                                                            CC BY-SA 4.0, and from ChEMBL, CC BY-SA 3.0)
+  kg/tasting-yeomans2022.ttl                                CC BY 4.0 (derived from Yeomans et al., University of Sussex)
+  kg/tasting-mennella2014.ttl                               CC0 1.0 (derived from Mennella et al., Dryad)
+  scripts/, tests/                                          MIT (below)
+
+Attribution for each derived file is in kg/README.md. Licence texts:
+https://creativecommons.org/licenses/by/4.0/legalcode
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+---
+
 All files under scripts/ and tests/ are software (not ontology content) and
 are licensed separately under the MIT License:
 

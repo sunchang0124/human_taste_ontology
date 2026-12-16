@@ -1,7 +1,7 @@
 # Sustainability plan
 
 How the Human Taste Ontology (TasteO) and its knowledge graphs are kept alive
-after the 2.0.0 release.
+from release 2.0.0 onwards.
 
 ## Maintainer
 
@@ -17,9 +17,10 @@ released file from the committed sources with `make test`.
   in the w3id.org repository change; the IRIs stay the same.
 - **Source and releases:** GitHub. Every change to the published ontology is
   released by OntoStart with its own version IRI and kept in
-  `ontologies/tasteo/versions/`; releases that are cited (at least each minor or
-  major version) also get a Git tag.
-- **Archive:** each tagged release is deposited in Zenodo and receives a DOI,
+  `ontologies/tasteo/versions/`; releases that are cited also get a Git tag, starting with
+  `v2.2.0`.
+- **Archive:** each tagged release is deposited in Zenodo and receives a DOI
+  (2.2.0: https://doi.org/10.5281/zenodo.25218119),
   so a release outlives the repository.
 
 ## Release cadence
@@ -55,5 +56,5 @@ released file from the committed sources with `make test`.
 - Every claim carries its source and an evidence type.
 - A number from a published study enters the perception graph only when it is
   found in the paper's full text by the checker or confirmed by a named person.
-- `make test` runs the ROBOT report, 24 competency questions, the SHACL shapes
+- `make test` runs the ROBOT report, 26 competency questions, the SHACL shapes
   and the test suite; a release is cut only when it is green.

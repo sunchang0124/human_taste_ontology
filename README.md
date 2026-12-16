@@ -1,8 +1,8 @@
 # TasteO — Human Taste Ontology
 
-No ontology of human taste perception existed before TasteO: this was verified on
-2026-09-17 against the OBO Foundry registry (267 ontologies) and the EBI
-Ontology Lookup Service, and TasteO fills that gap by making a single person's
+No ontology dedicated to human taste perception was found on 2026-09-17 in the
+OBO Foundry registry (267 ontologies) or the EBI Ontology Lookup Service
+(`docs/evaluation/comparison.md` compares the twelve nearest resources), and TasteO fills that gap by making a single person's
 single perception of a single tasted sample a first-class, addressable,
 FAIR thing.
 
@@ -25,7 +25,7 @@ a person perceives when they taste something. TasteO fills exactly the gaps
 above and reuses everything else it can find. See `docs/findings.md` for the
 full prior-art search.
 
-**Version 2 (October 2026)** adds a receptor and genotype layer, turns the
+**Version 2 (developed from October 2026, released as 2.0.0 in December 2026)** adds a receptor and genotype layer, turns the
 interaction rules into classes backed by cited observations, reifies every
 claim with its evidence, and limits class/individual punning to taste
 descriptors. The decisions
@@ -109,7 +109,7 @@ your PATH.
 
 TasteO never redefines a term it can import. The authoritative list of every
 external term reused, with the source and why it was pulled in, is
-`src/external_terms.tsv` — currently 105 terms: HGNC (39), CHEBI (13), GO (11), FOODON (8), PATO (6), OBA (6), UBERON (4), HP (4), OBI (3), IAO (3), ECO (3), UO (3), CL (1), SO (1).
+`src/external_terms.tsv` — currently 111 terms: HGNC (39), CHEBI (18), GO (11), FOODON (8), PATO (6), OBA (6), UBERON (4), HP (4), ECO (4), OBI (3), IAO (3), UO (3), CL (1), SO (1).
 OBO terms are imported as a small MIREOT-style module under `src/imports/`,
 built by `scripts/build_imports.py` from the OLS4 API; the 39 human receptor
 genes are imported from the HGNC REST API as `https://identifiers.org/hgnc/<id>`
@@ -370,7 +370,7 @@ run in `make validate`.
 The **Perception-evidence KG**, `kg/perception.ttl` (CC BY 4.0), holds what
 published human studies report for groups of tasters: taste thresholds,
 intensity ratings (alone and in mixtures) and counts of PROP taster statuses,
-from 24 papers. Each value is a `group result claim` with the evidence type
+from 17 papers (24 were curated; the values of the other seven await a check). Each value is a `group result claim` with the evidence type
 `TASTEO:0000241 literature`, recorded exactly as printed, with its statistic,
 unit, group, study and the table or passage it was read from. One rule
 decides what enters the graph: a row of a curation sheet
@@ -435,7 +435,7 @@ records as activating the receptor.
   per SULO entity where upstream has multiple comments.
 - **Imports built from the OLS4 API rather than `robot extract`.** The
   source ontologies (ChEBI, FoodOn, GO, ...) exceed a gigabyte on disk and
-  TasteO needs only 56 terms out of them; `scripts/build_imports.py` resolves
+  TasteO needs only 72 terms out of them; `scripts/build_imports.py` resolves
   each identifier live via OLS4 and writes a minimal module instead of
   running a MIREOT/SLME extraction over multi-gigabyte source files.
 - **No DOSDP tooling dependency.** The bitterness-subtype pattern
@@ -467,9 +467,8 @@ records as activating the receptor.
   OBO Graphs JSON records the descriptor type edge on the class node. Use OWL
   when both declarations are needed.
 - **Receptors are HGNC genes, imported by identifier.** OLS resolves the Protein
-  Ontology's "TAS2R38 (human)" entry to an HGNC gene IRI, and the databases TasteO will
-  be populated from (BitterDB, Guide to Pharmacology, ChemTastesDB) key on
-  gene symbols. TasteO asserts membership of its grouping classes on those IRIs
+  Ontology's "TAS2R38 (human)" entry to an HGNC gene IRI, and the receptor
+  databases (Guide to PHARMACOLOGY, ChEMBL, BitterDB) key on gene symbols. TasteO asserts membership of its grouping classes on those IRIs
   and never redefines them.
 - **Bitterness is detected by the TAS2R family, not by 25 listed genes.**
   Which TAS2R detects which compound is a fact about the compound; it belongs
@@ -533,17 +532,18 @@ TasteO is published by [OntoStart](https://github.com/micheldumontier/ontostart)
   License**.
 - The knowledge-graph files carry their sources' licences:
   `kg/tastant-chemtastes.ttl` is **CC BY 4.0** (ChemTastesDB) and
-  `kg/tastant-receptors.ttl` is **CC BY-SA 4.0** (Guide to PHARMACOLOGY,
-  ChEMBL); `kg/tasting-yeomans2022.ttl` is **CC BY 4.0** and
+  `kg/tastant-receptors.ttl` is **CC BY-SA 4.0** (Guide to PHARMACOLOGY, whose
+  database is ODbL 1.0 and contents CC BY-SA 4.0; ChEMBL, CC BY-SA 3.0); `kg/tasting-yeomans2022.ttl` is **CC BY 4.0** and
   `kg/tasting-mennella2014.ttl` is **CC0 1.0**, as their source datasets are;
   see `kg/README.md` for attribution.
-- See `LICENSE` for the full text of both.
-- **TasteO term IRIs resolve only once the w3id redirect is merged.** Terms are
+- See `LICENSE` for the licence of every directory.
+- **TasteO term IRIs resolve through w3id.org.** Terms are
   `https://w3id.org/tasteo/TASTEO_*` (OBO-style local names, w3id.org base). They moved
   there from `purl.obolibrary.org/obo/` on 2026-11-25 because TasteO is not an OBO
   Foundry ontology, so the OBO PURLs could never resolve. The redirect rules are
-  in `apache/web/tasteo/` (see "Publishing"); until the pull request to w3id.org is
-  merged the IRIs return 404.
+  in `apache/web/tasteo/` (see "Publishing") and are live. The rules for the
+  IRIs of the two tasting-record files are newer and are served once w3id.org has merged them;
+  until then those IRIs lead to `kg/README.md`.
 
 ## More
 
