@@ -2,11 +2,11 @@
 \label{sec:availability}
 \paragraph{Availability.} TasteO terms have permanent identifiers of the form
 \url{https://w3id.org/tasteo/TASTEO_0000111}. A browser that follows a term IRI reaches the
-term's entry in the HTML documentation, generated with WIDOCO~\cite{widoco}. Other clients receive the ontology file. The ontology is
+term's entry in the HTML documentation, generated with WIDOCO~\cite{widoco}. Clients that request RDF receive the ontology file. The ontology is
 released as OWL, OBO and OBO Graphs JSON, the graphs as Turtle with a VoID description, the mappings as SSSOM, and the
 competency questions and SHACL shapes alongside. Release 2.2.0 carries the version IRI
 \url{https://w3id.org/tasteo/2.2.0} and is archived at Zenodo under the DOI given above. The ontology
-and the perception graph are CC BY 4.0, as is the graph derived from ChemTastesDB. The receptor graph follows its sources (ODbL 1.0 for the database and CC BY-SA 4.0 for its contents), and the code is MIT. The licence text shipped with ChemTastesDB is ambiguous about
+and the perception graph are CC BY 4.0, as is the graph derived from ChemTastesDB. The receptor graph follows its sources (the Guide to PHARMACOLOGY: ODbL 1.0 for the database, CC BY-SA 4.0 for its contents; ChEMBL: CC BY-SA 3.0), the tasting records follow theirs (CC BY 4.0 and CC0), and the code is MIT. The licence text shipped with ChemTastesDB is ambiguous about
 derivatives; we publish under the CC BY 4.0 of its Zenodo record and keep the derived file separate so that it can be
 withdrawn.
 
@@ -14,7 +14,7 @@ withdrawn.
 store or library and fit in memory. Every competency question is a file in the repository's \texttt{queries}
 directory and runs unchanged on the loaded files, so a user can start from the question closest to their own.
 
-\paragraph{Impact and reuse.} The whole release is rebuilt from the repository with one command, which also runs
+\paragraph{Impact and reuse.} The release is rebuilt from the repository with one command (the tasting records also need their two source files), which runs
 the ROBOT report, the competency questions, the SHACL validation and the test suite. Another group can extend the
 perception graph by adding a curation sheet, without changing the checker or the converter. The resource has not yet
 been used outside the project.

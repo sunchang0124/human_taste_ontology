@@ -1,49 +1,62 @@
 \section{Introduction}
-For taste, the molecular mechanism is known well enough to connect a compound to a receptor and a receptor to a
-person. Bitter compounds act on the TAS2R receptor family, and sweet and umami
-compounds act on TAS1R heterodimers~\cite{chandrashekar2006}. For one receptor, TAS2R38, variation in the gene is known to change what a person perceives. Three
-variant sites in \textit{TAS2R38} define haplotypes, commonly written PAV and AVI after the amino acids at those
-sites; a person's pair of haplotypes is their diplotype (PAV/PAV, PAV/AVI or AVI/AVI). Some people find phenylthiocarbamide (PTC) and
-6-\textit{n}-propylthiouracil (PROP) intensely bitter, and others barely taste them. Sensory studies use the two compounds as probes and classify people by their response as non-tasters, medium tasters
-or super-tasters (their \emph{taster status}). The haplotypes explain much of
-this difference~\cite{kim2003,bufe2005}, although not all of it~\cite{hayes2008}.
+Bitterness is a major reason why children reject oral medicines~\cite{mennella2013}, and how strongly a compound
+tastes bitter differs between people. A well-studied case is phenylthiocarbamide (PTC) and
+6-\textit{n}-propylthiouracil (PROP), which taste intensely bitter to some people and weak or tasteless to
+others~\cite{kim2003,bufe2005}. Sensory studies use the response to PROP to classify people as non-tasters, medium
+tasters or super-tasters (\emph{taster status}). Taster status has been studied as a marker of
+food preference and diet, but the reported associations are inconsistent~\cite{tepper2008,yeomans2022}.
 
-The data that document this chain are kept in separate places. Which compound has which taste is recorded in tastant
-databases such as ChemTastesDB~\cite{chemtastesdb}. Which compound activates which receptor is recorded in
-pharmacology resources such as the Guide to PHARMACOLOGY~\cite{gtopdb}, ChEMBL~\cite{chembl} and
-BitterDB~\cite{bitterdb2024}. What groups of people report (detection thresholds, intensity ratings, the share of
-non-tasters in a population) is printed in the tables of sensory and genetics papers. As a result, a question
-such as \emph{``PROP activates TAS2R38; what has been measured in people with each TAS2R38 diplotype?''} cannot be
-asked of any one resource. Answering it by hand means searching a pharmacology database and the literature, and then reconciling scales,
-units and group definitions that each paper states in its own way.
+Bitter compounds activate receptors of the TAS2R family~\cite{chandrashekar2006}, and PTC and PROP activate one of
+them, TAS2R38~\cite{bufe2005}. Three missense variants in \textit{TAS2R38} form haplotypes, the two common ones being PAV and AVI~\cite{kim2003}, and a person's pair of
+haplotypes is their diplotype (commonly PAV/PAV, PAV/AVI or AVI/AVI). The diplotype explains a large part of the
+variation in PTC and PROP bitterness~\cite{kim2003,bufe2005}, but not all of it~\cite{hayes2008}. TAS2R38 thus
+offers a documented chain from compound to receptor to genotype to what a person reports.
 
-Existing ontologies do not fill this gap. Food ontologies describe what a food is, not what it tastes like to
-someone. Quality ontologies have at most a few taste terms and no way to say who perceived them. Of the twelve
-resources we examined, one can describe a sensory evaluation by a panel and one associates \textit{TAS2R38} variants
-with bitter taste at the level of a study. None links what people of a given genotype report for a compound to the receptor that compound acts on, and none
-has one model for a tasting (a person or a group, a stimulus, a method and a reported percept), the taster's
-genotype and the receptor
-(Sect.~\ref{sec:related}).
+These facts are published, but in three kinds of sources. Tastant databases such
+as ChemTastesDB~\cite{chemtastesdb} record the taste of a compound, and the Guide to PHARMACOLOGY~\cite{gtopdb},
+ChEMBL~\cite{chembl} and BitterDB~\cite{bitterdb2024} record the receptor it activates. What people report is
+printed in the tables of sensory and genetics papers, which differ in how they assign taster status, in rating
+scale, and in grouping people by diplotype or single variant. A question such as \emph{``PROP
+activates TAS2R38; what has been measured in people with each TAS2R38 diplotype?''} is therefore answered by reading
+each paper and interpreting its conventions. Compounds and receptor genes have shared identifiers (ChEBI, HGNC), but statements about them have no vocabulary. None of the twelve
+resources we examined (Sect.~\ref{sec:related}) offers a model in which a compound, a receptor, a genotype and a
+reported percept are stated together, each value with its method, scale and group.
 
-This paper presents a resource that does. Its contributions are:
+A taste is reported by a person in a tasting, with a given stimulus, method and scale, so an ontology that attaches
+a quality to a food or a compound cannot record who perceived it. The sources also give evidence of different kinds, from a database entry to one
+person's rating, which must stay distinguishable in a query, and a number or citation taken from a paper may be miscopied. These difficulties lead to three questions. \textbf{RQ1}: How
+can a tasting be modelled with the taster's genotype and the receptor the stimulus acts on, and does the
+model hold for data it was not designed for? \textbf{RQ2}: Can database records and published human results be integrated under it, each keeping its source and
+evidence type, and how much of the chain do they fill? \textbf{RQ3}: How far can a value from a paper be
+checked against its source by program, and what is left for a person? The resource has four parts:
 \begin{enumerate}
-\item \textbf{The Human Taste Ontology (TasteO)}: \num{classes} classes, \num{object-properties} object properties and
-\num{data-properties} data properties (32 and 21 in use; the others are obsolete and kept, as the term policy
-requires). They model taste qualities, the tasting event in which qualities are
-reported, taster status and \textit{TAS2R38} genotype, taste--taste interaction rules, and claim classes that carry
-a source and an evidence type. TasteO reuses terms from 13 OBO ontologies and \num{receptor-genes} HGNC receptor
-genes.
-\item \textbf{A tastant knowledge graph} of \num{compounds} compounds: \num{taste-claims} taste claims and
-\num{absence-claims} claims of absence for \num{compounds-tasted} of them, and \num{receptor-claims} receptor claims for
-\num{compounds-acting}. Each claim is traceable to its database record and, where the database gives one, to its
-publication.
-\item \textbf{A perception-evidence knowledge graph} of \num{machine-checked} group results from \num{studies-in-graph}
-published studies in \num{countries} countries, each admitted only after a program found its printed number in the paper's full text.
-\item \textbf{An executable specification}: \num{competency-questions} competency questions as SPARQL tests, SHACL shapes
-for every claim class, a build that fails when a term lacks a definition, and release checks that fail when a
-citation does not resolve or a published value cannot be found in its source.
+\item \textbf{The Human Taste Ontology (TasteO)} (RQ1), with \num{classes} classes, 32 object properties and 21 data
+properties for taste qualities, tasting events, taster status, genotype, interaction rules, and
+claims with a source and evidence type. It reuses terms from 13 OBO ontologies and
+\num{receptor-genes} HGNC receptor genes.
+\item \textbf{A tastant knowledge graph} (RQ2) of \num{compounds} compounds. \num{taste-claims} taste claims and
+\num{absence-claims} absence claims concern \num{compounds-tasted} of them, and \num{receptor-claims} receptor
+claims concern \num{compounds-acting}; each claim is traceable to its database record.
+\item \textbf{A perception-evidence knowledge graph} (RQ2, RQ3) of \num{machine-checked} group results from
+\num{studies-in-graph} studies in \num{countries} countries. A result enters only after a program has found its
+printed value in the paper's full text; \num{awaiting-check} further values await a check by a person and are
+listed separately.
+\item \textbf{An executable specification} (RQ1--RQ3): \num{competency-questions} competency questions as
+SPARQL tests, SHACL shapes for every claim class, and release checks.
 \end{enumerate}
 
-The resource has two limits that we state at the outset. The perception graph contains only values that could be
-checked by program; \num{awaiting-check} others are published as a list, not as claims. The tasting-event model is
-exercised on two open datasets that we converted (Sect.~\ref{sec:graphs}), not yet on data collected with TasteO.
+%% Table 1 is declared here so that it is set at the top of the page where Section 2 begins.
+\begin{table}[t]
+\caption{Related resources. \emph{Qual.}: taste qualities as defined terms. \emph{Event}: a tasting by a person or
+panel can be recorded. \emph{Rec.}: tastes or tastants are linked to receptors. \emph{Geno.}: taster genotype or status is
+linked to perception. \emph{Evid.}: each statement has its own source and evidence type. p = partial. The receptor graph of TasteO is CC BY-SA 4.0.}
+\label{tab:comparison}
+\centering
+\resizebox{\textwidth}{!}{\input{figures/comparison}}
+\end{table}
+
+The question above is then one query, returning 19 published values from three studies
+(Sect.~\ref{sec:evaluation}). On two open datasets~\cite{yeomans2022data,mennella2014data}
+(Sect.~\ref{sec:graphs}) the model links the \textit{TAS2R38} genotype of 258 mothers and children to
+their PROP thresholds. So far the chain covers one receptor, and no study
+has collected data with TasteO.

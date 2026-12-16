@@ -60,7 +60,7 @@ def hto_row(kg_files=None, instance_files=None) -> dict[str, tuple[str, str]]:
     licence = onto.value(rdflib.URIRef("https://w3id.org/tasteo/"), rdflib.URIRef("http://purl.org/dc/terms/license"))
     return {
         "qualities": (yn(qualities), f"{qualities} classes under perceptual taste quality"),
-        "tasting event": (yn(events), f"{events} taste percept assertions in the synthetic example data; no real tasting data is released"),
+        "tasting event": (yn(events), f"{events} taste percept assertions in the synthetic example data; the two tasting-record files hold the events of two open datasets"),
         "receptors": (yn(receptor_claims), f"{receptor_claims} receptor claims in the tastant graph; {receptor_axioms} receptor axioms on qualities"),
         "genotype": (yn(diplotype_groups + status_claims), f"{diplotype_groups} study groups linked to a TAS2R38 diplotype; {status_claims} taster status distribution claims"),
         "evidence": ("yes" if claims and typed == len(claims) else "partial" if typed else "no",

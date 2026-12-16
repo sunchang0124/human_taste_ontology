@@ -1,25 +1,16 @@
 \section{Related Resources}
 \label{sec:related}
 We compared TasteO with twelve resources. We included a resource if it defines taste qualities, records sensory
-evaluations, links tastants to taste receptors, or links \textit{TAS2R38} variants to taste: three ontologies with
+evaluations, links tastants to taste receptors, or links \textit{TAS2R38} variants to taste, and FoodOn as the reference ontology for food: three ontologies with
 sensory descriptors, four general ontologies and thesauri, four tastant databases, and one catalogue of genetic
 associations. Table~\ref{tab:comparison} gives the
-result. We established each cell by reading the ontology file, the downloadable data or the documentation in November and
+result. Each cell was read from the ontology file, the data or the documentation in November and
 December 2026. The repository lists the page or file behind every cell and, when the answer is ``no'', what was
 searched for. The TasteO row is computed from the build.
 
-\begin{table}[t]
-\caption{Related resources. \emph{Qual.}: taste qualities as defined terms. \emph{Event}: a tasting by a person or
-panel can be recorded. \emph{Rec.}: tastants are linked to receptors. \emph{Geno.}: taster genotype or status is
-linked to perception. \emph{Evid.}: each statement has its own source and evidence type. p = partial.}
-\label{tab:comparison}
-\centering
-\resizebox{\textwidth}{!}{\input{figures/comparison}}
-\end{table}
 
 \paragraph{Ontologies.} The wine ontology of the OWL Guide~\cite{owlguide} asserts sugar, flavour strength and
-body on a wine, with no observer. The Organoleptic and Sensory Ontology~\cite{naravane2017} names five taste types
-(not umami); we found no published ontology file. FoodOn~\cite{foodon} has no class for a taste quality.
+body on a wine, with no observer. The Organoleptic and Sensory Ontology~\cite{naravane2017} names sweet, sour, bitter, salty and spicy; we found no published ontology file. FoodOn~\cite{foodon} has no class for a taste quality.
 PATO~\cite{pato}, the quality ontology of the OBO community~\cite{obofoundry}, has \emph{bitter} only, and the NCI
 Thesaurus~\cite{ncit} has the five basic tastes without receptors, tasters or evidence.
 PO2/TransformON~\cite{transformon} is the closest ontology on the side of the tasting. Its vocabulary has the basic
@@ -35,10 +26,11 @@ most detailed source on receptors: it gives a reference for every ligand--recept
 human TAS2R genes. It covers bitterness only, has no haplotype or taster-status data, and its licence forbids
 derivatives, so TasteO does not reuse it. FlavorDB2~\cite{flavordb2} lists taste receptors per modality without
 linking molecules to them. PlantMolecularTasteDB~\cite{pmtdb} records receptor affinity for phytochemicals with
-references; we found no licence statement for it. The GWAS Catalog~\cite{gwascatalog} links the \textit{TAS2R38}
+references; its site reserves all rights. The GWAS Catalog~\cite{gwascatalog} links the \textit{TAS2R38}
 variant rs713598 to bitter taste response at the level of a study, with the publication and the $p$-value. It does
 not hold what each genotype group reported for a given stimulus.
 
-The pieces therefore exist separately. No resource in the table links what genotype-defined groups report for a
+The Guide to PHARMACOLOGY and ChEMBL link compounds to receptors but record neither a taste nor a person; they
+are the sources of our receptor graph (Sect.~\ref{sec:graphs}) and are not compared here. No resource in the table links what genotype-defined groups report for a
 compound to the receptor that compound acts on, and none has one model that connects quality, tasting, receptor,
 genotype and evidence type.

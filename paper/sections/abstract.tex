@@ -1,21 +1,21 @@
 \begin{abstract}
-Taste decides what people eat and drink, and whether a patient takes a medicine. It also differs between people:
-variants of one receptor gene, \textit{TAS2R38}, strongly influence whether a person finds certain compounds
-intensely bitter or barely tastes them. Yet knowledge about taste is fragmented. What a compound tastes of is
-recorded in chemistry databases, which receptor it activates in pharmacology resources, and what people with a given
-genotype report in the tables of sensory papers. Until now, no semantic model connected the compound, the receptor,
-the person and the reported percept; none of the twelve related resources we examined does. We present the Human
+The same drink can taste intensely bitter to one person and of almost nothing to another. For some compounds the
+reason is known: variants of one receptor gene, \textit{TAS2R38}, strongly influence whether a person finds
+propylthiouracil (PROP) bitter. Such differences matter wherever taste decides behaviour, for example whether a child
+takes a medicine. Yet the evidence cannot be queried as one chain. What a compound tastes of is recorded in chemistry
+databases, which receptor it activates in pharmacology resources, and what people with a given genotype report in
+the tables of sensory papers. None of the twelve related resources we examined connects them. We present the Human
 Taste Ontology (TasteO), a resource consisting of: (i) an ontology of taste qualities, tasting events, rating scales,
 genotypes and typed evidence, which reuses the SULO upper ontology and OBO terms; (ii) a tastant knowledge graph with
 taste claims for \num{compounds-tasted} compounds and \num{receptor-claims} receptor claims; and (iii) a perception
 knowledge graph of \num{machine-checked} group results from \num{studies-in-graph} human studies, each admitted only
-after a program found the printed number in the paper's full text. One query follows a compound through its receptor
-to what each genotype group reported. Applied to two open datasets, the same model links the \textit{TAS2R38}
-genotypes of 258 people to their bitter-taste thresholds. TasteO lets researchers in sensory, food and nutrition
-science integrate and compare taste data across studies. It is openly licensed and available at
+after a program found the printed number in the paper's full text. One query now returns, for a compound that
+activates TAS2R38, what each genotype group reported. On two open datasets, the same model links the genotypes of
+258 people to their PROP thresholds: 80\% of those with two copies of the sensitive variant tasted the lowest
+concentration as bitter, against 13\% of those with none. TasteO is openly licensed and available at
 \url{https://w3id.org/tasteo/}.
 
-\keywords{Ontology \and Knowledge graph \and Taste perception \and Sensory science \and Taste receptors \and Evidence}
+\keywords{Ontology \and Knowledge graph \and Taste perception \and Sensory science \and Taste receptors}
 \end{abstract}
 
 \noindent\textbf{Resource type}: Ontology and knowledge graphs\\
