@@ -54,8 +54,8 @@ The rules for the knowledge graphs, shapes, mappings and the OBO/JSON files are 
 - [ ] `git tag -a v2.0.0 -m "TasteO 2.0.0 (2026-12-01)" && git push origin v2.0.0`
 - [ ] On GitHub: Releases → Draft a new release → choose tag `v2.0.0` → Publish.
       Zenodo archives it automatically, using `.zenodo.json`.
-- [x] Copy the DOI Zenodo shows (use the "all versions" DOI) and give it to
-      Claude: it goes into `CITATION.cff`, `README.md` and the paper.
+- [x] Copy the DOI Zenodo shows (use the "all versions" DOI) into
+      `CITATION.cff`, `README.md` and the paper.
 
 ## 5. After the first release
 
