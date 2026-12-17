@@ -1,50 +1,49 @@
 \section{Evaluation}
 \label{sec:evaluation}
-\paragraph{Competency questions.} All \num{competency-questions} competency questions run in the test suite against the
-built ontology, the two graphs, the converted tasting records and three small example files: a synthetic tasting
-session, and hand-written taste profiles and interaction observations for a few foods. Eight questions (cq17--cq24)
-are answered from the two graphs, two (cq25, cq26) from the tasting records joined with the receptor claims, and four
+\paragraph{Competency questions.} All \num{competency-questions} competency questions pass in the test suite, run
+against the built ontology, the two graphs, the converted tasting records and three small example files: a synthetic tasting
+session, and example taste profiles and interaction observations for a few foods. Eight questions (cq17--cq24)
+return rows from the two graphs, two (cq25, cq26) from the tasting records joined with the receptor claims, and four
 (cq04, cq05, cq08, cq15) from the ontology and its mappings. The other twelve return rows only from the example
-files, so they test that the model can answer the question, not that the released data does. Each has an assertion about the shape of its result, and all pass. Three quality-control queries
-(terms without a label, orphan classes, and classes used as individuals other than the lexicon classes) must return
-nothing.
+files; they show that the model can express the question, which the released data do not yet answer. Three quality-control queries
+(terms without a label, orphan classes, and terms declared as both a class and an individual other than the quality classes) return no
+rows.
 
-\paragraph{The chain on real data.} Table~\ref{tab:cq21} is the output of cq21 (Listing~\ref{lst:cq21}), restricted to
-rows that report a mean; the full answer has \num{cq21-rows} rows. PROP and PTC enter through receptor activation
-claims taken from the pharmacology databases, and the values in the table come from three papers. Within each study,
-the ordering by diplotype is the one the genetics predicts, which we read as a sanity check of the curation and not
-as a finding. The scales, stimuli and group definitions differ between studies, so the graph records the values as
+\paragraph{Group results by diplotype (cq21).} Table~\ref{tab:cq21} is the output of cq21
+(Listing~\ref{lst:cq21}), restricted to rows that report a mean; the full answer has \num{cq21-rows} rows from four
+papers, the fourth reporting medians for two-site diplotypes. PROP and PTC are selected by their activation claims from the
+pharmacology databases. Within each study the means follow the diplotype order expected from the genetics; we take this only as a plausibility check of the curation. The scales, stimuli and group definitions differ between studies, so the graph records the values as
 printed and does not pool them.
 
 \begin{table}[t]
 \caption{Answer to cq21, rows reporting a mean: published intensity ratings per \textit{TAS2R38} diplotype group for
-compounds recorded as TAS2R38 agonists. Generated from the query output.}
+compounds recorded as TAS2R38 agonists. Five further rows, from a fourth study, report medians.}
 \label{tab:cq21}
 \centering
 \resizebox{\textwidth}{!}{\input{figures/cq21}}
 \end{table}
 
-\paragraph{Interaction rules, disagreement and distribution.} cq22 pairs each group intensity claim measured in a
+\paragraph{Other questions on the graphs.} Question cq22 pairs each group intensity claim measured in a
 mixture with the claim for the same target alone, from the same group, study, statistic and unit. It returns 34
 pairs from two studies, for the rules \emph{sourness suppresses sweetness} and \emph{sweetness suppresses sourness},
-and in all of them the target is rated lower in the mixture. This is consistent with the rules but is not a test of
-them: the curator linked each measurement to its rule, and only two of the \num{rule-classes} rules have
-measurements. cq19 returns 73 compound--quality pairs for which ChemTastesDB records, from different references, both
-that the compound elicits the quality and that it does not; a model with one taste triple per compound could not
-attribute the two statements. cq23 lists the published distribution of PROP taster status: 34 counts from six
+and in all the target is rated lower in the mixture. Because the curator linked each measurement to its
+rule, this agreement does not test the rules, and only two of the \num{rule-classes} rules have measurements. Question cq19 returns 73 compound--quality pairs for which ChemTastesDB records, from different
+references, that the compound elicits the quality and that it does not. One taste triple per compound could not
+attribute the two statements to their references. Question cq23 lists the published distribution of PROP taster status: 34 counts from six
 studies in five countries.
 
-\paragraph{The chain for individual people.} The perception graph answers the chain for groups, as far as papers
-print group results. The Monell records allow the same question for single people. Question cq26 starts from a
+\paragraph{Individual thresholds by genotype (cq26).} The perception graph links genotype to percept for
+groups, the Monell records for individuals. Question cq26 starts from a
 receptor activation claim in the tastant graph, here that PROP activates TAS2R38. It then selects the people with a
-genotype assertion for that gene and a threshold datum for a stimulus that contains that compound, and counts them
+genotype assertion for its gene and a threshold datum for a stimulus that contains that compound, and counts them
 by genotype and threshold. Table~\ref{tab:cq26} is its output for the 258 people who have both records. Of the 55
-people with two proline alleles at position 49, 44 (80\%) reported the lowest concentration as bitter. Of the 71 with
-two alanine alleles, 9 (13\%) did, and 32 (45\%) reported none of the three as bitter. This is the direction of the
-known association between this site and PROP sensitivity~\cite{kim2003,bufe2005}; we make no new claim about it. The table shows that
-the join from a pharmacology record to individual genotypes and thresholds runs on data we did not collect. One
-position does not determine the haplotype, and the lowest concentration \emph{reported as bitter} in one ascending
-series of three steps is a coarser measure than a forced-choice threshold.
+people with two proline alleles at position 49 (the P of PAV), 44 (80\%) reported the lowest concentration as bitter. Of the 71 with
+two alanine alleles, 9 (13\%) did, and 32 (45\%) reported none of the three as bitter. The direction agrees with
+the known association between this site and sensitivity to PTC and PROP~\cite{kim2003,bufe2005}. The table pools
+mothers and children, who differ: 33 of 34 children with two proline alleles (97\%) but 11 of 21 mothers (52\%; the article prints 57\%)
+reported the lowest concentration as bitter, the age effect that the source reports~\cite{mennella2014}.
+Participants include relatives, so the rows are not independent. One position does not determine the haplotype, and
+the lowest concentration reported as bitter in one ascending series of three steps is a coarse measure.
 
 \begin{table}[t]
 \centering
@@ -63,45 +62,38 @@ A:A & 9 & 12 & 18 & 32 & 71\\
 \end{tabular}
 \end{table}
 
-\paragraph{Tasting events on real ratings.} cq25 runs over the 1,416 tasting events of the Sussex records. For each
-stimulus whose compound has an activation claim for TAS2R38, it returns the mean intensity rating by the PROP status
-recorded for the taster. At 0.32\,mM the means are 5.2 for non-tasters ($n=55$), 22.4 for medium tasters ($n=99$) and
-56.2 for super-tasters ($n=82$). The source assigned the status from the rating of the 3.2\,mM solution, so the
-result is a test of the model and not a finding. The tasting pattern of Fig.~\ref{fig:tasting} was instantiated 1,416
-times from a file we did not design, the records pass the SHACL shapes, and the query joins them to a receptor claim
-through the compound in the stimulus.
+\paragraph{Ratings by taster status (cq25).} Question cq25 runs over the 1,416 tasting events of the Sussex records and
+returns, for each stimulus whose compound has an activation claim for TAS2R38, the mean intensity rating by recorded
+PROP status: at 0.32\,mM, 5.2 for non-tasters ($n=55$), 22.4 for medium tasters ($n=99$) and 56.2 for super-tasters
+($n=82$). Because the source assigned the status from the rating of the 3.2\,mM solution, this ordering is expected;
+it shows only that the model, the shapes and the query work on a file we did not design.
 
 \paragraph{Validation.} SHACL shapes~\cite{shacl} constrain every claim class: a claim needs a source statement and
 an evidence type, a potency value needs its measure, and a group result needs its group, study, statistic, value,
 unit and locator. All instance graphs conform, and the ROBOT report~\cite{robot} finds no violation. The release
-checks verify OWL 2 DL conformance, consistency and class satisfiability with HermiT, which classifies the
-\num{logical-axioms} logical axioms in a median of \num{reason-median}~s.
+checks verify OWL~2 DL conformance, consistency and class satisfiability with HermiT. TasteO adds no disjointness axiom to those of SULO, so
+consistency is a weak test. Merged with the graphs, release 2.2.0 is inconsistent: three properties have the range
+\emph{perceptual taste quality}, whereas their values are quality terms typed as descriptor codes, which are
+information objects. Removing the three ranges restores consistency.
 
-\paragraph{FAIR assessment and pitfall scan.} FOOPS!~\cite{foops} scores an ontology against tests grouped by the
-FAIR principles~\cite{fair}. The first run scored \num{foops-before}. After we added a licence in the form the tool
-reads, version information, dates and a preferred namespace, the score rose to \num{foops-after}; the file of
-release 2.2.0, uploaded without its creator fields, scores 79\%. The remaining failures are those fields, a header without DOI, logo or status, and the tool's rule that
-a term is described only by \texttt{rdfs:comment} or \texttt{skos:definition}, whereas TasteO follows the OBO
-convention and uses \texttt{IAO:0000115}. The OOPS! scan~\cite{oops} of release 2.1.0, the latest the service answered for, reports no critical pitfall.
-Missing domain or range is reported for 27 properties, seven of them SULO relations (ten have since received a range): we declare a domain or range
-only where the type holds for every use of a property, and state the requirements on tasting records in SHACL.
-Recursive definition is reported for five SULO upper classes whose axioms refer to each other, and the minor
-pitfalls follow from importing terms.
+\paragraph{FAIR assessment and pitfall scan.} FOOPS!~\cite{foops} tests an ontology against the FAIR
+principles~\cite{fair}. The file of release 2.2.0, uploaded without its creator fields, scores 79\% (the mean of the tool's 15 test
+scores). The failed checks concern those fields, the missing DOI, logo and status in the header, and term
+descriptions, which the tool reads only from \texttt{rdfs:comment} or \texttt{skos:definition}; TasteO uses
+\texttt{IAO:0000115}. The
+OOPS! scan~\cite{oops} of release 2.1.0, the latest the service processed, reports no critical pitfall. It
+reports a missing domain or range for 27 properties, seven of them SULO relations: we declare a domain or range only
+where the type holds for every use of a property, and state the requirements on tasting records in SHACL. The
+unconnected elements it lists are mostly imported terms that no TasteO axiom uses.
 
-\paragraph{Literature coverage.} To compare the lexicon with the terms that sensory scientists use, we selected
-papers by a rule fixed in advance: the first \num{cov-papers} open-access papers of a PubMed query for descriptive
-sensory analysis of taste (2021--2026) whose full text has an attribute table naming at least two basic tastes. The
-descriptors of each table were entered as printed (\num{cov-rows} rows). Of these, \num{cov-out} are outside TasteO's
-scope: aromas, retronasal flavour notes, textures and appearance. Of the \num{cov-in} in-scope rows, \num{cov-exact}
+\paragraph{Literature coverage.} To compare the lexicon with the terms that sensory scientists use, we queried
+PubMed for descriptive sensory analysis of taste (2021--2026). By a rule fixed in advance, we took the first
+\num{cov-papers} open-access papers whose attribute table names at least two basic tastes, and entered the
+descriptors as printed (\num{cov-rows} rows). Of these, \num{cov-out} are outside TasteO's scope (aromas, retronasal
+flavour notes, textures and appearance). Of the \num{cov-in} in-scope rows, \num{cov-exact}
 (\num{cov-exact-share}) equal a TasteO label or exact synonym, \num{cov-related} (\num{cov-related-share}) a related
 synonym, \num{cov-broader} (\num{cov-broader-share}) are covered only by a broader term, and \num{cov-none}
-(\num{cov-none-share}) have no term. These shares describe the revised lexicon and are not an independent test of
-it: the papers mostly print adjectives (``bitter''), which we added as synonyms after reading them, and on labels
-alone only \num{cov-label} rows (\num{cov-label-share}) match. The gaps are quality-specific aftertastes, the
-persistence of aftertaste, components of astringency (``drying'', ``puckering'') and descriptors such as
-``mineral'' and ``sharp''. The descriptors were extracted with a language model and scoped by written rules, and
-neither step was checked by a second person.
-
-\paragraph{What has not been done.} No domain expert outside the project has reviewed the lexicon or a sample of the
-claims, and no group outside the project has used the resource. The tasting records are conversions of two published
-datasets; no study has yet collected its data with TasteO. These are our first items of future work.
+(\num{cov-none-share}) have no term. These shares are not an independent test: the papers mostly print adjectives
+(``bitter''), which we added as synonyms after reading them, and on labels alone only \num{cov-label} rows
+(\num{cov-label-share}) match. The descriptors were extracted with a language model and scoped by written rules, without a
+check by a person.

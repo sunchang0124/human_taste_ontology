@@ -6,8 +6,6 @@ OBO Foundry registry (267 ontologies) or the EBI Ontology Lookup Service
 single perception of a single tasted sample a first-class, addressable,
 FAIR thing.
 
-**Walkthrough page:** https://claude.ai/artifact/L5wdjXo15GqfinKaixEtPs — the gap, the ontology's layers, a worked tasting, and what the build does and does not demonstrate.
-
 ## The gap
 
 | Concept | Exists today? | Where |
@@ -17,7 +15,7 @@ FAIR thing.
 | astringency (as a perceptual quality) | **no** | `CHEBI:74783` exists but is a *chemical role*, a category error |
 | kokumi, oleogustus, mouthfeel | **no** | nowhere in OLS |
 | aftertaste | **no** | only `SNOMED:110365009` |
-| a tasting event (who tasted what, perceived what) | **no** | nowhere |
+| a tasting event (who tasted what, perceived what) | **no** | not in OBO or OLS; PO2/TransformON models a sensory evaluation step, without receptor or genotype |
 
 FoodOn covers foods, FOBI covers food biomarkers, CDNO covers nutrition
 composition, and FIDEO covers food–drug interactions — none of them cover what
@@ -27,8 +25,8 @@ full prior-art search.
 
 **Version 2 (developed from October 2026, released as 2.0.0 in December 2026)** adds a receptor and genotype layer, turns the
 interaction rules into classes backed by cited observations, reifies every
-claim with its evidence, and limits class/individual punning to taste
-descriptors. The decisions
+claim with its evidence, and declares class/individual punning in the ontology for taste
+descriptors only (the graphs also use gene, compound, unit, taster-status and rule classes as values). The decisions
 taken while building it are in `docs/findings.md` §9.
 
 ## One example, end to end
@@ -75,8 +73,7 @@ claim into a claim about a population: `TAS2R38 PAV/PAV` and `TAS2R38 AVI/AVI`
 can carry different levels for the same juice, the same quality and the same
 phase — which is the thing a spreadsheet column called `bitter_1_9` cannot say.
 
-Two honest notes, because they are the point of the design rather than
-footnotes to it. FoodOn has no term for setoka juice, so it carries a local
+Two notes on the design. FoodOn has no term for setoka juice, so it carries a local
 identifier and appears in `docs/needs-foodon.md` as a candidate for a new-term
 request — as does iyokan. And "setoka juice contains limonin" is recorded as an
 `expert assertion`, not as `literature`: limonoid bitterness in complex citrus
@@ -151,8 +148,8 @@ sources including OBI, IAO and SO where they describe the same entity.
   editorial `rdfs:comment` carries its own axiom-level `IAO:0000119` source.
 - **Layer 3 — Bridges** (`mappings/*.sssom.tsv`, six files). SSSOM mappings
   from TasteO terms to NCIT, GO, ChEBI, OBA, PATO and, new in v2, ECO for the
-  evidence types, each with `mapping_justification` and an honestly chosen
-  predicate.
+  evidence types, each with `mapping_justification` and a
+  predicate chosen per mapping.
 - **Layer 4 — Claims, interactions and taster groups**
   (`src/templates/profiles.tsv`, `src/templates/interactions.tsv`). Every
   reified statement is a `TASTEO:0000440 taste claim`: a food's profile entry,
@@ -233,7 +230,7 @@ group`, `PROP non-taster group`, `PROP medium-taster group`, or `PROP
 super-taster group`. The seed data does exactly this for PROP bitterness: the
 same quality, at three different levels, filed as three rows that differ only
 in `taster_group`. A `personal tasting` row from one named source is a
-first-class claim too — it just has to say so honestly as its `source_type`.
+first-class claim too — it has to say so in its `source_type`.
 
 **Interactions.** Some qualities change how strongly another quality reads —
 sweetness commonly suppresses bitterness, for instance. TasteO ships twelve such
@@ -361,8 +358,8 @@ the Zenodo record, the Crossref-matched reference DOIs, the PubMed ids and the
 source record pages so a reader can. The files are separate because their
 licences differ. `make kg` rebuilds both offline from committed caches; the
 network steps (PubChem, UniChem, Crossref, ChEMBL) write those caches and are
-documented in `kg/README.md`, together with the showcase question
-`queries/cq17.rq`: which compounds activate TAS2R38, which quality that
+documented in `kg/README.md`, together with the question
+`queries/cq17.rq` (the paper's lead query is `queries/cq21.rq`): which compounds activate TAS2R38, which quality that
 receptor detects, and which TAS2R38 diplotype groups therefore perceive them
 differently. SHACL shapes for every claim class (`shapes/claims.shacl.ttl`)
 run in `make validate`.
@@ -388,7 +385,7 @@ project did not collect:
 
 - `kg/tasting-yeomans2022.ttl` (CC BY 4.0): 236 adults each rated the
   intensity of three sodium chloride and three PROP solutions on the gLMS;
-  1,416 tasting events, with the PROP taster status the authors assigned.
+  1,416 tasting events, with one of the file's two PROP taster status classifications (from cut-offs on the gLMS rating).
   Source: Yeomans, Vi, Mohammed and Armitage, University of Sussex,
   [doi:10.25377/sussex.14822634.v1](https://doi.org/10.25377/sussex.14822634.v1);
   paper [doi:10.1016/j.physbeh.2022.113702](https://doi.org/10.1016/j.physbeh.2022.113702).
@@ -442,8 +439,7 @@ records as activating the receptor.
   (`TASTEO:0000130`–`TASTEO:0000135` in `src/templates/qualities.tsv`) is
   DOSDP-*shaped* — one row per subtype, sharing a common structure — but is
   expressed inline as ordinary ROBOT template rows rather than run through
-  DOSDP tooling, so the pipeline has one fewer moving part during a two-day
-  build.
+  DOSDP tooling, so the pipeline has one fewer moving part.
 - **Chemesthesis is included but flagged.** Astringency, pungency, cooling,
   tingling and carbonation bite are marked explicitly as trigeminal, not
   gustatory (`TASTEO:0000140 chemesthetic quality`, not a subclass of basic

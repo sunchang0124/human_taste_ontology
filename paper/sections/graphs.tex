@@ -1,50 +1,49 @@
 \section{The Knowledge Graphs and Tasting Records}
 \label{sec:graphs}
-The two graphs are RDF files built by scripts from committed inputs, described with VoID~\cite{void}, and rebuilt
-offline by one command. They hold 67,636 (taste claims), 13,849 (receptor claims) and 3,726 (perception) triples. A third set of files
-holds tasting records of individual people, converted from two open datasets. Instance IRIs live under \url{https://w3id.org/tasteo/data/}.
+The tastant graph comprises two RDF files (67,636 triples of taste claims and 13,849 of receptor claims) and the
+perception graph one (3,726 triples). Scripts build them from inputs kept in the repository, and
+VoID~\cite{void} describes them. A third set of files holds tasting records of individual people, converted from two open
+datasets. Instance IRIs begin with \url{https://w3id.org/tasteo/data/} and at present redirect to documentation.
 
 \subsection{Tastant graph}
 The tastant graph records what a compound tastes of and which receptors it acts on. It consists of two files with
 different licences, kept apart so that either can be withdrawn alone.
 
 \paragraph{Taste claims.} ChemTastesDB~\cite{chemtastesdb} version 2.1 assigns taste descriptors to its molecules.
-Each descriptor was mapped by hand to a TasteO quality, and each compound--quality pair became one claim:
+A table in the repository maps each descriptor to a TasteO quality, and each compound--quality pair
+yields one claim:
 \num{taste-claims} tastant taste claims and \num{absence-claims} absence claims (from descriptors such as ``tasteless''
 and ``non-bitter''). These claims concern \num{compounds-tasted} compounds. Compounds were resolved to identifiers
 through PubChem. Of the \num{compounds} distinct compound nodes of the whole tastant graph, \num{compounds-chebi}
 carry a ChEBI identifier, \num{compounds-pubchem} a PubChem identifier only, and the rest a local or ChEMBL
 identifier. The database's structures carry no stereochemistry, so records were merged into one node only where
-PubChem's record is stereochemically defined. The conversion report lists every merged node whose records disagree on
-taste.
+PubChem's record is stereochemically defined.
 
 \paragraph{Receptor claims.} The Guide to PHARMACOLOGY~\cite{gtopdb} and ChEMBL~\cite{chembl} were filtered to human
 targets among the \num{receptor-genes} receptor genes TasteO imports. Each interaction became a receptor activation,
 inhibition or ligand claim with the action, the potency value and its measure, the source record and, where given,
 the PubMed identifier. The result is \num{activation-claims} activation claims, \num{inhibition-claims} inhibition
 claims and \num{ligand-claims} claims with unstated direction, from \num{pubmed-sources} distinct PubMed sources. They
-concern \num{compounds-acting} compounds, \num{compounds-both} of which also have a taste claim. ChEMBL rows are limited to EC50 and IC50 values with a pChEMBL value. They come from 11 ChEMBL documents, seven of
-them patents, which have no PubMed identifier. Coverage is uneven
+concern \num{compounds-acting} compounds, \num{compounds-both} of which also have a taste claim. ChEMBL rows are limited to EC50 and IC50 values with a pChEMBL value, from 11 documents, seven of
+them patents without a PubMed identifier. Coverage is uneven
 and reflects what has been assayed: TAS2R8 and TAS2R14 have \num{tas2r8-claims} and \num{tas2r14-claims}
 claims, whereas TAS2R38 has \num{tas2r38-claims}.
 
-\subsection{Perception-evidence graph}
-The perception graph records what groups of people reported. It is curated from the literature, and we expect its
-construction method to be the most reusable part of this work.
+\subsection{Perception graph}
+The perception graph records what groups of people reported. It is curated from the literature by the method
+described below.
 
-\paragraph{Corpus.} We planned to build this graph around four well-known papers. None could be used: two print
-their per-genotype values only in figures, and two have no open full text. We then searched open-access full texts
-and identified \num{studies-curated} papers that state group-level numbers in a table or in running text. They are
-studies of PROP or PTC perception by \textit{TAS2R38} genotype, studies of mixtures, and studies of taster status and
-thresholds in named populations.
+\paragraph{Corpus.} The four papers we selected first, three of them cited in the
+introduction~\cite{kim2003,bufe2005,hayes2008}, could not be used, because two give per-genotype values only in
+figures and two have no open full text. We then searched open-access full texts and identified \num{studies-curated} papers that state group-level numbers in a table or in running text.
 
-\paragraph{One row per printed number.} Each paper has a curation sheet in which one row is one printed number. A row
+\paragraph{Curation sheets.} Each paper has a curation sheet in which one row is one printed number. A row
 gives the group, its size, the compound and quality, the kind of result, the statistic and dispersion \emph{as the
 paper names them}, the unit, the stimulus, the method and the locator. A column \texttt{printed} holds the cell
-exactly as it appears in the paper. The sheet reader rejects a row whose value is not one of the numbers in its
+exactly as it appears in the paper. The conversion script rejects a row whose value is not one of the numbers in its
 \texttt{printed} cell.
 
-\paragraph{The check rule.} A row enters the graph only with a stamp in its \texttt{checked} column. A
+\paragraph{Admission rule.} A row is admitted to the graph only if its \texttt{checked} column carries a stamp. A
 \emph{machine} stamp is set by a checker that fetches the paper's full text from the PMC BioC service. The checker
 must find the \texttt{printed} cell in that text exactly once, after normalising Unicode and without matching a
 fragment of a longer number. Stamped rows are re-checked on every run. A \emph{human} stamp is typed by a named person
@@ -56,29 +55,32 @@ group threshold claims, \num{intensity-claims} group intensity claims (\num{mixt
 linked to an interaction rule) and \num{status-claims} taster status distribution claims, for \num{study-groups} study
 groups from \num{studies-in-graph} studies in \num{countries} countries.
 
-\paragraph{Limits of the check.} The check establishes that the cell is in the paper, not that it belongs to the
-group the row names; where a bare number would be ambiguous, \texttt{printed} holds the row label or the whole table
-row. Nor can the check repair the source. One paper swaps the labels of two rows between its tables (we left the
-cells out), one states standard errors that are impossible for its scale and group sizes (the dispersion is recorded
-as \emph{unstated}), and one tabulates transformed ratings (the statistic says so). Recording statistic and unit as
-printed keeps such cases visible.
+\paragraph{Limits of the check.} The check establishes that the cell occurs in the paper. It does not establish
+that the cell belongs to the group, statistic or unit that the row names, and we have not measured how often it
+accepts a wrongly attributed value. Where a bare number would be ambiguous, \texttt{printed} holds the row label or
+the whole table row. The check also cannot correct errors in the source. One paper swaps the labels of two rows between its tables (we left the cells out), and one states standard errors
+that are impossible for its scale and group sizes (the dispersion is recorded as \emph{unstated}).
 
 \subsection{Tasting records of individual people}
 \label{sec:tasting-records}
-To exercise the tasting-event model on real data, we converted two openly licensed datasets in which one row is one
-person. Neither was collected with TasteO. Yeomans et al.~\cite{yeomans2022,yeomans2022data} (CC BY 4.0) had 236
-adults rate the intensity of three sodium chloride solutions and three PROP solutions (0.032, 0.32 and 3.2\,mM) on
-the general Labelled Magnitude Scale. Each rating became one tasting event with its roles, experience, reporting
-event, percept assertion and rating: 1,416 events in 30,023 triples. The PROP taster status that the authors
-assigned is recorded as a reported PROP status datum. Mennella et al.~\cite{mennella2014,mennella2014data} (CC0)
-tested 118 mothers and 153 children with PROP at 56, 180 and 560\,\textmu M, recorded the lowest concentration
-reported as bitter, and genotyped each person at \textit{TAS2R38} position 49 (rs713598). The converted file holds
+To exercise the model on real data, we converted two openly licensed datasets, collected independently
+of TasteO, in which one row is one person. In the Sussex dataset of Yeomans et
+al.~\cite{yeomans2022,yeomans2022data} (CC BY 4.0), 236 adults rated the intensity of three sodium chloride solutions and three PROP solutions (0.032, 0.32 and 3.2\,mM) on
+the general Labelled Magnitude Scale (gLMS). Each rating became one tasting event with its roles, experience, reporting
+event, percept assertion and rating: 1,416 events in 30,023 triples. Of the file's two classifications of PROP taster status, the one from
+cut-offs on the gLMS rating is recorded as a reported PROP status datum. The Monell dataset of Mennella et
+al.~\cite{mennella2014,mennella2014data} (CC0) has PROP test records of 118 mothers and 153 children (56,
+180 and 560\,\textmu M); it gives the lowest concentration each reported as bitter and the genotype at
+\textit{TAS2R38} position 49 (rs713598). The converted file holds
 262 threshold data and 267 genotype assertions in 3,464 triples. For the 35 people who reported no concentration as
-bitter, the datum has the class \emph{detection threshold above tested range}.
+bitter, the datum has the class \emph{detection threshold above tested range}. The source calls its measure both a
+bitterness threshold and a detection threshold. In TasteO's terms it is closer to a recognition threshold; release
+2.2.0 types it as a detection threshold, which a later release will revisit.
 
 The conversion required three new classes: a concentration datum for a stimulus, a genotype assertion for a single
-typed site, and the threshold class just named. Four SHACL constraints written for our own tasting sheet were
-relaxed, because these studies record no named quality for an intensity rating, no liking, no sample order and no time since opening. We
-converted only what the model needs. Age, sex, body mass index, questionnaire scores, schooling and sibling grouping
-are left out, as are the Monell paired comparisons with bitter blockers, for which TasteO has no class. The source
+typed site, and the threshold class just named. Four SHACL constraints were
+relaxed, because these studies record no named quality for an intensity rating, no liking, no sample order and no
+time since the sample was opened. Other
+variables were not converted, nor were the Monell paired comparisons with bitter blockers, for which TasteO has no
+class. The source
 files are not redistributed: the repository records where each was retrieved and its hash.

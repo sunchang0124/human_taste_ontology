@@ -36,7 +36,7 @@ def test_hto_row_is_derived_from_the_build():
     for d in cm.DIMENSIONS[:-1]:
         value, basis = row[d]
         assert value in ("yes", "partial", "no") and re.search(r"\d", basis), (d, basis)
-    assert row["licence"][0] == "CC BY 4.0"
+    assert row["licence"][0] == "CC BY 4.0 / BY-SA 4.0"
     assert all(v[0] == "yes" for d, v in row.items() if d != "licence")
 
 

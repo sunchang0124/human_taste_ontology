@@ -2,39 +2,40 @@
 \label{sec:availability}
 \paragraph{Availability.} TasteO terms have permanent identifiers of the form
 \url{https://w3id.org/tasteo/TASTEO_0000111}. A browser that follows a term IRI reaches the
-term's entry in the HTML documentation, generated with WIDOCO~\cite{widoco}. Clients that request RDF receive the ontology file. The ontology is
-released as OWL, OBO and OBO Graphs JSON, the graphs as Turtle with a VoID description, the mappings as SSSOM, and the
-competency questions and SHACL shapes alongside. Release 2.2.0 carries the version IRI
-\url{https://w3id.org/tasteo/2.2.0} and is archived at Zenodo under the DOI given above. The ontology
-and the perception graph are CC BY 4.0, as is the graph derived from ChemTastesDB. The receptor graph follows its sources (the Guide to PHARMACOLOGY: ODbL 1.0 for the database, CC BY-SA 4.0 for its contents; ChEMBL: CC BY-SA 3.0), the tasting records follow theirs (CC BY 4.0 and CC0), and the code is MIT. The licence text shipped with ChemTastesDB is ambiguous about
-derivatives; we publish under the CC BY 4.0 of its Zenodo record and keep the derived file separate so that it can be
-withdrawn.
+term's entry in the WIDOCO documentation~\cite{widoco}; clients that request RDF receive the ontology file. The release contains the ontology as OWL, OBO and OBO Graphs JSON, the graphs as Turtle with a VoID description, the
+mappings as SSSOM, the competency questions and the SHACL shapes. Release 2.2.0 carries the version IRI
+\url{https://w3id.org/tasteo/2.2.0} and is archived at Zenodo under the DOI given above. Licences are
+given per component in the header of this paper. The receptor claims and the tasting records carry their sources' licences (the Guide to
+PHARMACOLOGY: ODbL 1.0 for the database, CC BY-SA 4.0 for its contents; ChEMBL: CC BY-SA 3.0). TasteO is not yet registered in an ontology registry. The licence text shipped with ChemTastesDB is ambiguous about
+derivatives; we follow the CC BY 4.0 of its Zenodo record and keep the derived file separate.
 
-\paragraph{How to use it.} There is no public SPARQL endpoint. The ontology and the graph files load into any RDF
-store or library and fit in memory. Every competency question is a file in the repository's \texttt{queries}
-directory and runs unchanged on the loaded files, so a user can start from the question closest to their own.
+\paragraph{Usage and reuse.} There is no public SPARQL endpoint. The ontology and graph files load into an RDF
+library, and every competency question is a file that runs unchanged on them. One command rebuilds all but the
+tasting records, which need their source files, and runs the ROBOT report, the competency questions, the SHACL validation
+and the test suite. The perception graph is extended by adding a curation sheet, without changing the checker or the
+converter.
 
-\paragraph{Impact and reuse.} The release is rebuilt from the repository with one command (the tasting records also need their two source files), which runs
-the ROBOT report, the competency questions, the SHACL validation and the test suite. Another group can extend the
-perception graph by adding a curation sheet, without changing the checker or the converter. The resource has not yet
-been used outside the project.
+\paragraph{Sustainability and maintenance.} The maintenance plan in the repository names a maintainer and commits to at least one
+release per year that refreshes the tastant graph against its sources. Terms are made obsolete, never deleted or
+reused, and a claim shown to misstate its source is corrected or withdrawn in the next release. Identifiers are independent of the hosting, and each release is archived.
 
-\paragraph{Sustainability and maintenance.} The repository contains a maintenance plan: a named maintainer, at least one release per
-year that also refreshes the tastant graph against its source databases, a policy that terms are made obsolete and
-never deleted or reused, and an issue policy under which a claim shown to misstate its source is corrected or
-withdrawn in the next release. Identifiers are independent of the hosting, and each release is archived.
-
-\paragraph{Limitations.} The tastant graph is database-record evidence. We did not read the primary sources, so errors in the databases are carried over, and its
-receptor coverage follows what has been assayed, not what matters most for taste. The perception graph is small and
-selected. It contains only papers that print their numbers and that an open full-text service serves, so it is not a
-representative sample of the literature, and its values are not harmonised across methods and units. Only
-\textit{TAS2R38} is modelled at the level of haplotypes. Compounds join the two graphs only where both name the
-compound by the same identifier. TasteO covers taste and not flavour: aroma, texture and appearance are out of scope.
+\paragraph{Limitations.} The quality terms and the claims have not been reviewed by an outside domain
+expert, the values of the perception graph have not yet been compared with their articles by a person, and the
+resource has no outside users. The tastant graph rests on database records only. We did not read the primary
+sources, so errors in the databases are carried over, and its receptor coverage reflects assay activity, not
+importance for taste. The perception graph is small and is
+restricted to papers that print their numbers and are served by an open full-text service; it is therefore not a
+representative sample of the literature, its units are free text, and for 47 of its \num{machine-checked} results the source states no scale range or unit. Only
+\textit{TAS2R38} is modelled at the level of haplotypes, and most bitter medicines activate other TAS2Rs. Compounds join the two graphs only where both name the
+compound by the same identifier.
 
 \section{Conclusion}
-We presented the Human Taste Ontology and two knowledge graphs that use it. Together they make one chain queryable:
-from a compound to the receptor it acts on, to the genotype that changes that receptor, to what people with that
-genotype were reported to perceive. Every statement names its source and its type of evidence, and the release
-checks reject numbers and citations that cannot be found in their sources. In future work we will complete the human
+We presented TasteO: an ontology, two knowledge graphs and an executable specification, exercised on two converted
+datasets. On RQ1, group results and individual records joined to receptor claims through the compound link genotype,
+receptor and report in one query (cq21, cq26), for \textit{TAS2R38} only; no tasting event yet has a genotyped
+taster. On RQ2, \num{claims-total} statements from three databases and \num{studies-in-graph} papers
+keep their source and evidence type, but only \num{compounds-both} compounds have both a taste claim and a receptor
+claim. On RQ3, a program found \num{machine-checked} of \num{sheet-rows} transcribed values in open full text; this
+shows that a value is printed, not that it is attributed correctly. We will complete the human
 check of the values that await one, seek review by sensory scientists, collect tasting data with TasteO, add a class
 for forced-choice comparisons, and extend the genotype model beyond \textit{TAS2R38}.

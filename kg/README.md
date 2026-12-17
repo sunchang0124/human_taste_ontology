@@ -116,7 +116,7 @@ TAS2R46 (49).
 
 ## 6. Queries
 
-`queries/cq17.rq` is the showcase: which compounds activate TAS2R38, which
+`queries/cq17.rq` asks: which compounds activate TAS2R38, which
 quality that receptor detects, and which TAS2R38 diplotype groups therefore
 perceive them differently. It walks a receptor activation claim to the gene,
 the gene's `detected by receptor` axiom to the quality, the gene's `diplotype
@@ -273,6 +273,9 @@ exercise the tasting-event model on data the project did not collect.
   lowest of three PROP concentrations (56, 180, 560 µM) reported as bitter is
   a `detection threshold datum`; a person who reported none as bitter gets a
   `detection threshold above tested range datum` whose value is 560 µM. The
+  source calls the measure both a bitterness threshold and a detection
+  threshold; in TasteO's terms it is closer to a recognition threshold, and a
+  later release will revisit the class. The
   genotype at TAS2R38 position 49 (rs713598) is a `TAS2R38 position 49
   genotype assertion` with the value `A:A`, `A:P` or `P:P`.
 
@@ -296,5 +299,5 @@ gene and by threshold for that compound. `scripts/validate.py` now runs
 twenty-six competency questions.
 
 **Limits.** The Monell measure is the first of three ascending concentrations
-reported as bitter, which is coarser than a forced-choice threshold. One
+reported as bitter, which is a coarse measure. One
 typed site does not determine the TAS2R38 haplotype.

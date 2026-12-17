@@ -65,7 +65,7 @@ def hto_row(kg_files=None, instance_files=None) -> dict[str, tuple[str, str]]:
         "genotype": (yn(diplotype_groups + status_claims), f"{diplotype_groups} study groups linked to a TAS2R38 diplotype; {status_claims} taster status distribution claims"),
         "evidence": ("yes" if claims and typed == len(claims) else "partial" if typed else "no",
                      f"{typed} of {len(claims)} claims carry a source statement and an evidence type"),
-        "licence": (LICENCES.get(str(licence), str(licence)), "ontology header; the graph files carry their sources' licences"),
+        "licence": (LICENCES.get(str(licence), str(licence)) + " / BY-SA 4.0", "ontology header (CC BY 4.0); the receptor graph is CC BY-SA 4.0 after its sources"),
     }
 
 

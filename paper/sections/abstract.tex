@@ -1,18 +1,18 @@
 \begin{abstract}
-The same drink can taste intensely bitter to one person and of almost nothing to another. For some compounds the
-reason is known: variants of one receptor gene, \textit{TAS2R38}, strongly influence whether a person finds
-propylthiouracil (PROP) bitter. Such differences matter wherever taste decides behaviour, for example whether a child
-takes a medicine. Yet the evidence cannot be queried as one chain. What a compound tastes of is recorded in chemistry
-databases, which receptor it activates in pharmacology resources, and what people with a given genotype report in
-the tables of sensory papers. None of the twelve related resources we examined connects them. We present the Human
+People differ in how they perceive taste. Propylthiouracil (PROP), for example, is intensely bitter to some people
+and almost tasteless to others, largely because of variants of one bitter taste receptor gene, \textit{TAS2R38}.
+Bitterness affects, among other things, whether children accept oral medicines. The evidence is held in separate
+places: chemistry databases record the taste of a compound, pharmacology resources record the receptors it
+activates, and sensory studies report what people with a given genotype perceive. None of the twelve related
+resources we examined connects the three. We present the Human
 Taste Ontology (TasteO), a resource consisting of: (i) an ontology of taste qualities, tasting events, rating scales,
-genotypes and typed evidence, which reuses the SULO upper ontology and OBO terms; (ii) a tastant knowledge graph with
+genotypes and evidence types, built on the SULO upper ontology with terms from OBO ontologies; (ii) a tastant knowledge graph with
 taste claims for \num{compounds-tasted} compounds and \num{receptor-claims} receptor claims; and (iii) a perception
 knowledge graph of \num{machine-checked} group results from \num{studies-in-graph} human studies, each admitted only
-after a program found the printed number in the paper's full text. One query now returns, for a compound that
-activates TAS2R38, what each genotype group reported. On two open datasets, the same model links the genotypes of
-258 people to their PROP thresholds: 80\% of those with two copies of the sensitive variant tasted the lowest
-concentration as bitter, against 13\% of those with none. TasteO is openly licensed and available at
+after a program found the printed number in the paper's full text (none has yet been audited by a person). For TAS2R38, the only receptor covered from
+compound to percept so far, one query returns what each genotype group was reported to perceive. On an independent open dataset, the same model links the genotypes of 258 mothers and children at one \textit{TAS2R38} site to
+their PROP thresholds: 80\% of those with two copies of the sensitive allele reported the lowest concentration as
+bitter, against 13\% of those with none. TasteO is openly licensed and available at
 \url{https://w3id.org/tasteo/}.
 
 \keywords{Ontology \and Knowledge graph \and Taste perception \and Sensory science \and Taste receptors}
