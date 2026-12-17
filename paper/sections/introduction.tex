@@ -9,9 +9,9 @@ inconsistent~\cite{tepper2008,yeomans2022}.
 
 For PROP, the molecular basis of this variation is largely understood. Bitter compounds are detected by the TAS2R
 family of taste receptors~\cite{chandrashekar2006}, and PROP and the related phenylthiocarbamide (PTC)
-activate one of them, TAS2R38~\cite{bufe2005}. The \textit{TAS2R38} gene has two common variants (haplotypes),
+activate one of them, TAS2R38~\cite{bufe2005}. The \textit{TAS2R38} gene has two common variants,
 PAV and AVI~\cite{kim2003}. The pair a person carries, the \emph{diplotype} (most often PAV/PAV, PAV/AVI or
-AVI/AVI), explains much, but not all, of the variation in perceived PROP
+AVI/AVI), explains much of the variation in perceived PROP
 bitterness~\cite{bufe2005,hayes2008}. Four entities are thus involved: a compound, the receptor it activates, the
 taster's genotype, and the percept, the taste that the taster reports.
 
@@ -22,17 +22,17 @@ it activates. Human responses are reported in tables of individual publications,
 the criteria for taster status, and in how participants are grouped by genotype. A question such as \emph{``PROP
 activates TAS2R38; what has been measured in people with each TAS2R38 diplotype?''} cannot be answered by any of the
 resources we examined. A researcher planning a study or a meta-analysis must find the papers and transcribe their
-tables by hand, a step in which errors enter unnoticed.
+tables by hand, which is time-consuming and error-prone.
 
-What is missing is a shared semantic model, and building one raises three challenges. First, most ontologies treat
+A shared semantic model is missing. Most ontologies treat
 taste as a quality of a food or a chemical entity; the one that also models a sensory evaluation,
-PO2/TransformON~\cite{transformon}, has no receptor, genotype or typed evidence, and none of the twelve related
-resources we examined relates all four entities (Sect.~\ref{sec:related}). \textbf{RQ1}: How can a tasting event be
-modelled so that the taster's genotype and the receptor activated by the stimulus are linked to the reported percept?
-Second, the sources differ in kind and reliability. \textbf{RQ2}: To what extent can existing databases and
-published results be integrated under one model while preserving the provenance of each statement? Third,
-transcription introduces errors. \textbf{RQ3}: To what extent can values transcribed from publications be verified
-automatically against their source? We answer with the Human Taste Ontology (TasteO), a resource with four
+PO2/TransformON~\cite{transformon}, has no receptor, genotype or typed evidence, and none of the related
+resources we examined relates all four entities. Therefore, this work asks the following research questions: \textbf{RQ1}: How can a tasting event be
+modelled so that the taster's genotype and the receptor activated by the stimulus are linked to the reported percept? \textbf{RQ2}: To what extent can existing databases and
+published results be integrated under one model while preserving the provenance of each statement? \textbf{RQ3}: To what extent can values transcribed from publications be verified
+automatically against their source? 
+
+This work answers these questions with the Human Taste Ontology (TasteO), a resource with four
 components:
 \begin{enumerate}
 \item \textbf{The ontology} (RQ1), with \num{classes} classes, 32 object and 21 data properties for taste
@@ -46,6 +46,8 @@ printed value in the publication's full text; \num{awaiting-check} further value
 \item \textbf{An executable specification} (RQ1--RQ3): \num{competency-questions} competency questions as SPARQL
 tests, 14 of them answered by released data, and SHACL shapes for validation.
 \end{enumerate}
+The model is also applied to two open datasets of individual tasting records collected by other
+groups~\cite{yeomans2022data,mennella2014data} (Sect.~\ref{sec:tasting-records}).
 
 %% Table 1 is declared here so that it is set at the top of the page where Section 2 begins.
 \begin{table}[t]
@@ -57,9 +59,3 @@ linked to perception. \emph{Evid.}: each statement has its own source and eviden
 \resizebox{\textwidth}{!}{\input{figures/comparison}}
 \end{table}
 
-With this resource, the question above is answered by a single query, which returns 19 published values from four
-studies (Sect.~\ref{sec:evaluation}). The model was also applied to two open
-datasets~\cite{yeomans2022data,mennella2014data} collected by others; in one of them it relates a single-site
-\textit{TAS2R38} genotype of 258 mothers and children to their PROP thresholds
-(Sect.~\ref{sec:evaluation}). At present only one receptor is covered from compound to percept, and TasteO has not
-yet been used to collect data.

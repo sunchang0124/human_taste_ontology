@@ -3,7 +3,7 @@
 The tastant graph comprises two RDF files (67,636 triples of taste claims and 13,849 of receptor claims) and the
 perception graph one (3,726 triples). Scripts build them from inputs kept in the repository, and
 VoID~\cite{void} describes them. A third set of files holds tasting records of individual people, converted from two open
-datasets. Instance IRIs begin with \url{https://w3id.org/tasteo/data/} and at present redirect to documentation.
+datasets collected by other groups (Sect.~\ref{sec:tasting-records}). Instance IRIs begin with \url{https://w3id.org/tasteo/data/} and at present redirect to documentation.
 
 \subsection{Tastant graph}
 The tastant graph records what a compound tastes of and which receptors it acts on. It consists of two files with
@@ -33,9 +33,13 @@ claims, whereas TAS2R38 has \num{tas2r38-claims}.
 The perception graph records what groups of people reported. It is curated from the literature by the method
 described below.
 
-\paragraph{Corpus.} The four papers we selected first, three of them cited in the
-introduction~\cite{kim2003,bufe2005,hayes2008}, could not be used, because two give per-genotype values only in
-figures and two have no open full text. We then searched open-access full texts and identified \num{studies-curated} papers that state group-level numbers in a table or in running text.
+\paragraph{Corpus.} A paper was eligible if its full text is openly accessible and it reports, in a table or in
+running text, a group-level value for a taste threshold, an intensity rating or the distribution of taster status. A
+non-systematic search of open-access full texts in November 2026 identified \num{studies-curated} eligible papers:
+nine on the perception of PROP or PTC by \textit{TAS2R38} genotype, four on taste mixtures, and eleven on taster
+status and thresholds in named populations. Four papers considered at the outset, three of them cited in the
+introduction~\cite{kim2003,bufe2005,hayes2008}, were excluded: two report per-genotype values only in figures, and
+two have no open full text. The corpus is so far a sample and not the result of a systematic review.
 
 \paragraph{Curation sheets.} Each paper has a curation sheet in which one row is one printed number. A row
 gives the group, its size, the compound and quality, the kind of result, the statistic and dispersion \emph{as the
@@ -46,10 +50,10 @@ exactly as it appears in the paper. The conversion script rejects a row whose va
 \paragraph{Admission rule.} A row is admitted to the graph only if its \texttt{checked} column carries a stamp. A
 \emph{machine} stamp is set by a checker that fetches the paper's full text from the PMC BioC service. The checker
 must find the \texttt{printed} cell in that text exactly once, after normalising Unicode and without matching a
-fragment of a longer number. Stamped rows are re-checked on every run. A \emph{human} stamp is typed by a named person
-who compared the row with the article; no row has one yet. Unstamped rows are excluded and listed, by file and line, in a report that is
+fragment of a longer number. Stamped rows are re-checked on every run. A \emph{human} stamp can be included by a person
+who compared the row with the article. Unstamped rows are excluded and listed, by file and line, in a report that is
 part of the release. Of \num{sheet-rows} rows, \num{machine-checked} carry a machine stamp and are in the graph. The
-other \num{awaiting-check} rows come from seven papers that the service does not serve, and they await a human check.
+other \num{awaiting-check} rows come from seven papers that the service does not serve.
 The graph thus holds \num{threshold-claims}
 group threshold claims, \num{intensity-claims} group intensity claims (\num{mixture-claims} of them rated in a mixture and
 linked to an interaction rule) and \num{status-claims} taster status distribution claims, for \num{study-groups} study
@@ -58,13 +62,13 @@ groups from \num{studies-in-graph} studies in \num{countries} countries.
 \paragraph{Limits of the check.} The check establishes that the cell occurs in the paper. It does not establish
 that the cell belongs to the group, statistic or unit that the row names, and we have not measured how often it
 accepts a wrongly attributed value. Where a bare number would be ambiguous, \texttt{printed} holds the row label or
-the whole table row. The check also cannot correct errors in the source. One paper swaps the labels of two rows between its tables (we left the cells out), and one states standard errors
+the whole table row. The check cannot correct errors in the source. One paper swaps the labels of two rows between its tables (we left the cells out), and one states standard errors
 that are impossible for its scale and group sizes (the dispersion is recorded as \emph{unstated}).
 
 \subsection{Tasting records of individual people}
 \label{sec:tasting-records}
 To exercise the model on real data, we converted two openly licensed datasets, collected independently
-of TasteO, in which one row is one person. In the Sussex dataset of Yeomans et
+of TasteO. In the Sussex dataset of Yeomans et
 al.~\cite{yeomans2022,yeomans2022data} (CC BY 4.0), 236 adults rated the intensity of three sodium chloride solutions and three PROP solutions (0.032, 0.32 and 3.2\,mM) on
 the general Labelled Magnitude Scale (gLMS). Each rating became one tasting event with its roles, experience, reporting
 event, percept assertion and rating: 1,416 events in 30,023 triples. Of the file's two classifications of PROP taster status, the one from

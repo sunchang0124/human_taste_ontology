@@ -1,6 +1,6 @@
 \section{Related Resources}
 \label{sec:related}
-We compared TasteO with twelve resources. We included a resource if it defines taste qualities, records sensory
+We compared TasteO with twelve relevant resources. We included a resource if it defines taste qualities, records sensory
 evaluations, links tastants to taste receptors, or links \textit{TAS2R38} variants to taste; we added FoodOn as the
 reference ontology for food. The twelve are three ontologies with sensory descriptors, four general ontologies and
 thesauri, four tastant databases and one catalogue of genetic associations. Table~\ref{tab:comparison} gives the
@@ -16,12 +16,12 @@ For the tasting itself, PO2/TransformON~\cite{transformon} comes closest. Its vo
 tastes as attributes, a sensory evaluation step, methods, panelists and an intensity of perception. It has no term for
 a taste receptor, a genotype or a taster status, and no evidence model for statements taken from the literature. The
 Gene Ontology~\cite{go} defines the perception of each basic taste and taste receptor activity. Its annotations give
-every statement a typed evidence code and a reference, which is the precedent for our evidence model; they do not
+every statement a typed evidence code and a reference, which is the precedent for our evidence model, but they do not
 name tastants or variants.
 
 \paragraph{Databases and genetic associations.} ChemTastesDB~\cite{chemtastesdb} assigns each molecule a taste class
-and reference codes, without an evidence type and without receptors. BitterDB~\cite{bitterdb2019,bitterdb2024} is the
-most detailed source on receptors: it gives a reference for every ligand--receptor row and lists the variant sites of
+and reference codes, without an evidence type or receptors. BitterDB~\cite{bitterdb2019,bitterdb2024} is the
+most detailed source on receptors: it gives a reference for every ligand-receptor row and lists the variant sites of
 human \textit{TAS2R} genes. It covers bitterness only and has no haplotype or taster-status data. Because its licence forbids
 derivatives, TasteO does not reuse it. FlavorDB2~\cite{flavordb2} lists taste receptors per modality without
 linking molecules to them. PlantMolecularTasteDB~\cite{pmtdb} records receptor affinity for phytochemicals with
@@ -29,9 +29,8 @@ references; its site reserves all rights. The GWAS Catalog~\cite{gwascatalog} li
 variant rs713598 to bitter taste response at the level of a study, with the publication and the $p$-value. It does
 not hold what each genotype group reported for a given stimulus.
 
-The Guide to PHARMACOLOGY and ChEMBL link compounds to receptors but record neither a taste nor a person; they
-are the sources of our receptor claims (Sect.~\ref{sec:graphs}) and, as table rows, would have only a receptor
-entry. OMIM (entry 171200, thiourea tasting) describes the \textit{TAS2R38} association in prose, without
+The Guide to PHARMACOLOGY and ChEMBL link compounds to receptors but record neither a taste nor a person. They
+are the sources of the receptor claims and, as table rows, would have only a receptor entry. OMIM (entry 171200, thiourea tasting) describes the \textit{TAS2R38} association in prose, without
 values per group. Outside taste, the Odeuropa model~\cite{lisena2022} represents olfactory experiences and their
 perceivers as described in historical sources. No resource in the table links what genotype-defined groups report for a
 compound to the receptor that compound acts on, and none has one model that connects quality, tasting, receptor,

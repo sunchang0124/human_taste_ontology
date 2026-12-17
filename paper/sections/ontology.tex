@@ -1,6 +1,6 @@
 \section{Ontology Design}
 \label{sec:ontology}
-\paragraph{Method.} TasteO is written as ROBOT templates~\cite{robot}, with one tab-separated file per module (core,
+\paragraph{Method.} TasteO is written as ROBOT templates~\cite{robot}, with one file per module (core,
 qualities, scales, receptors and their axioms, profiles and claims, interactions, properties). Every TasteO term has a label, a definition and a definition source, and the build fails otherwise. Counts here exclude obsolete terms.
 SULO 0.2.14 supplies the upper ontology and is bundled for offline classification with HermiT~\cite{sulo,hermit}.
 Domain terms retain their source IRIs: ChEBI~\cite{chebi} for chemicals,
@@ -15,19 +15,13 @@ BFO with the Relation Ontology, OBI and IAO is the upper level of the OBO ontolo
 domain terms, and the most widely adopted choice. Under BFO with OBI, however, a value is usually
 attached through a value specification, and BFO itself has no data property for a literal value~\cite{sulo}. SOSA/SSN, which PO2/TransformON
 uses~\cite{transformon}, treats the panel as a sensor with a simple result, but has no category for a role or for an
-evidence-bearing claim. We did not evaluate SIO, DUL or SEPIO. We chose SULO~\cite{sulo}, which has 17 classes, 18 object properties and one data property.
-We model taster and stimulus with its Process--Role--Object pattern, in which a process has roles as participants
+evidence-bearing claim. We chose SULO~\cite{sulo}, which has 17 classes, 18 object properties and one data property.
+We model taster and stimulus with its Process-Role-Object pattern, in which a process has roles as participants
 and each role is a feature of the object that plays it. We model ratings, orders and durations with its SOLID
 pattern, in which a literal is the single value of an information object that refers to what it is about, so that a
 query finds every value under one property. The tasting event uses only SULO relations; TasteO's own properties serve
 claims, genotypes and stimuli.
 
-This choice has two costs. First, SULO is young: it is at version 0.2.14 and is described in a workshop paper whose
-first author is an author of the present paper. Second, the imported OBO terms are BFO-based, and TasteO imports
-them without their BFO ancestors. TasteO's own classes are placed under a SULO class and, where one fits, also under
-an imported OBO class (a rating is both an IAO \emph{scalar measurement datum} and a SULO \emph{information
-object}); the imported classes themselves are not placed under SULO. A user who needs BFO-level reasoning over the imported terms must add
-the source ontologies, and we have not tested TasteO against a BFO alignment.
 
 \paragraph{Qualities.} The hierarchy has \num{quality-classes} classes under \emph{perceptual taste quality},
 a SULO quality whose bearer is an oral sensory experience.
@@ -80,18 +74,19 @@ defined by taster status or by diplotype. Statistic, unit, method and stimulus f
 not yet linked to TasteO's scale classes. Reification adds one node per statement, but it allows two sources to
 disagree about a compound without a logical contradiction and a statement of absence to be recorded, as R3 requires.
 
-\begin{figure}[t]
+
+\paragraph{Interaction rules.} The literature on binary taste--taste interactions reports rules such as ``saltiness
+suppresses bitterness'' and ``sourness enhances saltiness''~\cite{keast2003}, which hold over limited ranges of concentration. TasteO models
+\num{rule-classes} such rules as classes under \emph{suppression interaction} and \emph{enhancement interaction}.
+Each rule names the agent quality and the target quality, without the concentration.
+
+\begin{figure}[htbp]
 \centering
 \resizebox{0.92\textwidth}{!}{\input{figures/schema}}
 \caption{Classes and properties through which the knowledge graphs use the ontology. Box and arrow labels are the
 labels of TasteO classes and properties.}
 \label{fig:schema}
 \end{figure}
-
-\paragraph{Interaction rules.} The literature on binary taste--taste interactions reports rules such as ``saltiness
-suppresses bitterness'' and ``sourness enhances saltiness''~\cite{keast2003}, which hold over limited ranges of concentration. TasteO models
-\num{rule-classes} such rules as classes under \emph{suppression interaction} and \emph{enhancement interaction}.
-Each rule names the agent quality and the target quality, without the concentration.
 
 \paragraph{Mappings.} TasteO has 35 mappings to six vocabularies, published in SSSOM~\cite{sssom}. We assert no exact match, because a perceived sweetness is neither the chemical sucrose, nor the
 trait of sensitivity to sweet taste, nor the process of perceiving it; likewise, perceived bitterness is only
